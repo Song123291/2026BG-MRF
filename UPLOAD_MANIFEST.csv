@@ -1836,6 +1836,7 @@
 08_tools/scan_c.ps1,1773,edc3f5872accc092d78e414c8432be665a390132dea7803e07d296b361a71aa7,08_tools/scan_c.ps1,2026-11-20 21:13:09
 08_tools/verify_audit_manifest.ps1,1648,6b1ab5a7bee027480e55d62e89cf1b8c38f6e73900d9d876a0f94696375ebcba,08_tools/verify_audit_manifest.ps1,2026-11-20 21:13:09
 08_tools/verify_migration_sha.ps1,2223,764939d6508ffc1f224d9fa177368ccd7a8c042c69a8306d14a833ee72e05b7c,08_tools/verify_migration_sha.ps1,2026-11-20 21:13:09
+AUTH_REQUIRED.md,2791,23202fc6fd466a8397701466a4b405f3e2ee5320b87c352bbde028490af94cdb,(authored in staging),2026-11-20 21:22:56
 README.md,3824,6831c80a2f25047e4b6a257644b3e1287823526ba75ffd1b017e203f8aae8001,(authored in staging),2026-11-20 21:17:02
 SECRET_SCAN_SUMMARY.md,3461,94692c4848b13251890ea0c4e962cabe3adc9a9ce57f4409cb95b7579f63d2a5,(authored in staging),2026-11-20 21:17:02
 UPLOAD_MANIFEST.csv,472228,,(authored in staging),2026-11-20 21:17:02
