@@ -1,0 +1,28 @@
+FULL GRID REPLOT SUMMARY
+run_id              run_20261110_175517
+timestamp           2026-11-10 17:55:46
+source              <WORKTREE>\results\NTN_INTEGER_HEATMAP_REVIEW_20261110\channel_data.mat
+sha256_before       301c2f59cfb36222d9ce7db2532223244da5cc92faad167abffbee512f6ed53c
+sha256_after        301c2f59cfb36222d9ce7db2532223244da5cc92faad167abffbee512f6ed53c
+M x N bins          256 x 256
+Delta tau (ns)      260.4166667
+Delta nu (Hz)       58.59375
+common P_ref        0.140220716220431
+row->k offset       -129   (k = r -129)
+col->l offset       -1   (l = c -1)
+inband rows 500     33
+inband rows 1200    77
+
+matrix                   occ_rows   zero_all  zero_inband     nz_cells    clipped
+H_finite_500kmh                20        236           13           30          0
+H_extended_500kmh              33        223            0           99          3
+H_finite_1200kmh               37        219           40           47          1
+H_extended_1200kmh             77        179            0          231         26
+
+VISUAL QA (operator, after the automated run)
+manual_visual_qa              PASS - all four exported PNGs were inspected at full resolution:
+                              axes text inside the canvas; colour bar separated from the
+                              plot area; panel titles do not collide; in-figure note boxes on
+                              empty grid area; nothing clipped.  Appended to FULL_GRID_CHECKS.csv
+                              by the operator after viewing the PNGs; not produced by the
+                              automated check block.

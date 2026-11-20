@@ -1,0 +1,47 @@
+=== replot_integer_heatmaps_full_grid ===
+TIMESTAMP      2026-11-10 17:55:17
+RUN_ID         run_20261110_175517
+OUTDIR         <WORKTREE>\results\NTN_INTEGER_HEATMAP_REVIEW_20261110\full_grid_figures
+SOURCE         <WORKTREE>\results\NTN_INTEGER_HEATMAP_REVIEW_20261110\channel_data.mat
+SHA256_BEFORE  301c2f59cfb36222d9ce7db2532223244da5cc92faad167abffbee512f6ed53c
+SCOPE          replot only: no channel generation, no estimator calls
+P_REF          0.140220716220431  (max single-cell power over all four matrices)
+
+--- row occupancy (per matrix) ---
+matrix                 occ_rows zero_all zero_inband   nz_cells    clipped
+H_finite_500kmh              20      236         13         30          0
+H_extended_500kmh            33      223          0         99          3
+H_finite_1200kmh             37      219         40         47          1
+H_extended_1200kmh           77      179          0        231         26
+NOTE: zero_all counts zero-energy rows over the complete 256-row grid;
+      zero_inband counts them only inside the physically valid integer
+      Doppler range (33 in-band rows at 500 km/h, 77 at 1200 km/h).
+      "No empty row inside the valid range" is NOT "all 256 rows are nonzero".
+  plot-box probe: axes width 0.3750 -> 0.3855 ; corrected image 1683 x 1683 px (6.5742 px/col vs 6.5742 px/row)
+  plot-box probe: axes width 0.3750 -> 0.3857 ; corrected image 1684 x 1683 px (6.5781 px/col vs 6.5742 px/row)
+  plot-box probe: axes width 0.5000 -> 0.5201 ; corrected image 1946 x 1947 px (7.6016 px/col vs 7.6055 px/row)
+  plot-box probe: axes width 0.3750 -> 0.3855 ; corrected image 1683 x 1683 px (6.5742 px/col vs 6.5742 px/row)
+  plot-box probe: axes width 0.3750 -> 0.3857 ; corrected image 1684 x 1683 px (6.5781 px/col vs 6.5742 px/row)
+  plot-box probe: axes width 0.5000 -> 0.5201 ; corrected image 1946 x 1947 px (7.6016 px/col vs 7.6055 px/row)
+
+--- exported files ---
+comparison_full_500kmh                          .png      302220 bytes  OK
+comparison_full_500kmh                          .pdf      141586 bytes  OK
+comparison_full_500kmh                          .fig       86194 bytes  OK
+channel_full_500kmh                             .png      217173 bytes  OK
+channel_full_500kmh                             .pdf      113024 bytes  OK
+channel_full_500kmh                             .fig       57242 bytes  OK
+comparison_full_1200kmh                         .png      304036 bytes  OK
+comparison_full_1200kmh                         .pdf      146001 bytes  OK
+comparison_full_1200kmh                         .fig       88402 bytes  OK
+channel_full_1200kmh                            .png      218767 bytes  OK
+channel_full_1200kmh                            .pdf      117211 bytes  OK
+channel_full_1200kmh                            .fig       59296 bytes  OK
+edge-ink check comparison_full_500kmh         PASS
+edge-ink check channel_full_500kmh            PASS
+edge-ink check comparison_full_1200kmh        PASS
+edge-ink check channel_full_1200kmh           PASS
+SHA256_AFTER   301c2f59cfb36222d9ce7db2532223244da5cc92faad167abffbee512f6ed53c  (UNCHANGED)
+
+CHECKS: PASS 103 | FAIL 0 | INFO 12
+FULL_GRID_REPLOT_DONE

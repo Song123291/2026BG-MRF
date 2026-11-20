@@ -1,0 +1,91 @@
+check_id,scope,description,observed,pass
+H_finite_500kmh_rebuilt,source,max |rebuilt-from-80-rays - stored H_finite| = 0,0.000000e+00,PASS
+H_extended_500kmh_rebuilt,source,max |rebuilt-from-components - stored H_extended| = 0,0.000000e+00,PASS
+active_delay_positions_500kmh,source,active delay positions l = {0;1;5},[0 1 5],PASS
+ray_count_500kmh,source,80 stored rays per record,80,PASS
+H_finite_1200kmh_rebuilt,source,max |rebuilt-from-80-rays - stored H_finite| = 0,0.000000e+00,PASS
+H_extended_1200kmh_rebuilt,source,max |rebuilt-from-components - stored H_extended| = 0,0.000000e+00,PASS
+active_delay_positions_1200kmh,source,active delay positions l = {0;1;5},[0 1 5],PASS
+ray_count_1200kmh,source,80 stored rays per record,80,PASS
+H_finite_500kmh,source,non-zero coefficient count = 30,30,PASS
+H_extended_500kmh,source,non-zero coefficient count = 99,99,PASS
+H_finite_1200kmh,source,non-zero coefficient count = 47,47,PASS
+H_extended_1200kmh,source,non-zero coefficient count = 231,231,PASS
+common_P_ref,source,P_ref equals the largest single-cell power of the four matrices,0.140220716220431,PASS
+comparison_full_500kmh,fig,image objects in the FIG (one per panel),2,PASS
+comparison_full_500kmh,fig,panel 1 (H_extended_500kmh) | expected: CData size ; [256 256],[256 256],PASS
+comparison_full_500kmh,fig,panel 1 (H_extended_500kmh) | expected: image XData endpoints ; 1 .. 256,1 .. 256,PASS
+comparison_full_500kmh,fig,panel 1 (H_extended_500kmh) | expected: image YData endpoints ; 1 .. 256,1 .. 256,PASS
+comparison_full_500kmh,fig,panel 1 (H_extended_500kmh) | expected: axes YDir ; normal (matrix row 1 at the bottom; no fftshift),normal,PASS
+comparison_full_500kmh,fig,panel 1 (H_extended_500kmh) | expected: AlphaData all ones (opaque; zeros are not transparent) ; all == 1,min=1 max=1,PASS
+comparison_full_500kmh,fig,panel 1 (H_extended_500kmh) | expected: CData equals the display mapping of the stored matrix (no transpose; no fftshift) ; max |CData - D| = 0,0.000000e+00,PASS
+comparison_full_500kmh,fig,panel 2 (H_finite_500kmh) | expected: CData size ; [256 256],[256 256],PASS
+comparison_full_500kmh,fig,panel 2 (H_finite_500kmh) | expected: image XData endpoints ; 1 .. 256,1 .. 256,PASS
+comparison_full_500kmh,fig,panel 2 (H_finite_500kmh) | expected: image YData endpoints ; 1 .. 256,1 .. 256,PASS
+comparison_full_500kmh,fig,panel 2 (H_finite_500kmh) | expected: axes YDir ; normal (matrix row 1 at the bottom; no fftshift),normal,PASS
+comparison_full_500kmh,fig,panel 2 (H_finite_500kmh) | expected: AlphaData all ones (opaque; zeros are not transparent) ; all == 1,min=1 max=1,PASS
+comparison_full_500kmh,fig,panel 2 (H_finite_500kmh) | expected: CData equals the display mapping of the stored matrix (no transpose; no fftshift) ; max |CData - D| = 0,0.000000e+00,PASS
+comparison_full_1200kmh,fig,image objects in the FIG (one per panel),2,PASS
+comparison_full_1200kmh,fig,panel 1 (H_extended_1200kmh) | expected: CData size ; [256 256],[256 256],PASS
+comparison_full_1200kmh,fig,panel 1 (H_extended_1200kmh) | expected: image XData endpoints ; 1 .. 256,1 .. 256,PASS
+comparison_full_1200kmh,fig,panel 1 (H_extended_1200kmh) | expected: image YData endpoints ; 1 .. 256,1 .. 256,PASS
+comparison_full_1200kmh,fig,panel 1 (H_extended_1200kmh) | expected: axes YDir ; normal (matrix row 1 at the bottom; no fftshift),normal,PASS
+comparison_full_1200kmh,fig,panel 1 (H_extended_1200kmh) | expected: AlphaData all ones (opaque; zeros are not transparent) ; all == 1,min=1 max=1,PASS
+comparison_full_1200kmh,fig,panel 1 (H_extended_1200kmh) | expected: CData equals the display mapping of the stored matrix (no transpose; no fftshift) ; max |CData - D| = 0,0.000000e+00,PASS
+comparison_full_1200kmh,fig,panel 2 (H_finite_1200kmh) | expected: CData size ; [256 256],[256 256],PASS
+comparison_full_1200kmh,fig,panel 2 (H_finite_1200kmh) | expected: image XData endpoints ; 1 .. 256,1 .. 256,PASS
+comparison_full_1200kmh,fig,panel 2 (H_finite_1200kmh) | expected: image YData endpoints ; 1 .. 256,1 .. 256,PASS
+comparison_full_1200kmh,fig,panel 2 (H_finite_1200kmh) | expected: axes YDir ; normal (matrix row 1 at the bottom; no fftshift),normal,PASS
+comparison_full_1200kmh,fig,panel 2 (H_finite_1200kmh) | expected: AlphaData all ones (opaque; zeros are not transparent) ; all == 1,min=1 max=1,PASS
+comparison_full_1200kmh,fig,panel 2 (H_finite_1200kmh) | expected: CData equals the display mapping of the stored matrix (no transpose; no fftshift) ; max |CData - D| = 0,0.000000e+00,PASS
+channel_full_500kmh,fig,image objects in the FIG (one per panel),1,PASS
+channel_full_500kmh,fig,panel 1 (H_extended_500kmh) | expected: CData size ; [256 256],[256 256],PASS
+channel_full_500kmh,fig,panel 1 (H_extended_500kmh) | expected: image XData endpoints ; 1 .. 256,1 .. 256,PASS
+channel_full_500kmh,fig,panel 1 (H_extended_500kmh) | expected: image YData endpoints ; 1 .. 256,1 .. 256,PASS
+channel_full_500kmh,fig,panel 1 (H_extended_500kmh) | expected: axes YDir ; normal (matrix row 1 at the bottom; no fftshift),normal,PASS
+channel_full_500kmh,fig,panel 1 (H_extended_500kmh) | expected: AlphaData all ones (opaque; zeros are not transparent) ; all == 1,min=1 max=1,PASS
+channel_full_500kmh,fig,panel 1 (H_extended_500kmh) | expected: CData equals the display mapping of the stored matrix (no transpose; no fftshift) ; max |CData - D| = 0,0.000000e+00,PASS
+channel_full_1200kmh,fig,image objects in the FIG (one per panel),1,PASS
+channel_full_1200kmh,fig,panel 1 (H_extended_1200kmh) | expected: CData size ; [256 256],[256 256],PASS
+channel_full_1200kmh,fig,panel 1 (H_extended_1200kmh) | expected: image XData endpoints ; 1 .. 256,1 .. 256,PASS
+channel_full_1200kmh,fig,panel 1 (H_extended_1200kmh) | expected: image YData endpoints ; 1 .. 256,1 .. 256,PASS
+channel_full_1200kmh,fig,panel 1 (H_extended_1200kmh) | expected: axes YDir ; normal (matrix row 1 at the bottom; no fftshift),normal,PASS
+channel_full_1200kmh,fig,panel 1 (H_extended_1200kmh) | expected: AlphaData all ones (opaque; zeros are not transparent) ; all == 1,min=1 max=1,PASS
+channel_full_1200kmh,fig,panel 1 (H_extended_1200kmh) | expected: CData equals the display mapping of the stored matrix (no transpose; no fftshift) ; max |CData - D| = 0,0.000000e+00,PASS
+comparison_full_500kmh.png,png,data area rows inside the frame lines | expected: top+1 .. bottom-1,314 .. 2057,PASS
+comparison_full_500kmh.png,png,background run groups (panels then colour bar) | expected: at least 2,2,PASS
+comparison_full_500kmh.png,png,panel 1 plot box aspect | expected: |width/height - 1| <= 0.2%,1.000000 (w=1744 h=1744),PASS
+comparison_full_500kmh.png,png,panel 1 frame pixel coordinates | expected: reported for the record,x 229..1972; y 314..2057,INFO
+comparison_full_500kmh.png,png,panel 1 colour vs parula(dB) | expected: every non-zero cell within 0.0078 per channel (row 1 at the bottom),worst 2.09939; 30 of 30 cells over tolerance,FAIL
+comparison_full_500kmh.png,png,panel 1 orientation discriminator | expected: the row order whose sampled colours match wins,worst error row-1-at-bottom 2.09939 vs row-1-at-top 206.90267,FAIL
+comparison_full_500kmh.png,png,panel 2 plot box aspect | expected: |width/height - 1| <= 0.2%,1.000000 (w=1744 h=1744),PASS
+comparison_full_500kmh.png,png,panel 2 frame pixel coordinates | expected: reported for the record,x 2417..4160; y 314..2057,INFO
+comparison_full_500kmh.png,png,panel 2 colour vs parula(dB) | expected: every non-zero cell within 0.0078 per channel (row 1 at the bottom),worst 2.25018; 99 of 99 cells over tolerance,FAIL
+comparison_full_500kmh.png,png,panel 2 orientation discriminator | expected: the row order whose sampled colours match wins,worst error row-1-at-bottom 2.25018 vs row-1-at-top 247.07770,FAIL
+comparison_full_1200kmh.png,png,data area rows inside the frame lines | expected: top+1 .. bottom-1,314 .. 2057,PASS
+comparison_full_1200kmh.png,png,background run groups (panels then colour bar) | expected: at least 2,2,PASS
+comparison_full_1200kmh.png,png,panel 1 plot box aspect | expected: |width/height - 1| <= 0.2%,1.000000 (w=1744 h=1744),PASS
+comparison_full_1200kmh.png,png,panel 1 frame pixel coordinates | expected: reported for the record,x 229..1972; y 314..2057,INFO
+comparison_full_1200kmh.png,png,panel 1 colour vs parula(dB) | expected: every non-zero cell within 0.0078 per channel (row 1 at the bottom),worst 2.64050; 47 of 47 cells over tolerance,FAIL
+comparison_full_1200kmh.png,png,panel 1 orientation discriminator | expected: the row order whose sampled colours match wins,worst error row-1-at-bottom 2.64050 vs row-1-at-top 212.77997,FAIL
+comparison_full_1200kmh.png,png,panel 2 plot box aspect | expected: |width/height - 1| <= 0.2%,1.000000 (w=1744 h=1744),PASS
+comparison_full_1200kmh.png,png,panel 2 frame pixel coordinates | expected: reported for the record,x 2417..4160; y 314..2057,INFO
+comparison_full_1200kmh.png,png,panel 2 colour vs parula(dB) | expected: every non-zero cell within 0.0078 per channel (row 1 at the bottom),worst 2.88311; 231 of 231 cells over tolerance,FAIL
+comparison_full_1200kmh.png,png,panel 2 orientation discriminator | expected: the row order whose sampled colours match wins,worst error row-1-at-bottom 2.88311 vs row-1-at-top 251.68748,FAIL
+channel_full_500kmh.png,png,data area rows inside the frame lines | expected: top+1 .. bottom-1,145 .. 2013,PASS
+channel_full_500kmh.png,png,background run groups (panels then colour bar) | expected: at least 1,1,PASS
+channel_full_500kmh.png,png,panel 1 plot box aspect | expected: |width/height - 1| <= 0.2%,1.000535 (w=1870 h=1869),PASS
+channel_full_500kmh.png,png,panel 1 frame pixel coordinates | expected: reported for the record,x 229..2098; y 145..2013,INFO
+channel_full_500kmh.png,png,panel 1 colour vs parula(dB) | expected: every non-zero cell within 0.0078 per channel (row 1 at the bottom),worst 2.25018; 99 of 99 cells over tolerance,FAIL
+channel_full_500kmh.png,png,panel 1 orientation discriminator | expected: the row order whose sampled colours match wins,worst error row-1-at-bottom 2.25018 vs row-1-at-top 247.07770,FAIL
+channel_full_1200kmh.png,png,data area rows inside the frame lines | expected: top+1 .. bottom-1,145 .. 2013,PASS
+channel_full_1200kmh.png,png,background run groups (panels then colour bar) | expected: at least 1,1,PASS
+channel_full_1200kmh.png,png,panel 1 plot box aspect | expected: |width/height - 1| <= 0.2%,1.000535 (w=1870 h=1869),PASS
+channel_full_1200kmh.png,png,panel 1 frame pixel coordinates | expected: reported for the record,x 229..2098; y 145..2013,INFO
+channel_full_1200kmh.png,png,panel 1 colour vs parula(dB) | expected: every non-zero cell within 0.0078 per channel (row 1 at the bottom),worst 2.88311; 231 of 231 cells over tolerance,FAIL
+channel_full_1200kmh.png,png,panel 1 orientation discriminator | expected: the row order whose sampled colours match wins,worst error row-1-at-bottom 2.88311 vs row-1-at-top 251.68748,FAIL
+all panels,png,colour sampling statistics | expected: sampled cells / worst channel error / cells over the pre-registered tolerance / mean signed offset per channel,737 cells; worst 2.883 per 255; 737 over the 0.0078 tolerance; mean offset -0.321 -0.546 -0.577,INFO
+png_cannot_separate_zero_from_below_minus60dB,interpretation,exact zeros and all non-zero cells below -60 dB share the colour-bar bottom colour with AlphaData=1; so the two cannot be told apart from the PNG,support must be taken from the source MAT and the FIG; not from the PNG,INFO
+no_saturated_pixel_support_method_used,interpretation,support is taken from the source MAT; the PNG is used only for frame geometry and colour,no saturated-pixel support inference,INFO
+mat_sha256_unchanged_during_verification,source,source MAT hash before == after,301c2f59cfb36222d9ce7db2532223244da5cc92faad167abffbee512f6ed53c,PASS
+(all),canvas,manual_visual_qa,operator visual inspection of the four delivered PNGs,no title/axis/colour-bar overlap or clipping; panel titles separate; figure-level speed title present; data area square in all six panels; note boxes removed so nothing covers the data,PASS

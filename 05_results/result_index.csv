@@ -1,0 +1,8 @@
+﻿id,name,class,path,files,bytes,status,entry_point,source_path_before_reorg,manifest_sha256,notes,updated
+RES-0001,ANISOTROPIC_ISING_WEAK_R2_20261015,result,05_results/topics/ANISOTROPIC_ISING_WEAK_R2_20261015,1,3851,ACTIVE,R2_SOURCE_BASELINE.csv,results,,,2026-11-20 17:25
+RES-0002,CHANNEL_CLUSTER_PROTOCOL_20261013,result,05_results/topics/CHANNEL_CLUSTER_PROTOCOL_20261013,0,0,ACTIVE,,results,,,2026-11-20 17:25
+RES-0003,DD_STRUCTURAL_COMPLEXITY_REVIEW_20261110,result,05_results/topics/DD_STRUCTURAL_COMPLEXITY_REVIEW_20261110,10,281261,ACTIVE,PHYSICAL_BASIS_EXECUTION_DIRECTIVE_ZH_20261111.md,results,,,2026-11-20 17:25
+RES-0004,NTN_INTEGER_HEATMAP_REVIEW_20261110,result,05_results/topics/NTN_INTEGER_HEATMAP_REVIEW_20261110,323,28304762,ACTIVE,figure_repair_v2,results,,,2026-11-20 17:25
+RES-0005,SBL_HIGHSNR_DIAG_20261023,result,05_results/topics/SBL_HIGHSNR_DIAG_20261023,0,0,ACTIVE,D0,results,,,2026-11-20 17:25
+RES-0006,eva_pq_plot_delivery_20261030,result,05_results/figures/eva_pq_plot_delivery_20261030,11,1744993,ACTIVE,PROVENANCE.txt,eva_pq_plot_delivery_20261030,,,2026-11-20 17:25
+RES-0007,preview_original_plan,result,05_results/previews/preview_original_plan,6,444270,REFERENCE_ONLY,difference_curves.csv,preview_original_plan,,,2026-11-20 17:25

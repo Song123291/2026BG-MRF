@@ -1,0 +1,54 @@
+DIAGNOSTIC DELIVERY -- provenance
+generated : 2026-10-30 02:38:41
+source    : <WORKTREE>/eva_pq_audit_20261029 (results/slice_*.mat)
+NOTE      : this is a BUDGET-LIMITED DIAGNOSTIC comparison.
+            The convergence acceptance FAILED for every arm, so these
+            curves are fixed-budget snapshots, NOT a formal, converged,
+            100-channel performance comparison.
+channels  : 20 distinct TEST seeds (261029501..261029600 block)
+snr grid  : [0 5 10 15 20 25 30] dB (pilot-symbol-energy referenced; sigma2=10^(-SNR/10))
+statistic : mean of the LINEAR NMSE over the channels, then 10log10
+ci        : bootstrap over the CHANNELS, 2000 resamples, seed 918273645
+budget    : Tmax_outer = 30 (the frozen budget); the FINAL iteration is used
+arms      : GMD_GAMP_SBL, UAMP_PC_SBL, UAMP_HB_VBI, UAMP_NIG_SBL, BG_ANISO_MRF
+params    : source = DEV_FROZEN_AUDIT
+  gmd : a=1 b=1e-06 c=1 d=1e-08 damping=0.1
+  pc  : beta=2 b=0.001 nD=25
+  hb  : init=0.25 beta_hb=0 chi=2 nL=25
+  nig : nu=1 theta=0.1 kappa=0.3
+  ani : v_act=0.012 eta=0.2 beta_nu=0.45 beta_tau=0.05 (mode C_explicit)
+geometry  : Q=425 (k=-8..8 x l=0..24), P=256 (P<Q), node order q=(k_idx-1)*L+l_idx
+            pilot band 9 columns, observation design random (seed 261029701)
+seeds     : DEV 261029001..261029060 ; TEST 261029501..261029600 ; noise base test 921029500
+
+-- frozen algorithm identity (which-resolution + SHA-256) --
+  fun1_gmd_gamp_sbl_v2               d4e2ae16c8123e4ac029a893d5909d8b0bf7c21227e2e8a50f2de96cb2aae5e3
+      <WORKTREE>\项目迁移\current_program_r2\algorithms\gmd_gamp_sbl\fun1_gmd_gamp_sbl_v2.m
+  fun3_pcprior_uamp_v2               0d14c93ee47654363cf0082a66c5dc8e197e082240e8e35212604d763d9b3903
+      <WORKTREE>\项目迁移\current_program_r2\algorithms\pc_prior_uamp\fun3_pcprior_uamp_v2.m
+  fun4_hbprior_uamp_v2               ddbc2e4295feca4671fca7305d60adc53d3ae270774d5fe0f9da90f5d5c6ba22
+      <WORKTREE>\项目迁移\current_program_r2\algorithms\hb_prior_uamp\fun4_hbprior_uamp_v2.m
+  fun5_nigprior_uamp_v2              eeb9b4afede0a5cc364638f9eab249c83a6af55450adfbd179096e79d37c4fcd
+      <WORKTREE>\项目迁移\current_program_r2\algorithms\nig_prior_uamp\fun5_nigprior_uamp_v2.m
+  gmd_decomp_v5361                   20092b6ab743cf34fc25b3af492ca4c16c8f085ae2d0641acc5176fd4505f2be
+      <WORKTREE>\项目迁移\current_program_r2\algorithms\gmd_gamp_sbl\gmd_decomp_v5361.m
+  gmd_two_module_v5361               3951c94ba94b0dd1abb172c3b6f50dc382112d1054fe84d4208372f093bc2c55
+      <WORKTREE>\项目迁移\current_program_r2\algorithms\gmd_gamp_sbl\gmd_two_module_v5361.m
+  uamp5_config_v1                    7c9fe12c8e66198f42454d64c7aec4548c945328124016610ea711027a7b7257
+      <WORKTREE>\项目迁移\current_program_r2\config\uamp5_config_v1.m
+  uamp_likelihood_paper_local        f56f14c0fc18c5e90228678828a3c029973f0f10eab96b135e85c44ce4e79f47
+      <WORKTREE>\项目迁移\current_program_r2\common\uamp_likelihood_paper_local.m
+  uamp_bgmrf_eq13_bg_ctrl567_local   709f31445f1111c64cb5ce11b0ca84ca8b6fb83de2d00ad0e6f5edf84ba2780a
+      <WORKTREE>\项目迁移\current_program_r2\algorithms\bgmrf\uamp_bgmrf_eq13_bg_ctrl567_local.m
+  aniso_uamp_bgmrf_fixed             2add8e491d02a968733867f1e79849b5983b9c1b86d69991e667458ea38de34e
+      <WORKTREE>\项目迁移\experiments\ANISOTROPIC_ISING_FIXED_20261015\src\aniso_uamp_bgmrf_fixed.m
+  aniso_build_edges                  dce9d81aaf784bbf1485d4f624aa54410f409e8084459f85d5f09f24b1f07774
+      <WORKTREE>\项目迁移\experiments\ANISOTROPIC_ISING_FIXED_20261015\src\aniso_build_edges.m
+  aniso_beta_resolve                 9e68cd672ba264904ea77956b02647852344976d4dde8e35fcb9bae4904da473
+      <WORKTREE>\项目迁移\experiments\ANISOTROPIC_ISING_FIXED_20261015\src\aniso_beta_resolve.m
+  aniso_obs_meta_v1                  e7f07ec676e2af346e337f5032592ce8e21b48d624203ed323a1407cb643adc8
+      <WORKTREE>\项目迁移\experiments\ANISOTROPIC_ISING_FIXED_20261015\src\aniso_obs_meta_v1.m
+  aniso_phi_gate_inputs              a0b679c32e712f5ad985dde92697d24a269b4f7ec8f88df2ca8ee2742984b675
+      <WORKTREE>\项目迁移\experiments\ANISOTROPIC_ISING_FIXED_20261015\src\aniso_phi_gate_inputs.m
+
+-- failures --

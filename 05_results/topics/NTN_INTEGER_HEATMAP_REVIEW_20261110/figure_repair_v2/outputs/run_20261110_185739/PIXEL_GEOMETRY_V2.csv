@@ -1,0 +1,7 @@
+png,panel,frame_x_left,frame_x_right,frame_y_top,frame_y_bottom,frame_line_px_x,frame_line_px_y,plot_box_width_px,plot_box_height_px,ratio_str
+comparison_full_500kmh.png,1,229,1972,314,2057,1744,1744,1.000000
+comparison_full_500kmh.png,2,2417,4160,314,2057,1744,1744,1.000000
+comparison_full_1200kmh.png,1,229,1972,314,2057,1744,1744,1.000000
+comparison_full_1200kmh.png,2,2417,4160,314,2057,1744,1744,1.000000
+channel_full_500kmh.png,1,229,2098,145,2013,1870,1869,1.000535
+channel_full_1200kmh.png,1,229,2098,145,2013,1870,1869,1.000535

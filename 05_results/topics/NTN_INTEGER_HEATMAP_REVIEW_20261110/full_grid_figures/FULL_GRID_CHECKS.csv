@@ -1,0 +1,117 @@
+figure,panel,check_id,expectation,observed,pass
+comparison_full_500kmh,panel (a) finite-ray,cdata_size,[256 256],[256 256],PASS
+comparison_full_500kmh,panel (a) finite-ray,xdata_covers_1_to_M,1..256,min=1 max=256 n=256,PASS
+comparison_full_500kmh,panel (a) finite-ray,ydata_covers_1_to_N,1..256,min=1 max=256 n=256,PASS
+comparison_full_500kmh,panel (a) finite-ray,alphadata_equals_exact_zero_mask,AlphaData == double(abs(H).^2 > 0) on the full [N M] grid,mismatching cells = 0,PASS
+comparison_full_500kmh,panel (a) finite-ray,cdata_matches_power_under_common_ref,max |CData - max(-50;10*log10(P/P_ref))| = 0,0.000e+00,PASS
+comparison_full_500kmh,panel (a) finite-ray,axis_limits_full_grid,XLim=[0.5 256.5] YLim=[0.5 256.5],XLim=[0.5 256.5] YLim=[0.5 256.5],PASS
+comparison_full_500kmh,panel (a) finite-ray,clim_minus50_to_0,[-50 0],[-50 0],PASS
+comparison_full_500kmh,panel (a) finite-ray,no_transpose_of_matrix,panel built from the stored [N x M] matrix without transpose,size = [256 256],PASS
+comparison_full_500kmh,panel (a) finite-ray,axes_within_canvas,axes OuterPosition inside the figure canvas,[0.005 0.034 0.497 0.742],PASS
+comparison_full_500kmh,panel (a) finite-ray,colorbar_not_overlapping_plot_area,colour bar rectangle does not overlap the axes plot area (Position),plot=[0.070 0.115 0.385 0.600] cb=[0.905 0.115 0.018 0.600],PASS
+comparison_full_500kmh,panel (a) finite-ray,colorbar_gap_to_plot_area,horizontal gap between the plot area and the colour bar > 0,gap = 0.4498 normalised figure units,PASS
+comparison_full_500kmh,panel (a) finite-ray,note_box_on_empty_grid_area,the in-figure note box covers no non-zero channel cell,non-zero cells under the note area = 0,PASS
+comparison_full_500kmh,panel (b) diffuse-extended,cdata_size,[256 256],[256 256],PASS
+comparison_full_500kmh,panel (b) diffuse-extended,xdata_covers_1_to_M,1..256,min=1 max=256 n=256,PASS
+comparison_full_500kmh,panel (b) diffuse-extended,ydata_covers_1_to_N,1..256,min=1 max=256 n=256,PASS
+comparison_full_500kmh,panel (b) diffuse-extended,alphadata_equals_exact_zero_mask,AlphaData == double(abs(H).^2 > 0) on the full [N M] grid,mismatching cells = 0,PASS
+comparison_full_500kmh,panel (b) diffuse-extended,cdata_matches_power_under_common_ref,max |CData - max(-50;10*log10(P/P_ref))| = 0,0.000e+00,PASS
+comparison_full_500kmh,panel (b) diffuse-extended,axis_limits_full_grid,XLim=[0.5 256.5] YLim=[0.5 256.5],XLim=[0.5 256.5] YLim=[0.5 256.5],PASS
+comparison_full_500kmh,panel (b) diffuse-extended,clim_minus50_to_0,[-50 0],[-50 0],PASS
+comparison_full_500kmh,panel (b) diffuse-extended,no_transpose_of_matrix,panel built from the stored [N x M] matrix without transpose,size = [256 256],PASS
+comparison_full_500kmh,panel (b) diffuse-extended,axes_within_canvas,axes OuterPosition inside the figure canvas,[0.425 0.034 0.498 0.742],PASS
+comparison_full_500kmh,panel (b) diffuse-extended,colorbar_not_overlapping_plot_area,colour bar rectangle does not overlap the axes plot area (Position),plot=[0.490 0.115 0.386 0.600] cb=[0.905 0.115 0.018 0.600],PASS
+comparison_full_500kmh,panel (b) diffuse-extended,colorbar_gap_to_plot_area,horizontal gap between the plot area and the colour bar > 0,gap = 0.0297 normalised figure units,PASS
+comparison_full_500kmh,panel (b) diffuse-extended,note_box_on_empty_grid_area,the in-figure note box covers no non-zero channel cell,non-zero cells under the note area = 0,PASS
+comparison_full_500kmh,colorbar,colorbar_ticks,-50:10:0,[-50 -40 -30 -20 -10 0],PASS
+comparison_full_500kmh,colorbar,colorbar_label,Relative power (dB),Relative power (dB),PASS
+comparison_full_500kmh,panel (a) finite-ray,plot_box_square_in_pixels,pixels per column == pixels per row (within 0.5%): the 256x256 grid is square,6.5742 px/col vs 6.5742 px/row,PASS
+comparison_full_500kmh,panel (b) diffuse-extended,plot_box_square_in_pixels,pixels per column == pixels per row (within 0.5%): the 256x256 grid is square,6.5781 px/col vs 6.5742 px/row,PASS
+channel_full_500kmh,panel (b) diffuse-extended,cdata_size,[256 256],[256 256],PASS
+channel_full_500kmh,panel (b) diffuse-extended,xdata_covers_1_to_M,1..256,min=1 max=256 n=256,PASS
+channel_full_500kmh,panel (b) diffuse-extended,ydata_covers_1_to_N,1..256,min=1 max=256 n=256,PASS
+channel_full_500kmh,panel (b) diffuse-extended,alphadata_equals_exact_zero_mask,AlphaData == double(abs(H).^2 > 0) on the full [N M] grid,mismatching cells = 0,PASS
+channel_full_500kmh,panel (b) diffuse-extended,cdata_matches_power_under_common_ref,max |CData - max(-50;10*log10(P/P_ref))| = 0,0.000e+00,PASS
+channel_full_500kmh,panel (b) diffuse-extended,axis_limits_full_grid,XLim=[0.5 256.5] YLim=[0.5 256.5],XLim=[0.5 256.5] YLim=[0.5 256.5],PASS
+channel_full_500kmh,panel (b) diffuse-extended,clim_minus50_to_0,[-50 0],[-50 0],PASS
+channel_full_500kmh,panel (b) diffuse-extended,no_transpose_of_matrix,panel built from the stored [N x M] matrix without transpose,size = [256 256],PASS
+channel_full_500kmh,panel (b) diffuse-extended,axes_within_canvas,axes OuterPosition inside the figure canvas,[0.053 0.054 0.671 0.736],PASS
+channel_full_500kmh,panel (b) diffuse-extended,colorbar_not_overlapping_plot_area,colour bar rectangle does not overlap the axes plot area (Position),plot=[0.140 0.135 0.520 0.600] cb=[0.780 0.135 0.020 0.600],PASS
+channel_full_500kmh,panel (b) diffuse-extended,colorbar_gap_to_plot_area,horizontal gap between the plot area and the colour bar > 0,gap = 0.1199 normalised figure units,PASS
+channel_full_500kmh,panel (b) diffuse-extended,note_box_on_empty_grid_area,the in-figure note box covers no non-zero channel cell,non-zero cells under the note area = 0,PASS
+channel_full_500kmh,colorbar,colorbar_ticks,-50:10:0,[-50 -40 -30 -20 -10 0],PASS
+channel_full_500kmh,colorbar,colorbar_label,Relative power (dB),Relative power (dB),PASS
+channel_full_500kmh,panel (b) diffuse-extended,plot_box_square_in_pixels,pixels per column == pixels per row (within 0.5%): the 256x256 grid is square,7.6016 px/col vs 7.6055 px/row,PASS
+comparison_full_1200kmh,panel (a) finite-ray,cdata_size,[256 256],[256 256],PASS
+comparison_full_1200kmh,panel (a) finite-ray,xdata_covers_1_to_M,1..256,min=1 max=256 n=256,PASS
+comparison_full_1200kmh,panel (a) finite-ray,ydata_covers_1_to_N,1..256,min=1 max=256 n=256,PASS
+comparison_full_1200kmh,panel (a) finite-ray,alphadata_equals_exact_zero_mask,AlphaData == double(abs(H).^2 > 0) on the full [N M] grid,mismatching cells = 0,PASS
+comparison_full_1200kmh,panel (a) finite-ray,cdata_matches_power_under_common_ref,max |CData - max(-50;10*log10(P/P_ref))| = 0,0.000e+00,PASS
+comparison_full_1200kmh,panel (a) finite-ray,axis_limits_full_grid,XLim=[0.5 256.5] YLim=[0.5 256.5],XLim=[0.5 256.5] YLim=[0.5 256.5],PASS
+comparison_full_1200kmh,panel (a) finite-ray,clim_minus50_to_0,[-50 0],[-50 0],PASS
+comparison_full_1200kmh,panel (a) finite-ray,no_transpose_of_matrix,panel built from the stored [N x M] matrix without transpose,size = [256 256],PASS
+comparison_full_1200kmh,panel (a) finite-ray,axes_within_canvas,axes OuterPosition inside the figure canvas,[0.005 0.034 0.497 0.742],PASS
+comparison_full_1200kmh,panel (a) finite-ray,colorbar_not_overlapping_plot_area,colour bar rectangle does not overlap the axes plot area (Position),plot=[0.070 0.115 0.385 0.600] cb=[0.905 0.115 0.018 0.600],PASS
+comparison_full_1200kmh,panel (a) finite-ray,colorbar_gap_to_plot_area,horizontal gap between the plot area and the colour bar > 0,gap = 0.4498 normalised figure units,PASS
+comparison_full_1200kmh,panel (a) finite-ray,note_box_on_empty_grid_area,the in-figure note box covers no non-zero channel cell,non-zero cells under the note area = 0,PASS
+comparison_full_1200kmh,panel (b) diffuse-extended,cdata_size,[256 256],[256 256],PASS
+comparison_full_1200kmh,panel (b) diffuse-extended,xdata_covers_1_to_M,1..256,min=1 max=256 n=256,PASS
+comparison_full_1200kmh,panel (b) diffuse-extended,ydata_covers_1_to_N,1..256,min=1 max=256 n=256,PASS
+comparison_full_1200kmh,panel (b) diffuse-extended,alphadata_equals_exact_zero_mask,AlphaData == double(abs(H).^2 > 0) on the full [N M] grid,mismatching cells = 0,PASS
+comparison_full_1200kmh,panel (b) diffuse-extended,cdata_matches_power_under_common_ref,max |CData - max(-50;10*log10(P/P_ref))| = 0,0.000e+00,PASS
+comparison_full_1200kmh,panel (b) diffuse-extended,axis_limits_full_grid,XLim=[0.5 256.5] YLim=[0.5 256.5],XLim=[0.5 256.5] YLim=[0.5 256.5],PASS
+comparison_full_1200kmh,panel (b) diffuse-extended,clim_minus50_to_0,[-50 0],[-50 0],PASS
+comparison_full_1200kmh,panel (b) diffuse-extended,no_transpose_of_matrix,panel built from the stored [N x M] matrix without transpose,size = [256 256],PASS
+comparison_full_1200kmh,panel (b) diffuse-extended,axes_within_canvas,axes OuterPosition inside the figure canvas,[0.425 0.034 0.498 0.742],PASS
+comparison_full_1200kmh,panel (b) diffuse-extended,colorbar_not_overlapping_plot_area,colour bar rectangle does not overlap the axes plot area (Position),plot=[0.490 0.115 0.386 0.600] cb=[0.905 0.115 0.018 0.600],PASS
+comparison_full_1200kmh,panel (b) diffuse-extended,colorbar_gap_to_plot_area,horizontal gap between the plot area and the colour bar > 0,gap = 0.0297 normalised figure units,PASS
+comparison_full_1200kmh,panel (b) diffuse-extended,note_box_on_empty_grid_area,the in-figure note box covers no non-zero channel cell,non-zero cells under the note area = 0,PASS
+comparison_full_1200kmh,colorbar,colorbar_ticks,-50:10:0,[-50 -40 -30 -20 -10 0],PASS
+comparison_full_1200kmh,colorbar,colorbar_label,Relative power (dB),Relative power (dB),PASS
+comparison_full_1200kmh,panel (a) finite-ray,plot_box_square_in_pixels,pixels per column == pixels per row (within 0.5%): the 256x256 grid is square,6.5742 px/col vs 6.5742 px/row,PASS
+comparison_full_1200kmh,panel (b) diffuse-extended,plot_box_square_in_pixels,pixels per column == pixels per row (within 0.5%): the 256x256 grid is square,6.5781 px/col vs 6.5742 px/row,PASS
+channel_full_1200kmh,panel (b) diffuse-extended,cdata_size,[256 256],[256 256],PASS
+channel_full_1200kmh,panel (b) diffuse-extended,xdata_covers_1_to_M,1..256,min=1 max=256 n=256,PASS
+channel_full_1200kmh,panel (b) diffuse-extended,ydata_covers_1_to_N,1..256,min=1 max=256 n=256,PASS
+channel_full_1200kmh,panel (b) diffuse-extended,alphadata_equals_exact_zero_mask,AlphaData == double(abs(H).^2 > 0) on the full [N M] grid,mismatching cells = 0,PASS
+channel_full_1200kmh,panel (b) diffuse-extended,cdata_matches_power_under_common_ref,max |CData - max(-50;10*log10(P/P_ref))| = 0,0.000e+00,PASS
+channel_full_1200kmh,panel (b) diffuse-extended,axis_limits_full_grid,XLim=[0.5 256.5] YLim=[0.5 256.5],XLim=[0.5 256.5] YLim=[0.5 256.5],PASS
+channel_full_1200kmh,panel (b) diffuse-extended,clim_minus50_to_0,[-50 0],[-50 0],PASS
+channel_full_1200kmh,panel (b) diffuse-extended,no_transpose_of_matrix,panel built from the stored [N x M] matrix without transpose,size = [256 256],PASS
+channel_full_1200kmh,panel (b) diffuse-extended,axes_within_canvas,axes OuterPosition inside the figure canvas,[0.053 0.054 0.671 0.736],PASS
+channel_full_1200kmh,panel (b) diffuse-extended,colorbar_not_overlapping_plot_area,colour bar rectangle does not overlap the axes plot area (Position),plot=[0.140 0.135 0.520 0.600] cb=[0.780 0.135 0.020 0.600],PASS
+channel_full_1200kmh,panel (b) diffuse-extended,colorbar_gap_to_plot_area,horizontal gap between the plot area and the colour bar > 0,gap = 0.1199 normalised figure units,PASS
+channel_full_1200kmh,panel (b) diffuse-extended,note_box_on_empty_grid_area,the in-figure note box covers no non-zero channel cell,non-zero cells under the note area = 0,PASS
+channel_full_1200kmh,colorbar,colorbar_ticks,-50:10:0,[-50 -40 -30 -20 -10 0],PASS
+channel_full_1200kmh,colorbar,colorbar_label,Relative power (dB),Relative power (dB),PASS
+channel_full_1200kmh,panel (b) diffuse-extended,plot_box_square_in_pixels,pixels per column == pixels per row (within 0.5%): the 256x256 grid is square,7.6016 px/col vs 7.6055 px/row,PASS
+(dataset),H_finite_500kmh,zero_energy_rows_full_grid,informational: zero-energy rows among all N rows of the full grid,236,INFO
+(dataset),H_finite_500kmh,zero_energy_rows_in_valid_doppler_range,informational: zero-energy rows inside the physically valid integer Doppler range,13,INFO
+(dataset),H_finite_500kmh,occupied_rows_full_grid,informational: rows carrying non-zero energy over the full N rows,20,INFO
+(dataset),H_extended_500kmh,zero_energy_rows_full_grid,informational: zero-energy rows among all N rows of the full grid,223,INFO
+(dataset),H_extended_500kmh,zero_energy_rows_in_valid_doppler_range,informational: zero-energy rows inside the physically valid integer Doppler range,0,INFO
+(dataset),H_extended_500kmh,occupied_rows_full_grid,informational: rows carrying non-zero energy over the full N rows,33,INFO
+(dataset),H_finite_1200kmh,zero_energy_rows_full_grid,informational: zero-energy rows among all N rows of the full grid,219,INFO
+(dataset),H_finite_1200kmh,zero_energy_rows_in_valid_doppler_range,informational: zero-energy rows inside the physically valid integer Doppler range,40,INFO
+(dataset),H_finite_1200kmh,occupied_rows_full_grid,informational: rows carrying non-zero energy over the full N rows,37,INFO
+(dataset),H_extended_1200kmh,zero_energy_rows_full_grid,informational: zero-energy rows among all N rows of the full grid,179,INFO
+(dataset),H_extended_1200kmh,zero_energy_rows_in_valid_doppler_range,informational: zero-energy rows inside the physically valid integer Doppler range,0,INFO
+(dataset),H_extended_1200kmh,occupied_rows_full_grid,informational: rows carrying non-zero energy over the full N rows,77,INFO
+(files),comparison_full_500kmh,export_.png,file exists and non-empty,302220 bytes,PASS
+(files),comparison_full_500kmh,export_.pdf,file exists and non-empty,141586 bytes,PASS
+(files),comparison_full_500kmh,export_.fig,file exists and non-empty,86194 bytes,PASS
+(files),channel_full_500kmh,export_.png,file exists and non-empty,217173 bytes,PASS
+(files),channel_full_500kmh,export_.pdf,file exists and non-empty,113024 bytes,PASS
+(files),channel_full_500kmh,export_.fig,file exists and non-empty,57242 bytes,PASS
+(files),comparison_full_1200kmh,export_.png,file exists and non-empty,304036 bytes,PASS
+(files),comparison_full_1200kmh,export_.pdf,file exists and non-empty,146001 bytes,PASS
+(files),comparison_full_1200kmh,export_.fig,file exists and non-empty,88402 bytes,PASS
+(files),channel_full_1200kmh,export_.png,file exists and non-empty,218767 bytes,PASS
+(files),channel_full_1200kmh,export_.pdf,file exists and non-empty,117211 bytes,PASS
+(files),channel_full_1200kmh,export_.fig,file exists and non-empty,59296 bytes,PASS
+comparison_full_500kmh,canvas,edge_ink_free,no ink in the outer 3-pixel border of the exported PNG,no edge ink,PASS
+channel_full_500kmh,canvas,edge_ink_free,no ink in the outer 3-pixel border of the exported PNG,no edge ink,PASS
+comparison_full_1200kmh,canvas,edge_ink_free,no ink in the outer 3-pixel border of the exported PNG,no edge ink,PASS
+channel_full_1200kmh,canvas,edge_ink_free,no ink in the outer 3-pixel border of the exported PNG,no edge ink,PASS
+(source),channel_data.mat,sha256_unchanged,301c2f59cfb36222d9ce7db2532223244da5cc92faad167abffbee512f6ed53c,301c2f59cfb36222d9ce7db2532223244da5cc92faad167abffbee512f6ed53c,PASS
+(all),canvas,manual_visual_qa,operator visual inspection of the four exported PNGs,no text or colour-bar overlap; no clipping; panel titles do not collide; note boxes sit on empty grid area,PASS
