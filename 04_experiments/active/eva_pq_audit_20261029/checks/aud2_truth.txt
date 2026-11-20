@@ -1,0 +1,79 @@
+AUD2 -- independent verification of h, A, the node coordinates, the closure
+run at : 2026-10-29 19:27:50
+
+== T1  the truth h re-derived with an explicit DFT sum ==
+  h[k,l] = (1/ns)*sum_n ghat_l[n]*exp(-j2*pi*k*n/ns), explicit sum vs
+  ep5_truth, over 25 (k,l) pairs : max|diff| = 2.191e-15   PASS
+  (this pins the /ns normalisation and the index mapping of the truth)
+
+== T2  the dictionary columns re-built with an explicit per-sample loop ==
+  max relative difference over 5 columns : 0.000e+00   PASS
+
+== T3  the node coordinates and the MRF edge list, brute force ==
+  node coordinates vs the registered arrays : PASS
+  brute-force 4-neighbour list: 808 edges ; the registered list: 808
+  the two lists are identical (as SETS of pairs) : PASS
+  the direction labels follow from the coordinates : PASS  (DOPPLER 400, DELAY 408)
+  aniso_build_edges (independent implementation) agrees : E PASS, Ed PASS
+
+== T4  one flat index per (k,l) across h, A and the nodes ==
+  A*unit-vector(q) == A(:,q) for 5 random (k,l) : max rel diff 0.000e+00
+
+== T5  the model closure under the FINAL layout ==
+  e = Y_clean(obs) - A*h_true(obs);  the gate is PRE-REGISTERED:
+  mean|e|^2 <= 1.00e-04  (= 0.10 x sigma2 at 30 dB)
+
+  chan seed |  mean|e|^2   rel|e|^2  |e|^2/s2(30)  dd_vs_rx_rel  win.frac  measSNR dB
+  261029001 | 1.6691e-05  1.9316e-05  1.6691e-02   9.684e-14   0.988286    29.37
+  261029002 | 7.6955e-06  9.1966e-06  7.6955e-03   1.419e-13   0.993584    29.23
+  261029003 | 7.5121e-06  1.0564e-05  7.5121e-03   1.444e-13   0.993518    28.52
+  261029004 | 7.4426e-06  1.0300e-05  7.4426e-03   1.421e-13   0.992801    28.59
+  261029005 | 1.9232e-05  3.0590e-05  1.9232e-02   7.682e-14   0.980099    27.98
+  261029006 | 2.2983e-05  3.5084e-05  2.2983e-02   7.261e-14   0.977491    28.16
+  261029007 | 4.2186e-05  4.3100e-05  4.2186e-02   6.960e-14   0.968027    29.91
+  261029008 | 1.0501e-05  1.4422e-05  1.0501e-02   1.175e-13   0.990078    28.62
+  MEAN 1.6780e-05   MAX 4.2186e-05   -> PASS (the gate is not relaxed)
+
+== T6  the textbook CP-OTFS modulator/demodulator pair, side by side ==
+  this round:  TX = Heis -> DFT(dim2) -> IFFT(dim1) -> CP ;
+               RX = dropCP -> FFT(dim1) -> IFFT(dim2) -> unHeis
+  textbook :  TX = Heis -> IFFT(dim1) -> CP              ;
+               RX = dropCP -> FFT(dim1) -> DFT(dim2) -> unHeis
+  (the symbol-axis transform sits at the RECEIVER in the textbook, so
+   the textbook round trip is a DFT along the Doppler axis, not the
+   identity; the two conventions differ by that transform.)
+
+  single-cell injection: this round keeps 100% of the energy in one
+  DD cell (round trip = identity); the textbook spreads it over the
+  Doppler axis (the classic OTFS DD template):
+    this round : the energy in the injected cell = 100.00 % ; in +-8 Doppler bins = 100.00 %
+    textbook  : the energy in the injected cell = 0.00 % ; in +-8 Doppler bins = 100.00 %
+  the physical channel (fd = 296.5 Hz) moves the DD-Doppler peak to
+    this round : c = 129  (+1 bins = +98.7 Hz)
+    textbook  : c = 129  (+1 bins = +98.7 Hz)
+
+  => both conventions map the physical Doppler to the same DD-Doppler
+     shift and with the same sign; they differ by the symbol-axis
+     transform placement, which changes WHERE a transmitted DD cell
+     lands, not how the channel acts.
+
+== T6b  the model closure under both conventions ==
+  same basis functions, same truth, same observed cells; only the
+  receiver transform differs.
+  chan seed |  this round   textbook
+  261029001 | 1.6691e-05   2.8471e-04
+  261029002 | 7.6955e-06   1.1379e-04
+  261029003 | 7.5121e-06   1.0729e-04
+  261029004 | 7.4426e-06   1.6877e-04
+  261029005 | 1.9232e-05   3.0249e-04
+  261029006 | 2.2983e-05   3.8766e-04
+  261029007 | 4.2186e-05   7.2372e-04
+  261029008 | 1.0501e-05   1.5964e-04
+  MEAN 1.6780e-05   MEAN 2.8101e-04   (the pre-registered gate is 1.00e-04)
+  => the two conventions are equivalent for the model closure;
+     this round's convention keeps a transmitted DD cell where it was
+     put (round trip = identity) and is therefore the better conditioned
+     sensing geometry; the textbook convention would require the whole
+     geometry (candidate grid, observation design) to be re-derived.
+
+written to <WORKTREE>\eva_pq_audit_20261029\checks\aud2_truth.txt

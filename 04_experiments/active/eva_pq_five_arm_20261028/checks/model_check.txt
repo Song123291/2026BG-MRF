@@ -1,0 +1,45 @@
+EP5 MODEL CHECK -- physical link (A) and model closure (B)
+round    : EVA_PQ_FIVE_ARM_20261028
+run at   : 2026-10-29 17:12:41
+MATLAB   : 23.2.0.2365128 (R2023b)
+
+== A. PHYSICAL LINK CONSISTENCY ==
+A1  OTFS round trip (TX->RX), arbitrary DD grid : rel 2.059e-16   [gate <= 1e-12] PASS
+A2  physical FIR reconstruction                 : rel 1.033e-16   [gate <= 1e-9]  PASS
+A3  CP coverage: FIR memory 24 <= cp 24 : PASS ; physical delay 9.6384 <= cp : PASS
+A4  noise variance per DD cell / sigma2 (observed cells): [1.0168;1.0168;1.0168]
+    noise variance per DD cell / sigma2 (full grid)   : [0.9976;0.9976;0.9976]
+    (SNR probe [0 15 30] dB; gate: |ratio-1| <= 0.15) PASS
+A5  (k,l) ordering: ||RX(model) - A*h|| / ||A*h|| = 7.222e-16   [gate <= 1e-12] PASS
+    negative control (transposed layout)          = 6.701e-01   (must be LARGE) PASS
+
+== B. MODEL CLOSURE ==
+  e = Y_clean(obs) - A*h_true(obs)   (the omitted Doppler content)
+  threshold (pre-registered): mean|e|^2 <= 1.000e-04  (= 0.10 x sigma2(30 dB))
+  per DEV channel:
+    chan seed   mean|e|^2    rel|e|^2   |e|^2/s2(30)   dd_vs_rx_rel   window energy frac
+     261029001   1.6691e-05   1.9316e-05     1.6691e-02     9.6841e-14   0.988286
+     261029002   7.6955e-06   9.1966e-06     7.6955e-03     1.4186e-13   0.993584
+     261029003   7.5121e-06   1.0564e-05     7.5121e-03     1.4444e-13   0.993518
+     261029004   7.4426e-06   1.0300e-05     7.4426e-03     1.4212e-13   0.992801
+     261029005   1.9232e-05   3.0590e-05     1.9232e-02     7.6822e-14   0.980099
+  MEAN mean|e|^2 = 1.1715e-05   MAX = 1.9232e-05   -> PASS
+  B2 dictionary path vs time-domain path: max rel diff = 1.444e-13   [gate <= 1e-9] PASS
+  window energy fraction (DIAGNOSTIC ONLY, not a gate): 0.989658
+
+== MEASURED RECEIVED SNR (recorded separately from the nominal SNR) ==
+  nominal SNR dB : [0 5 10 15 20 25 30]
+  measured  dB   : [-0.635;4.365;9.365;14.365;19.365;24.365;29.365]
+
+dictionary build time: 0.28 s (once for the whole round)
+pilot frame power   : 0.035539 (unit-symbol pilot)
+
+== VERDICT ==
+  A1 : PASS
+  A2 : PASS
+  A3 : PASS
+  A4 : PASS
+  A5 : PASS
+  B1 : PASS
+  B2 : PASS
+  MODEL CHECK: PASS

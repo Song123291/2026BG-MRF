@@ -1,0 +1,9 @@
+eva_pq_case: <WORKTREE>\eva_physical_validation_20261028\attached_patch\eva_pq_matlab_patch\eva_pq_new\eva_pq_case.m
+eva_pq_estimate: <WORKTREE>\eva_physical_validation_20261028\attached_patch\eva_pq_matlab_patch\eva_pq_new\eva_pq_estimate.m
+fun1_gmd_gamp_sbl_v2: <WORKTREE>\项目迁移\current_program_r2\algorithms\gmd_gamp_sbl\fun1_gmd_gamp_sbl_v2.m
+fun3_pcprior_uamp_v2: <WORKTREE>\项目迁移\current_program_r2\algorithms\pc_prior_uamp\fun3_pcprior_uamp_v2.m
+fun4_hbprior_uamp_v2: <WORKTREE>\项目迁移\current_program_r2\algorithms\hb_prior_uamp\fun4_hbprior_uamp_v2.m
+fun5_nigprior_uamp_v2: <WORKTREE>\项目迁移\current_program_r2\algorithms\nig_prior_uamp\fun5_nigprior_uamp_v2.m
+gmd_decomp_v5361: <WORKTREE>\项目迁移\current_program_r2\algorithms\gmd_gamp_sbl\gmd_decomp_v5361.m
+gmd_two_module_v5361: <WORKTREE>\项目迁移\current_program_r2\algorithms\gmd_gamp_sbl\gmd_two_module_v5361.m
+uamp_likelihood_paper_local: <WORKTREE>\项目迁移\current_program_r2\common\uamp_likelihood_paper_local.m

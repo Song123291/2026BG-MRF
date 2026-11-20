@@ -1,0 +1,70 @@
+FROZEN ARM PARAMETERS (selected on DEV, before the formal test)
+frozen at   : 2026-10-29 17:48:22
+file        : params/ep5_params_frozen.mat
+sha256      : 27b0df64bbef01b9490485aeae6911e7cd3f1056b47d3870c2e667cbbe754ad1
+selected on : DEV channels 261029001..261029020, SNR [10 15 20 25 30] dB
+criterion   : mean linear NMSE over the DEV points, then 10log10
+selection   : best ANISOTROPIC configuration (mode C_explicit, beta_nu ~= beta_tau)
+              the arm's identity is the anisotropic MRF variant
+grid        : 47 configurations (eta x v_act x directional coupling) + 2 references
+
+  v_act   = 0.012
+  eta     = 0.2
+  kappa   = 0.3
+  beta_nu = 0.45
+  beta_tau= 0.05
+  mode    = C_explicit
+
+  DEV mean NMSE of the selection :  -12.801 dB  (e0.20_v0.0120_b0.45-0.05)
+  DEV mean NMSE, overall best   :  -12.941 dB  (e0.40_v0.0120_b0.30-0.30)
+  DEV mean NMSE, ISO reference   :  -12.599 dB
+  DEV mean NMSE, ZERO reference  :  -11.708 dB
+
+  full DEV ranking:
+     -12.941 dB  e0.40_v0.0120_b0.30-0.30     eta 0.40 v_act 0.0120 beta (0.30,0.30) C_explicit
+     -12.927 dB  e0.20_v0.0120_b0.30-0.30     eta 0.20 v_act 0.0120 beta (0.30,0.30) C_explicit
+     -12.801 dB  e0.20_v0.0120_b0.45-0.05     eta 0.20 v_act 0.0120 beta (0.45,0.05) C_explicit
+     -12.783 dB  e0.60_v0.0120_b0.30-0.30     eta 0.60 v_act 0.0120 beta (0.30,0.30) C_explicit
+     -12.707 dB  e0.60_v0.0120_b0.45-0.05     eta 0.60 v_act 0.0120 beta (0.45,0.05) C_explicit
+     -12.694 dB  e0.40_v0.0120_b0.45-0.05     eta 0.40 v_act 0.0120 beta (0.45,0.05) C_explicit
+     -12.670 dB  e0.20_v0.0120_b0.30-0.05     eta 0.20 v_act 0.0120 beta (0.30,0.05) C_explicit
+     -12.645 dB  e0.40_v0.0120_b0.30-0.05     eta 0.40 v_act 0.0120 beta (0.30,0.05) C_explicit
+     -12.622 dB  e0.20_v0.0120_b0.15-0.15     eta 0.20 v_act 0.0120 beta (0.15,0.15) C_explicit
+     -12.620 dB  e0.40_v0.0120_b0.15-0.15     eta 0.40 v_act 0.0120 beta (0.15,0.15) C_explicit
+     -12.599 dB  e0.40_v0.0237_b0.30-0.30     eta 0.40 v_act 0.0237 beta (0.30,0.30) C_explicit
+     -12.599 dB  REF_ISO_equal_weights        eta 0.40 v_act 0.0237 beta (0.30,0.30) B_equal
+     -12.570 dB  e0.60_v0.0120_b0.15-0.15     eta 0.60 v_act 0.0120 beta (0.15,0.15) C_explicit
+     -12.520 dB  e0.60_v0.0120_b0.30-0.05     eta 0.60 v_act 0.0120 beta (0.30,0.05) C_explicit
+     -12.519 dB  e0.20_v0.0237_b0.30-0.30     eta 0.20 v_act 0.0237 beta (0.30,0.30) C_explicit
+     -12.460 dB  e0.60_v0.0237_b0.30-0.30     eta 0.60 v_act 0.0237 beta (0.30,0.30) C_explicit
+     -12.379 dB  e0.20_v0.0237_b0.45-0.05     eta 0.20 v_act 0.0237 beta (0.45,0.05) C_explicit
+     -12.374 dB  e0.20_v0.0400_b0.30-0.30     eta 0.20 v_act 0.0400 beta (0.30,0.30) C_explicit
+     -12.357 dB  e0.60_v0.0237_b0.45-0.05     eta 0.60 v_act 0.0237 beta (0.45,0.05) C_explicit
+     -12.353 dB  e0.40_v0.0400_b0.30-0.30     eta 0.40 v_act 0.0400 beta (0.30,0.30) C_explicit
+     -12.345 dB  e0.40_v0.0237_b0.45-0.05     eta 0.40 v_act 0.0237 beta (0.45,0.05) C_explicit
+     -12.322 dB  e0.20_v0.0237_b0.30-0.05     eta 0.20 v_act 0.0237 beta (0.30,0.05) C_explicit
+     -12.292 dB  e0.20_v0.0237_b0.15-0.15     eta 0.20 v_act 0.0237 beta (0.15,0.15) C_explicit
+     -12.280 dB  e0.60_v0.0400_b0.30-0.30     eta 0.60 v_act 0.0400 beta (0.30,0.30) C_explicit
+     -12.271 dB  e0.40_v0.0120_b0.05-0.05     eta 0.40 v_act 0.0120 beta (0.05,0.05) C_explicit
+     -12.270 dB  e0.60_v0.0120_b0.05-0.05     eta 0.60 v_act 0.0120 beta (0.05,0.05) C_explicit
+     -12.236 dB  e0.40_v0.0237_b0.30-0.05     eta 0.40 v_act 0.0237 beta (0.30,0.05) C_explicit
+     -12.230 dB  e0.60_v0.0400_b0.45-0.05     eta 0.60 v_act 0.0400 beta (0.45,0.05) C_explicit
+     -12.207 dB  e0.20_v0.0120_b0.05-0.05     eta 0.20 v_act 0.0120 beta (0.05,0.05) C_explicit
+     -12.198 dB  e0.20_v0.0400_b0.45-0.05     eta 0.20 v_act 0.0400 beta (0.45,0.05) C_explicit
+     -12.189 dB  e0.40_v0.0400_b0.45-0.05     eta 0.40 v_act 0.0400 beta (0.45,0.05) C_explicit
+     -12.170 dB  e0.40_v0.0237_b0.15-0.15     eta 0.40 v_act 0.0237 beta (0.15,0.15) C_explicit
+     -12.161 dB  e0.60_v0.0237_b0.15-0.15     eta 0.60 v_act 0.0237 beta (0.15,0.15) C_explicit
+     -12.160 dB  e0.60_v0.0237_b0.30-0.05     eta 0.60 v_act 0.0237 beta (0.30,0.05) C_explicit
+     -12.105 dB  e0.20_v0.0400_b0.30-0.05     eta 0.20 v_act 0.0400 beta (0.30,0.05) C_explicit
+     -12.057 dB  e0.20_v0.0400_b0.15-0.15     eta 0.20 v_act 0.0400 beta (0.15,0.15) C_explicit
+     -11.990 dB  e0.40_v0.0400_b0.15-0.15     eta 0.40 v_act 0.0400 beta (0.15,0.15) C_explicit
+     -11.987 dB  e0.40_v0.0400_b0.30-0.05     eta 0.40 v_act 0.0400 beta (0.30,0.05) C_explicit
+     -11.960 dB  e0.20_v0.0237_b0.05-0.05     eta 0.20 v_act 0.0237 beta (0.05,0.05) C_explicit
+     -11.946 dB  e0.60_v0.0237_b0.05-0.05     eta 0.60 v_act 0.0237 beta (0.05,0.05) C_explicit
+     -11.938 dB  e0.60_v0.0400_b0.30-0.05     eta 0.60 v_act 0.0400 beta (0.30,0.05) C_explicit
+     -11.888 dB  e0.60_v0.0400_b0.15-0.15     eta 0.60 v_act 0.0400 beta (0.15,0.15) C_explicit
+     -11.845 dB  e0.40_v0.0237_b0.05-0.05     eta 0.40 v_act 0.0237 beta (0.05,0.05) C_explicit
+     -11.736 dB  e0.20_v0.0400_b0.05-0.05     eta 0.20 v_act 0.0400 beta (0.05,0.05) C_explicit
+     -11.708 dB  REF_ZERO_no_coupling         eta 0.40 v_act 0.0237 beta (0.00,0.00) A_zero
+     -11.686 dB  e0.60_v0.0400_b0.05-0.05     eta 0.60 v_act 0.0400 beta (0.05,0.05) C_explicit
+     -11.654 dB  e0.40_v0.0400_b0.05-0.05     eta 0.40 v_act 0.0400 beta (0.05,0.05) C_explicit

@@ -1,0 +1,116 @@
+AUDIT -- per-arm source, configuration, formula and control checks
+run at : 2026-10-30 17:08:32
+NOTE  : the matched-model controls below are DIAGNOSTIC references only.
+        They are NOT the production algorithms and NOT physical EVA performance.
+
+== 1. IDENTITY (which-resolution + SHA-256) ==
+  GMD_GAMP_SBL     fun1_gmd_gamp_sbl_v2.m
+      <WORKTREE>\项目迁移\current_program_r2\algorithms\gmd_gamp_sbl\fun1_gmd_gamp_sbl_v2.m
+      sha256 d4e2ae16c8123e4ac029a893d5909d8b0bf7c21227e2e8a50f2de96cb2aae5e3
+  UAMP_PC_SBL      fun3_pcprior_uamp_v2.m
+      <WORKTREE>\项目迁移\current_program_r2\algorithms\pc_prior_uamp\fun3_pcprior_uamp_v2.m
+      sha256 0d14c93ee47654363cf0082a66c5dc8e197e082240e8e35212604d763d9b3903
+  UAMP_HB_VBI      fun4_hbprior_uamp_v2.m
+      <WORKTREE>\项目迁移\current_program_r2\algorithms\hb_prior_uamp\fun4_hbprior_uamp_v2.m
+      sha256 ddbc2e4295feca4671fca7305d60adc53d3ae270774d5fe0f9da90f5d5c6ba22
+  UAMP_NIG_SBL     fun5_nigprior_uamp_v2.m
+      <WORKTREE>\项目迁移\current_program_r2\algorithms\nig_prior_uamp\fun5_nigprior_uamp_v2.m
+      sha256 eeb9b4afede0a5cc364638f9eab249c83a6af55450adfbd179096e79d37c4fcd
+      helper uamp_likelihood_paper_local  f56f14c0fc18c5e90228678828a3c029973f0f10eab96b135e85c44ce4e79f47
+      helper uamp5_config_v1              7c9fe12c8e66198f42454d64c7aec4548c945328124016610ea711027a7b7257
+      helper gmd_decomp_v5361             20092b6ab743cf34fc25b3af492ca4c16c8f085ae2d0641acc5176fd4505f2be
+      helper gmd_two_module_v5361         3951c94ba94b0dd1abb172c3b6f50dc382112d1054fe84d4208372f093bc2c55
+      helper validate_inputs              (not in the registry)
+
+== 2. CONFIGURATION: what the SOURCE reads, and whether our values are honoured ==
+   (the perturbation test runs on a small matched model: field honouring is a
+    property of the SOURCE; the physical case is used for the formula checks)
+  GMD_GAMP_SBL      the source reads cfg fields: TA, TB, Tmax_outer, a, b, c, d, damping, fixed_noise, fixed_prior, gmd_phi_recon_tolï, max_sweeps, phi_recon_tol, tol, tol_diag
+    field        ours           production     honoured?
+    Tmax_outer   30             30             yes (budget, checked separately)
+    a            1              1              yes 
+    b            1e-06          1e-08          yes 
+    c            1              1              yes 
+    d            1e-08          1e-08          yes 
+    damping      0.1            0.1            yes 
+
+  UAMP_PC_SBL       the source reads cfg fields: Tmax_outer, b, beta, nD
+    field        ours           production     honoured?
+    Tmax_outer   30             30             yes (budget, checked separately)
+    nD           25             6              NO   <-- IGNORED by the source
+    beta         2              0.5            yes 
+    b            0.001          0.01           yes 
+
+  UAMP_HB_VBI       the source reads cfg fields: Tmax_outer, beta_hb, chi, init, nL
+    field        ours           production     honoured?
+    Tmax_outer   30             30             yes (budget, checked separately)
+    nL           25             6              yes 
+    init         0.25           0.25           yes 
+    beta_hb      0              0.5            NO   <-- IGNORED by the source
+    chi          2              0.5            yes 
+
+  UAMP_NIG_SBL      the source reads cfg fields: Tmax_outer, kappa, nu, theta
+    field        ours           production     honoured?
+    Tmax_outer   30             30             yes (budget, checked separately)
+    nu           1              1              yes 
+    theta        0.1            0.01           yes 
+    kappa        0.3            0.3            yes 
+
+== 3. FORMULA CHECKS ==
+  [shared UAMP transform] max|diag(S*S') - |diag(S)|^2| = 0.000e+00  (squared singular values)
+  [noise] tau_eff = sigma2/L = 3.162278e-02 (sigma2 = 3.162278e-02, L = 1)
+  [PC conjugate posterior, iteration 1] max|mu_arm - (s/(s+vq))*qhat| = 0.000e+00
+                                   max|var - s*vq/(s+vq)|            = 0.000e+00
+  [PC coupling] the flat indices are coupled as f <-> f+-nD with nD = 25
+    400 in-range pairs; 400 share the lag; 0 differ in lag (a row-boundary crossing)
+    example pairs (flat -> (k,l)):
+        1 (k=-8,l= 0)  <->   26 (k=-7,l= 0)   same lag: yes
+        2 (k=-8,l= 1)  <->   27 (k=-7,l= 1)   same lag: yes
+       25 (k=-8,l=24)  <->   50 (k=-7,l=24)   same lag: yes
+       26 (k=-7,l= 0)  <->   51 (k=-6,l= 0)   same lag: yes
+       51 (k=-6,l= 0)  <->   76 (k=-5,l= 0)   same lag: yes
+      100 (k=-5,l=24)  <->  125 (k=-4,l=24)   same lag: yes
+    the PRODUCTION grid: cand_k = floor((q-1)/6)-8 (slow), cand_l = mod(q-1,6) (fast),
+      hb_nL = 6 = the lag count  =>  the production couples the SAME LAG at the
+      adjacent Doppler value as well (verified by executing case_builder_v1).
+  [HB reshape] Omega_diag = reshape(gamma(:)./num, Q, 1) -> the flat index f belongs to
+      the matrix element (r,c) with f = (c-1)*nL + r; nL = 25, nK = Q/nL = 17
+    the matrix COLUMN steps the Doppler index: yes ; the matrix ROW steps the lag: yes
+    => the HB coupling (a shift of the matrix column) acts along the DOPPLER axis,
+       exactly as the production does with hb_nL = 6 = its lag count.
+  [NIG prior] s_i = tau.*alpha (h ~ CN(0, tau*alpha)); the noise floor is kappa*tau_eff
+      with kappa = 0.3 (ours) vs 0.3 (production); the source uses cfg.kappa
+      alpha update = (nu/2 + postMom/tau)/(nu/2+2) with nu = 1 (ours) vs 1 (production)
+      theta = 0.1 (ours) vs 0.01 (production); tau = (kappa*(theta+2)*tau_eff + postMom/alpha)/(theta+2)
+  [GMD decomposition] gmd_decomp_v5361(A, tol_diag, max_sweeps):
+      tol_diag = 1e-13 (production), max_sweeps = 200000 (production) -- NOT overridden here
+      the arm passes A (P x Q = 256 x 425); G is P x r, F is r x Q
+      on the matched model: G is 24x24, F is 24x48 (P x r, r x Q), sweeps 1177, rule plateau-tol-1e-9
+      reconstruction ||A - G*F||_F/||A||_F = 6.203e-14
+      the noise precision enters as alpha_eff = L/sigma2 = 3.162278e+01 (the arm asserts alpha_eff > 0)
+
+== 4. MATCHED-MODEL CONTROLS (diagnostic reference only) ==
+  a small complex model: P = 24, Q = 48, 6 non-zeros, sigma2 = 1.000e-02
+  the INDEPENDENT linear-Gaussian reference (ridge, prior var = mean|h|^2 = 0.1547):
+      NMSE = -4.246 dB
+  GMD  on the matched model: NMSE  -19.401 dB  (the ridge reference   -4.246 dB)    0.2 s
+  PC   on the matched model: NMSE  -19.869 dB  (the ridge reference   -4.246 dB)    0.0 s
+  HB   on the matched model: NMSE  -20.166 dB  (the ridge reference   -4.246 dB)    0.0 s
+  NIG  on the matched model: NMSE  -20.840 dB  (the ridge reference   -4.246 dB)    0.0 s
+  the noiseless limit (sigma2 -> 0, the same truth):
+    GMD  : NMSE  -19.401 dB (the model is NOT noiseless here; this is the
+           same run as above and only checks the arms are well posed)
+    PC   : NMSE  -19.869 dB (the model is NOT noiseless here; this is the
+           same run as above and only checks the arms are well posed)
+    HB   : NMSE  -20.166 dB (the model is NOT noiseless here; this is the
+           same run as above and only checks the arms are well posed)
+    NIG  : NMSE  -20.840 dB (the model is NOT noiseless here; this is the
+           same run as above and only checks the arms are well posed)
+    GMD  noiseless (sigma2 = 1e-12): NMSE  -64.641 dB
+    PC   noiseless (sigma2 = 1e-12): NMSE  -33.409 dB
+    HB   noiseless (sigma2 = 1e-12): NMSE  -87.105 dB
+    NIG  noiseless (sigma2 = 1e-12): NMSE -126.891 dB
+
+  These controls use a SYNTHETIC matched model.  They check dimensions,
+  scales and numerical behaviour only; they say NOTHING about physical
+  EVA performance and are not a substitute for the production algorithms.

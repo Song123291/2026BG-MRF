@@ -1,0 +1,49 @@
+% VALIDATE_INPUTS - shared input contract (dims/finiteness/hyper/alpha rules; asserts carry explicit messages); extracted verbatim
+% extractor: tmp_v5363_extract.m (mechanical block copy, no retyping); manifest+hashes: results/tables/v5361_shared_manifest.csv
+function how = validate_inputs(Y_run, G_l, F_l, alpha_fixed, alpha1_fixed, prm)
+% 输入契约 (F3 修复: 单输出): 尺寸/有限性/标量-向量 alpha 规则。
+% 注: R2023b 中 assert(cond,'ID') 两参形式抛 MATLAB:error:missingMessageArgument,
+%     必须 assert(cond,'ID:MSG',msg,...) —— 本函数所有断言均带显式消息。
+    P = size(G_l, 1); r_dim = size(G_l, 2); Q = size(F_l, 2);
+    assert(size(F_l, 1) == r_dim, 'V536:DIM', ...
+        'G columns (%d) must equal F rows (%d)', r_dim, size(F_l,1));
+    assert(numel(Y_run) == P && isvector(Y_run), 'V536:DIM', ...
+        'Y must be a vector of length %d (G rows), got size %s', P, mat2str(size(Y_run)));
+    assert(all(isfinite(G_l(:))) && all(isfinite(F_l(:))), 'V536:NONFINITE_IN', ...
+        'G and F must be finite');
+    assert(all(isfinite(Y_run(:))), 'V536:NONFINITE_IN', 'Y must be finite');
+    assert(isfield(prm,'a') && prm.a > 0.5 && prm.b > 0 && ...
+           prm.c > 0 && prm.d > 0, 'V536:HYPER', ...
+        'require a>0.5 and b,c,d>0 (got a=%g b=%g c=%g d=%g)', prm.a, prm.b, prm.c, prm.d);
+    assert(isfield(prm,'alpha1_0') && isfinite(prm.alpha1_0) && prm.alpha1_0 > 0, ...
+        'V536:ALPHA1_INIT', 'prm.alpha1_0 must be finite and positive');
+    assert(prm.TA >= 1 && prm.TB >= 1 && prm.Tmax >= 1, 'V536:BUDGET', ...
+        'TA/TB/Tmax must be >= 1');
+    assert(prm.damping >= 0 && prm.damping < 1, 'V536:DAMP', ...
+        'damping must be in [0,1), got %g', prm.damping);
+    if prm.fixed_noise
+        assert(numel(alpha1_fixed) == 1 && isfinite(alpha1_fixed) && alpha1_fixed > 0, ...
+            'V536:ALPHA1_NONPOS', ...
+            'fixed_noise requires finite scalar alpha1_fixed > 0, got %s', ...
+            mat2str(alpha1_fixed));
+    end
+    if prm.fixed_prior
+        assert(~isempty(alpha_fixed), 'V536:ALPHA_DIM', ...
+            'fixed_prior requires a nonempty alpha_fixed');
+        if numel(alpha_fixed) == 1
+            assert(alpha_fixed > 0 && isfinite(alpha_fixed), 'V536:ALPHA_DIM', ...
+                'scalar alpha_fixed must be finite and positive, got %g', alpha_fixed);
+            alpha = repmat(alpha_fixed, Q, 1);
+        elseif numel(alpha_fixed) == Q
+            alpha = alpha_fixed(:);
+            assert(all(alpha > 0) && all(isfinite(alpha)), 'V536:ALPHA_DIM', ...
+                'vector alpha_fixed must be finite and positive elementwise');
+        else
+            error('V536:ALPHA_DIM', 'alpha_fixed must be scalar or numel==h_dim (%d), got %d', ...
+                Q, numel(alpha_fixed));
+        end
+    else
+        alpha = ones(Q, 1);
+    end
+    how = struct('P',P,'r',r_dim,'Q',Q,'alpha0',alpha);
+end

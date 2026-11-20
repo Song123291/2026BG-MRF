@@ -1,0 +1,29 @@
+function [ch, pg, coeff, y_clean] = ep5_channel(C, tx, chan_seed)
+% EP5_CHANNEL -- build one physical EVA channel realisation and its clean output.
+%
+%   The channel parameters come from C (task-fixed: N=128, M=256, CP=24,
+%   15 kHz subcarrier spacing, fc=4 GHz, 80 km/h, the 9 EVA paths) and are
+%   NEVER modified here.  Only the random seed changes between channels.
+%
+%   The noise is NOT added here: it is added in the time domain per SNR point
+%   (see ep5_case).
+%
+%   Measured convention (scripts/ep5_diag9.m): MATLAB applies the path gain
+%   at the OUTPUT time, i.e.  y[n] = sum_i pg_i[n] * (FIR_i * x)[n], so the
+%   per-lag gain is g = pg*coeff and the truth is the frame DFT of g.
+%
+% 2026-10-29
+ch = comm.RayleighChannel( ...
+    'SampleRate',          C.Fs, ...
+    'PathDelays',          C.path_delay_ns * 1e-9, ...
+    'AveragePathGains',    C.path_power_db, ...
+    'NormalizePathGains',  true, ...
+    'MaximumDopplerShift', C.fd, ...
+    'DopplerSpectrum',     doppler('Jakes'), ...
+    'PathGainsOutputPort', true, ...
+    'RandomStream',        'mt19937ar with seed', ...
+    'Seed',                chan_seed);
+
+[y_clean, pg] = ch(tx);
+coeff = info(ch).ChannelFilterCoefficients;
+end

@@ -1,0 +1,85 @@
+EP5 ALGORITHM CHECK -- identity, degeneracy, budget, timing
+run at : 2026-10-29 18:42:12
+params : DEV_FROZEN
+
+== 1. FROZEN SOURCE IDENTITY (which-resolution + SHA-256) ==
+  fun1_gmd_gamp_sbl_v2               d4e2ae16c8123e4ac029a893d5909d8b0bf7c21227e2e8a50f2de96cb2aae5e3
+      <WORKTREE>\项目迁移\current_program_r2\algorithms\gmd_gamp_sbl\fun1_gmd_gamp_sbl_v2.m
+  fun3_pcprior_uamp_v2               0d14c93ee47654363cf0082a66c5dc8e197e082240e8e35212604d763d9b3903
+      <WORKTREE>\项目迁移\current_program_r2\algorithms\pc_prior_uamp\fun3_pcprior_uamp_v2.m
+  fun4_hbprior_uamp_v2               ddbc2e4295feca4671fca7305d60adc53d3ae270774d5fe0f9da90f5d5c6ba22
+      <WORKTREE>\项目迁移\current_program_r2\algorithms\hb_prior_uamp\fun4_hbprior_uamp_v2.m
+  fun5_nigprior_uamp_v2              eeb9b4afede0a5cc364638f9eab249c83a6af55450adfbd179096e79d37c4fcd
+      <WORKTREE>\项目迁移\current_program_r2\algorithms\nig_prior_uamp\fun5_nigprior_uamp_v2.m
+  gmd_decomp_v5361                   20092b6ab743cf34fc25b3af492ca4c16c8f085ae2d0641acc5176fd4505f2be
+      <WORKTREE>\项目迁移\current_program_r2\algorithms\gmd_gamp_sbl\gmd_decomp_v5361.m
+  gmd_two_module_v5361               3951c94ba94b0dd1abb172c3b6f50dc382112d1054fe84d4208372f093bc2c55
+      <WORKTREE>\项目迁移\current_program_r2\algorithms\gmd_gamp_sbl\gmd_two_module_v5361.m
+  uamp5_config_v1                    7c9fe12c8e66198f42454d64c7aec4548c945328124016610ea711027a7b7257
+      <WORKTREE>\项目迁移\current_program_r2\config\uamp5_config_v1.m
+  uamp_likelihood_paper_local        f56f14c0fc18c5e90228678828a3c029973f0f10eab96b135e85c44ce4e79f47
+      <WORKTREE>\项目迁移\current_program_r2\common\uamp_likelihood_paper_local.m
+  uamp_bgmrf_eq13_bg_ctrl567_local   709f31445f1111c64cb5ce11b0ca84ca8b6fb83de2d00ad0e6f5edf84ba2780a
+      <WORKTREE>\项目迁移\current_program_r2\algorithms\bgmrf\uamp_bgmrf_eq13_bg_ctrl567_local.m
+  aniso_uamp_bgmrf_fixed             2add8e491d02a968733867f1e79849b5983b9c1b86d69991e667458ea38de34e
+      <WORKTREE>\项目迁移\experiments\ANISOTROPIC_ISING_FIXED_20261015\src\aniso_uamp_bgmrf_fixed.m
+  aniso_build_edges                  dce9d81aaf784bbf1485d4f624aa54410f409e8084459f85d5f09f24b1f07774
+      <WORKTREE>\项目迁移\experiments\ANISOTROPIC_ISING_FIXED_20261015\src\aniso_build_edges.m
+  aniso_beta_resolve                 9e68cd672ba264904ea77956b02647852344976d4dde8e35fcb9bae4904da473
+      <WORKTREE>\项目迁移\experiments\ANISOTROPIC_ISING_FIXED_20261015\src\aniso_beta_resolve.m
+  aniso_obs_meta_v1                  e7f07ec676e2af346e337f5032592ce8e21b48d624203ed323a1407cb643adc8
+      <WORKTREE>\项目迁移\experiments\ANISOTROPIC_ISING_FIXED_20261015\src\aniso_obs_meta_v1.m
+  aniso_phi_gate_inputs              a0b679c32e712f5ad985dde92697d24a269b4f7ec8f88df2ca8ee2742984b675
+      <WORKTREE>\项目迁移\experiments\ANISOTROPIC_ISING_FIXED_20261015\src\aniso_phi_gate_inputs.m
+
+== 2. PRODUCTION ARMS: budget, stop reason, timing, NMSE ==
+  (T = 30 outer iterations for every arm; NMSE in dB on DEV cases)
+  arm              iters  stop_reason         median_s   mean_s   NMSE_dB (3 DEV cases)
+  UAMP_PC_SBL         30  fixed-budget-end      0.078    0.091   [-8.612;-8.705;-8.31]
+  UAMP_HB_VBI         30  fixed-budget-end      0.086    0.087   [9.434;9.301;8.96]
+  UAMP_NIG_SBL        30  fixed-budget-end      0.078    0.080   [-9.577;-9.664;-9.613]
+  BG_ANISO_MRF        30  maxiter               0.194    0.224   [-11.859;-13.231;-12.694]
+
+== 3. DEGENERACY (the reference arms) ==
+  case 1 (channel seed 261029001)
+    ANISO_LEGACY mode :  ; BG_LEGACY ok=1
+    ANISO_EQUAL mode  : B_equal ; ANISO_ZERO mode : A_zero
+  D1 ANISO_LEGACY vs BG_LEGACY (engine == frozen isotropic core) : max|dh| 0.000e+00 0.000e+00 0.000e+00 
+  D2 ANISO_EQUAL  vs ANISO_LEGACY (equal weights == isotropic)     : max|dh| 0.000e+00 0.000e+00 0.000e+00 
+  D3 ANISO_ZERO   vs BG_NOEDGE   (zero weights == BG)             : max|dh| 0.000e+00 0.000e+00 0.000e+00 
+  |h_hat| scale for reference: 1.0342 0.9989 0.9588 
+
+== 4. COUPLING SEMANTICS OF THE PRODUCTION ANISOTROPIC ARM ==
+  mode = C_explicit ; kappa_used_for_coupling = 0 ; n_edges = 808 (DOPPLER 400, DELAY 408)
+  edge_beta(Ed==2) == beta_nu = 0.45 and edge_beta(Ed==1) == beta_tau = 0.05 : PASS
+  edge_beta head : [0.05;0.45;0.05;0.45;0.05;0.45;0.05;0.45]
+  expected head  : [0.05;0.45;0.05;0.45;0.05;0.45;0.05;0.45]
+
+== 5. ITERATION BEHAVIOUR (NMSE vs outer budget T) ==
+  UAMP_PC_SBL      T=[[5 10 15 20 25 30]]  NMSE dB = [-4.096 -7.608 -8.31 -8.525 -8.591 -8.612]
+  UAMP_HB_VBI      T=[[5 10 15 20 25 30]]  NMSE dB = [-3.956 -3.8 -0.2 4.149 7.428 9.434]
+  UAMP_NIG_SBL     T=[[5 10 15 20 25 30]]  NMSE dB = [-4.095 -8.964 -9.461 -9.559 -9.578 -9.577]
+  BG_ANISO_MRF     T=[[5 10 15 20 25 30]]  NMSE dB = [-13.1 -12.351 -12.45 -11.844 -12.011 -11.859]
+  (a monotone, flat curve = converged; an oscillating curve = not converged)
+
+== 6. TIMING ==
+  UAMP_PC_SBL      median   0.078 s  (min  0.073  max   0.122)
+  UAMP_HB_VBI      median   0.086 s  (min  0.076  max   0.100)
+  UAMP_NIG_SBL     median   0.078 s  (min  0.075  max   0.087)
+  BG_ANISO_MRF     median   0.194 s  (min  0.191  max   0.288)
+  formal run: 100 channels x 7 SNR x 5 arms = 700 arm-runs
+  estimated arm time total: 305.3 s = 0.08 h (plus the link/case build)
+  (the GMD arm was skipped in this pass: its cost is ~560 s per call)
+
+== 7. FROZEN SOURCE IDENTITY AFTER THE RUN ==
+  all 14 frozen files unchanged: PASS
+
+== VERDICT ==
+  identity           : PASS
+  deg_D1             : PASS
+  deg_D2             : PASS
+  deg_D3             : PASS
+  coupling           : PASS
+  budget             : PASS
+  no_frozen_change   : PASS
+  ALGORITHM CHECK: PASS

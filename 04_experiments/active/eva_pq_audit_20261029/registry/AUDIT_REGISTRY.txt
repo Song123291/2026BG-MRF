@@ -1,0 +1,166 @@
+EVA P<Q FIVE-ARM ROUND -- AUDIT-PHASE REGISTRY
+round      : EVA_PQ_AUDIT_20261029
+registered : 2026-10-29 23:09:48
+root       : <WORKTREE>\eva_pq_audit_20261029
+
+== PHYSICS (task-fixed, unchanged) ==
+  N=128 M=256 cp=24 | df=15000 Hz fc=4e+09 Hz v=80 km/h | Fs=3.84e+06 Hz
+  fd=296.5014 Hz | frame=38912 samples (10.1333 ms) | dnu=98.6842 Hz dtau=260.42 ns
+  path delay ns : [0 30 150 310 370 710 1090 1730 2510]
+  path power dB : [0 -1.5 -1.4 -3.6 -0.6 -9.1 -7 -12 -16.9]
+  SNR grid [0 5 10 15 20 25 30] dB, sigma2=10^(-SNR/10), pilot symbol power 1, one frame
+  noise in the time domain, no per-channel energy normalisation
+
+== GEOMETRY ==
+  pilot band      : 9 DD-Doppler columns [124 125 126 127 128 129 130 131 132] (sha 067c7b3afa57a541432d453fe05283fa60013914e7321f6438a71b38ee35ddda)
+  candidate grid  : k = -8..8 (17) x l = 0..24 (25), Q = 425
+  node order      : q = (k_idx-1)*L_grid + l_idx  (LAG fastest = the frozen production's order)
+  node coord hash : 6a2c60fd5acf4501b35c623ac317630e71983e59f9543e9784a5376372345346
+  observation     : random, P = 256, seed = 261029701, columns [124 125 126 127 128 129 130 131 132]
+  observation hash: 995a6c014092b22c37a0b06a588c530d76aeacfcbf92bb69884ae4ed4df06deb
+  MRF graph       : 808 edges (DOPPLER 400, DELAY 408), hash 780048189f436e2a68341900b78db7fd2fb763ee3a0b671854ec68538d7f9aa0
+  cross-check     : aniso_obs_meta_v1 VALID; aniso_build_edges agrees on E and Ed;
+                   aniso_build_edges re-derives the SAME list from the coordinates
+  closure gate    : mean|e|^2 <= 1.00e-04 (= 0.10 x sigma2 at 30 dB)
+
+== SEEDS (DEV / TEST strictly separated) ==
+  DEV channels  : 261029001..261029060 (60)
+  TEST channels : 261029501..261029600 (100)
+  noise bases   : dev 921029000, test 921029500 ; pilot 261029700 ; obs 261029701
+  noise formula : sd = noise_base + (c_index-1)*7 + (s_index-1)
+
+== DEV-FROZEN ARM PARAMETERS (selected under the pre-registered rules) ==
+  acceptance file : protocol/CONVERGENCE_ACCEPTANCE_ZH.md (sha 7326f52d79dbe25b05655b2fff4c7ce1280a63672458abaac612060a7f70d815)
+  frozen_params   : params/frozen_params.mat (sha 459aad59894127d2f43587085123d2fe9925179dca8cde8c757031dc09bad33a)
+  frozen at       : 2026-10-29 22:58:49
+  all arms converged under the acceptance rules : 0
+
+  GMD_GAMP_SBL     : NO CONFIGURATION CONVERGED
+                     best DEV NMSE (DIAGNOSTIC only, not converged): b=1e-6
+  UAMP_PC_SBL      : NO CONFIGURATION CONVERGED
+                     best DEV NMSE (DIAGNOSTIC only, not converged): beta=2.00,b=0.0010
+  UAMP_HB_VBI      : NO CONFIGURATION CONVERGED
+                     best DEV NMSE (DIAGNOSTIC only, not converged): init=0.25,beta_hb=0.00,chi=2.00
+  UAMP_NIG_SBL     : NO CONFIGURATION CONVERGED
+                     best DEV NMSE (DIAGNOSTIC only, not converged): nu=1,theta=0.1,kappa=0.3
+  BG_ANISO_MRF     : NO CONFIGURATION CONVERGED
+                     best DEV NMSE (DIAGNOSTIC only, not converged): eta=0.20,v=0.0120,b=(0.45,0.05),damp=0.1
+
+== FROZEN ALGORITHM SOURCES (which-resolution + SHA-256) ==
+  fun1_gmd_gamp_sbl_v2               d4e2ae16c8123e4ac029a893d5909d8b0bf7c21227e2e8a50f2de96cb2aae5e3
+      <WORKTREE>\项目迁移\current_program_r2\algorithms\gmd_gamp_sbl\fun1_gmd_gamp_sbl_v2.m
+  fun3_pcprior_uamp_v2               0d14c93ee47654363cf0082a66c5dc8e197e082240e8e35212604d763d9b3903
+      <WORKTREE>\项目迁移\current_program_r2\algorithms\pc_prior_uamp\fun3_pcprior_uamp_v2.m
+  fun4_hbprior_uamp_v2               ddbc2e4295feca4671fca7305d60adc53d3ae270774d5fe0f9da90f5d5c6ba22
+      <WORKTREE>\项目迁移\current_program_r2\algorithms\hb_prior_uamp\fun4_hbprior_uamp_v2.m
+  fun5_nigprior_uamp_v2              eeb9b4afede0a5cc364638f9eab249c83a6af55450adfbd179096e79d37c4fcd
+      <WORKTREE>\项目迁移\current_program_r2\algorithms\nig_prior_uamp\fun5_nigprior_uamp_v2.m
+  gmd_decomp_v5361                   20092b6ab743cf34fc25b3af492ca4c16c8f085ae2d0641acc5176fd4505f2be
+      <WORKTREE>\项目迁移\current_program_r2\algorithms\gmd_gamp_sbl\gmd_decomp_v5361.m
+  gmd_two_module_v5361               3951c94ba94b0dd1abb172c3b6f50dc382112d1054fe84d4208372f093bc2c55
+      <WORKTREE>\项目迁移\current_program_r2\algorithms\gmd_gamp_sbl\gmd_two_module_v5361.m
+  uamp5_config_v1                    7c9fe12c8e66198f42454d64c7aec4548c945328124016610ea711027a7b7257
+      <WORKTREE>\项目迁移\current_program_r2\config\uamp5_config_v1.m
+  uamp_likelihood_paper_local        f56f14c0fc18c5e90228678828a3c029973f0f10eab96b135e85c44ce4e79f47
+      <WORKTREE>\项目迁移\current_program_r2\common\uamp_likelihood_paper_local.m
+  uamp_bgmrf_eq13_bg_ctrl567_local   709f31445f1111c64cb5ce11b0ca84ca8b6fb83de2d00ad0e6f5edf84ba2780a
+      <WORKTREE>\项目迁移\current_program_r2\algorithms\bgmrf\uamp_bgmrf_eq13_bg_ctrl567_local.m
+  aniso_uamp_bgmrf_fixed             2add8e491d02a968733867f1e79849b5983b9c1b86d69991e667458ea38de34e
+      <WORKTREE>\项目迁移\experiments\ANISOTROPIC_ISING_FIXED_20261015\src\aniso_uamp_bgmrf_fixed.m
+  aniso_build_edges                  dce9d81aaf784bbf1485d4f624aa54410f409e8084459f85d5f09f24b1f07774
+      <WORKTREE>\项目迁移\experiments\ANISOTROPIC_ISING_FIXED_20261015\src\aniso_build_edges.m
+  aniso_beta_resolve                 9e68cd672ba264904ea77956b02647852344976d4dde8e35fcb9bae4904da473
+      <WORKTREE>\项目迁移\experiments\ANISOTROPIC_ISING_FIXED_20261015\src\aniso_beta_resolve.m
+  aniso_obs_meta_v1                  e7f07ec676e2af346e337f5032592ce8e21b48d624203ed323a1407cb643adc8
+      <WORKTREE>\项目迁移\experiments\ANISOTROPIC_ISING_FIXED_20261015\src\aniso_obs_meta_v1.m
+  aniso_phi_gate_inputs              a0b679c32e712f5ad985dde92697d24a269b4f7ec8f88df2ca8ee2742984b675
+      <WORKTREE>\项目迁移\experiments\ANISOTROPIC_ISING_FIXED_20261015\src\aniso_phi_gate_inputs.m
+  shared:uamp5_config_v1.m           7c9fe12c8e66198f42454d64c7aec4548c945328124016610ea711027a7b7257
+  shared:cand_grid_local.m           df43048bbb1170d3bf56b3edecde8bd778967c6234cf9df8aec65643b41b1985
+  shared:case_builder_v1.m           ef96ce04edb31f5d336b31f50dfef5e4ed2b31a464426294eb6a34309f826d6c
+  shared:validate_inputs.m           55f1e3394f8fe0484d9fee5c1a79f0072215f631171e937d6e54011fa434337d
+
+== THIS ROUND'S OWN ASSETS (SHA-256) ==
+  ep5_arms.m                                   595da53db5528677d4406e4e1f3eb65b94039238aad8999447e9480cd6774ba9
+  ep5_case.m                                   01a0a83d4d2a129a1a4e340b8c4142e3fcf408c25be3e46cd869b9d7150add8a
+  ep5_channel.m                                945f6323a5c2726cadc1c26935ec05dbb9cbd9e899c8766c961f4715340e9563
+  ep5_config.m                                 f53cff16469e4075791e11ac212d11ba234d5936960204853bf1573a412a3624
+  ep5_dict.m                                   85010c84f73d1d7ae2a70eb6fc0023c4830c614c1de2810662ebe6a839fee76f
+  ep5_geom.m                                   cc35caf0bcc1834c658ebbf2b65826fe48923f31f44e220f363afb2782763373
+  ep5_link.m                                   98de7ca834fc892c8ff20840d449ea78ad5fc48008cb01e0e0a47373ce631aa4
+  ep5_otfs_rx.m                                8085dfb0484fcb707146a57097902f2063769017b7d0ae0f8d5a36d90abc657f
+  ep5_otfs_tx.m                                b3b7f4d0b6c27482cadef71d965ab8ed6ded9e7af75db8596c277dd4d740bd18
+  ep5_params.m                                 8348795df24d65260182bc69e96b30f4368db5867e2544e96085fbfacb2ccfef
+  ep5_paths.m                                  9ff63cb9d371c14c0e4fca6026d8e460f9d63cac094f3d4a88f2afeca9fcd7e2
+  ep5_pick_obs.m                               2ee56ba6a49e9816bcff7cc7322d492e3d8c52d80450a122d84e4cde6df96694
+  ep5_pilot.m                                  c8557df36ebc4eda7f494eb0409537e25efc98674c830556b9d3fe9fe6cd3776
+  ep5_pilot_band.m                             36cb93b74abfdabdd9aed71d3618ca9cc75889af7d172ca2fb44797e056393f3
+  ep5_sha256_bytes.m                           b3be0d1c0adcc192871efb2bc61ec98cecffa3a6b4bf53c77f5b2309d64fdceb
+  ep5_sha256_file.m                            7b73480052e776fba048d9e6bb1f31069e5e7e97fcb89928d7c353f79110f618
+  ep5_truth.m                                  adc4693630882f77a58a09d10f4616504f6bf108711d856fb25ea7afebc663ed
+  _tc.m                                        f2afadcf0ac16bcc45868f78dd46264f25b20049592186b51720e2456f9e21e8
+  aud1_chain.m                                 de8a1638cb3d694688321e684015d7b973317fc53e4d9a97c007befc08219330
+  aud2_truth.m                                 85dafb6159b82795ea4414a5750dadeb947f37371e08072fdba83694d898ab16
+  aud3_hb.m                                    94eb38f78177a1730807ca1c577e197a2e792af5e36b45f33c0687e563c33815
+  aud4_aniso.m                                 8b5994a9d04a17e1d29c50f87a1cf8f2f68f9f8e23a6b6cc08f11895ad1fbf14
+  aud5_converge.m                              4e9d29f428bab6495992204d83a9ea7ca51413f4ab2b673ce0e9dfee9e53cc4b
+  aud5b_finalize.m                             26cea60cf40419d0324fcf3abdd8488f28667f20c184e0e57845b14abd39649a
+  aud6_register.m                              0a3daca2937a028621290132ff5026c3277cf453e6ebcb5a47e577e3a76e1581
+  aud7_trajectories.m                          2afdcb5d8018a1638e263de0284e75c3982e7343d6146c633dbd0798a8b75180
+  aud_make_report.m                            47ef92f8786297c6c0ee16547ecfd3f298a1a7f6e4775b5beeadf833d8152727
+  csvsum.m                                     c1f05a4609d4d46851443814585c56073e9d74fca3a5a5aba6feff6cc00d6d51
+  dump1.m                                      bbfebb1eaaade15c383c5b64b87627ee382fb9c1fba0986f36bb69add14a9ae3
+  ep5_check_algos.m                            d0ae94186ef56421ba913846c3d8737c3724ad39973eae9ae9b84692ca4ad09e
+  ep5_check_model.m                            88c7be2af9b199ddad953a6659c3bab7baddfbd901cd89d262289369c3f782b3
+  ep5_dbg1.m                                   ab324d8a9de4d6057f047babb6a51e061df3b86de7e10243990eff81888f6c0c
+  ep5_dbg2.m                                   b9aae470626b915a53f008e4d97ab10964ecc369925380912dc8817b10cba035
+  ep5_dev_tune.m                               c0e60a659a6929cdf9321fe90b131e4361fe523442945566b3b19e73f92f83af
+  ep5_diag10.m                                 faf8e791868eb49ee55e9b96622530efc3dd9f5f6a0a8efd6d78e2d8887110bc
+  ep5_diag11.m                                 c1efd47b9448e11e2598111e2b4270b730406238ff1d26735789769a5cd42c20
+  ep5_diag12.m                                 2559e3ca2f46cf6c57d3b3fd4d62064684650864822d011032aa75b356015846
+  ep5_diag13.m                                 c460aaaddf291abc634856f40458babc8580089f36a58ca1f3e08bd792cd5c70
+  ep5_diag14.m                                 1c00e0ab93624b65e863004e89a84c204e1aa8df6c90daa329d6ac0e6d34c6b9
+  ep5_diag2.m                                  95a2b843fe55481bf656976d720dcb06a0f45ede1ff622f98484bf174fae3751
+  ep5_diag3.m                                  e9603faf336a6e407ccbb828ab821340394d2d4a26b6e51e7ab66ba6a170cfba
+  ep5_diag4.m                                  f431fd497d0b4555e6f2594b77243cde6fdc001f951fe9693f50175aff1c45ea
+  ep5_diag5.m                                  28373ea6e8fe747d8c038a204eb7bd02dcc3240582392e777001376f6d7de26b
+  ep5_diag6.m                                  4320f536e3aa513ae09656748b95410a3b7cc99aa25260a378cda8b6f75ab569
+  ep5_diag7.m                                  bfa089393c4183683902b550b959a5751929b2a8cc5b6039d796b57e9d94edee
+  ep5_diag8.m                                  de6caea0d9e9294af2833ddea16fc8fb347fe6bc3ddc6dae6fe97c0ebcaa4ce2
+  ep5_diag9.m                                  3483b5570465a7db5cb49e1293111271eff4d8432996f97f2b36923dea955fe2
+  ep5_diag_armtime.m                           f0d73499de5ad1b030d8e4273b73e848cb198da37982fa47c950234f25ab52f1
+  ep5_diag_basis.m                             d81731c28af3c27f589b2a03ab778b43f6556cd0c319e7b81b6e57a6af615488
+  ep5_diag_chain.m                             efca7d129cd618b220338751dce08690a11ceba1d621137750ebc6bd04bee19f
+  ep5_diag_dd.m                                0dc626e5cfcad4919f79d9e67032ad9ff1627ed0570a5b9af60b5e6f95245f25
+  ep5_diag_dd2.m                               85a9e128b3dad3691f8ec3928d0a37a6512f5389e14c2b663b5d142131db55ff
+  ep5_diag_ddconv.m                            c97d6eeec73e1af93ca81c6e30539f659200f273d5efb558f8be8eb7b84200f5
+  ep5_diag_design.m                            4c8ad1a853d91ae2f2a68d177d25b7b11e7af7008752e0f25ae5297c66a3b1e4
+  ep5_diag_design2.m                           bbacc0593c9792403ce1449fc89c08949241d3179a4a979cc5235ddb1fa1c792
+  ep5_diag_design3.m                           dac4c4799e8f366c7a4c15295ddaf149d99937b6e4b369d3b3ea1b9beb395bc6
+  ep5_diag_geom.m                              98d8a07034e23aebaaad667b26a401adcaff277bcb2944383f9fce83061287d9
+  ep5_diag_gmdtime.m                           fb876d4626c1c0fd15df356e5222114d383ccda57fd6f6fff36749734bd9367c
+  ep5_diag_gmdtime2.m                          ca4370bc2f9889d691fbf9c5793dd72cdb6e6bd5fff47ddf1dbbbd6e6dc81647
+  ep5_diag_kprofile.m                          ac60f9d08378b280c59b1f19c5c4952c3470ca10590aee980c04a618373504fa
+  ep5_diag_layoutcmp.m                         d9bc9776f2f68e17f2a457b10b198804c79747775c5ccfd360b7e610e634e33d
+  ep5_diag_meas.m                              1d9aec59faf99b96beb9b6ee1c5bccce58b412a0b90cf757f22df5f182fa77a8
+  ep5_diag_omission.m                          3fcb9d9db748b28c76af5a35e958af1bb1a06ce40b5e823b34bab660593edc8f
+  ep5_diag_truth.m                             802e51e1f45d96cb99e1e115f335b64688532332b653f7bdde098e14b737d470
+  ep5_make_figures.m                           28ccf97b057caffc64eb50b1ec6cbcf8588b12686f70e5c660af441616eb4684
+  ep5_make_report.m                            f15ec0483dbafb4f501f301b2fe452711c9ef6fc5804e02e87b01b2c5d542c44
+  ep5_par_cases.m                              302f09064561b573df33bad427ed7ee3cf035d44aa30244ca7e96455de4ad284
+  ep5_register_geometry.m                      f053179d92aa89475da79a92dfbdfc7739c3509a13802ec2050b1857caed13b9
+  ep5_run_all.m                                40a93baf88a23ac0549c31ff69ab960f940f8dcd63741dd2dffaff83bcee5d9e
+  ep5_run_formal.m                             d6c6534fa183e67969acd563d62949b4ef496022f1bbb0bc1c24170dbd598f46
+  ep5_run_slice.m                              ddec379b63a8d2a9e5d782303abc26046f5c7488abcf54120fcc3213aab1be69
+  ep5_seed_check.m                             6227afa3dbe89cc50488710fc14701d5f09f032f1bd45e6c786fc5864d774eda
+  ep5_sha_check.m                              45fb1312e159422da74a5991731282737b7e3e3b501b083c12a0cb85a90aa17d
+  ep5_sweep_fast.m                             9d40a096f45c385ce88882e48bb6a0bfd5adffc5523b5fafbb2535285cac05f0
+  ep5_sweep_kfine.m                            77ef05daae2f1cee49ad02c4f2a74793e98b6e93f2935eb37ab5f05304ef264a
+  perarm.m                                     ad4484fc7949e9bcca2ebc25f90681f34f3f99b7d2f961d6c12b434edd104c51
+  ptest.m                                      28203b33c75862aaf6f21e617cb8b715ce6cc93c242488a9776ad2950965dfdd
+  repro.m                                      459b74d5874e08c06a1a56b3a06785adf8187cff18194da851545d8e9049c76f
+  smokearms.m                                  69888b6e85f84e034ef6ee6bb67e8198e623f835f4fa772c2ea41b4fc8e4c3c3
+  AUDIT_PROTOCOL_ZH.md                         eff4923da64d20a01ffbdf1274965d47eda64a949772d46d5821c00dc79b576b
+  CONVERGENCE_ACCEPTANCE_ZH.md                 7326f52d79dbe25b05655b2fff4c7ce1280a63672458abaac612060a7f70d815
+
+== END OF REGISTRY ==

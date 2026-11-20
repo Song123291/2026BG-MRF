@@ -1,0 +1,6 @@
+channels=100 algorithms=7 evaluations=4900
+window_energy min=0.92863427 mean=0.96472061 max=0.98607354
+model_residual min=0.09572375 mean=0.16048855 max=0.23798804
+physical_reconstruction_error max=3.1194071e-16
+model residual >0.15: 63/100; window energy <0.95: 13/100
+BG-minus-AniMRF gain per SNR (positive favors MRF): 0.33519 0.32454 0.39191 0.46306 0.29351 -0.11392 -0.74262 

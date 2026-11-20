@@ -1,0 +1,8 @@
+﻿id,name,class,path,files,bytes,status,entry_point,source_path_before_reorg,manifest_sha256,notes,updated
+EXP-0001,eva_physical_validation_20261028,experiment,04_experiments/active/eva_physical_validation_20261028,104,18567012,UNKNOWN,REPORT_ZH.md,eva_physical_validation_20261028,,,2026-11-20 17:25
+EXP-0002,eva_pq_audit_20261029,experiment,04_experiments/active/eva_pq_audit_20261029,261,16348018,UNKNOWN,REPORT_ZH.md,eva_pq_audit_20261029,,,2026-11-20 17:25
+EXP-0003,eva_pq_five_arm_20261028,experiment,04_experiments/active/eva_pq_five_arm_20261028,171,2851135,UNKNOWN,REPORT_ZH.md,eva_pq_five_arm_20261028,,,2026-11-20 17:25
+EXP-0004,eva_pq_four_arm_audit_20261030,experiment,04_experiments/active/eva_pq_four_arm_audit_20261030,28,7268292,UNKNOWN,checks,eva_pq_four_arm_audit_20261030,,,2026-11-20 17:25
+EXP-0005,STCS2D_REPRO_V2_20261112,experiment,04_experiments/active/STCS2D_REPRO_V2_20261112,58,644983,ACTIVE,REPORT_ZH.md,STCS2D_REPRO_V2_20261112,,,2026-11-20 17:25
+EXP-0006,MRF_GAIN_MECHANISM_20261112,experiment,04_experiments/executed/MRF_GAIN_MECHANISM_20261112,41,1539017,ACTIVE,REPORT_ZH.md,MRF_GAIN_MECHANISM_20261112,,,2026-11-20 17:25
+EXP-0007,STCS2D_REPRO_20261111,experiment,04_experiments/superseded/STCS2D_REPRO_20261111,51,823850,SUPERSEDED,REPORT_ZH.md,STCS2D_REPRO_20261111,,,2026-11-20 17:25

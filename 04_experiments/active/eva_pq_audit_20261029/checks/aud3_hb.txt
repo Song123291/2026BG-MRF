@@ -1,0 +1,90 @@
+AUD3 -- the HB arm: index arithmetic, coupling direction, numerical behaviour
+run at : 2026-10-29 19:23:59
+
+== S1  the frozen source's index arithmetic ==
+  alpha is [nL x nK]        : alpha = cfg.init * ones(nL, nK);          % éæ ¼æéè¶å [l è¡ Ã k å]
+  Omega_diag is reshaped Q : Omega_diag = reshape(gamma(:) ./ num, Q, 1);   % ååº l æå¿« = Î¦ ååº
+  the coupling is in c      : num = alpha + beta_hb * [zeros(nL,1), alpha(:,1:end-1)] + ...
+  => the matrix column c owns the flat indices (c-1)*nL + 1 .. c*nL,
+     and the coupling joins the column c with c+-1, i.e. the flat
+     indices f and f +- nL.
+
+== S2  the frozen production's flat-index semantics (executed) ==
+  the production truth h(q) is built from Hh(kq(q)+1, lq(q)+1) with
+    kq(q) = floor((q-1)/6) - 8   (the DOPPLER index, slow)
+    lq(q) = mod(q-1, 6)          (the LAG index, fast)
+  -> the production's flat order is LAG-FASTEST: 6 lag values per
+     Doppler row, 17 Doppler rows.
+  production nL (hb_nL) = 6
+  -> nL equals the LAG count (6) = the number of flat indices per
+     Doppler row; the coupled flat indices f and f +- nL are therefore
+     the SAME lag at the ADJACENT Doppler value.
+  coupled flat indices in the production: f -> f+-6
+    example: f=1 -> (k=-8,l=0); f+6=7 -> (k=-7,l=0)  [same lag? YES]
+    example: f=10 -> (k=-7,l=3); f+6=16 -> (k=-6,l=3) [same lag? YES]
+
+== S3  this round's candidate grid and the coupled pairs ==
+  candidate grid: 17 Doppler values x 25 lag values, Q = 425
+  registered node order: q = (k_idx-1)*L_grid + l_idx  (LAG fastest)
+  cross-check against geom.node_k / geom.node_l : identical
+  hb.nL = 25 ; hb.nK = Q/nL = 17  (nL must divide Q: YES)
+  coupled flat indices: f and f +- nL
+    of 400 in-range pairs: 400 share the LAG (=> the coupling is along the
+    DOPPLER axis), 0 share the DOPPLER (=> along the lag axis)
+    => the HB coupling direction is: YES
+
+  pc.nD = 25 (a flat shift of the log-odds by nD columns)
+    of 400 in-range pairs: 400 share the LAG
+    => the PC coupling direction is: YES
+
+== S4  the numerical behaviour of the HB arm ==
+  the frozen source exposes: cfg.init, cfg.beta_hb, cfg.chi (and cfg.Tmax)
+  production defaults (uamp5_config_v1): init=0.250 beta_hb=0.500 chi=0.500
+  production configuration : NMSE    9.309 dB   (h_hat scale 3.8119)
+  -> the estimate is WORSE than the zero estimate; the arm's two-level
+     hyper-parameters are driven by the fixed initialisation and the
+     fixed beta/chi, which were calibrated for the production's
+     UNIT-MODULUS dictionary (a placeholder matrix), not for this
+     physical dictionary.
+
+  knob study on the DEV channel (SNR 15 dB):
+    init   beta_hb   chi  |  NMSE dB   |h_hat|
+     0.25     0.00   0.50  |     8.672     3.324
+     0.25     0.00   2.00  |   -12.783     0.947
+     0.25     0.00   8.00  |    -6.748     0.833
+     0.25     0.50   0.50  |     9.232     3.510
+     0.25     0.50   2.00  |   -12.382     0.949
+     0.25     0.50   8.00  |    -6.238     0.802
+     0.25     2.00   0.50  |     9.808     3.715
+     0.25     2.00   2.00  |   -12.315     0.951
+     0.25     2.00   8.00  |    -6.349     0.803
+     1.00     0.00   0.50  |    10.005     3.771
+     1.00     0.00   2.00  |   -12.720     0.946
+     1.00     0.00   8.00  |    -6.748     0.833
+     1.00     0.50   0.50  |    10.715     4.043
+     1.00     0.50   2.00  |   -12.333     0.948
+     1.00     0.50   8.00  |    -6.238     0.802
+     1.00     2.00   0.50  |    11.321     4.297
+     1.00     2.00   2.00  |   -12.278     0.950
+     1.00     2.00   8.00  |    -6.350     0.803
+     4.00     0.00   0.50  |    11.360     4.298
+     4.00     0.00   2.00  |   -12.647     0.945
+     4.00     0.00   8.00  |    -6.748     0.833
+     4.00     0.50   0.50  |    12.195     4.670
+     4.00     0.50   2.00  |   -12.276     0.947
+     4.00     0.50   8.00  |    -6.239     0.802
+     4.00     2.00   0.50  |    12.842     4.990
+     4.00     2.00   2.00  |   -12.235     0.949
+     4.00     2.00   8.00  |    -6.350     0.803
+    16.00     0.00   0.50  |    12.592     4.853
+    16.00     0.00   2.00  |   -12.570     0.944
+    16.00     0.00   8.00  |    -6.748     0.833
+    16.00     0.50   0.50  |    13.510     5.322
+    16.00     0.50   2.00  |   -12.215     0.946
+    16.00     0.50   8.00  |    -6.239     0.802
+    16.00     2.00   0.50  |    14.193     5.714
+    16.00     2.00   2.00  |   -12.188     0.948
+    16.00     2.00   8.00  |    -6.350     0.803
+  best on this probe: init=0.25 beta_hb=0.00 chi=2.00 -> -12.783 dB
+
+written to <WORKTREE>\eva_pq_audit_20261029\checks\aud3_hb.txt
