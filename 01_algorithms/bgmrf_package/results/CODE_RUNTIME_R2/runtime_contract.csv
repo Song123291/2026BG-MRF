@@ -1,0 +1,83 @@
+section,key,value,sha256,source_ref,notes
+SHA256_PKG,main/main_v599_uamp5_v2.m,,b606d3ba3df3c68fb4d508eef48f9c1c5455a5e4620765be5b50cf36440c96e4,current_program (measured 2026-10-08),adapted4=B_ADAPTATION_DIFF final; protocol records historical 2d31a5ac (matches experiments/V599_UAMP5 original)
+SHA256_PKG,config/uamp5_config_v1.m,,96a9fa3334e3767c01f21e0c6ec8983290ce1144d0ac360bc75f082ef8c5ff86,current_program (measured 2026-10-08),=COPY_MAP orig; =protocol code_sha256 MATCH
+SHA256_PKG,algorithms/gmd_prior_uamp/fun1_gmdprior_uamp_v2.m,,dfa731b7588bda6c1d088db94afc73c2e250e3f2659cfc9b392c35135eac8f8e,current_program (measured 2026-10-08),=protocol code_sha256 MATCH
+SHA256_PKG,algorithms/bgmrf/fun2_bgmrf_uamp_v2.m,,b71a27d2a073864326ba29933af6958cda3e8b6927991fab112a6471b0c9bebf,current_program (measured 2026-10-08),adapted4=A-02; protocol records historical f2d08471 (matches experiments original)
+SHA256_PKG,algorithms/pc_prior_uamp/fun3_pcprior_uamp_v2.m,,0d14c93ee47654363cf0082a66c5dc8e197e082240e8e35212604d763d9b3903,current_program (measured 2026-10-08),=protocol code_sha256 MATCH
+SHA256_PKG,algorithms/hb_prior_uamp/fun4_hbprior_uamp_v2.m,,ddbc2e4295feca4671fca7305d60adc53d3ae270774d5fe0f9da90f5d5c6ba22,current_program (measured 2026-10-08),=protocol code_sha256 MATCH
+SHA256_PKG,algorithms/nig_prior_uamp/fun5_nigprior_uamp_v2.m,,eeb9b4afede0a5cc364638f9eab249c83a6af55450adfbd179096e79d37c4fcd,current_program (measured 2026-10-08),=protocol code_sha256 MATCH
+SHA256_PKG,algorithms/bgmrf/uamp_bgmrf_eq13_bg_ctrl567_local.m,,709f31445f1111c64cb5ce11b0ca84ca8b6fb83de2d00ad0e6f5edf84ba2780a,current_program (measured 2026-10-08),=COPY_MAP orig; not in protocol 10-code list
+SHA256_PKG,common/case_builder_v1.m,,ef96ce04edb31f5d336b31f50dfef5e4ed2b31a464426294eb6a34309f826d6c,current_program (measured 2026-10-08),=COPY_MAP orig
+SHA256_PKG,common/cand_grid_local.m,,df43048bbb1170d3bf56b3edecde8bd778967c6234cf9df8aec65643b41b1985,current_program (measured 2026-10-08),=COPY_MAP orig
+SHA256_PKG,common/uamp_likelihood_paper_local.m,,f56f14c0fc18c5e90228678828a3c029973f0f10eab96b135e85c44ce4e79f47,current_program (measured 2026-10-08),=COPY_MAP orig
+SHA256_PKG,common/stats_v2r1.m,,49915dde6fd6da3a6c32b00f78f9992ff041b4d82c24b519e96261a2f69f3d7e,current_program (measured 2026-10-08),adapted4=A-10; r2 will edit entry-layer (see contract sec6)
+SHA256_PKG,common/figs_fixednames_r1.m,,56ac9a366fae62896f5c4e2d1293cf7595e832a4afd456dd2ff324d91576c4f8,current_program (measured 2026-10-08),adapted4=A-11; r2 will edit entry-layer (see contract sec6)
+SHA256_PKG,assets/protocol_v2.mat,,97ed7e30e76684b2fdbb99a467f03b633220dd514a9b67685c246c255c8b1828,current_program (measured 2026-10-08),=flag protocol_sha256 MATCH; =results/V599_UAMP5_V2 copy
+SHA256_PKG,guards/PREREG_FROZEN.flag,,5c9b876c6ffe827a097fa46d86611654eb2c932f516b6209a3361b16902bc9d1,current_program (measured 2026-10-08),=results/V599_UAMP5_V2 copy
+SHA256_PKG,assets/fig2_v5492_strict_config.mat,,79e4034bfaad7cbe93cc9c8637d0bb965fe31a97e69b392a0d6400dea829097e,current_program (measured 2026-10-08),=results/raw copy; E4 edge table 181 edges
+SHA256_PKG,setup_current_program.m,,7b5b33d9ab69bcefc0a7e76d1ac7a7659ebedbe7992f4e5bc31468ad9b65c70f,current_program (measured 2026-10-08),support file
+SHA256_PROT10,code_main_v599_uamp5_v2,2d31a5acf381e349f724721d3adcb138bb07738196f313772efcbca1706c569f,,protocol.code_sha256 vs experiments/V599_UAMP5 original,MATCH
+SHA256_PROT10,code_fun1_gmdprior_uamp_v2,dfa731b7588bda6c1d088db94afc73c2e250e3f2659cfc9b392c35135eac8f8e,,protocol.code_sha256 vs experiments original,MATCH
+SHA256_PROT10,code_fun2_bgmrf_uamp_v2,f2d0847121880a723db34776622cb5840313dcf25966c457520cbd755397122c,,protocol.code_sha256 vs experiments original,MATCH
+SHA256_PROT10,code_fun3_pcprior_uamp_v2,0d14c93ee47654363cf0082a66c5dc8e197e082240e8e35212604d763d9b3903,,protocol.code_sha256 vs experiments original,MATCH
+SHA256_PROT10,code_fun4_hbprior_uamp_v2,ddbc2e4295feca4671fca7305d60adc53d3ae270774d5fe0f9da90f5d5c6ba22,,protocol.code_sha256 vs experiments original,MATCH
+SHA256_PROT10,code_fun5_nigprior_uamp_v2,eeb9b4afede0a5cc364638f9eab249c83a6af55450adfbd179096e79d37c4fcd,,protocol.code_sha256 vs experiments original,MATCH
+SHA256_PROT10,code_uamp5_config_v1,96a9fa3334e3767c01f21e0c6ec8983290ce1144d0ac360bc75f082ef8c5ff86,,protocol.code_sha256 vs experiments original,MATCH
+SHA256_PROT10,code_verify_uamp5_v2,72cdf27c9bd728a13c2eeb97b2d21881d0e7c32d4c69d7c8692f94fc064d6346,,protocol.code_sha256 vs experiments original,MATCH
+SHA256_PROT10,code_verify_gates_v2,f1aeb134ce92db812407995e80230270dec35b72379c1953c96eb76783420d1f,,protocol.code_sha256 vs experiments original,MATCH
+SHA256_PROT10,code_freeze_protocol_v2,6d902b8ba101c90b02277b8370f76e391b625315ecd55f18f05d0297f413d7b7,,protocol.code_sha256 vs experiments original,MATCH
+SHA256_EVID,flag_protocol_sha256,97ed7e30e76684b2fdbb99a467f03b633220dd514a9b67685c246c255c8b1828,,PREREG_FROZEN.flag L2 vs measured protocol,MATCH
+SHA256_EVID,seed_clearance_sha256,aa9d77ad1324896bda4148014133f4e1f62ceaa0cada13a249645bba4ac4885e,,flag L3 + protocol field vs results/V599_UAMP5_V2/seed_clearance/SEED_CLEARANCE_V2.md,MATCH
+CONFIG,Tmax_outer,30,,config L7; pr.cfg; main L47 literal assert,three-way P3
+CONFIG,bp_maxit,30,,config L9; pr.cfg; fun2 L43 literal,three-way P3
+CONFIG,bp_tol,1e-6,,config L10; pr.cfg; fun2 L43 literal,three-way P3
+CONFIG,bp_damping,0.1,,config L11; pr.cfg; fun2 L42 literal,three-way P3
+CONFIG,v_act,0.0236921,,config L13; pr.cfg,three-way P3
+CONFIG,eta_bg,0.4,,config L14; pr.cfg,three-way P3
+CONFIG,kappa_bg,0.3,,config L15; pr.cfg,three-way P3
+CONFIG,pc_beta,0.5,,config L16; pr.cfg,three-way P3
+CONFIG,pc_b,0.01,,config L17; pr.cfg,three-way P3
+CONFIG,pc_nD,6,,config L18; pr.cfg,three-way P3
+CONFIG,hb_beta,0.5,,config L19; pr.cfg,three-way P3
+CONFIG,hb_chi,0.5,,config L20; pr.cfg,three-way P3
+CONFIG,hb_init,0.25,,config L21; pr.cfg,three-way P3
+CONFIG,hb_nL,6,,config L22; pr.cfg,three-way P3
+CONFIG,es_nu,1,,config L23; pr.cfg,three-way P3
+CONFIG,es_theta,1e-2,,config L24; pr.cfg,three-way P3
+CONFIG,es_kappa,0.3,,config L25; pr.cfg,three-way P3
+MAINLIT,snrs_grid,0:5:30,,main L27; pr.model.snrs=[0 5 10 15 20 25 30],nS=7
+MAINLIT,nA,5,,main L27/48,five arms
+MAINLIT,Tmax_outer_assert,30,,main L47,U5V2:BUDGET
+MAINLIT,phi_sha_prefix,1876d3e4,,main L70,java MessageDigest gate
+MAINLIT,noise_formula_last,noise_base+(nC-1)*49+(s-1)*7,,main L32; case_builder L74; protocol noise_formula,nS<=7 implied (49=7*7)
+MAINLIT,fun1_a,1,,fun1 L19,wrapper literal
+MAINLIT,fun1_b,1e-8,,fun1 L20,wrapper literal
+MAINLIT,fun2_prm_damp,0.1,,fun2 L42,wrapper literal
+MAINLIT,fun2_bp_maxit,30,,fun2 L43,wrapper literal
+MAINLIT,fun2_bp_tol,1e-6,,fun2 L43,wrapper literal
+REPLAY,chan_segment,993001:993300,,protocol.chan_seeds first=993001 last=993300 (dump),CONSUMED; HISTORICAL_REPLAY authorized
+REPLAY,noise_base,4290000000,,protocol.noise_base; flag L4 streams ..4290014693,CONSUMED; HISTORICAL_REPLAY authorized
+REPLAY,noise_last_seed,4290014693,,flag L4; recompute 4290000000+299*49+6*7,MUST equal
+REPLAY,bootstrap_seed,982001,,protocol.bootstrap.seed; stats L76,CONSUMED; HISTORICAL_REPLAY authorized
+REPLAY,bootstrap_B,5000,,protocol.bootstrap.B; stats L33/L78,shared IDX 5000x300
+BAN,confirm_segment,1022001:1022300,,A1/protocol-era reservation,FORBIDDEN this round (zero calls)
+BAN,confirm_noise_base,4280000000,,A1/protocol-era reservation,FORBIDDEN this round (zero calls)
+BAN,any_new_eval_segment,anything outside 993001:993300,,this round scope,FORBIDDEN (no new data)
+BAN,any_other_noise_base,anything != 4290000000,,this round scope,FORBIDDEN
+BAN,any_other_boot_seed,anything != 982001 or B != 5000,,this round scope,FORBIDDEN
+SMALLINST,seeds,993001;993076;993150;993225;993300,,indices {1 76 150 225 300} of segment,deterministic endpoints+interior; frozen before any run
+SMALLINST,sweep,5 seeds x 7 snr (0:5:30) x 5 arms = 175 solves,,contract sec4,outer budget 30
+SMALLINST,tolerance,v1-vs-r2 maxdiff=0 bitwise; vs frozen history maxdiff=0; cost fields excluded,,contract sec4,no epsilon relaxation allowed
+STOP,outer,Tmax_outer=30 fixed budget,,protocol stop_rules.outer; config L7,unchanged
+STOP,bp_inner,maxit=30 tol=1e-6 damping=0.1,,protocol stop_rules.inner_bp; config L9-11,unchanged
+STOP,nonfinite,abort U5V2:RESULT/U5V2:NMSE,,protocol stop_rules.nonfinite; main L75-81,unchanged
+STATS,caliber_a,mean_c[10*log10(NMSE_linear_c)],,protocol calibers.a; stats L49/L51,per-channel dB mean
+STATS,caliber_b,10*log10(mean_c[NMSE_linear_c]),,protocol calibers.b; stats L50/L53,pooled linear then dB
+STATS,gain_direction,gain = comparison_arm - BG_MRF; positive = comparison worse,,protocol compare.direction; stats OVERALL print,reference=BG_MRF; no Ind-BG P2
+STATS,bootstrap,rng(982001 twister); IDX 5000x300 shared; percentile 95 [2.5 97.5] paired,,protocol bootstrap; stats L76-77,channel-cluster resampling
+OUTPUTS,persample_v2.csv,chan_seed|snrp_dB|arm|NMSE_linear|NMSE_dB|iters|stop_reason|cost_s|algorithm_version,,main L83-85 + writetable,9 cols
+OUTPUTS,estimates_v2.mat,estimates|keys|chan_seeds|snrs|arms,,main save -v7,h_hat 102x1 complex
+OUTPUTS,checkpoint_v2.mat,R|estimates|keys|row|chan_seeds|snrs|arms,,main L90-92,overwrite every 25 channels
+OUTPUTS,formal_v2_log.txt,diary,,main L54,
+OUTPUTS,run_root,results/CURRENT_PROGRAM_R2/<runID>,,r2 entry layer (contract sec6; main L14 will be edited),v1 root results/CURRENT_PROGRAM retained for v1
+OUTPUTS,key_format,%d|%g|%s seed|snr|arm,,main L87,unique across table

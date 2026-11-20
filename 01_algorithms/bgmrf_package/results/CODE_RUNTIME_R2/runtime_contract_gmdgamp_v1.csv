@@ -1,0 +1,59 @@
+section,key,value,sha256,source_ref,notes
+SHA256_R3,main/main_v599_uamp5_v2.m,,bc4cc2c6fbe09e8edef16c3411e81c8201f8c1dfb91037b947bab9a29fa97f30,GAMP revision 2026-10-09,arm1 handle + identity-driven keys + timing split + arm_budgets.csv
+SHA256_R3,main/r2_entry.m,,4fdcf0a18a76592248e802c8e45acd7da12e3d7a5ab38ff1c69e5d7b8ecd92b0,GAMP revision 2026-10-09,add gmd_gamp_sbl path + gmdgamp_csv contract
+SHA256_R3,guards/r2_preflight.m,,040fc71b639e633feb256daec2ff8cada057adf61d228967dc288183af3b310c,GAMP revision 2026-10-09,P1b engine gate + P2 3-layer merge and coverage + P3 cfg partition + P3b arm identity
+SHA256_R3,config/uamp5_config_v1.m,,7c9fe12c8e66198f42454d64c7aec4548c945328124016610ea711027a7b7257,GAMP revision 2026-10-09,arm-1 dedicated gmd_* registered parameters
+SHA256_R3,common/stats_v2r1.m,,924a31c16c83e20c5343446482ee13efab580e95a106d72dbaf3131b13432b81,GAMP revision 2026-10-09,protocol arm key -> current arm key mapping
+SHA256_R3,common/figs_fixednames_r1.m,,c9c06ec9236ea3b167d3dea7ba1c369db3000eb1066666df35c57539ba3932ad,GAMP revision 2026-10-09,identity-driven legend + rewritten engine statement + r3_gamp filenames
+SHA256_R3,setup_current_program.m,,4c649cbf8d306f6ee3c37de070e0db55dd2bdd23eefde9130ff4d7641923d669,GAMP revision 2026-10-09,gmd_gamp_sbl dir + GAMP symbol list
+SHA256_R3,README_R2.md,,91e728e141bc377c9127f0b99df4482152e6b6aca06f27046de9a0b1f31ecc77,GAMP revision 2026-10-09,banner pointing at README_GMDGAMP_R3.md
+SHA256_R3,README_CURRENT.md,,987d270b71c9616134d7e8dbd2a1d968fddd1845b77591c9d771288d8dc5de4a,GAMP revision 2026-10-09,unchanged bytes; now SHA-registered (P2 coverage widened from .m to all files)
+SHA256_R3,docs/DOC_POINTERS.md,,70e2a0042812e6fcd1145eb9fdfa0e0e3b9f2aaa261b335c5143d182a1eefecc,GAMP revision 2026-10-09,flags the CODE_LAYOUT_R1 dependency list as stale for arm 1
+SHA256_R3,docs/KNOWN_ISSUES.md,,8de566f531f0372b1f0f7adba4e4abbc1d89be100b1371d1df7c711be74973a4,GAMP revision 2026-10-09,registers D-01 resolution and new item G3-01
+SHA256_NEW_R3,algorithms/gmd_gamp_sbl/fun1_gmd_gamp_sbl_v2.m,,d4e2ae16c8123e4ac029a893d5909d8b0bf7c21227e2e8a50f2de96cb2aae5e3,GAMP revision 2026-10-09,new GMD-GAMP-SBL wrapper (uniform interface)
+SHA256_NEW_R3,algorithms/gmd_gamp_sbl/gmd_decomp_v5361.m,,20092b6ab743cf34fc25b3af492ca4c16c8f085ae2d0641acc5176fd4505f2be,GAMP revision 2026-10-09,byte-copy of algorithms_release/gmd_gamp_sbl/gmd_decomp_v5361.m
+SHA256_NEW_R3,algorithms/gmd_gamp_sbl/gmd_two_module_v5361.m,,3951c94ba94b0dd1abb172c3b6f50dc382112d1054fe84d4208372f093bc2c55,GAMP revision 2026-10-09,byte-copy of algorithms_release/gmd_gamp_sbl/gmd_two_module_v5361.m
+SHA256_NEW_R3,algorithms/gmd_gamp_sbl/validate_inputs.m,,55f1e3394f8fe0484d9fee5c1a79f0072215f631171e937d6e54011fa434337d,GAMP revision 2026-10-09,byte-copy of algorithms_release/gmd_gamp_sbl/validate_inputs.m
+SHA256_NEW_R3,config/arm_identity_v2r1.m,,0102836fb16dda4ee29ab42d862afa3532b851faeb3c04d62525f2671e545148,GAMP revision 2026-10-09,arm identity single source (protocol key to current key to display to engine)
+SHA256_NEW_R3,tests/path_check.m,,697921afa3f651a8b24139dba238804b05ff8babccace8d27de1b64f952af899,GAMP revision 2026-10-09,path isolation now covers the GAMP symbol set
+SHA256_NEW_R3,tests/smoke_deterministic.m,,003e136cae7fd64d1d6244529616cbb57b5c475601eace5c242659b6de4a7e3b,GAMP revision 2026-10-09,zero-rng smoke now exercises the GAMP arm
+SHA256_NEW_R3,README_GMDGAMP_R3.md,,f39e311392e971dc450071890b52da255aa3084590cafdf87d726aafd272c315,GAMP revision 2026-10-09,GAMP revision readme (change list + identity + timing + launch)
+SHA256_NEW_R3,common/stats_full_compare_r3.m,,da115315f4ba49447dd40cc492a4ce495aa373b5ef05d0e47a95ba03ac90cdaa,GAMP revision 2026-10-09,full-comparison statistics - a/b calibers - channel-cluster bootstrap - pairwise table with 15 dB retained - timing table
+SHA256_NEW_R3,common/figs_full_compare_r3.m,,43aa9347aa95d81e0af5c181fd64781a142bec834026e98aeed8019530ff8738,GAMP revision 2026-10-09,full-comparison figures - NMSE-a curve - NMSE-b curve - total-time curve (5 arms x 7 SNR)
+CONFIG_GMD,gmd_Tmax,30,,config/uamp5_config_v1.m + prmG in V570/v598_formal.m L87-88,outer budget; must equal Tmax_outer=30
+CONFIG_GMD,gmd_TA,10,,config/uamp5_config_v1.m + prmG in V570/v598_formal.m L87-88,inner A-module iterations per outer step
+CONFIG_GMD,gmd_TB,10,,config/uamp5_config_v1.m + prmG in V570/v598_formal.m L87-88,inner B-module iterations per outer step
+CONFIG_GMD,gmd_tol,1e-6,,config/uamp5_config_v1.m + prmG in V570/v598_formal.m L87-88,outer stop threshold on sum of squared mu_h increment
+CONFIG_GMD,gmd_damping,0.1,,config/uamp5_config_v1.m + prmG in V570/v598_formal.m L87-88,mu_h damping (registered variant)
+CONFIG_GMD,gmd_a,1,,config/uamp5_config_v1.m + prmG in V570/v598_formal.m L87-88,Gamma prior a
+CONFIG_GMD,gmd_b,1e-8,,config/uamp5_config_v1.m + prmG in V570/v598_formal.m L87-88,Gamma prior b
+CONFIG_GMD,gmd_c,1,,config/uamp5_config_v1.m + prmG in V570/v598_formal.m L87-88,noise relearning hyper c (unused when fixed_noise=1)
+CONFIG_GMD,gmd_d,1e-8,,config/uamp5_config_v1.m + prmG in V570/v598_formal.m L87-88,noise relearning hyper d (unused when fixed_noise=1)
+CONFIG_GMD,gmd_fixed_prior,0,,config/uamp5_config_v1.m + prmG in V570/v598_formal.m L87-88,0 = learn Gamma prior precision alpha (original EM mode)
+CONFIG_GMD,gmd_fixed_noise,1,,config/uamp5_config_v1.m + prmG in V570/v598_formal.m L87-88,1 = noise precision fixed at alpha1=L/sigma2
+CONFIG_GMD,gmd_tol_diag,1e-13,,config/uamp5_config_v1.m + prmG in V570/v598_formal.m L87-88,GMD decomposition diagonal-balance tolerance
+CONFIG_GMD,gmd_max_sweeps,200000,,config/uamp5_config_v1.m + prmG in V570/v598_formal.m L87-88,GMD decomposition max sweeps
+CONFIG_GMD,gmd_phi_recon_tol,1e-10,,config/uamp5_config_v1.m + prmG in V570/v598_formal.m L87-88,max relative Frobenius error of Phi ~= G*F
+ARMPOLICY,arm1_protocol_key,UAMP_GMDPRIOR,,frozen assets/protocol_v2.mat pr.arms,read-only protocol key
+ARMPOLICY,arm1_current_key,GMD_GAMP_SBL,,config/arm_identity_v2r1.m,key emitted by main/stats/figs
+ARMPOLICY,arm1_engine,GAMP,,config/arm_identity_v2r1.m,GMD decomposition + two-module GAMP
+ARMPOLICY,arm1_display,GMD-GAMP-SBL,,config/arm_identity_v2r1.m,figure legend label
+ARMPOLICY,arms2to5_unchanged,1,,config/arm_identity_v2r1.m,protocol key equals current key for arms 2-5
+BUDGET_GMD,arm1,outer<=30 + TA=10 + TB=10 + GMD decomp separate,,fun1_gmd_gamp_sbl_v2.m + prmG,three work stages per outer iteration
+BUDGET_GMD,arm2,outer<=30 + BP maxit=30 tol=1e-6 damping=0.1,,uamp5_config_v1.m bp_* ,inner BP loop
+BUDGET_GMD,arm3,outer<=30 + no inner loop,,fun3_pcprior_uamp_v2.m,single sweep per outer iteration
+BUDGET_GMD,arm4,outer<=30 + no inner loop,,fun4_hbprior_uamp_v2.m,single sweep per outer iteration
+BUDGET_GMD,arm5,outer<=30 + no inner loop,,fun5_nigprior_uamp_v2.m,single sweep per outer iteration
+ENGINE,arm1,GAMP,,config/arm_identity_v2r1.m + r2_preflight P1b,no UAMP-chain reference allowed in the wrapper
+ENGINE,arm2,UAMP,,config/arm_identity_v2r1.m,faithful BG+MRF wrapper
+ENGINE,arm3,UAMP,,config/arm_identity_v2r1.m,PC prior adaptation
+ENGINE,arm4,UAMP,,config/arm_identity_v2r1.m,HB prior adaptation
+ENGINE,arm5,UAMP,,config/arm_identity_v2r1.m,NIG prior adaptation
+TIMING3,cost_s,end_to_end,,main persample_v2.csv,input validation plus preparation plus solve
+TIMING3,cost_prep_s,arm1_only,,main persample_v2.csv,arms 2-5 record NaN (not separately instrumented)
+TIMING3,cost_iter_s,all_arms,,main persample_v2.csv,arms 2-5 equal cost_s (single solver loop)
+OUTPUTS3,persample_v2_csv,13_columns,,main cell2table,adds engine and obs_id (shared-observation identifier) plus cost_prep_s and cost_iter_s to the v2 9-column schema
+OUTPUTS3,shared_observation_csv,2100_rows,,main cell2table,per (chan_seed snrp) evidence that all five arms share one observation realisation
+OUTPUTS3,arm_budgets_csv,5_rows,,main cell2table,arm display engine outer budget and inner budget text
+OUTPUTS3,estimates_v2_mat,extended,,main save -v7,now also stores dispname and engines
+OUTPUTS3,figure_tag,fig_v599u5_r3_gamp_gain_vs_bgmrf,,figs_fixednames_r1.m,deliberately not the old GMD-UAMP curve name

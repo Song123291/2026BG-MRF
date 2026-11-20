@@ -1,0 +1,8 @@
+section,key,value,sha256,source_ref,notes
+SHA256_R2,main/main_v599_uamp5_v2.m,,6d415c405e3b4b0184f1e4a5dcf6fce639e1f2e535433f32468abe89428fff4c,contract sec6 entry-layer edit,out root line CURRENT_PROGRAM to CURRENT_PROGRAM_R2
+SHA256_R2,common/stats_v2r1.m,,dc5f556c5197f3391d23e35a9188adc2ab1a379acb682ba955e7f0e88301ca54,contract sec6 entry-layer edit,src path line plus P6 guard block before rng
+SHA256_R2,common/figs_fixednames_r1.m,,d9cc41ce0d0b5d211cddd7a221ac41035fc7c7aa9bd9bda0e4dee3e6e05befec,contract sec6 entry-layer edit,src and out path lines plus data-source comment
+SHA256_NEW,main/r2_entry.m,,09c9d601d9f75815dd60e4d96e3d6f3df36d0aa622404b467c2795084bc0720a,r2 entry layer new file,unique launch entry script
+SHA256_NEW,guards/r2_preflight.m,,71785afab221aa2174ba8d08c8c7269c7c799a58a862b65ab6db049011874e93,r2 entry layer new file,P1-P7 gate function with zero rng
+SHA256_NEW,guards/r2_replay_guard.m,,c400dbd94c4cdb587faa9679a1b15cc81f43e36d5deb3e77b69e1fc6e3334017,r2 entry layer new file,historical replay policy guard
+SHA256_NEW,README_R2.md,,cfe9435cefa40e7d34654ad1caeb8167ee7f88c76fff1394be6654a33387ae74,r2 entry layer new file,R2 readme
