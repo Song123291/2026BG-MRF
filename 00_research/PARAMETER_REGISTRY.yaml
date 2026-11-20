@@ -1,0 +1,331 @@
+registry_version: 1
+updated: 2026-11-13
+
+# 每个参数的 source 必须精确到 文件:行 / 标准表号 / 推导出处。
+# learnable: true 的参数，其 default 是【初值】，不是固定值。
+# scope 列出该参数适用的算法基线；audit_parameters.py 的 P2 会据此检查快照完整性。
+
+baselines:
+  - id: ALG-BGMRF-UAMP5-v1.0
+    name: BG+MRF 五臂统一 UAMP 链（生产推荐入口）
+    status: ACTIVE
+    table: "00_research/ALGORITHM_BASELINE.md#alg-bgmrf-uamp5-v10"
+    source: "项目迁移/current_program_r2/README_CURRENT.md"
+    note: "五臂同源于统一 UAMP likelihood；其中四臂是先验适配派生版，不是原独立算法的完整实现"
+    required_parameters:
+      - Tmax_outer
+      - bp_maxit
+      - bp_tol
+      - bp_damping
+      - v_act
+      - eta_bg
+      - kappa_bg
+
+  - id: ALG-NTN-CDL-B-CHANNEL-v1.0
+    name: NTN-CDL-B 真实场景信道实现（LEO 下行 / S 波段 NLOS）
+    status: ACTIVE
+    table: "00_research/ALGORITHM_BASELINE.md#alg-ntn-cdl-b-channel-v10"
+    source: "项目迁移/experiments/NTN_SCENARIO_CHANNEL_IMPLEMENTATION_20261112/protocol/CONFIG.json"
+    note: "TR 38.811 V15.4.0 + TR 38.901 V14.0.0；本基线是信道模型，不是算法"
+    required_parameters:
+      - carrier_frequency_hz
+      - satellite_altitude_m
+      - satellite_orbit_speed_mps
+      - earth_radius_m
+      - speed_of_light_mps
+      - elevation_deg
+
+  - id: ALG-MRF-GAIN-MECH-v1.0
+    name: MRF 收益机制受控对照实验（六臂）
+    status: ACTIVE
+    table: "00_research/ALGORITHM_BASELINE.md#alg-mrf-gain-mech-v10"
+    source: "04_experiments/executed/MRF_GAIN_MECHANISM_20261112/PROTOCOL.md"
+    note: "论文 Zhang et al. ICCS 2018 机制的受控复现；明确不是论文 Fig.4/5 的完整数值复现"
+    required_parameters:
+      - alpha_paper
+      - beta_paper
+      - alpha_cal_method
+      - bp_budget_main
+      - n_train_channels
+      - n_eval_channels
+
+  - id: ALG-SIXARM-REPAIRED-v1.0
+    name: 六臂修复版集合（BG+MRF 闭环修复 / BG / HB-VBI / E-SBL / PC-SBL / GMD-GAMP-SBL）
+    status: ACTIVE
+    table: "00_research/ALGORITHM_BASELINE.md#alg-sixarm-repaired-v10"
+    source: "项目迁移/experiments/TDLC_SIX_ARM_REPAIRED_RERUN_20261111/protocol/CONFIG.json"
+    note: "只登记实现身份，不登记性能结论；观测框架与候选格集合绑定 TDL-C 整数研究近似（见 TIV-007）"
+    required_parameters:
+      - sixarm_outer_budget
+      - sixarm_tau_rule
+
+parameters:
+  # ---------- ALG-BGMRF-UAMP5-v1.0 ----------
+  - name: Tmax_outer
+    default: 30
+    learnable: false
+    unit: iterations
+    scope: [ALG-BGMRF-UAMP5-v1.0]
+    source: "项目迁移/current_program_r2/config/uamp5_config_v1.m:7"
+    notes: "五臂统一外层最大迭代；旧 V598 系列曲线用旧预算，不得标注为统一 30 次迭代"
+
+  - name: bp_maxit
+    default: 30
+    learnable: false
+    unit: iterations
+    scope: [ALG-BGMRF-UAMP5-v1.0]
+    source: "项目迁移/current_program_r2/config/uamp5_config_v1.m:9"
+    notes: "臂 2 BG+MRF 内循环 BP 最大迭代（原定义，单独登记）"
+
+  - name: bp_tol
+    default: 1e-6
+    learnable: false
+    unit: "-"
+    scope: [ALG-BGMRF-UAMP5-v1.0]
+    source: "项目迁移/current_program_r2/config/uamp5_config_v1.m:10"
+
+  - name: bp_damping
+    default: 0.1
+    learnable: false
+    unit: "-"
+    scope: [ALG-BGMRF-UAMP5-v1.0]
+    source: "项目迁移/current_program_r2/config/uamp5_config_v1.m:11"
+
+  - name: v_act
+    default: 0.0236921
+    learnable: false
+    unit: "1 (BG 先验方差)"
+    scope: [ALG-BGMRF-UAMP5-v1.0]
+    source: "项目迁移/current_program_r2/config/uamp5_config_v1.m:13"
+    notes: "臂 2/6 系 BG 先验方差；本五臂仅臂 2 使用"
+
+  - name: eta_bg
+    default: 0.4
+    learnable: false
+    unit: "1 (MRF 场强度 h0 = -2*eta)"
+    scope: [ALG-BGMRF-UAMP5-v1.0]
+    source: "项目迁移/current_program_r2/config/uamp5_config_v1.m:14"
+    notes: "MRF 统一外场；改值即改算法语义，属 major 版本变更"
+
+  - name: kappa_bg
+    default: 0.3
+    learnable: false
+    unit: "1 (MRF 成对耦合)"
+    scope: [ALG-BGMRF-UAMP5-v1.0]
+    source: "项目迁移/current_program_r2/config/uamp5_config_v1.m:15"
+
+  - name: gmd_fixed_prior
+    default: 0
+    learnable: true
+    unit: "0/1"
+    scope: [ALG-BGMRF-UAMP5-v1.0]
+    source: "项目迁移/current_program_r2/config/uamp5_config_v1.m:32"
+    notes: "0 = 学习 Gamma 稀疏先验 alpha（EM 模式）。开关本身固定，学习的是 alpha 本身"
+
+  - name: gmd_fixed_noise
+    default: 1
+    learnable: false
+    unit: "0/1"
+    scope: [ALG-BGMRF-UAMP5-v1.0]
+    source: "项目迁移/current_program_r2/config/uamp5_config_v1.m:33"
+    notes: "1 = 噪声精度固定，不启用噪声再学习"
+
+  # ---------- ALG-NTN-CDL-B-CHANNEL-v1.0 ----------
+  - name: carrier_frequency_hz
+    default: 2000000000
+    learnable: false
+    unit: Hz
+    scope: [ALG-NTN-CDL-B-CHANNEL-v1.0]
+    source: "TR 38.811 V15.4.0 Sec.5.1 Table 5.1-1 (p24) + Sec.5.3.4.3.1 (p36)"
+
+  - name: satellite_altitude_m
+    default: 600000
+    learnable: false
+    unit: m
+    scope: [ALG-NTN-CDL-B-CHANNEL-v1.0]
+    source: "TR 38.811 V15.4.0 Sec.5.1 Table 5.1-1 (p24) D3 参考点"
+
+  - name: satellite_orbit_speed_mps
+    default: 7562.2
+    learnable: false
+    unit: m/s
+    scope: [ALG-NTN-CDL-B-CHANNEL-v1.0]
+    source: "TR 38.811 V15.4.0 Sec.5.3.4.3 (p35)：At 600 km, V = 7.5622 km/s（轨道速度，非地速）"
+
+  - name: earth_radius_m
+    default: 6371000
+    learnable: false
+    unit: m
+    scope: [ALG-NTN-CDL-B-CHANNEL-v1.0]
+    source: "TR 38.811 V15.4.0 Annex B (p111) / Sec.6.4"
+
+  - name: speed_of_light_mps
+    default: 299792458
+    learnable: false
+    unit: m/s
+    scope: [ALG-NTN-CDL-B-CHANNEL-v1.0]
+    source: "SI 定义（精确值）"
+
+  - name: elevation_deg
+    default: 50
+    learnable: false
+    unit: deg
+    scope: [ALG-NTN-CDL-B-CHANNEL-v1.0]
+    source: "TR 38.811 V15.4.0 Sec.6.9.1 Table 6.9.1-2 (p89) NTN-CDL 参考仰角"
+
+  - name: observation_doppler_condition
+    default: IDEAL_CFO
+    learnable: false
+    unit: "-"
+    scope: [ALG-NTN-CDL-B-CHANNEL-v1.0]
+    source: "项目迁移/experiments/NTN_SCENARIO_CHANNEL_IMPLEMENTATION_20261112/tools/ns_run_cases.m:239-240"
+    notes: "交付观测 obs_deploy/obs_phys 已是【已补偿】波形（2026-11-20 研究者锁定）；下游算法实验直接用此观测，不再重复补偿。IDEAL_CFO 是上限条件，本轮无频偏估计器（见 TIV-006）"
+
+  - name: common_doppler_f_sat_hz
+    default: 29637.220476
+    learnable: false
+    unit: Hz
+    scope: [ALG-NTN-CDL-B-CHANNEL-v1.0]
+    source: "项目迁移/experiments/NTN_SCENARIO_CHANNEL_IMPLEMENTATION_20261112/protocol/CONFIG.json:135-146（公式出处 TR 38.811 V15.4.0 Sec.6.9.2, p91）"
+    notes: "公共卫星多普勒；逐射线多普勒不含卫星运动（src/ns_doppler.m:22）；发射端整波形加 +f_sat、接收端时域乘 exp(-1j*2*pi*f_sat*n*Ts)，在 OTFS 解调之前"
+
+  # ---------- ALG-MRF-GAIN-MECH-v1.0 ----------
+  - name: alpha_paper
+    default: 0.4
+    learnable: false
+    unit: "1 (Gamma a)"
+    scope: [ALG-MRF-GAIN-MECH-v1.0]
+    source: "04_experiments/executed/MRF_GAIN_MECHANISM_20261112/PROTOCOL.md:Locked design"
+
+  - name: beta_paper
+    default: 0.4
+    learnable: false
+    unit: "1 (MRF 耦合权重)"
+    scope: [ALG-MRF-GAIN-MECH-v1.0]
+    source: "04_experiments/executed/MRF_GAIN_MECHANISM_20261112/PROTOCOL.md:Locked design"
+
+  - name: alpha_cal_method
+    default: "bisection_to_neutral_bp_marginal"
+    learnable: true
+    unit: "-"
+    scope: [ALG-MRF-GAIN-MECH-v1.0]
+    source: "04_experiments/executed/MRF_GAIN_MECHANISM_20261112/PROTOCOL.md:Calibration"
+    notes: "alpha 本身【可学习】：由二分法校准到中性 BP 平均边缘；default 是方法名不是数值"
+
+  - name: bp_budget_main
+    default: 150
+    learnable: false
+    unit: iterations
+    scope: [ALG-MRF-GAIN-MECH-v1.0]
+    source: "04_experiments/executed/MRF_GAIN_MECHANISM_20261112/equivalence/bp_budget_sensitivity.csv"
+    notes: "BP 预算 150（对照 30）；预算 30 时 ETU9_CLASSICAL_TF 出现 30 次未收敛"
+
+  - name: n_train_channels
+    default: 16
+    learnable: false
+    unit: channels
+    scope: [ALG-MRF-GAIN-MECH-v1.0]
+    source: "04_experiments/executed/MRF_GAIN_MECHANISM_20261112/PROTOCOL.md:16 training and 16 evaluation channels"
+
+  - name: n_eval_channels
+    default: 16
+    learnable: false
+    unit: channels
+    scope: [ALG-MRF-GAIN-MECH-v1.0]
+    source: "04_experiments/executed/MRF_GAIN_MECHANISM_20261112/PROTOCOL.md:16 training and 16 evaluation channels"
+
+  # ---------- ALG-SIXARM-REPAIRED-v1.0 ----------
+  - name: sixarm_outer_budget
+    default: 30
+    learnable: false
+    unit: iterations
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "项目迁移/experiments/TDLC_SIX_ARM_REPAIRED_RERUN_20261111/protocol/CONFIG.json:14"
+    notes: "六臂统一的外层迭代硬上限；该轮实测 BG+MRF 在 30 轮上多数未达稳定门"
+
+  - name: sixarm_Q_candidates
+    default: 840
+    learnable: false
+    unit: cells
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "项目迁移/experiments/TDLC_SIX_ARM_REPAIRED_RERUN_20261111/protocol/CONFIG.json:10"
+    notes: "候选格数 = K(21) × Lg(40)；【绑定 TDL-C 整数研究近似】，换场景须重新定义（TIV-007）；**不是**跨场景不变量，故未列入基线 required_parameters"
+
+  - name: ntn_grid_N
+    default: 128
+    learnable: false
+    unit: rows
+    scope: [ALG-NTN-CDL-B-CHANNEL-v1.0]
+    source: "项目迁移/experiments/NTN_SCENARIO_CHANNEL_IMPLEMENTATION_20261112/protocol/CONFIG.json:waveform.N"
+    notes: "NTN 场景的多普勒行数（= OTFS 帧的 OFDM 符号数）"
+
+  - name: ntn_grid_M
+    default: 1024
+    learnable: false
+    unit: cols
+    scope: [ALG-NTN-CDL-B-CHANNEL-v1.0]
+    source: "项目迁移/experiments/NTN_SCENARIO_CHANNEL_IMPLEMENTATION_20261112/protocol/CONFIG.json:waveform.M"
+    notes: "NTN 场景的时延列数（= 子载波数）"
+
+  - name: ntn_Q_candidates
+    default: "TBD_DEV"
+    learnable: false
+    unit: cells
+    scope: [ALG-NTN-CDL-B-CHANNEL-v1.0]
+    source: "00_research/runs/EXP-20261120-NTN-SIX-ARM/card.md §6（候选格集合的**规则**）"
+    notes: "候选格集合必须由标准场景表的最大时延/多普勒扩展换算而来，**禁止**用真值实现定义（DEV 门 D3）；数值由 DEV 计算后登记"
+
+  - name: ntn_P_pilots
+    default: "TBD_DEV"
+    learnable: false
+    unit: pilots
+    scope: [ALG-NTN-CDL-B-CHANNEL-v1.0]
+    source: "00_research/runs/EXP-20261120-NTN-SIX-ARM/card.md §6"
+    notes: "导频/观测数由 DEV 选定并登记；须显式说明与原轮 588 的关系"
+
+  - name: sixarm_P_pilots
+    default: 588
+    learnable: false
+    unit: pilots
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "项目迁移/experiments/TDLC_SIX_ARM_REPAIRED_RERUN_20261111/protocol/CONFIG.json:11"
+
+  - name: sixarm_grid_N
+    default: 64
+    learnable: false
+    unit: rows
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "项目迁移/experiments/TDLC_SIX_ARM_REPAIRED_RERUN_20261111/protocol/CONFIG.json:8"
+    notes: "多普勒行数；NTN 场景为 128 行（不同几何）"
+
+  - name: sixarm_grid_M
+    default: 128
+    learnable: false
+    unit: cols
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "项目迁移/experiments/TDLC_SIX_ARM_REPAIRED_RERUN_20261111/protocol/CONFIG.json:9"
+    notes: "时延列数；NTN 场景为 1024 列（不同几何）"
+
+  - name: sixarm_tau_rule
+    default: "tau = norm(A*h)^2/P * 10^(-SNR_eq/10); the complex noise variance is KNOWN, never learned, never re-drawn"
+    learnable: false
+    unit: "-"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "项目迁移/experiments/TDLC_SIX_ARM_REPAIRED_RERUN_20261111/protocol/CONFIG.json:26"
+    notes: "六臂看同一份 y、同一份 A、同一份 tau（CONFIG.json:27）"
+
+  - name: sixarm_gmd_alpha
+    default: "learned_by_EM"
+    learnable: true
+    unit: "1 (Gamma 稀疏先验参数)"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "项目迁移/current_program_r2/config/uamp5_config_v1.m:32 (gmd_fixed_prior = 0)"
+    notes: "default 是【学习方式】不是数值；alpha 本身由 EM 学，default 不是固定值"
+
+  - name: sixarm_mrf_field
+    default: "learned_by_mstep"
+    learnable: true
+    unit: "-"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "项目迁移/experiments/MRF_CLOSED_LOOP_REPAIR_20261111/src/mcl_arm.m:10 (the M STEP RUNS; cfg.learn = true)"
+    notes: "default 是【学习方式】不是数值；BG+MRF 臂的 M 步学习一元场/耦合/活动参数，参数集合以 mcl_mstep.m 与 v3_mrf_mstep.m 为准"

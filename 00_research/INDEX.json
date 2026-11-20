@@ -1,0 +1,509 @@
+{
+  "registry_version": 1,
+  "updated": "2026-11-20",
+  "note": "Machine-readable index. It is the single source of truth for states; the Markdown files are views. Generated/edited by scripts under .claude/skills/research-algorithm-lifecycle/scripts.",
+  "baselines": [
+    {
+      "id": "ALG-BGMRF-UAMP5-v1.0",
+      "name": "BG+MRF 五臂统一 UAMP 链（生产推荐入口）",
+      "status": "ACTIVE",
+      "table": "00_research/ALGORITHM_BASELINE.md#alg-bgmrf-uamp5-v10",
+      "source": "项目迁移/current_program_r2/README_CURRENT.md",
+      "supersedes": null,
+      "theory_issues": [
+        "TIV-001"
+      ],
+      "table_status": "COMPLETE_14_FIELDS"
+    },
+    {
+      "id": "ALG-NTN-CDL-B-CHANNEL-v1.0",
+      "name": "NTN-CDL-B 真实场景信道实现（LEO 下行 / S 波段 NLOS）",
+      "status": "ACTIVE",
+      "table": "00_research/ALGORITHM_BASELINE.md#alg-ntn-cdl-b-channel-v10",
+      "source": "项目迁移/experiments/NTN_SCENARIO_CHANNEL_IMPLEMENTATION_20261112/protocol/CONFIG.json",
+      "supersedes": null,
+      "theory_issues": [
+        "TIV-002",
+        "TIV-006"
+      ],
+      "table_status": "COMPLETE_14_FIELDS"
+    },
+    {
+      "id": "ALG-MRF-GAIN-MECH-v1.0",
+      "name": "MRF 收益机制受控对照实验（六臂）",
+      "status": "ACTIVE",
+      "table": "00_research/ALGORITHM_BASELINE.md#alg-mrf-gain-mech-v10",
+      "source": "04_experiments/executed/MRF_GAIN_MECHANISM_20261112/PROTOCOL.md",
+      "supersedes": null,
+      "theory_issues": [
+        "TIV-003",
+        "TIV-004",
+        "TIV-005"
+      ],
+      "table_status": "COMPLETE_14_FIELDS"
+    },
+    {
+      "id": "ALG-SIXARM-REPAIRED-v1.0",
+      "name": "六臂修复版集合（BG+MRF 闭环修复 / BG / HB-VBI / E-SBL / PC-SBL / GMD-GAMP-SBL）",
+      "status": "ACTIVE",
+      "table": "00_research/ALGORITHM_BASELINE.md#alg-sixarm-repaired-v10",
+      "source": "项目迁移/experiments/TDLC_SIX_ARM_REPAIRED_RERUN_20261111/protocol/CONFIG.json",
+      "supersedes": null,
+      "theory_issues": [
+        "TIV-001",
+        "TIV-007"
+      ],
+      "table_status": "COMPLETE_14_FIELDS"
+    }
+  ],
+  "experiments": [
+    {
+      "id": "EXP-20261112-NTN-SCENARIO",
+      "title": "NTN-CDL-B 真实场景信道实现与参数落地",
+      "state": "VERIFIED",
+      "baseline": "ALG-NTN-CDL-B-CHANNEL-v1.0",
+      "card": "00_research/runs/EXP-20261112-NTN-SCENARIO/card.md",
+      "run_dir": "00_research/runs/EXP-20261112-NTN-SCENARIO",
+      "config_snapshot": "00_research/runs/EXP-20261112-NTN-SCENARIO/config_snapshot.yaml",
+      "code_dir": "项目迁移/experiments/NTN_SCENARIO_CHANNEL_IMPLEMENTATION_20261112/src",
+      "purpose": "为算法实验提供有真实场景依据的 NTN 信道与参数设计（S 波段 LEO 下行、密集城区 NLOS 条件参考场景）；本轮不开展六算法性能比较",
+      "hypothesis": "生成的簇/射线/多普勒/DD 响应满足 TR 38.811 V15.4.0 表 6.9.1-2 的逐项规定，且缩放后的 RMS DS/ASA/ZSA 命中表 6.7.2-2a 的场景中位数",
+      "authorization": "CONFIRM",
+      "dependencies": [
+        "TR 38.811 V15.4.0 PDF (SHA256 BE9E45BB...)"
+      ],
+      "claims": [
+        "CLM-NTN-001",
+        "CLM-NTN-002",
+        "CLM-NTN-003",
+        "CLM-NTN-004"
+      ],
+      "scope_limits": "S 波段 LEO 下行、密集城区 NLOS 条件参考场景、300 km/h 主设计点（120/500 km/h 为敏感点）；不含车厢内用户穿透损耗",
+      "evidence": {
+        "acceptance_criteria": "项目迁移/experiments/NTN_SCENARIO_CHANNEL_IMPLEMENTATION_20261112/protocol/ACCEPTANCE.md",
+        "code_version": "项目迁移/experiments/NTN_SCENARIO_CHANNEL_IMPLEMENTATION_20261112/protocol/FROZEN_SHA256.csv",
+        "parameter_config": "项目迁移/experiments/NTN_SCENARIO_CHANNEL_IMPLEMENTATION_20261112/protocol/CONFIG.json",
+        "random_seeds": "项目迁移/experiments/NTN_SCENARIO_CHANNEL_IMPLEMENTATION_20261112/protocol/SEEDS.csv",
+        "raw_results": [
+          "项目迁移/experiments/NTN_SCENARIO_CHANNEL_IMPLEMENTATION_20261112/results/channel_parameters.csv",
+          "项目迁移/experiments/NTN_SCENARIO_CHANNEL_IMPLEMENTATION_20261112/results/per_case_checks.csv",
+          "项目迁移/experiments/NTN_SCENARIO_CHANNEL_IMPLEMENTATION_20261112/results/pdp_statistics.csv",
+          "项目迁移/experiments/NTN_SCENARIO_CHANNEL_IMPLEMENTATION_20261112/results/fault_probes.csv",
+          "项目迁移/experiments/NTN_SCENARIO_CHANNEL_IMPLEMENTATION_20261112/results/identity_tests.csv"
+        ],
+        "verification_record": "项目迁移/experiments/NTN_SCENARIO_CHANNEL_IMPLEMENTATION_20261112/checks.txt",
+        "evidence_paths": [
+          "项目迁移/experiments/NTN_SCENARIO_CHANNEL_IMPLEMENTATION_20261112/checks.txt",
+          "项目迁移/experiments/NTN_SCENARIO_CHANNEL_IMPLEMENTATION_20261112/report/RESULTS_ZH.md",
+          "00_research/runs/EXP-20261112-NTN-SCENARIO/card.md"
+        ]
+      },
+      "history": [
+        {
+          "from": null,
+          "to": "PLANNED",
+          "date": "2026-11-12",
+          "note": "研究者执行指令下达；ACCEPTANCE 协议先于结果冻结"
+        },
+        {
+          "from": "PLANNED",
+          "to": "IN_PROGRESS",
+          "date": "2026-11-12",
+          "note": "src/ 实现与标准抽表核对"
+        },
+        {
+          "from": "IN_PROGRESS",
+          "to": "IMPLEMENTED",
+          "date": "2026-11-12",
+          "note": "代码完成；身份清单 FROZEN_SHA256.csv 落盘"
+        },
+        {
+          "from": "IMPLEMENTED",
+          "to": "EXECUTED",
+          "date": "2026-11-12",
+          "note": "16 主条件 + 512 短记录 + 故障夹具运行完成"
+        },
+        {
+          "from": "EXECUTED",
+          "to": "VERIFIED",
+          "date": "2026-11-13",
+          "note": "初始化回溯登记：核对 55/55 PASS、40 项编号检查、证据文件可达、身份清单 36 文件、种子零重叠"
+        }
+      ]
+    },
+    {
+      "id": "EXP-20261112-MRF-GAIN-MECH",
+      "title": "MRF 收益机制受控对照实验（六臂）",
+      "state": "EXECUTED",
+      "baseline": "ALG-MRF-GAIN-MECH-v1.0",
+      "card": "00_research/runs/EXP-20261112-MRF-GAIN-MECH/card.md",
+      "run_dir": "00_research/runs/EXP-20261112-MRF-GAIN-MECH",
+      "config_snapshot": "00_research/runs/EXP-20261112-MRF-GAIN-MECH/config_snapshot.yaml",
+      "code_dir": "04_experiments/executed/MRF_GAIN_MECHANISM_20261112/src",
+      "purpose": "区分 MRF 相对独立 BG 的线性 NMSE 收益中，有多少来自邻接结构、多少来自活动率与幅度先验的标量校准",
+      "hypothesis": "在同一观测算子内、同一似然与同一数值策略下，MRF 相对已标量校准的 BG 仍有正增益；在打乱邻接场景该增益消失",
+      "authorization": "CONFIRM",
+      "dependencies": [
+        "Zhang et al., ICCS 2018（动机）"
+      ],
+      "claims": [
+        "CLM-MECH-001",
+        "CLM-MECH-002",
+        "CLM-MECH-003",
+        "CLM-MECH-004"
+      ],
+      "scope_limits": "7 场景 × SNR {-10,0,10} dB × 16 信道；受控算子内替换先验；不代表生产 MCL 性能，不外推到真实物理场景",
+      "evidence": {
+        "raw_results": [
+          "04_experiments/executed/MRF_GAIN_MECHANISM_20261112/results_full/samples.csv",
+          "04_experiments/executed/MRF_GAIN_MECHANISM_20261112/results_full/paired_gains.csv",
+          "04_experiments/executed/MRF_GAIN_MECHANISM_20261112/results_full/configs.csv",
+          "04_experiments/executed/MRF_GAIN_MECHANISM_20261112/results_full/feature_summary.csv",
+          "04_experiments/executed/MRF_GAIN_MECHANISM_20261112/results_full/secondary_profile_gains.csv"
+        ],
+        "logs": [
+          "04_experiments/executed/MRF_GAIN_MECHANISM_20261112/results_full/run.log"
+        ],
+        "code_version": "04_experiments/executed/MRF_GAIN_MECHANISM_20261112/results_full/source_sha256.csv",
+        "parameter_config": "00_research/runs/EXP-20261112-MRF-GAIN-MECH/config_snapshot.yaml"
+      },
+      "history": [
+        {
+          "from": null,
+          "to": "PLANNED",
+          "date": "2026-11-12",
+          "note": "PROTOCOL.md 锁定设计（结果产生前）"
+        },
+        {
+          "from": "PLANNED",
+          "to": "IN_PROGRESS",
+          "date": "2026-11-12",
+          "note": "focus_* 实现"
+        },
+        {
+          "from": "IN_PROGRESS",
+          "to": "IMPLEMENTED",
+          "date": "2026-11-12",
+          "note": "冒烟测试后追加逐节点概率对照（探索性）"
+        },
+        {
+          "from": "IMPLEMENTED",
+          "to": "EXECUTED",
+          "date": "2026-11-12",
+          "note": "4032 主槽位 + 672 静态概率对照槽位；failed=0，非有限=0，BP 未收敛 7207"
+        }
+      ],
+      "pending_for_verification": "本轮无 checks.txt 式独立复核判决文件与身份清单；按本协议只能定为 EXECUTED。提升为 VERIFIED 的前置条件见 OI-003。"
+    },
+    {
+      "id": "EXP-20261120-NTN-SIX-ARM",
+      "title": "NTN 真实场景信道上的六臂先验比较（已补偿观测口径）",
+      "state": "VERIFIED",
+      "baseline": "ALG-SIXARM-REPAIRED-v1.0",
+      "card": "00_research/runs/EXP-20261120-NTN-SIX-ARM/card.md",
+      "run_dir": "00_research/runs/EXP-20261120-NTN-SIX-ARM",
+      "config_snapshot": "00_research/runs/EXP-20261120-NTN-SIX-ARM/config_snapshot.yaml",
+      "code_dir": "00_research/runs/EXP-20261120-NTN-SIX-ARM/src",
+      "purpose": "在真实场景 NTN-CDL-B 信道上（观测口径已锁定为已补偿），比较六种先验驱动的稀疏信道估计器，判定既有六臂排序在真实场景信道上是否成立",
+      "hypothesis": "在同一份 NTN 已补偿观测、同一算子、同一噪声与同一迭代预算下，BG+MRF 相对独立 BG 的线性 NMSE 增益为正且逐点 95% 区间不跨零；若增益消失或转负，则『MRF 的邻接结构增益可迁移到真实场景信道』不成立",
+      "authorization": "CONFIRM",
+      "dependencies": [
+        "EXP-20261112-NTN-SCENARIO",
+        "ALG-SIXARM-REPAIRED-v1.0",
+        "TR 38.811 V15.4.0 PDF (SHA256 BE9E45BB...)"
+      ],
+      "claims": [
+        "CLM-NTN-005"
+      ],
+      "evidence": {
+        "acceptance_criteria": "00_research/runs/EXP-20261120-NTN-SIX-ARM/card.md Sec.10",
+        "code_version": "00_research/runs/EXP-20261120-NTN-SIX-ARM/source_sha256.csv (41 files)",
+        "parameter_config": "00_research/runs/EXP-20261120-NTN-SIX-ARM/config_snapshot.yaml",
+        "random_seeds": "00_research/runs/EXP-20261120-NTN-SIX-ARM/results/per_case_all.csv (the_obs_seed column, 120 slots)",
+        "raw_results": [
+          "00_research/runs/EXP-20261120-NTN-SIX-ARM/results/per_case_all.csv",
+          "00_research/runs/EXP-20261120-NTN-SIX-ARM/results/summary_by_snr.csv",
+          "00_research/runs/EXP-20261120-NTN-SIX-ARM/results/gains_by_snr.csv",
+          "00_research/runs/EXP-20261120-NTN-SIX-ARM/results/cost_by_snr.csv"
+        ],
+        "verification_record": "00_research/runs/EXP-20261120-NTN-SIX-ARM/checks.txt",
+        "evidence_paths": [
+          "00_research/runs/EXP-20261120-NTN-SIX-ARM/checks.txt",
+          "00_research/runs/EXP-20261120-NTN-SIX-ARM/report/RESULTS_ZH.md",
+          "00_research/runs/EXP-20261120-NTN-SIX-ARM/report/DEV_NOTES_ZH.md"
+        ]
+      },
+      "history": [
+        {
+          "from": null,
+          "to": "PLANNED",
+          "date": "2026-11-20",
+          "note": "任务卡生成"
+        },
+        {
+          "from": "PLANNED",
+          "to": "IN_PROGRESS",
+          "date": "2026-11-20",
+          "note": "装配开始；研究者裁定『接受代理目标口径』（OI-008 的 (a)）"
+        },
+        {
+          "from": "IN_PROGRESS",
+          "to": "IMPLEMENTED",
+          "date": "2026-11-20",
+          "note": "四道门全绿（D1 逐位复现来源轮；D2/D3/D4 402 项 PASS）；六臂移植完成并通过 smoke（MAIN01 @ 0 dB，0 失败）；正式槽位尚未运行"
+        },
+        {
+          "from": "IMPLEMENTED",
+          "to": "EXECUTED",
+          "date": "2026-11-20",
+          "note": "研究者授权后跑完正式 MAIN：720 个臂例槽位（40 案例 × 3 SNR × 6 臂），708 新拟合 + 12 复用，0 硬失败，墙钟 2157 s"
+        },
+        {
+          "from": "EXECUTED",
+          "to": "VERIFIED",
+          "date": "2026-11-20",
+          "note": "MAIN 门 11/11 PASS（checks.txt）；七件套证据齐备；CLM-NTN-005 登记"
+        }
+      ]
+    },
+    {
+      "id": "EXP-20261120-NTN-SIX-ARM-CURVE",
+      "title": "NTN 真实场景信道上的六臂先验比较（扩展 SNR 曲线 0:5:30 dB）",
+      "state": "VERIFIED",
+      "baseline": "ALG-SIXARM-REPAIRED-v1.0",
+      "card": "research/runs/EXP-20261120-NTN-SIX-ARM-CURVE/card.md",
+      "run_dir": "research/runs/EXP-20261120-NTN-SIX-ARM-CURVE",
+      "config_snapshot": "research/runs/EXP-20261120-NTN-SIX-ARM-CURVE/config_snapshot.yaml",
+      "code_dir": "research/runs/EXP-20261120-NTN-SIX-ARM/src (the SHARED code of the parent round)",
+      "purpose": "在真实场景 NTN-CDL-B 信道上（观测口径已锁定为已补偿，目标口径已裁定为整数格代理目标），把六臂比较的 SNR 网格从 {0,10,20} 扩展到 0:5:30 dB（7 点），判定增益随 SNR 的走向与高 SNR 端的行为；独立目录、独立冻结件，不并入主轮",
+      "hypothesis": "BG+MRF 相对独立 BG 的配对增益随 SNR 单调收窄并在高 SNR 端趋于零（与 TDL-C 图 30 dB 处区间跨零的形态一致）；若增益在 25–30 dB 仍显著为正，则主轮的「收窄」只是三点网格的偶然",
+      "authorization": "CONFIRM",
+      "dependencies": [
+        "EXP-20261120-NTN-SIX-ARM",
+        "EXP-20261112-NTN-SCENARIO",
+        "ALG-SIXARM-REPAIRED-v1.0"
+      ],
+      "claims": [
+        "CLM-NTN-006"
+      ],
+      "evidence": {
+        "acceptance_criteria": "research/runs/EXP-20261120-NTN-SIX-ARM-CURVE/card.md Sec.10",
+        "code_version": "research/runs/EXP-20261120-NTN-SIX-ARM-CURVE/source_sha256.csv (41 files)",
+        "parameter_config": "research/runs/EXP-20261120-NTN-SIX-ARM-CURVE/config_snapshot.yaml",
+        "random_seeds": "research/runs/EXP-20261120-NTN-SIX-ARM-CURVE/results/per_case_all.csv (the_obs_seed column, 280 slots)",
+        "raw_results": [
+          "research/runs/EXP-20261120-NTN-SIX-ARM-CURVE/results/per_case_all.csv",
+          "research/runs/EXP-20261120-NTN-SIX-ARM-CURVE/results/summary_by_snr.csv",
+          "research/runs/EXP-20261120-NTN-SIX-ARM-CURVE/results/gains_by_snr.csv",
+          "research/runs/EXP-20261120-NTN-SIX-ARM-CURVE/results/cost_by_snr.csv"
+        ],
+        "verification_record": "research/runs/EXP-20261120-NTN-SIX-ARM-CURVE/checks.txt",
+        "evidence_paths": [
+          "research/runs/EXP-20261120-NTN-SIX-ARM-CURVE/checks.txt",
+          "research/runs/EXP-20261120-NTN-SIX-ARM-CURVE/report/RESULTS_ZH.md"
+        ]
+      },
+      "history": [
+        {
+          "from": null,
+          "to": "PLANNED",
+          "date": "2026-11-20",
+          "note": "扩展 SNR 曲线轮：独立目录、独立卡片与冻结件；继承主轮的代码与口径，不复用主轮的结果"
+        },
+        {
+          "from": "PLANNED",
+          "to": "IN_PROGRESS",
+          "date": "2026-11-20",
+          "note": "smoke 通过后开跑正式 MAIN（1680 臂例）"
+        },
+        {
+          "from": "IN_PROGRESS",
+          "to": "IMPLEMENTED",
+          "date": "2026-11-20",
+          "note": "驱动与装配完成、smoke 通过（MAIN01 @ 0 dB，六臂 0 失败），正式 MAIN 前的实现就绪"
+        },
+        {
+          "from": "IMPLEMENTED",
+          "to": "EXECUTED",
+          "date": "2026-11-20",
+          "note": "MAIN PASS：1680 槽位、0 硬失败、墙钟 4051 s"
+        },
+        {
+          "from": "EXECUTED",
+          "to": "VERIFIED",
+          "date": "2026-11-20",
+          "note": "MAIN 门 11/11 PASS；七件套证据齐备；CLM-NTN-006 登记"
+        }
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "CLM-NTN-001",
+      "statement": "生成的簇数、每簇射线数与逐簇时延/功率/角度与 TR 38.811 V15.4.0 表 6.9.1-2 逐项一致。",
+      "level": "FACT_VERIFIED",
+      "experiments": [
+        "EXP-20261112-NTN-SCENARIO"
+      ],
+      "evidence": [
+        "项目迁移/experiments/NTN_SCENARIO_CHANNEL_IMPLEMENTATION_20261112/checks.txt",
+        "项目迁移/experiments/NTN_SCENARIO_CHANNEL_IMPLEMENTATION_20261112/results/channel_parameters.csv",
+        "项目迁移/experiments/NTN_SCENARIO_CHANNEL_IMPLEMENTATION_20261112/src/ns_profile_cdl_b.m"
+      ],
+      "conditions": "TR 38.811 V15.4.0 表 6.9.1-2 (p89)；容差 1e-9（表值）/ 1e-12（簇内参数）/ 0（形状）",
+      "numbers": "C01 表值偏差 0（容差 1e-09）；C02 簇内参数偏差 0（容差 1e-12）；C03 簇数×射线数 84 == 84",
+      "invalidation": "src/ 任一文件变更（身份组 EST）即作废；参见 protocol/FROZEN_SHA256.csv"
+    },
+    {
+      "id": "CLM-NTN-002",
+      "statement": "缩放后的 RMS 时延扩展与角度扩展命中 TR 38.811 表 6.7.2-2a 的场景中位数（DS 10^-7.34 s、ASA 10^1.48°、ZSA 10^1.44°）。",
+      "level": "FACT_VERIFIED",
+      "experiments": [
+        "EXP-20261112-NTN-SCENARIO"
+      ],
+      "evidence": [
+        "项目迁移/experiments/NTN_SCENARIO_CHANNEL_IMPLEMENTATION_20261112/checks.txt",
+        "项目迁移/experiments/NTN_SCENARIO_CHANNEL_IMPLEMENTATION_20261112/results/per_case_checks.csv",
+        "项目迁移/experiments/NTN_SCENARIO_CHANNEL_IMPLEMENTATION_20261112/results/pdp_statistics.csv"
+      ],
+      "conditions": "主场景 MAIN（300 km/h，60 条记录）；独立复核器用逆序求和重算 RMS 时延扩展",
+      "numbers": "C04 RMS DS 重算 4.57088189615e-08 s == 参考 4.57088189615e-08 s（相对容差 1e-12）；C06 实际射线 ASA 29.1652183626° vs 目标 30.199517204°（容差 3.0°）；C07 ZSA 27.1469248327° vs 27.5422870334°（容差 3.0°）；C08 逐簇功率均值偏差 0.0660439267171 dB（512 短记录，容差 1 dB）",
+      "invalidation": "EST 身份组变更、场景缩放口径变更、或标准版本变更即作废"
+    },
+    {
+      "id": "CLM-NTN-003",
+      "statement": "实现对 6 类人为故障（DD 轴交换、km/h 当 m/s、注入 NaN、丢路径、CFO 符号错、未去 CP）均能被检出，负控制不会漏检。",
+      "level": "FACT_VERIFIED",
+      "experiments": [
+        "EXP-20261112-NTN-SCENARIO"
+      ],
+      "evidence": [
+        "项目迁移/experiments/NTN_SCENARIO_CHANNEL_IMPLEMENTATION_20261112/results/fault_probes.csv",
+        "项目迁移/experiments/NTN_SCENARIO_CHANNEL_IMPLEMENTATION_20261112/faultfixtures/fx_swap_axes.m",
+        "项目迁移/experiments/NTN_SCENARIO_CHANNEL_IMPLEMENTATION_20261112/faultfixtures/fx_kmh_as_mps.m",
+        "项目迁移/experiments/NTN_SCENARIO_CHANNEL_IMPLEMENTATION_20261112/faultfixtures/fx_inject_nan.m"
+      ],
+      "conditions": "故障夹具与正式冻结清单隔离；每条探针均配正控制（生产代码应通过）",
+      "numbers": "F1c 交换轴夹具在时延轴被拒（0 vs 参考 4）；F1d 在多普勒轴被拒（0 vs 3）；F2b km/h 当 m/s 被拒（-1221.06342409 vs -339.18428447）；全部 fault_probes.csv 判决 PASS",
+      "invalidation": "XCHK 身份组变更即作废旧验收判决（协议 §身份与分组明示）"
+    },
+    {
+      "id": "CLM-NTN-005",
+      "statement": "在 NTN 的整数格路径栅格目标上（Q=340、P=238、已补偿观测），BG+MRF 相对独立 BG 的配对增益在三个 SNR 点均为正，且逐点 95% 区间不跨零（0 dB +7.049 dB [6.495, 7.639] 40/40；10 dB +2.041 dB [1.514, 2.586] 37/40；20 dB +0.249 dB [0.096, 0.444] 33/40）；BG+MRF 在三个 SNR 点都是最好的臂。",
+      "level": "FACT_VERIFIED",
+      "experiments": [
+        "EXP-20261120-NTN-SIX-ARM"
+      ],
+      "evidence": [
+        "00_research/runs/EXP-20261120-NTN-SIX-ARM/checks.txt",
+        "00_research/runs/EXP-20261120-NTN-SIX-ARM/results/gains_by_snr.csv",
+        "00_research/runs/EXP-20261120-NTN-SIX-ARM/results/summary_by_snr.csv",
+        "00_research/runs/EXP-20261120-NTN-SIX-ARM/results/per_case_all.csv",
+        "00_research/runs/EXP-20261120-NTN-SIX-ARM/report/RESULTS_ZH.md"
+      ],
+      "conditions": "S 波段 LEO 下行 NTN-CDL-B；目标=整数格路径栅格（代理目标口径，OI-008 已裁定；与物理链响应的相对误差 10%-83% ⇒ 绝对 NMSE 不是物理信道的估计误差）；观测已按理想公共多普勒补偿（IDEAL_CFO，前提 TIV-006）；候选格 Q=340、P=238（重新装配，TIV-007；MRF 臂用副本而非冻结件）；40 案例 x 3 SNR x 6 臂 = 720 臂例槽位；线性 NMSE 先在共同有效信道（状态非 failed 且 NMSE 有限非负）上平均再取 10log10，独立单位=信道；配对 bootstrap 9999 次、逐点区间（非族系显著性，不跨条件池化）；先验在 TDL-C 族标定而本轮不调参",
+      "numbers": "BG+MRF 相对 BG：0 dB +7.049143 dB [6.495346, 7.638955] 40/40；10 dB +2.040746 dB [1.514061, 2.585825] 37/40；20 dB +0.248757 dB [0.095578, 0.443643] 33/40。六臂 NMSE_dB（0/10/20 dB）：BG+MRF -12.9645/-23.6974/-34.4605；BG -6.3227/-21.8345/-34.0835；E-SBL -9.3522/-19.5246/-29.6903；HB-VBI -8.0419/-17.0983/-26.4011；GMD -4.8348/-14.7795/-24.5683；PC-SBL -3.9249/-11.1812/-17.3495。硬失败 0；未收敛 42（全部为 GMD 臂的原生 short_budget）；MAIN 门 11/11 PASS",
+      "invalidation": "本轮 src/ 与 tools/ 任一文件变更（即 source_sha256.csv 不匹配）、观测口径变更（改回 RAW 或引入频偏估计器）、或候选格集合变更即作废；见 TIV-006 / TIV-007 / OI-008"
+    },
+    {
+      "id": "CLM-NTN-004",
+      "statement": "NTN 轮交付的观测接口（obs_deploy / obs_phys）在接收端已按理想公共多普勒 f_sat = 29637.220476 Hz 补偿；登记主案例 MAIN01 的残余频偏为 -0.0150 Hz（容差 0.05 Hz）。",
+      "level": "FACT_VERIFIED",
+      "experiments": [
+        "EXP-20261112-NTN-SCENARIO"
+      ],
+      "evidence": [
+        "项目迁移/experiments/NTN_SCENARIO_CHANNEL_IMPLEMENTATION_20261112/checks.txt",
+        "项目迁移/experiments/NTN_SCENARIO_CHANNEL_IMPLEMENTATION_20261112/results/probe_results.csv",
+        "项目迁移/experiments/NTN_SCENARIO_CHANNEL_IMPLEMENTATION_20261112/results/fault_probes.csv",
+        "项目迁移/experiments/NTN_SCENARIO_CHANNEL_IMPLEMENTATION_20261112/results/per_case_checks.csv",
+        "项目迁移/experiments/NTN_SCENARIO_CHANNEL_IMPLEMENTATION_20261112/src/ns_apply_cfo.m",
+        "项目迁移/experiments/NTN_SCENARIO_CHANNEL_IMPLEMENTATION_20261112/tools/ns_run_cases.m"
+      ],
+      "conditions": "S 波段 LEO 下行 NTN-CDL-B；f_sat 由 TR 38.811 V15.4.0 §6.9.2 (p91) 公式导出；逐射线多普勒不含卫星运动；补偿在时域、OTFS 解调之前执行，发射/接收共用同一绝对采样序号；IDEAL_CFO 是上限条件（按真值补偿），本轮无频偏估计器，RESIDUAL_CFO 是注入量",
+      "numbers": "C23（MAIN01）理想补偿后残余频偏 -0.0149841095837 Hz（容差 0.05）；P9e -0.00264589628059 Hz（容差 0.01）；F3a 0.00254330730647 Hz（容差 0.01）；MAIN01 未补偿残余 29637.2263244 Hz ≈ f_sat（差 +0.0058 Hz 为该读数器的登记偏置）；负控 P9f 错符号残余 59274.4799711 Hz vs 预测 2*f_sat = 59274.440951（差 0.039 Hz，容差 0.1）；负控 P9b 错符号多普勒格位移 -6（预测 -6，误差 0）；P9d 未补偿峰值折叠到 -3 格（预测 -3）；P9c 理想补偿峰值回到 0 格",
+      "invalidation": "src/ 与 tools/ 身份组 EST 任一文件变更即作废（protocol/FROZEN_SHA256.csv）；观测口径变更（改回 RAW 或引入频偏估计器）即作废"
+    },
+    {
+      "id": "CLM-MECH-001",
+      "statement": "论文空腔消息组合得到的完整支撑后验与项目 tud_bp 逐项一致；共用线性模块与显式高斯 LMMSE 一致。",
+      "level": "PRELIMINARY",
+      "experiments": [
+        "EXP-20261112-MRF-GAIN-MECH"
+      ],
+      "evidence": [
+        "04_experiments/executed/MRF_GAIN_MECHANISM_20261112/equivalence/paper_vs_project_fixed_parameters.csv",
+        "04_experiments/executed/MRF_GAIN_MECHANISM_20261112/equivalence/linear_module_check.csv",
+        "04_experiments/executed/MRF_GAIN_MECHANISM_20261112/results_full/source_sha256.csv"
+      ],
+      "conditions": "N,M ∈ {7×9, 21×40}，alpha ∈ {0.1,0.4}，beta ∈ {0, 0.2, 0.4}；等价性检查在本轮内完成，未按五层协议独立复跑",
+      "numbers": "最大支撑概率差 2.63e-09、系数均值差 6.79e-11（最大）；线性模块最大均值误差 1.19381244709818e-16、平均方差误差 1.38777878078145e-17；全导频 Turbo vs 直接去噪 3.42854830915693e-19",
+      "invalidation": "依赖 Eq.15 等赔率空腔消息这一约定（TIV-003）；任何 src/ 变更即作废"
+    },
+    {
+      "id": "CLM-MECH-002",
+      "statement": "在聚簇场景，MRF 相对边际匹配 BG 有正向线性 NMSE 增益；在打乱场景该增益消失（正确邻接 vs 置换邻接的区间跨零）。",
+      "level": "PRELIMINARY",
+      "experiments": [
+        "EXP-20261112-MRF-GAIN-MECH"
+      ],
+      "evidence": [
+        "04_experiments/executed/MRF_GAIN_MECHANISM_20261112/results_full/paired_gains.csv",
+        "04_experiments/executed/MRF_GAIN_MECHANISM_20261112/results_full/samples.csv",
+        "04_experiments/executed/MRF_GAIN_MECHANISM_20261112/REPORT_ZH.md"
+      ],
+      "conditions": "Turbo 实验、SNR=0 dB、16 信道配对、2000 次配对 bootstrap 的逐点 95% 区间；区间为逐点而非族系校正",
+      "numbers": "SYNTH_CLUSTER：paper_adjacency +1.0622 dB [0.9024, 1.2289]；calibrated_adjacency +1.8365 dB [1.7124, 1.9577]；correct_neighbors +1.9451 dB [1.7938, 2.0799]。SYNTH_SHUFFLED：calibrated_adjacency -0.1288 dB [-0.1715, -0.0879]；correct_neighbors +0.0417 dB [-0.0146, 0.0957]（跨零）。PROJECT_PATCH：paper_adjacency +0.5183 dB [0.3845, 0.6399]；correct_neighbors +1.5122 dB [1.3581, 1.6694]。PROJECT_SHUFFLED：correct_neighbors +0.0499 dB [-0.0534, 0.1414]（跨零）",
+      "invalidation": "任何 src/ 变更、BP 预算变更、或改用不同观测算子即作废；BP 未收敛 7207 次使后验为预算内近似"
+    },
+    {
+      "id": "CLM-MECH-003",
+      "statement": "标量校准（活动率与幅度）解释了部分但不是全部增益：校准后 MRF 相对校准 BG 在聚簇场景仍有残差增益。",
+      "level": "PRELIMINARY",
+      "experiments": [
+        "EXP-20261112-MRF-GAIN-MECH"
+      ],
+      "evidence": [
+        "04_experiments/executed/MRF_GAIN_MECHANISM_20261112/results_full/paired_gains.csv",
+        "04_experiments/executed/MRF_GAIN_MECHANISM_20261112/results_full/configs.csv",
+        "04_experiments/executed/MRF_GAIN_MECHANISM_20261112/results_full/secondary_profile_gains.csv"
+      ],
+      "conditions": "Turbo、SNR=0 dB、16 信道；逐节点概率对照为冒烟后追加的二次探索（TIV-005），单列报告",
+      "numbers": "SYNTH_CLUSTER：calibration_total +2.2477 dB [2.0691, 2.4301]；PROJECT_PATCH：calibration_total +1.4225 dB [1.1980, 1.6549]。打乱场景 calibration_total 仍为正（SYNTH_SHUFFLED +1.4716 dB [1.3080, 1.6408]）—— 说明校准项在打乱场景不依赖邻接",
+      "invalidation": "alpha 标定方法变更、逐节点对照口径变更即作废"
+    },
+    {
+      "id": "CLM-MECH-004",
+      "statement": "已知逐节点静态空间概率之后，邻接的残存价值依场景而异：人工聚簇仍显著为正，部分物理场景为负。",
+      "level": "PRELIMINARY",
+      "experiments": [
+        "EXP-20261112-MRF-GAIN-MECH"
+      ],
+      "evidence": [
+        "04_experiments/executed/MRF_GAIN_MECHANISM_20261112/results_full/secondary_profile_gains.csv",
+        "04_experiments/executed/MRF_GAIN_MECHANISM_20261112/REPORT_ZH.md"
+      ],
+      "conditions": "二次探索性对照（冒烟后追加），共享评估数据与噪声，平均活动率与幅度方差与标量 BG 相同",
+      "numbers": "校准 MRF 相对逐节点概率 BG：人工聚簇 +2.33 dB [+2.13, +2.55]；相同系数打乱 +0.50 dB [+0.37, +0.64]；ETU9 在格 -0.61 dB [-1.12, -0.04]；ETU9 全格 +0.04 dB [-0.10, +0.18]；ETU9 经典多普勒 -0.05 dB [-0.12, +0.02]；项目 TDL-C -0.14 dB [-0.29, +0.00]；项目打乱 +0.07 dB [-0.07, +0.20]",
+      "invalidation": "非原锁定设计，属探索性；不得作为主结论引用"
+    },
+    {
+      "id": "CLM-NTN-006",
+      "statement": "在 NTN 的整数格路径栅格目标上（0:5:30 dB 的 7 点网格），BG+MRF 相对独立 BG 的配对增益随 SNR 单调收窄，并在 30 dB 处降为零（+0.017 dB，95% 区间 [-0.045,+0.090]，21/40 个信道 MRF 反而略差）；主轮的三点网格 {0,10,20} 看不到这个交叉点。",
+      "level": "FACT_VERIFIED",
+      "experiments": [
+        "EXP-20261120-NTN-SIX-ARM-CURVE"
+      ],
+      "evidence": [
+        "research/runs/EXP-20261120-NTN-SIX-ARM-CURVE/checks.txt",
+        "research/runs/EXP-20261120-NTN-SIX-ARM-CURVE/results/gains_by_snr.csv",
+        "research/runs/EXP-20261120-NTN-SIX-ARM-CURVE/results/summary_by_snr.csv",
+        "research/runs/EXP-20261120-NTN-SIX-ARM-CURVE/results/per_case_all.csv",
+        "research/runs/EXP-20261120-NTN-SIX-ARM-CURVE/report/RESULTS_ZH.md"
+      ],
+      "conditions": "扩展 SNR 曲线轮：0:5:30 dB（7 点）x 40 案例 x 6 臂 = 1680 臂例槽位；其余口径与主轮完全相同（目标=整数格路径栅格、观测已按理想公共多普勒补偿、Q=340、P=238、共同有效信道规则、配对 bootstrap 9999、逐点区间）；独立目录与独立冻结件，不复用主轮结果",
+      "numbers": "BG+MRF 相对 BG：0 dB +7.049 [6.495,7.639] 40/40；5 dB +5.545 [4.922,6.215] 40/40；10 dB +2.041 [1.514,2.586] 37/40；15 dB +0.562 [0.278,0.857] 33/40；20 dB +0.249 [0.096,0.444] 33/40；25 dB +0.083 [0.013,0.196] 29/40；30 dB +0.017 [-0.045,+0.090] 21/40（区间跨零）。30 dB 逐例增益中位数 +0.017 dB、19/40 例 MRF 反而略差 ⇒ 归零非离群点所致。七点六臂排序完全同序：BG+MRF > E-SBL > HB-VBI > BG > GMD > PC-SBL；MRF 对其余臂的优势随 SNR 增大（对 PC-SBL +9.45→+25.43 dB）。硬失败 0；未收敛 158 行（GMD 臂的原生 short_budget 等，逐条有理由）；MAIN 门 11/11 PASS",
+      "invalidation": "本轮 src/ 与 tools/ 任一文件变更（即 source_sha256.csv 不匹配）、观测口径变更、候选格集合变更即作废；见 TIV-006 / TIV-007 / OI-008"
+    }
+  ]
+}

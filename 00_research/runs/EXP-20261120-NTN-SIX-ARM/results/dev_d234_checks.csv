@@ -1,0 +1,403 @@
+the_group,the_check,the_case,the_detail,the_verdict
+D2a,the SNR is exact (the known tau),MAIN01,reconstructed=0.000000000000 dB requested=0 dB,PASS
+D2a,the realised noise matches P*tau (a 4-sigma band),MAIN01,realised=0.542648 expected=0.587731 ratio=0.923293 (the band is 4/sqrt(P)=0.2593),PASS
+D2a,the operator reproduces the model-exact observation,MAIN01,||A*h - y_ideal|| = 0 (it is the noise by construction),PASS
+D2b,the candidate set covers the channel's energy,MAIN01,coverage=1.000000000  occupied inside=8 outside=0  Q=340,PASS
+D2c,the quantisation error is registered,MAIN01,max delay quant=0.4910 samples  max Doppler quant=0.4867 bins  DD phase<=1.5426 rad,PASS
+D2d,the physical-chain residual is registered,MAIN01,obs_residual_rel=1.524534 (the NTN round's deployable-vs-physical residual),PASS
+D2d,the DD-domain fidelity of the quantised target is registered,MAIN01,||H_quant - H_physical||/||H_physical|| = 0.423982 (-7.45 dB),PASS
+D3,the candidate set is reproducible from the registered constants,MAIN01,rebuilt from C.ntn.k_min/k_max/l_min/l_max: identical=1,PASS
+D3,POSITIVE CONTROL: the truth-derived set is rejected,MAIN01,the truth-derived set has 8 cells; it equals the registered set: 0 (it MUST be false),PASS
+D4b,the score is exact on the perfect estimate and reacts to a perturbation,MAIN01,perfect=0 zero=1 perturbed=0.01,PASS
+D2a,the SNR is exact (the known tau),MAIN02,reconstructed=0.000000000000 dB requested=0 dB,PASS
+D2a,the realised noise matches P*tau (a 4-sigma band),MAIN02,realised=0.859494 expected=0.80464 ratio=1.068172 (the band is 4/sqrt(P)=0.2593),PASS
+D2a,the operator reproduces the model-exact observation,MAIN02,||A*h - y_ideal|| = 0 (it is the noise by construction),PASS
+D2b,the candidate set covers the channel's energy,MAIN02,coverage=1.000000000  occupied inside=8 outside=0  Q=340,PASS
+D2c,the quantisation error is registered,MAIN02,max delay quant=0.4910 samples  max Doppler quant=0.4957 bins  DD phase<=1.5426 rad,PASS
+D2d,the physical-chain residual is registered,MAIN02,obs_residual_rel=1.202136 (the NTN round's deployable-vs-physical residual),PASS
+D2d,the DD-domain fidelity of the quantised target is registered,MAIN02,||H_quant - H_physical||/||H_physical|| = 0.555730 (-5.10 dB),PASS
+D3,the candidate set is reproducible from the registered constants,MAIN02,rebuilt from C.ntn.k_min/k_max/l_min/l_max: identical=1,PASS
+D3,POSITIVE CONTROL: the truth-derived set is rejected,MAIN02,the truth-derived set has 8 cells; it equals the registered set: 0 (it MUST be false),PASS
+D4b,the score is exact on the perfect estimate and reacts to a perturbation,MAIN02,perfect=0 zero=1 perturbed=0.01,PASS
+D2a,the SNR is exact (the known tau),MAIN03,reconstructed=0.000000000000 dB requested=0 dB,PASS
+D2a,the realised noise matches P*tau (a 4-sigma band),MAIN03,realised=0.953947 expected=0.942693 ratio=1.011937 (the band is 4/sqrt(P)=0.2593),PASS
+D2a,the operator reproduces the model-exact observation,MAIN03,||A*h - y_ideal|| = 0 (it is the noise by construction),PASS
+D2b,the candidate set covers the channel's energy,MAIN03,coverage=1.000000000  occupied inside=9 outside=0  Q=340,PASS
+D2c,the quantisation error is registered,MAIN03,max delay quant=0.4910 samples  max Doppler quant=0.4981 bins  DD phase<=1.5426 rad,PASS
+D2d,the physical-chain residual is registered,MAIN03,obs_residual_rel=1.354578 (the NTN round's deployable-vs-physical residual),PASS
+D2d,the DD-domain fidelity of the quantised target is registered,MAIN03,||H_quant - H_physical||/||H_physical|| = 0.772911 (-2.24 dB),PASS
+D3,the candidate set is reproducible from the registered constants,MAIN03,rebuilt from C.ntn.k_min/k_max/l_min/l_max: identical=1,PASS
+D3,POSITIVE CONTROL: the truth-derived set is rejected,MAIN03,the truth-derived set has 9 cells; it equals the registered set: 0 (it MUST be false),PASS
+D4b,the score is exact on the perfect estimate and reacts to a perturbation,MAIN03,perfect=0 zero=1 perturbed=0.01,PASS
+D2a,the SNR is exact (the known tau),MAIN04,reconstructed=0.000000000000 dB requested=0 dB,PASS
+D2a,the realised noise matches P*tau (a 4-sigma band),MAIN04,realised=0.470977 expected=0.429515 ratio=1.096533 (the band is 4/sqrt(P)=0.2593),PASS
+D2a,the operator reproduces the model-exact observation,MAIN04,||A*h - y_ideal|| = 0 (it is the noise by construction),PASS
+D2b,the candidate set covers the channel's energy,MAIN04,coverage=1.000000000  occupied inside=8 outside=0  Q=340,PASS
+D2c,the quantisation error is registered,MAIN04,max delay quant=0.4910 samples  max Doppler quant=0.4963 bins  DD phase<=1.5426 rad,PASS
+D2d,the physical-chain residual is registered,MAIN04,obs_residual_rel=1.281689 (the NTN round's deployable-vs-physical residual),PASS
+D2d,the DD-domain fidelity of the quantised target is registered,MAIN04,||H_quant - H_physical||/||H_physical|| = 0.470176 (-6.55 dB),PASS
+D3,the candidate set is reproducible from the registered constants,MAIN04,rebuilt from C.ntn.k_min/k_max/l_min/l_max: identical=1,PASS
+D3,POSITIVE CONTROL: the truth-derived set is rejected,MAIN04,the truth-derived set has 8 cells; it equals the registered set: 0 (it MUST be false),PASS
+D4b,the score is exact on the perfect estimate and reacts to a perturbation,MAIN04,perfect=0 zero=1 perturbed=0.01,PASS
+D2a,the SNR is exact (the known tau),MAIN05,reconstructed=0.000000000000 dB requested=0 dB,PASS
+D2a,the realised noise matches P*tau (a 4-sigma band),MAIN05,realised=0.605375 expected=0.641703 ratio=0.943388 (the band is 4/sqrt(P)=0.2593),PASS
+D2a,the operator reproduces the model-exact observation,MAIN05,||A*h - y_ideal|| = 0 (it is the noise by construction),PASS
+D2b,the candidate set covers the channel's energy,MAIN05,coverage=1.000000000  occupied inside=10 outside=0  Q=340,PASS
+D2c,the quantisation error is registered,MAIN05,max delay quant=0.4910 samples  max Doppler quant=0.4922 bins  DD phase<=1.5426 rad,PASS
+D2d,the physical-chain residual is registered,MAIN05,obs_residual_rel=1.331331 (the NTN round's deployable-vs-physical residual),PASS
+D2d,the DD-domain fidelity of the quantised target is registered,MAIN05,||H_quant - H_physical||/||H_physical|| = 0.744150 (-2.57 dB),PASS
+D3,the candidate set is reproducible from the registered constants,MAIN05,rebuilt from C.ntn.k_min/k_max/l_min/l_max: identical=1,PASS
+D3,POSITIVE CONTROL: the truth-derived set is rejected,MAIN05,the truth-derived set has 10 cells; it equals the registered set: 0 (it MUST be false),PASS
+D4b,the score is exact on the perfect estimate and reacts to a perturbation,MAIN05,perfect=0 zero=1 perturbed=0.01,PASS
+D2a,the SNR is exact (the known tau),MAIN06,reconstructed=0.000000000000 dB requested=0 dB,PASS
+D2a,the realised noise matches P*tau (a 4-sigma band),MAIN06,realised=0.386244 expected=0.378253 ratio=1.021126 (the band is 4/sqrt(P)=0.2593),PASS
+D2a,the operator reproduces the model-exact observation,MAIN06,||A*h - y_ideal|| = 0 (it is the noise by construction),PASS
+D2b,the candidate set covers the channel's energy,MAIN06,coverage=1.000000000  occupied inside=9 outside=0  Q=340,PASS
+D2c,the quantisation error is registered,MAIN06,max delay quant=0.4910 samples  max Doppler quant=0.4972 bins  DD phase<=1.5426 rad,PASS
+D2d,the physical-chain residual is registered,MAIN06,obs_residual_rel=1.249387 (the NTN round's deployable-vs-physical residual),PASS
+D2d,the DD-domain fidelity of the quantised target is registered,MAIN06,||H_quant - H_physical||/||H_physical|| = 0.606277 (-4.35 dB),PASS
+D3,the candidate set is reproducible from the registered constants,MAIN06,rebuilt from C.ntn.k_min/k_max/l_min/l_max: identical=1,PASS
+D3,POSITIVE CONTROL: the truth-derived set is rejected,MAIN06,the truth-derived set has 9 cells; it equals the registered set: 0 (it MUST be false),PASS
+D4b,the score is exact on the perfect estimate and reacts to a perturbation,MAIN06,perfect=0 zero=1 perturbed=0.01,PASS
+D2a,the SNR is exact (the known tau),MAIN07,reconstructed=0.000000000000 dB requested=0 dB,PASS
+D2a,the realised noise matches P*tau (a 4-sigma band),MAIN07,realised=0.377548 expected=0.393695 ratio=0.958988 (the band is 4/sqrt(P)=0.2593),PASS
+D2a,the operator reproduces the model-exact observation,MAIN07,||A*h - y_ideal|| = 0 (it is the noise by construction),PASS
+D2b,the candidate set covers the channel's energy,MAIN07,coverage=1.000000000  occupied inside=8 outside=0  Q=340,PASS
+D2c,the quantisation error is registered,MAIN07,max delay quant=0.4910 samples  max Doppler quant=0.4928 bins  DD phase<=1.5426 rad,PASS
+D2d,the physical-chain residual is registered,MAIN07,obs_residual_rel=1.637588 (the NTN round's deployable-vs-physical residual),PASS
+D2d,the DD-domain fidelity of the quantised target is registered,MAIN07,||H_quant - H_physical||/||H_physical|| = 0.748659 (-2.51 dB),PASS
+D3,the candidate set is reproducible from the registered constants,MAIN07,rebuilt from C.ntn.k_min/k_max/l_min/l_max: identical=1,PASS
+D3,POSITIVE CONTROL: the truth-derived set is rejected,MAIN07,the truth-derived set has 8 cells; it equals the registered set: 0 (it MUST be false),PASS
+D4b,the score is exact on the perfect estimate and reacts to a perturbation,MAIN07,perfect=0 zero=1 perturbed=0.01,PASS
+D2a,the SNR is exact (the known tau),MAIN08,reconstructed=0.000000000000 dB requested=0 dB,PASS
+D2a,the realised noise matches P*tau (a 4-sigma band),MAIN08,realised=0.288224 expected=0.365694 ratio=0.788157 (the band is 4/sqrt(P)=0.2593),PASS
+D2a,the operator reproduces the model-exact observation,MAIN08,||A*h - y_ideal|| = 0 (it is the noise by construction),PASS
+D2b,the candidate set covers the channel's energy,MAIN08,coverage=1.000000000  occupied inside=8 outside=0  Q=340,PASS
+D2c,the quantisation error is registered,MAIN08,max delay quant=0.4910 samples  max Doppler quant=0.4845 bins  DD phase<=1.5426 rad,PASS
+D2d,the physical-chain residual is registered,MAIN08,obs_residual_rel=1.709437 (the NTN round's deployable-vs-physical residual),PASS
+D2d,the DD-domain fidelity of the quantised target is registered,MAIN08,||H_quant - H_physical||/||H_physical|| = 0.660799 (-3.60 dB),PASS
+D3,the candidate set is reproducible from the registered constants,MAIN08,rebuilt from C.ntn.k_min/k_max/l_min/l_max: identical=1,PASS
+D3,POSITIVE CONTROL: the truth-derived set is rejected,MAIN08,the truth-derived set has 8 cells; it equals the registered set: 0 (it MUST be false),PASS
+D4b,the score is exact on the perfect estimate and reacts to a perturbation,MAIN08,perfect=0 zero=1 perturbed=0.01,PASS
+D2a,the SNR is exact (the known tau),MAIN09,reconstructed=0.000000000000 dB requested=0 dB,PASS
+D2a,the realised noise matches P*tau (a 4-sigma band),MAIN09,realised=0.698794 expected=0.67566 ratio=1.034238 (the band is 4/sqrt(P)=0.2593),PASS
+D2a,the operator reproduces the model-exact observation,MAIN09,||A*h - y_ideal|| = 0 (it is the noise by construction),PASS
+D2b,the candidate set covers the channel's energy,MAIN09,coverage=1.000000000  occupied inside=8 outside=0  Q=340,PASS
+D2c,the quantisation error is registered,MAIN09,max delay quant=0.4910 samples  max Doppler quant=0.4952 bins  DD phase<=1.5426 rad,PASS
+D2d,the physical-chain residual is registered,MAIN09,obs_residual_rel=1.535171 (the NTN round's deployable-vs-physical residual),PASS
+D2d,the DD-domain fidelity of the quantised target is registered,MAIN09,||H_quant - H_physical||/||H_physical|| = 0.426727 (-7.40 dB),PASS
+D3,the candidate set is reproducible from the registered constants,MAIN09,rebuilt from C.ntn.k_min/k_max/l_min/l_max: identical=1,PASS
+D3,POSITIVE CONTROL: the truth-derived set is rejected,MAIN09,the truth-derived set has 8 cells; it equals the registered set: 0 (it MUST be false),PASS
+D4b,the score is exact on the perfect estimate and reacts to a perturbation,MAIN09,perfect=0 zero=1 perturbed=0.01,PASS
+D2a,the SNR is exact (the known tau),MAIN10,reconstructed=0.000000000000 dB requested=0 dB,PASS
+D2a,the realised noise matches P*tau (a 4-sigma band),MAIN10,realised=0.338535 expected=0.356626 ratio=0.949272 (the band is 4/sqrt(P)=0.2593),PASS
+D2a,the operator reproduces the model-exact observation,MAIN10,||A*h - y_ideal|| = 0 (it is the noise by construction),PASS
+D2b,the candidate set covers the channel's energy,MAIN10,coverage=1.000000000  occupied inside=9 outside=0  Q=340,PASS
+D2c,the quantisation error is registered,MAIN10,max delay quant=0.4910 samples  max Doppler quant=0.4915 bins  DD phase<=1.5426 rad,PASS
+D2d,the physical-chain residual is registered,MAIN10,obs_residual_rel=1.211697 (the NTN round's deployable-vs-physical residual),PASS
+D2d,the DD-domain fidelity of the quantised target is registered,MAIN10,||H_quant - H_physical||/||H_physical|| = 0.714248 (-2.92 dB),PASS
+D3,the candidate set is reproducible from the registered constants,MAIN10,rebuilt from C.ntn.k_min/k_max/l_min/l_max: identical=1,PASS
+D3,POSITIVE CONTROL: the truth-derived set is rejected,MAIN10,the truth-derived set has 9 cells; it equals the registered set: 0 (it MUST be false),PASS
+D4b,the score is exact on the perfect estimate and reacts to a perturbation,MAIN10,perfect=0 zero=1 perturbed=0.01,PASS
+D2a,the SNR is exact (the known tau),MAIN11,reconstructed=0.000000000000 dB requested=0 dB,PASS
+D2a,the realised noise matches P*tau (a 4-sigma band),MAIN11,realised=0.340362 expected=0.305043 ratio=1.115784 (the band is 4/sqrt(P)=0.2593),PASS
+D2a,the operator reproduces the model-exact observation,MAIN11,||A*h - y_ideal|| = 0 (it is the noise by construction),PASS
+D2b,the candidate set covers the channel's energy,MAIN11,coverage=1.000000000  occupied inside=9 outside=0  Q=340,PASS
+D2c,the quantisation error is registered,MAIN11,max delay quant=0.4910 samples  max Doppler quant=0.4997 bins  DD phase<=1.5426 rad,PASS
+D2d,the physical-chain residual is registered,MAIN11,obs_residual_rel=1.222524 (the NTN round's deployable-vs-physical residual),PASS
+D2d,the DD-domain fidelity of the quantised target is registered,MAIN11,||H_quant - H_physical||/||H_physical|| = 0.540480 (-5.34 dB),PASS
+D3,the candidate set is reproducible from the registered constants,MAIN11,rebuilt from C.ntn.k_min/k_max/l_min/l_max: identical=1,PASS
+D3,POSITIVE CONTROL: the truth-derived set is rejected,MAIN11,the truth-derived set has 9 cells; it equals the registered set: 0 (it MUST be false),PASS
+D4b,the score is exact on the perfect estimate and reacts to a perturbation,MAIN11,perfect=0 zero=1 perturbed=0.01,PASS
+D2a,the SNR is exact (the known tau),MAIN12,reconstructed=0.000000000000 dB requested=0 dB,PASS
+D2a,the realised noise matches P*tau (a 4-sigma band),MAIN12,realised=0.391578 expected=0.398337 ratio=0.983032 (the band is 4/sqrt(P)=0.2593),PASS
+D2a,the operator reproduces the model-exact observation,MAIN12,||A*h - y_ideal|| = 0 (it is the noise by construction),PASS
+D2b,the candidate set covers the channel's energy,MAIN12,coverage=1.000000000  occupied inside=8 outside=0  Q=340,PASS
+D2c,the quantisation error is registered,MAIN12,max delay quant=0.4910 samples  max Doppler quant=0.4808 bins  DD phase<=1.5426 rad,PASS
+D2d,the physical-chain residual is registered,MAIN12,obs_residual_rel=1.184793 (the NTN round's deployable-vs-physical residual),PASS
+D2d,the DD-domain fidelity of the quantised target is registered,MAIN12,||H_quant - H_physical||/||H_physical|| = 0.271016 (-11.34 dB),PASS
+D3,the candidate set is reproducible from the registered constants,MAIN12,rebuilt from C.ntn.k_min/k_max/l_min/l_max: identical=1,PASS
+D3,POSITIVE CONTROL: the truth-derived set is rejected,MAIN12,the truth-derived set has 8 cells; it equals the registered set: 0 (it MUST be false),PASS
+D4b,the score is exact on the perfect estimate and reacts to a perturbation,MAIN12,perfect=0 zero=1 perturbed=0.01,PASS
+D2a,the SNR is exact (the known tau),MAIN13,reconstructed=0.000000000000 dB requested=0 dB,PASS
+D2a,the realised noise matches P*tau (a 4-sigma band),MAIN13,realised=0.77287 expected=0.736312 ratio=1.049651 (the band is 4/sqrt(P)=0.2593),PASS
+D2a,the operator reproduces the model-exact observation,MAIN13,||A*h - y_ideal|| = 0 (it is the noise by construction),PASS
+D2b,the candidate set covers the channel's energy,MAIN13,coverage=1.000000000  occupied inside=8 outside=0  Q=340,PASS
+D2c,the quantisation error is registered,MAIN13,max delay quant=0.4910 samples  max Doppler quant=0.4701 bins  DD phase<=1.5426 rad,PASS
+D2d,the physical-chain residual is registered,MAIN13,obs_residual_rel=1.298789 (the NTN round's deployable-vs-physical residual),PASS
+D2d,the DD-domain fidelity of the quantised target is registered,MAIN13,||H_quant - H_physical||/||H_physical|| = 0.595087 (-4.51 dB),PASS
+D3,the candidate set is reproducible from the registered constants,MAIN13,rebuilt from C.ntn.k_min/k_max/l_min/l_max: identical=1,PASS
+D3,POSITIVE CONTROL: the truth-derived set is rejected,MAIN13,the truth-derived set has 8 cells; it equals the registered set: 0 (it MUST be false),PASS
+D4b,the score is exact on the perfect estimate and reacts to a perturbation,MAIN13,perfect=0 zero=1 perturbed=0.01,PASS
+D2a,the SNR is exact (the known tau),MAIN14,reconstructed=0.000000000000 dB requested=0 dB,PASS
+D2a,the realised noise matches P*tau (a 4-sigma band),MAIN14,realised=0.555774 expected=0.554474 ratio=1.002345 (the band is 4/sqrt(P)=0.2593),PASS
+D2a,the operator reproduces the model-exact observation,MAIN14,||A*h - y_ideal|| = 0 (it is the noise by construction),PASS
+D2b,the candidate set covers the channel's energy,MAIN14,coverage=1.000000000  occupied inside=9 outside=0  Q=340,PASS
+D2c,the quantisation error is registered,MAIN14,max delay quant=0.4910 samples  max Doppler quant=0.4867 bins  DD phase<=1.5426 rad,PASS
+D2d,the physical-chain residual is registered,MAIN14,obs_residual_rel=1.287945 (the NTN round's deployable-vs-physical residual),PASS
+D2d,the DD-domain fidelity of the quantised target is registered,MAIN14,||H_quant - H_physical||/||H_physical|| = 0.461179 (-6.72 dB),PASS
+D3,the candidate set is reproducible from the registered constants,MAIN14,rebuilt from C.ntn.k_min/k_max/l_min/l_max: identical=1,PASS
+D3,POSITIVE CONTROL: the truth-derived set is rejected,MAIN14,the truth-derived set has 9 cells; it equals the registered set: 0 (it MUST be false),PASS
+D4b,the score is exact on the perfect estimate and reacts to a perturbation,MAIN14,perfect=0 zero=1 perturbed=0.01,PASS
+D2a,the SNR is exact (the known tau),MAIN15,reconstructed=0.000000000000 dB requested=0 dB,PASS
+D2a,the realised noise matches P*tau (a 4-sigma band),MAIN15,realised=0.533392 expected=0.515361 ratio=1.034988 (the band is 4/sqrt(P)=0.2593),PASS
+D2a,the operator reproduces the model-exact observation,MAIN15,||A*h - y_ideal|| = 0 (it is the noise by construction),PASS
+D2b,the candidate set covers the channel's energy,MAIN15,coverage=1.000000000  occupied inside=8 outside=0  Q=340,PASS
+D2c,the quantisation error is registered,MAIN15,max delay quant=0.4910 samples  max Doppler quant=0.4973 bins  DD phase<=1.5426 rad,PASS
+D2d,the physical-chain residual is registered,MAIN15,obs_residual_rel=1.392231 (the NTN round's deployable-vs-physical residual),PASS
+D2d,the DD-domain fidelity of the quantised target is registered,MAIN15,||H_quant - H_physical||/||H_physical|| = 0.555766 (-5.10 dB),PASS
+D3,the candidate set is reproducible from the registered constants,MAIN15,rebuilt from C.ntn.k_min/k_max/l_min/l_max: identical=1,PASS
+D3,POSITIVE CONTROL: the truth-derived set is rejected,MAIN15,the truth-derived set has 8 cells; it equals the registered set: 0 (it MUST be false),PASS
+D4b,the score is exact on the perfect estimate and reacts to a perturbation,MAIN15,perfect=0 zero=1 perturbed=0.01,PASS
+D2a,the SNR is exact (the known tau),MAIN16,reconstructed=0.000000000000 dB requested=0 dB,PASS
+D2a,the realised noise matches P*tau (a 4-sigma band),MAIN16,realised=0.378642 expected=0.368603 ratio=1.027236 (the band is 4/sqrt(P)=0.2593),PASS
+D2a,the operator reproduces the model-exact observation,MAIN16,||A*h - y_ideal|| = 0 (it is the noise by construction),PASS
+D2b,the candidate set covers the channel's energy,MAIN16,coverage=1.000000000  occupied inside=9 outside=0  Q=340,PASS
+D2c,the quantisation error is registered,MAIN16,max delay quant=0.4910 samples  max Doppler quant=0.4999 bins  DD phase<=1.5426 rad,PASS
+D2d,the physical-chain residual is registered,MAIN16,obs_residual_rel=1.769698 (the NTN round's deployable-vs-physical residual),PASS
+D2d,the DD-domain fidelity of the quantised target is registered,MAIN16,||H_quant - H_physical||/||H_physical|| = 0.321349 (-9.86 dB),PASS
+D3,the candidate set is reproducible from the registered constants,MAIN16,rebuilt from C.ntn.k_min/k_max/l_min/l_max: identical=1,PASS
+D3,POSITIVE CONTROL: the truth-derived set is rejected,MAIN16,the truth-derived set has 9 cells; it equals the registered set: 0 (it MUST be false),PASS
+D4b,the score is exact on the perfect estimate and reacts to a perturbation,MAIN16,perfect=0 zero=1 perturbed=0.01,PASS
+D2a,the SNR is exact (the known tau),SPEED01_120,reconstructed=0.000000000000 dB requested=0 dB,PASS
+D2a,the realised noise matches P*tau (a 4-sigma band),SPEED01_120,realised=0.477255 expected=0.507082 ratio=0.941180 (the band is 4/sqrt(P)=0.2593),PASS
+D2a,the operator reproduces the model-exact observation,SPEED01_120,||A*h - y_ideal|| = 0 (it is the noise by construction),PASS
+D2b,the candidate set covers the channel's energy,SPEED01_120,coverage=1.000000000  occupied inside=5 outside=0  Q=340,PASS
+D2c,the quantisation error is registered,SPEED01_120,max delay quant=0.4910 samples  max Doppler quant=0.4992 bins  DD phase<=1.5426 rad,PASS
+D2d,the physical-chain residual is registered,SPEED01_120,obs_residual_rel=1.435869 (the NTN round's deployable-vs-physical residual),PASS
+D2d,the DD-domain fidelity of the quantised target is registered,SPEED01_120,||H_quant - H_physical||/||H_physical|| = 0.198994 (-14.02 dB),PASS
+D3,the candidate set is reproducible from the registered constants,SPEED01_120,rebuilt from C.ntn.k_min/k_max/l_min/l_max: identical=1,PASS
+D3,POSITIVE CONTROL: the truth-derived set is rejected,SPEED01_120,the truth-derived set has 5 cells; it equals the registered set: 0 (it MUST be false),PASS
+D4b,the score is exact on the perfect estimate and reacts to a perturbation,SPEED01_120,perfect=0 zero=1 perturbed=0.01,PASS
+D2a,the SNR is exact (the known tau),SPEED01_500,reconstructed=0.000000000000 dB requested=0 dB,PASS
+D2a,the realised noise matches P*tau (a 4-sigma band),SPEED01_500,realised=0.385571 expected=0.421044 ratio=0.915750 (the band is 4/sqrt(P)=0.2593),PASS
+D2a,the operator reproduces the model-exact observation,SPEED01_500,||A*h - y_ideal|| = 0 (it is the noise by construction),PASS
+D2b,the candidate set covers the channel's energy,SPEED01_500,coverage=1.000000000  occupied inside=12 outside=0  Q=340,PASS
+D2c,the quantisation error is registered,SPEED01_500,max delay quant=0.4910 samples  max Doppler quant=0.4949 bins  DD phase<=1.5426 rad,PASS
+D2d,the physical-chain residual is registered,SPEED01_500,obs_residual_rel=1.447313 (the NTN round's deployable-vs-physical residual),PASS
+D2d,the DD-domain fidelity of the quantised target is registered,SPEED01_500,||H_quant - H_physical||/||H_physical|| = 0.507158 (-5.90 dB),PASS
+D3,the candidate set is reproducible from the registered constants,SPEED01_500,rebuilt from C.ntn.k_min/k_max/l_min/l_max: identical=1,PASS
+D3,POSITIVE CONTROL: the truth-derived set is rejected,SPEED01_500,the truth-derived set has 12 cells; it equals the registered set: 0 (it MUST be false),PASS
+D4b,the score is exact on the perfect estimate and reacts to a perturbation,SPEED01_500,perfect=0 zero=1 perturbed=0.01,PASS
+D2a,the SNR is exact (the known tau),SPEED02_120,reconstructed=0.000000000000 dB requested=0 dB,PASS
+D2a,the realised noise matches P*tau (a 4-sigma band),SPEED02_120,realised=0.689064 expected=0.700285 ratio=0.983977 (the band is 4/sqrt(P)=0.2593),PASS
+D2a,the operator reproduces the model-exact observation,SPEED02_120,||A*h - y_ideal|| = 0 (it is the noise by construction),PASS
+D2b,the candidate set covers the channel's energy,SPEED02_120,coverage=1.000000000  occupied inside=5 outside=0  Q=340,PASS
+D2c,the quantisation error is registered,SPEED02_120,max delay quant=0.4910 samples  max Doppler quant=0.4913 bins  DD phase<=1.5426 rad,PASS
+D2d,the physical-chain residual is registered,SPEED02_120,obs_residual_rel=1.321897 (the NTN round's deployable-vs-physical residual),PASS
+D2d,the DD-domain fidelity of the quantised target is registered,SPEED02_120,||H_quant - H_physical||/||H_physical|| = 0.670816 (-3.47 dB),PASS
+D3,the candidate set is reproducible from the registered constants,SPEED02_120,rebuilt from C.ntn.k_min/k_max/l_min/l_max: identical=1,PASS
+D3,POSITIVE CONTROL: the truth-derived set is rejected,SPEED02_120,the truth-derived set has 5 cells; it equals the registered set: 0 (it MUST be false),PASS
+D4b,the score is exact on the perfect estimate and reacts to a perturbation,SPEED02_120,perfect=0 zero=1 perturbed=0.01,PASS
+D2a,the SNR is exact (the known tau),SPEED02_500,reconstructed=0.000000000000 dB requested=0 dB,PASS
+D2a,the realised noise matches P*tau (a 4-sigma band),SPEED02_500,realised=0.620409 expected=0.651721 ratio=0.951955 (the band is 4/sqrt(P)=0.2593),PASS
+D2a,the operator reproduces the model-exact observation,SPEED02_500,||A*h - y_ideal|| = 0 (it is the noise by construction),PASS
+D2b,the candidate set covers the channel's energy,SPEED02_500,coverage=1.000000000  occupied inside=13 outside=0  Q=340,PASS
+D2c,the quantisation error is registered,SPEED02_500,max delay quant=0.4910 samples  max Doppler quant=0.4875 bins  DD phase<=1.5426 rad,PASS
+D2d,the physical-chain residual is registered,SPEED02_500,obs_residual_rel=1.504728 (the NTN round's deployable-vs-physical residual),PASS
+D2d,the DD-domain fidelity of the quantised target is registered,SPEED02_500,||H_quant - H_physical||/||H_physical|| = 0.545240 (-5.27 dB),PASS
+D3,the candidate set is reproducible from the registered constants,SPEED02_500,rebuilt from C.ntn.k_min/k_max/l_min/l_max: identical=1,PASS
+D3,POSITIVE CONTROL: the truth-derived set is rejected,SPEED02_500,the truth-derived set has 13 cells; it equals the registered set: 0 (it MUST be false),PASS
+D4b,the score is exact on the perfect estimate and reacts to a perturbation,SPEED02_500,perfect=0 zero=1 perturbed=0.01,PASS
+D2a,the SNR is exact (the known tau),SPEED03_120,reconstructed=0.000000000000 dB requested=0 dB,PASS
+D2a,the realised noise matches P*tau (a 4-sigma band),SPEED03_120,realised=0.881601 expected=0.88989 ratio=0.990686 (the band is 4/sqrt(P)=0.2593),PASS
+D2a,the operator reproduces the model-exact observation,SPEED03_120,||A*h - y_ideal|| = 0 (it is the noise by construction),PASS
+D2b,the candidate set covers the channel's energy,SPEED03_120,coverage=1.000000000  occupied inside=5 outside=0  Q=340,PASS
+D2c,the quantisation error is registered,SPEED03_120,max delay quant=0.4910 samples  max Doppler quant=0.4869 bins  DD phase<=1.5426 rad,PASS
+D2d,the physical-chain residual is registered,SPEED03_120,obs_residual_rel=1.399931 (the NTN round's deployable-vs-physical residual),PASS
+D2d,the DD-domain fidelity of the quantised target is registered,SPEED03_120,||H_quant - H_physical||/||H_physical|| = 0.832862 (-1.59 dB),PASS
+D3,the candidate set is reproducible from the registered constants,SPEED03_120,rebuilt from C.ntn.k_min/k_max/l_min/l_max: identical=1,PASS
+D3,POSITIVE CONTROL: the truth-derived set is rejected,SPEED03_120,the truth-derived set has 5 cells; it equals the registered set: 0 (it MUST be false),PASS
+D4b,the score is exact on the perfect estimate and reacts to a perturbation,SPEED03_120,perfect=0 zero=1 perturbed=0.01,PASS
+D2a,the SNR is exact (the known tau),SPEED03_500,reconstructed=0.000000000000 dB requested=0 dB,PASS
+D2a,the realised noise matches P*tau (a 4-sigma band),SPEED03_500,realised=0.511637 expected=0.498511 ratio=1.026330 (the band is 4/sqrt(P)=0.2593),PASS
+D2a,the operator reproduces the model-exact observation,SPEED03_500,||A*h - y_ideal|| = 0 (it is the noise by construction),PASS
+D2b,the candidate set covers the channel's energy,SPEED03_500,coverage=1.000000000  occupied inside=12 outside=0  Q=340,PASS
+D2c,the quantisation error is registered,SPEED03_500,max delay quant=0.4910 samples  max Doppler quant=0.4956 bins  DD phase<=1.5426 rad,PASS
+D2d,the physical-chain residual is registered,SPEED03_500,obs_residual_rel=1.721258 (the NTN round's deployable-vs-physical residual),PASS
+D2d,the DD-domain fidelity of the quantised target is registered,SPEED03_500,||H_quant - H_physical||/||H_physical|| = 0.681379 (-3.33 dB),PASS
+D3,the candidate set is reproducible from the registered constants,SPEED03_500,rebuilt from C.ntn.k_min/k_max/l_min/l_max: identical=1,PASS
+D3,POSITIVE CONTROL: the truth-derived set is rejected,SPEED03_500,the truth-derived set has 12 cells; it equals the registered set: 0 (it MUST be false),PASS
+D4b,the score is exact on the perfect estimate and reacts to a perturbation,SPEED03_500,perfect=0 zero=1 perturbed=0.01,PASS
+D2a,the SNR is exact (the known tau),SPEED04_120,reconstructed=0.000000000000 dB requested=0 dB,PASS
+D2a,the realised noise matches P*tau (a 4-sigma band),SPEED04_120,realised=0.74156 expected=0.755242 ratio=0.981884 (the band is 4/sqrt(P)=0.2593),PASS
+D2a,the operator reproduces the model-exact observation,SPEED04_120,||A*h - y_ideal|| = 0 (it is the noise by construction),PASS
+D2b,the candidate set covers the channel's energy,SPEED04_120,coverage=1.000000000  occupied inside=5 outside=0  Q=340,PASS
+D2c,the quantisation error is registered,SPEED04_120,max delay quant=0.4910 samples  max Doppler quant=0.4847 bins  DD phase<=1.5426 rad,PASS
+D2d,the physical-chain residual is registered,SPEED04_120,obs_residual_rel=1.061636 (the NTN round's deployable-vs-physical residual),PASS
+D2d,the DD-domain fidelity of the quantised target is registered,SPEED04_120,||H_quant - H_physical||/||H_physical|| = 0.468472 (-6.59 dB),PASS
+D3,the candidate set is reproducible from the registered constants,SPEED04_120,rebuilt from C.ntn.k_min/k_max/l_min/l_max: identical=1,PASS
+D3,POSITIVE CONTROL: the truth-derived set is rejected,SPEED04_120,the truth-derived set has 5 cells; it equals the registered set: 0 (it MUST be false),PASS
+D4b,the score is exact on the perfect estimate and reacts to a perturbation,SPEED04_120,perfect=0 zero=1 perturbed=0.01,PASS
+D2a,the SNR is exact (the known tau),SPEED04_500,reconstructed=0.000000000000 dB requested=0 dB,PASS
+D2a,the realised noise matches P*tau (a 4-sigma band),SPEED04_500,realised=0.535965 expected=0.543665 ratio=0.985838 (the band is 4/sqrt(P)=0.2593),PASS
+D2a,the operator reproduces the model-exact observation,SPEED04_500,||A*h - y_ideal|| = 0 (it is the noise by construction),PASS
+D2b,the candidate set covers the channel's energy,SPEED04_500,coverage=1.000000000  occupied inside=13 outside=0  Q=340,PASS
+D2c,the quantisation error is registered,SPEED04_500,max delay quant=0.4910 samples  max Doppler quant=0.4956 bins  DD phase<=1.5426 rad,PASS
+D2d,the physical-chain residual is registered,SPEED04_500,obs_residual_rel=1.372742 (the NTN round's deployable-vs-physical residual),PASS
+D2d,the DD-domain fidelity of the quantised target is registered,SPEED04_500,||H_quant - H_physical||/||H_physical|| = 0.493570 (-6.13 dB),PASS
+D3,the candidate set is reproducible from the registered constants,SPEED04_500,rebuilt from C.ntn.k_min/k_max/l_min/l_max: identical=1,PASS
+D3,POSITIVE CONTROL: the truth-derived set is rejected,SPEED04_500,the truth-derived set has 13 cells; it equals the registered set: 0 (it MUST be false),PASS
+D4b,the score is exact on the perfect estimate and reacts to a perturbation,SPEED04_500,perfect=0 zero=1 perturbed=0.01,PASS
+D2a,the SNR is exact (the known tau),SPEED05_120,reconstructed=0.000000000000 dB requested=0 dB,PASS
+D2a,the realised noise matches P*tau (a 4-sigma band),SPEED05_120,realised=0.69061 expected=0.738798 ratio=0.934776 (the band is 4/sqrt(P)=0.2593),PASS
+D2a,the operator reproduces the model-exact observation,SPEED05_120,||A*h - y_ideal|| = 0 (it is the noise by construction),PASS
+D2b,the candidate set covers the channel's energy,SPEED05_120,coverage=1.000000000  occupied inside=5 outside=0  Q=340,PASS
+D2c,the quantisation error is registered,SPEED05_120,max delay quant=0.4910 samples  max Doppler quant=0.4968 bins  DD phase<=1.5426 rad,PASS
+D2d,the physical-chain residual is registered,SPEED05_120,obs_residual_rel=1.546180 (the NTN round's deployable-vs-physical residual),PASS
+D2d,the DD-domain fidelity of the quantised target is registered,SPEED05_120,||H_quant - H_physical||/||H_physical|| = 0.769856 (-2.27 dB),PASS
+D3,the candidate set is reproducible from the registered constants,SPEED05_120,rebuilt from C.ntn.k_min/k_max/l_min/l_max: identical=1,PASS
+D3,POSITIVE CONTROL: the truth-derived set is rejected,SPEED05_120,the truth-derived set has 5 cells; it equals the registered set: 0 (it MUST be false),PASS
+D4b,the score is exact on the perfect estimate and reacts to a perturbation,SPEED05_120,perfect=0 zero=1 perturbed=0.01,PASS
+D2a,the SNR is exact (the known tau),SPEED05_500,reconstructed=0.000000000000 dB requested=0 dB,PASS
+D2a,the realised noise matches P*tau (a 4-sigma band),SPEED05_500,realised=0.506857 expected=0.518415 ratio=0.977706 (the band is 4/sqrt(P)=0.2593),PASS
+D2a,the operator reproduces the model-exact observation,SPEED05_500,||A*h - y_ideal|| = 0 (it is the noise by construction),PASS
+D2b,the candidate set covers the channel's energy,SPEED05_500,coverage=1.000000000  occupied inside=13 outside=0  Q=340,PASS
+D2c,the quantisation error is registered,SPEED05_500,max delay quant=0.4910 samples  max Doppler quant=0.4846 bins  DD phase<=1.5426 rad,PASS
+D2d,the physical-chain residual is registered,SPEED05_500,obs_residual_rel=1.228554 (the NTN round's deployable-vs-physical residual),PASS
+D2d,the DD-domain fidelity of the quantised target is registered,SPEED05_500,||H_quant - H_physical||/||H_physical|| = 0.801704 (-1.92 dB),PASS
+D3,the candidate set is reproducible from the registered constants,SPEED05_500,rebuilt from C.ntn.k_min/k_max/l_min/l_max: identical=1,PASS
+D3,POSITIVE CONTROL: the truth-derived set is rejected,SPEED05_500,the truth-derived set has 13 cells; it equals the registered set: 0 (it MUST be false),PASS
+D4b,the score is exact on the perfect estimate and reacts to a perturbation,SPEED05_500,perfect=0 zero=1 perturbed=0.01,PASS
+D2a,the SNR is exact (the known tau),SPEED06_120,reconstructed=0.000000000000 dB requested=0 dB,PASS
+D2a,the realised noise matches P*tau (a 4-sigma band),SPEED06_120,realised=0.216097 expected=0.229244 ratio=0.942652 (the band is 4/sqrt(P)=0.2593),PASS
+D2a,the operator reproduces the model-exact observation,SPEED06_120,||A*h - y_ideal|| = 0 (it is the noise by construction),PASS
+D2b,the candidate set covers the channel's energy,SPEED06_120,coverage=1.000000000  occupied inside=4 outside=0  Q=340,PASS
+D2c,the quantisation error is registered,SPEED06_120,max delay quant=0.4910 samples  max Doppler quant=0.4974 bins  DD phase<=1.5426 rad,PASS
+D2d,the physical-chain residual is registered,SPEED06_120,obs_residual_rel=1.287516 (the NTN round's deployable-vs-physical residual),PASS
+D2d,the DD-domain fidelity of the quantised target is registered,SPEED06_120,||H_quant - H_physical||/||H_physical|| = 0.625107 (-4.08 dB),PASS
+D3,the candidate set is reproducible from the registered constants,SPEED06_120,rebuilt from C.ntn.k_min/k_max/l_min/l_max: identical=1,PASS
+D3,POSITIVE CONTROL: the truth-derived set is rejected,SPEED06_120,the truth-derived set has 4 cells; it equals the registered set: 0 (it MUST be false),PASS
+D4b,the score is exact on the perfect estimate and reacts to a perturbation,SPEED06_120,perfect=0 zero=1 perturbed=0.01,PASS
+D2a,the SNR is exact (the known tau),SPEED06_500,reconstructed=0.000000000000 dB requested=0 dB,PASS
+D2a,the realised noise matches P*tau (a 4-sigma band),SPEED06_500,realised=0.751362 expected=0.707699 ratio=1.061696 (the band is 4/sqrt(P)=0.2593),PASS
+D2a,the operator reproduces the model-exact observation,SPEED06_500,||A*h - y_ideal|| = 0 (it is the noise by construction),PASS
+D2b,the candidate set covers the channel's energy,SPEED06_500,coverage=1.000000000  occupied inside=12 outside=0  Q=340,PASS
+D2c,the quantisation error is registered,SPEED06_500,max delay quant=0.4910 samples  max Doppler quant=0.4960 bins  DD phase<=1.5426 rad,PASS
+D2d,the physical-chain residual is registered,SPEED06_500,obs_residual_rel=1.062971 (the NTN round's deployable-vs-physical residual),PASS
+D2d,the DD-domain fidelity of the quantised target is registered,SPEED06_500,||H_quant - H_physical||/||H_physical|| = 0.649160 (-3.75 dB),PASS
+D3,the candidate set is reproducible from the registered constants,SPEED06_500,rebuilt from C.ntn.k_min/k_max/l_min/l_max: identical=1,PASS
+D3,POSITIVE CONTROL: the truth-derived set is rejected,SPEED06_500,the truth-derived set has 12 cells; it equals the registered set: 0 (it MUST be false),PASS
+D4b,the score is exact on the perfect estimate and reacts to a perturbation,SPEED06_500,perfect=0 zero=1 perturbed=0.01,PASS
+D2a,the SNR is exact (the known tau),DS01_10,reconstructed=0.000000000000 dB requested=0 dB,PASS
+D2a,the realised noise matches P*tau (a 4-sigma band),DS01_10,realised=0.375422 expected=0.336863 ratio=1.114464 (the band is 4/sqrt(P)=0.2593),PASS
+D2a,the operator reproduces the model-exact observation,DS01_10,||A*h - y_ideal|| = 0 (it is the noise by construction),PASS
+D2b,the candidate set covers the channel's energy,DS01_10,coverage=1.000000000  occupied inside=5 outside=0  Q=340,PASS
+D2c,the quantisation error is registered,DS01_10,max delay quant=0.1155 samples  max Doppler quant=0.4867 bins  DD phase<=0.3629 rad,PASS
+D2d,the physical-chain residual is registered,DS01_10,obs_residual_rel=1.532100 (the NTN round's deployable-vs-physical residual),PASS
+D2d,the DD-domain fidelity of the quantised target is registered,DS01_10,||H_quant - H_physical||/||H_physical|| = 0.101284 (-19.89 dB),PASS
+D3,the candidate set is reproducible from the registered constants,DS01_10,rebuilt from C.ntn.k_min/k_max/l_min/l_max: identical=1,PASS
+D3,POSITIVE CONTROL: the truth-derived set is rejected,DS01_10,the truth-derived set has 5 cells; it equals the registered set: 0 (it MUST be false),PASS
+D4b,the score is exact on the perfect estimate and reacts to a perturbation,DS01_10,perfect=0 zero=1 perturbed=0.01,PASS
+D2a,the SNR is exact (the known tau),DS01_20,reconstructed=0.000000000000 dB requested=0 dB,PASS
+D2a,the realised noise matches P*tau (a 4-sigma band),DS01_20,realised=0.577249 expected=0.565911 ratio=1.020036 (the band is 4/sqrt(P)=0.2593),PASS
+D2a,the operator reproduces the model-exact observation,DS01_20,||A*h - y_ideal|| = 0 (it is the noise by construction),PASS
+D2b,the candidate set covers the channel's energy,DS01_20,coverage=1.000000000  occupied inside=8 outside=0  Q=340,PASS
+D2c,the quantisation error is registered,DS01_20,max delay quant=0.3433 samples  max Doppler quant=0.4867 bins  DD phase<=1.0785 rad,PASS
+D2d,the physical-chain residual is registered,DS01_20,obs_residual_rel=1.453986 (the NTN round's deployable-vs-physical residual),PASS
+D2d,the DD-domain fidelity of the quantised target is registered,DS01_20,||H_quant - H_physical||/||H_physical|| = 0.278338 (-11.11 dB),PASS
+D3,the candidate set is reproducible from the registered constants,DS01_20,rebuilt from C.ntn.k_min/k_max/l_min/l_max: identical=1,PASS
+D3,POSITIVE CONTROL: the truth-derived set is rejected,DS01_20,the truth-derived set has 8 cells; it equals the registered set: 0 (it MUST be false),PASS
+D4b,the score is exact on the perfect estimate and reacts to a perturbation,DS01_20,perfect=0 zero=1 perturbed=0.01,PASS
+D2a,the SNR is exact (the known tau),DS02_10,reconstructed=0.000000000000 dB requested=0 dB,PASS
+D2a,the realised noise matches P*tau (a 4-sigma band),DS02_10,realised=0.826697 expected=0.835826 ratio=0.989077 (the band is 4/sqrt(P)=0.2593),PASS
+D2a,the operator reproduces the model-exact observation,DS02_10,||A*h - y_ideal|| = 0 (it is the noise by construction),PASS
+D2b,the candidate set covers the channel's energy,DS02_10,coverage=1.000000000  occupied inside=5 outside=0  Q=340,PASS
+D2c,the quantisation error is registered,DS02_10,max delay quant=0.1155 samples  max Doppler quant=0.4957 bins  DD phase<=0.3629 rad,PASS
+D2d,the physical-chain residual is registered,DS02_10,obs_residual_rel=0.975217 (the NTN round's deployable-vs-physical residual),PASS
+D2d,the DD-domain fidelity of the quantised target is registered,DS02_10,||H_quant - H_physical||/||H_physical|| = 0.136024 (-17.33 dB),PASS
+D3,the candidate set is reproducible from the registered constants,DS02_10,rebuilt from C.ntn.k_min/k_max/l_min/l_max: identical=1,PASS
+D3,POSITIVE CONTROL: the truth-derived set is rejected,DS02_10,the truth-derived set has 5 cells; it equals the registered set: 0 (it MUST be false),PASS
+D4b,the score is exact on the perfect estimate and reacts to a perturbation,DS02_10,perfect=0 zero=1 perturbed=0.01,PASS
+D2a,the SNR is exact (the known tau),DS02_20,reconstructed=0.000000000000 dB requested=0 dB,PASS
+D2a,the realised noise matches P*tau (a 4-sigma band),DS02_20,realised=0.742776 expected=0.750099 ratio=0.990237 (the band is 4/sqrt(P)=0.2593),PASS
+D2a,the operator reproduces the model-exact observation,DS02_20,||A*h - y_ideal|| = 0 (it is the noise by construction),PASS
+D2b,the candidate set covers the channel's energy,DS02_20,coverage=1.000000000  occupied inside=8 outside=0  Q=340,PASS
+D2c,the quantisation error is registered,DS02_20,max delay quant=0.3433 samples  max Doppler quant=0.4957 bins  DD phase<=1.0785 rad,PASS
+D2d,the physical-chain residual is registered,DS02_20,obs_residual_rel=1.508462 (the NTN round's deployable-vs-physical residual),PASS
+D2d,the DD-domain fidelity of the quantised target is registered,DS02_20,||H_quant - H_physical||/||H_physical|| = 0.358702 (-8.91 dB),PASS
+D3,the candidate set is reproducible from the registered constants,DS02_20,rebuilt from C.ntn.k_min/k_max/l_min/l_max: identical=1,PASS
+D3,POSITIVE CONTROL: the truth-derived set is rejected,DS02_20,the truth-derived set has 8 cells; it equals the registered set: 0 (it MUST be false),PASS
+D4b,the score is exact on the perfect estimate and reacts to a perturbation,DS02_20,perfect=0 zero=1 perturbed=0.01,PASS
+D2a,the SNR is exact (the known tau),DS03_10,reconstructed=0.000000000000 dB requested=0 dB,PASS
+D2a,the realised noise matches P*tau (a 4-sigma band),DS03_10,realised=1.28401 expected=1.14387 ratio=1.122521 (the band is 4/sqrt(P)=0.2593),PASS
+D2a,the operator reproduces the model-exact observation,DS03_10,||A*h - y_ideal|| = 0 (it is the noise by construction),PASS
+D2b,the candidate set covers the channel's energy,DS03_10,coverage=1.000000000  occupied inside=6 outside=0  Q=340,PASS
+D2c,the quantisation error is registered,DS03_10,max delay quant=0.1155 samples  max Doppler quant=0.4981 bins  DD phase<=0.3629 rad,PASS
+D2d,the physical-chain residual is registered,DS03_10,obs_residual_rel=0.840003 (the NTN round's deployable-vs-physical residual),PASS
+D2d,the DD-domain fidelity of the quantised target is registered,DS03_10,||H_quant - H_physical||/||H_physical|| = 0.189307 (-14.46 dB),PASS
+D3,the candidate set is reproducible from the registered constants,DS03_10,rebuilt from C.ntn.k_min/k_max/l_min/l_max: identical=1,PASS
+D3,POSITIVE CONTROL: the truth-derived set is rejected,DS03_10,the truth-derived set has 6 cells; it equals the registered set: 0 (it MUST be false),PASS
+D4b,the score is exact on the perfect estimate and reacts to a perturbation,DS03_10,perfect=0 zero=1 perturbed=0.01,PASS
+D2a,the SNR is exact (the known tau),DS03_20,reconstructed=0.000000000000 dB requested=0 dB,PASS
+D2a,the realised noise matches P*tau (a 4-sigma band),DS03_20,realised=0.974607 expected=0.944654 ratio=1.031708 (the band is 4/sqrt(P)=0.2593),PASS
+D2a,the operator reproduces the model-exact observation,DS03_20,||A*h - y_ideal|| = 0 (it is the noise by construction),PASS
+D2b,the candidate set covers the channel's energy,DS03_20,coverage=1.000000000  occupied inside=9 outside=0  Q=340,PASS
+D2c,the quantisation error is registered,DS03_20,max delay quant=0.3433 samples  max Doppler quant=0.4981 bins  DD phase<=1.0785 rad,PASS
+D2d,the physical-chain residual is registered,DS03_20,obs_residual_rel=1.757149 (the NTN round's deployable-vs-physical residual),PASS
+D2d,the DD-domain fidelity of the quantised target is registered,DS03_20,||H_quant - H_physical||/||H_physical|| = 0.449513 (-6.95 dB),PASS
+D3,the candidate set is reproducible from the registered constants,DS03_20,rebuilt from C.ntn.k_min/k_max/l_min/l_max: identical=1,PASS
+D3,POSITIVE CONTROL: the truth-derived set is rejected,DS03_20,the truth-derived set has 9 cells; it equals the registered set: 0 (it MUST be false),PASS
+D4b,the score is exact on the perfect estimate and reacts to a perturbation,DS03_20,perfect=0 zero=1 perturbed=0.01,PASS
+D2a,the SNR is exact (the known tau),DS04_10,reconstructed=0.000000000000 dB requested=0 dB,PASS
+D2a,the realised noise matches P*tau (a 4-sigma band),DS04_10,realised=0.248047 expected=0.231209 ratio=1.072827 (the band is 4/sqrt(P)=0.2593),PASS
+D2a,the operator reproduces the model-exact observation,DS04_10,||A*h - y_ideal|| = 0 (it is the noise by construction),PASS
+D2b,the candidate set covers the channel's energy,DS04_10,coverage=1.000000000  occupied inside=5 outside=0  Q=340,PASS
+D2c,the quantisation error is registered,DS04_10,max delay quant=0.1155 samples  max Doppler quant=0.4963 bins  DD phase<=0.3629 rad,PASS
+D2d,the physical-chain residual is registered,DS04_10,obs_residual_rel=1.261453 (the NTN round's deployable-vs-physical residual),PASS
+D2d,the DD-domain fidelity of the quantised target is registered,DS04_10,||H_quant - H_physical||/||H_physical|| = 0.119044 (-18.49 dB),PASS
+D3,the candidate set is reproducible from the registered constants,DS04_10,rebuilt from C.ntn.k_min/k_max/l_min/l_max: identical=1,PASS
+D3,POSITIVE CONTROL: the truth-derived set is rejected,DS04_10,the truth-derived set has 5 cells; it equals the registered set: 0 (it MUST be false),PASS
+D4b,the score is exact on the perfect estimate and reacts to a perturbation,DS04_10,perfect=0 zero=1 perturbed=0.01,PASS
+D2a,the SNR is exact (the known tau),DS04_20,reconstructed=0.000000000000 dB requested=0 dB,PASS
+D2a,the realised noise matches P*tau (a 4-sigma band),DS04_20,realised=0.421209 expected=0.42272 ratio=0.996426 (the band is 4/sqrt(P)=0.2593),PASS
+D2a,the operator reproduces the model-exact observation,DS04_20,||A*h - y_ideal|| = 0 (it is the noise by construction),PASS
+D2b,the candidate set covers the channel's energy,DS04_20,coverage=1.000000000  occupied inside=8 outside=0  Q=340,PASS
+D2c,the quantisation error is registered,DS04_20,max delay quant=0.3433 samples  max Doppler quant=0.4963 bins  DD phase<=1.0785 rad,PASS
+D2d,the physical-chain residual is registered,DS04_20,obs_residual_rel=1.259831 (the NTN round's deployable-vs-physical residual),PASS
+D2d,the DD-domain fidelity of the quantised target is registered,DS04_20,||H_quant - H_physical||/||H_physical|| = 0.309794 (-10.18 dB),PASS
+D3,the candidate set is reproducible from the registered constants,DS04_20,rebuilt from C.ntn.k_min/k_max/l_min/l_max: identical=1,PASS
+D3,POSITIVE CONTROL: the truth-derived set is rejected,DS04_20,the truth-derived set has 8 cells; it equals the registered set: 0 (it MUST be false),PASS
+D4b,the score is exact on the perfect estimate and reacts to a perturbation,DS04_20,perfect=0 zero=1 perturbed=0.01,PASS
+D2a,the SNR is exact (the known tau),DS05_10,reconstructed=0.000000000000 dB requested=0 dB,PASS
+D2a,the realised noise matches P*tau (a 4-sigma band),DS05_10,realised=0.583268 expected=0.601397 ratio=0.969855 (the band is 4/sqrt(P)=0.2593),PASS
+D2a,the operator reproduces the model-exact observation,DS05_10,||A*h - y_ideal|| = 0 (it is the noise by construction),PASS
+D2b,the candidate set covers the channel's energy,DS05_10,coverage=1.000000000  occupied inside=7 outside=0  Q=340,PASS
+D2c,the quantisation error is registered,DS05_10,max delay quant=0.1155 samples  max Doppler quant=0.4922 bins  DD phase<=0.3629 rad,PASS
+D2d,the physical-chain residual is registered,DS05_10,obs_residual_rel=1.297488 (the NTN round's deployable-vs-physical residual),PASS
+D2d,the DD-domain fidelity of the quantised target is registered,DS05_10,||H_quant - H_physical||/||H_physical|| = 0.184172 (-14.70 dB),PASS
+D3,the candidate set is reproducible from the registered constants,DS05_10,rebuilt from C.ntn.k_min/k_max/l_min/l_max: identical=1,PASS
+D3,POSITIVE CONTROL: the truth-derived set is rejected,DS05_10,the truth-derived set has 7 cells; it equals the registered set: 0 (it MUST be false),PASS
+D4b,the score is exact on the perfect estimate and reacts to a perturbation,DS05_10,perfect=0 zero=1 perturbed=0.01,PASS
+D2a,the SNR is exact (the known tau),DS05_20,reconstructed=0.000000000000 dB requested=0 dB,PASS
+D2a,the realised noise matches P*tau (a 4-sigma band),DS05_20,realised=0.734118 expected=0.666385 ratio=1.101642 (the band is 4/sqrt(P)=0.2593),PASS
+D2a,the operator reproduces the model-exact observation,DS05_20,||A*h - y_ideal|| = 0 (it is the noise by construction),PASS
+D2b,the candidate set covers the channel's energy,DS05_20,coverage=1.000000000  occupied inside=10 outside=0  Q=340,PASS
+D2c,the quantisation error is registered,DS05_20,max delay quant=0.3433 samples  max Doppler quant=0.4922 bins  DD phase<=1.0785 rad,PASS
+D2d,the physical-chain residual is registered,DS05_20,obs_residual_rel=1.405962 (the NTN round's deployable-vs-physical residual),PASS
+D2d,the DD-domain fidelity of the quantised target is registered,DS05_20,||H_quant - H_physical||/||H_physical|| = 0.485392 (-6.28 dB),PASS
+D3,the candidate set is reproducible from the registered constants,DS05_20,rebuilt from C.ntn.k_min/k_max/l_min/l_max: identical=1,PASS
+D3,POSITIVE CONTROL: the truth-derived set is rejected,DS05_20,the truth-derived set has 10 cells; it equals the registered set: 0 (it MUST be false),PASS
+D4b,the score is exact on the perfect estimate and reacts to a perturbation,DS05_20,perfect=0 zero=1 perturbed=0.01,PASS
+D2a,the SNR is exact (the known tau),DS06_10,reconstructed=-0.000000000000 dB requested=0 dB,PASS
+D2a,the realised noise matches P*tau (a 4-sigma band),DS06_10,realised=0.449853 expected=0.474051 ratio=0.948953 (the band is 4/sqrt(P)=0.2593),PASS
+D2a,the operator reproduces the model-exact observation,DS06_10,||A*h - y_ideal|| = 0 (it is the noise by construction),PASS
+D2b,the candidate set covers the channel's energy,DS06_10,coverage=1.000000000  occupied inside=6 outside=0  Q=340,PASS
+D2c,the quantisation error is registered,DS06_10,max delay quant=0.1155 samples  max Doppler quant=0.4972 bins  DD phase<=0.3629 rad,PASS
+D2d,the physical-chain residual is registered,DS06_10,obs_residual_rel=1.287935 (the NTN round's deployable-vs-physical residual),PASS
+D2d,the DD-domain fidelity of the quantised target is registered,DS06_10,||H_quant - H_physical||/||H_physical|| = 0.148359 (-16.57 dB),PASS
+D3,the candidate set is reproducible from the registered constants,DS06_10,rebuilt from C.ntn.k_min/k_max/l_min/l_max: identical=1,PASS
+D3,POSITIVE CONTROL: the truth-derived set is rejected,DS06_10,the truth-derived set has 6 cells; it equals the registered set: 0 (it MUST be false),PASS
+D4b,the score is exact on the perfect estimate and reacts to a perturbation,DS06_10,perfect=0 zero=1 perturbed=0.01,PASS
+D2a,the SNR is exact (the known tau),DS06_20,reconstructed=0.000000000000 dB requested=0 dB,PASS
+D2a,the realised noise matches P*tau (a 4-sigma band),DS06_20,realised=0.343645 expected=0.386195 ratio=0.889822 (the band is 4/sqrt(P)=0.2593),PASS
+D2a,the operator reproduces the model-exact observation,DS06_20,||A*h - y_ideal|| = 0 (it is the noise by construction),PASS
+D2b,the candidate set covers the channel's energy,DS06_20,coverage=1.000000000  occupied inside=9 outside=0  Q=340,PASS
+D2c,the quantisation error is registered,DS06_20,max delay quant=0.3433 samples  max Doppler quant=0.4972 bins  DD phase<=1.0785 rad,PASS
+D2d,the physical-chain residual is registered,DS06_20,obs_residual_rel=1.215616 (the NTN round's deployable-vs-physical residual),PASS
+D2d,the DD-domain fidelity of the quantised target is registered,DS06_20,||H_quant - H_physical||/||H_physical|| = 0.386019 (-8.27 dB),PASS
+D3,the candidate set is reproducible from the registered constants,DS06_20,rebuilt from C.ntn.k_min/k_max/l_min/l_max: identical=1,PASS
+D3,POSITIVE CONTROL: the truth-derived set is rejected,DS06_20,the truth-derived set has 9 cells; it equals the registered set: 0 (it MUST be false),PASS
+D4b,the score is exact on the perfect estimate and reacts to a perturbation,DS06_20,perfect=0 zero=1 perturbed=0.01,PASS
+D2a,the AGGREGATE noise energy matches P*tau,40 cases,mean ratio=0.998753  the 4-sigma band is 0.026082  (min=0.788157 max=1.122521),PASS
+D4a,the scorer references no arm or engine function,the scorer's source,the forbidden identifiers found: 0,PASS

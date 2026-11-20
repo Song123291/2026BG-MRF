@@ -1,0 +1,4 @@
+path,status,source,notes
+01_algorithms/bgmrf_package,ACTIVE,,当前主算法包工作副本；与 20261120.zip 79/79 逐字节相同，MANIFEST_SHA256 77/77 覆盖 0 违反
+01_algorithms/BGMRF_ALGO_PACKAGE_20261120.zip,ACTIVE,,与解包目录逐字节一致的主版本快照
+90_archive/superseded_algorithms/BGMRF_ALGO_PACKAGE_20261113.zip,SUPERSEDED,BGMRF_ALGO_PACKAGE_20261113.zip,缺 modified_mrf/ 全部 16 个文件且违反清单 3 项；由 20261120 版取代

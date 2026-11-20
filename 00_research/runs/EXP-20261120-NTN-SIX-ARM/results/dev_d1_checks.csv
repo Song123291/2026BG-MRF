@@ -1,0 +1,33 @@
+the_group,the_check,the_case,the_detail,the_verdict
+D1a,the operator is identical to the frozen one,ci=111 snr=0,max|diff|=0,PASS
+D1a,the candidate grid is identical to the source one,ci=111 snr=0,hidx=1 k=1 l=1 edges=1,PASS
+D1a,the regenerated observation is identical to the delivered one,ci=111 snr=0,max|y diff|=0  |tau diff|=0,PASS
+D1a,the input hash equals the delivered one,ci=111 snr=0,9aff90a50e2522e2a5770ed54fa2211aa044fc70740745da09824121163cad7f,PASS
+D1b,"the estimate's byte hash (RECORDED, NOT GATED)",BG+MRF ci=111 snr=0,mine=0f0feb0943b70e330bbefb0a2889fc6ee25c34c7e8099463abc9f7a6367ad81f delivered=e56c2c9f42cdc4cba5cb96dd76cfcd035e8554e4bc4b6b504813821278504f4c,INFO
+D1c,the full-grid NMSE matches the delivered value,BG+MRF ci=111 snr=0,mine=0.17195986343718303 delivered=0.171959863437187 |dNMSE|=3.97e-15 |dB|=1.01e-13 dB wall=8.3s,PASS
+D1b,"the estimate's byte hash (RECORDED, NOT GATED)",BG ci=111 snr=0,mine=82143c9e88ea18eb67c903d59d18254281a03af6b3f17cc6bc2aee26828dc926 delivered=1846b0e3fbad139181b227331d0b72fb1d8c4553ed21f5f09a1989cfbbe98d72,INFO
+D1c,the full-grid NMSE matches the delivered value,BG ci=111 snr=0,mine=0.3378659860592631 delivered=0.3378659860592631 |dNMSE|=0 |dB|=0 dB wall=0.1s,PASS
+D1b,"the estimate's byte hash (RECORDED, NOT GATED)",HB-VBI ci=111 snr=0,mine=0deeb300b5eb6cd29aec7fc6e34237ee05e606205fbc498d9ac421d7af1418dd delivered=3f0bffbccc545e6c7f9461bfbe629027d9a6c538f815e2a6ece3f2c305436e5d,INFO
+D1c,the full-grid NMSE matches the delivered value,HB-VBI ci=111 snr=0,mine=0.23996045198949562 delivered=0.23996045198949562 |dNMSE|=0 |dB|=0 dB wall=9.8s,PASS
+D1b,"the estimate's byte hash (RECORDED, NOT GATED)",E-SBL ci=111 snr=0,mine=91a4f0cd7c9399a84779ef5bdcad774cc4019bd3c7f0182e9baefa07e10e9905 delivered=9e21862e5e957dfc3ec2fcabf8f28c6ae3a79c8a012c0a6b409763f880831514,INFO
+D1c,the full-grid NMSE matches the delivered value,E-SBL ci=111 snr=0,mine=0.24822813027446136 delivered=0.24822813027446136 |dNMSE|=0 |dB|=0 dB wall=0.3s,PASS
+D1b,"the estimate's byte hash (RECORDED, NOT GATED)",PC-SBL ci=111 snr=0,mine=6db1bc49468e78c667fdd84d56fcffb5daaf9d205debaebdfa961e530a403fe1 delivered=58eedbc5e6caf16c3000cea9de201fb8b7f8d77c505e557f4142ce173a605d2f,INFO
+D1c,the full-grid NMSE matches the delivered value,PC-SBL ci=111 snr=0,mine=0.55817978213804498 delivered=0.55817978213804509 |dNMSE|=1.11e-16 |dB|=8.88e-16 dB wall=2.1s,PASS
+D1b,"the estimate's byte hash (RECORDED, NOT GATED)",GMD-GAMP-SBL ci=111 snr=0,mine=f81b38789a0478db7445273d169c65f1ce5d9c519ae98f704b45ee05914f446a delivered=c1d90a6306d680a9fbd4df96d7b51cf8658fda8aa9a10d027eea8bd3db4be077,INFO
+D1c,the full-grid NMSE matches the delivered value,GMD-GAMP-SBL ci=111 snr=0,mine=0.43098300629257941 delivered=0.43087355088621487 |dNMSE|=0.000109 |dB|=0.0011 dB wall=0.8s,PASS
+D1a,the operator is identical to the frozen one,ci=112 snr=0,max|diff|=0,PASS
+D1a,the candidate grid is identical to the source one,ci=112 snr=0,hidx=1 k=1 l=1 edges=1,PASS
+D1a,the regenerated observation is identical to the delivered one,ci=112 snr=0,max|y diff|=0  |tau diff|=0,PASS
+D1a,the input hash equals the delivered one,ci=112 snr=0,12bfa50e751fa9ec2f1eb56805ffca3aa863c2a6ad2e51140f743e8e4f3686a1,PASS
+D1b,"the estimate's byte hash (RECORDED, NOT GATED)",BG+MRF ci=112 snr=0,mine=dc9e0cdd92f0c0f601d1d2fc338c7fbdf706c516ef91526dd1b9625b8ca0d049 delivered=715c1103366f35d09c1ae97cdfe4d6654edf5873417db9f946d9ab7e91ec6487,INFO
+D1c,the full-grid NMSE matches the delivered value,BG+MRF ci=112 snr=0,mine=0.20243054199361293 delivered=0.20243054199359806 |dNMSE|=1.49e-14 |dB|=3.2e-13 dB wall=8.5s,PASS
+D1b,"the estimate's byte hash (RECORDED, NOT GATED)",BG ci=112 snr=0,mine=733313c703c2ea771f9c538ae9662f3cb51633b6e9ce1ed82ff4eda8ec730cb8 delivered=d91e8a6718aff4447e920a80af7cab9b69f132afd5ac96df88bf06a647b27a77,INFO
+D1c,the full-grid NMSE matches the delivered value,BG ci=112 snr=0,mine=0.34133570574971239 delivered=0.34133570574971223 |dNMSE|=1.67e-16 |dB|=1.78e-15 dB wall=0.1s,PASS
+D1b,"the estimate's byte hash (RECORDED, NOT GATED)",HB-VBI ci=112 snr=0,mine=4fd9e9e418d5a11368c0d8452a6158180f0c1933916588d149af5928c165fe32 delivered=d4c9c287f9cda9a18f52250f7315791570b86125a48d08bbe50dabb93298d906,INFO
+D1c,the full-grid NMSE matches the delivered value,HB-VBI ci=112 snr=0,mine=0.27196499928158269 delivered=0.27196499928158269 |dNMSE|=0 |dB|=0 dB wall=7.9s,PASS
+D1b,"the estimate's byte hash (RECORDED, NOT GATED)",E-SBL ci=112 snr=0,mine=c39ea7ddd8050210f52a86b7d54eb0875c7eb6c06dfca4181e1a94d8a0843834 delivered=a5acbabdaa454ed6be8566485255b81cd8e03abe7052a4cafa4b248b1445c39c,INFO
+D1c,the full-grid NMSE matches the delivered value,E-SBL ci=112 snr=0,mine=0.27113609057552729 delivered=0.2711360905755274 |dNMSE|=1.11e-16 |dB|=8.88e-16 dB wall=0.4s,PASS
+D1b,"the estimate's byte hash (RECORDED, NOT GATED)",PC-SBL ci=112 snr=0,mine=dda7336b309e9746e78f65bdea917719609ad91372bd8918df4e2d699f704e76 delivered=7c2ebd771410620b457e5fc6c838d52392077661b6d88e4e6de6e0fe5b5e6cf2,INFO
+D1c,the full-grid NMSE matches the delivered value,PC-SBL ci=112 snr=0,mine=0.58857074063374382 delivered=0.58857074063374382 |dNMSE|=0 |dB|=0 dB wall=2.0s,PASS
+D1b,"the estimate's byte hash (RECORDED, NOT GATED)",GMD-GAMP-SBL ci=112 snr=0,mine=616d418e7a321df6b56815dd51db9d3d7c2ba7862d814bdfcfe724dedbd81f40 delivered=3999bc3ef085451b92e6cd67ab38decae864d3bf66c575b1aeb0cdc6f5da7da5,INFO
+D1c,the full-grid NMSE matches the delivered value,GMD-GAMP-SBL ci=112 snr=0,mine=0.48026944132846394 delivered=0.48022498222989773 |dNMSE|=4.45e-05 |dB|=0.000402 dB wall=0.8s,PASS

@@ -1,0 +1,5 @@
+old,new,note
+项目迁移/experiments/.../research/runs/,00_research/runs/,既有错误前缀：checks.txt 不在 项目迁移 下
+research/,00_research/,档案目录改名
+MRF_GAIN_MECHANISM_20261112,04_experiments/executed/MRF_GAIN_MECHANISM_20261112,轮次迁入 04_experiments/executed
+真实场景_NTN信道与参数落地执行指令_20261112.md,07_documents/真实场景_NTN信道与参数落地执行指令_20261112.md,根目录指令文档迁入 07_documents

@@ -1,0 +1,65 @@
+﻿entry,kind,files,bytes,newest_mtime
+.agents,dir,36,281482,2026-11-13 13:57:27
+.btsgm_venv,dir,3114,100170445,2026-11-12 11:08:30
+.claude,dir,50,357157,2026-11-20 17:23:34
+00_research,dir,234,20399704,2026-11-20 17:24:05
+01_algorithms,dir,81,856817,2026-11-20 17:23:14
+02_channels,dir,518,49414812,2026-11-20 17:23:14
+03_data,dir,1,2404,2026-11-20 17:23:14
+04_experiments,dir,715,48043636,2026-11-20 17:23:14
+05_results,dir,355,31014441,2026-11-20 17:23:14
+06_references,dir,17,13214168,2026-11-20 17:23:14
+07_documents,dir,834,269457366,2026-11-19 23:09:45
+08_tools,dir,7,17359,2026-10-12 12:02:11
+90_archive,dir,1,202426,2026-11-13 16:23:56
+99_quarantine,dir,918,941563356,2026-11-11 17:23:02
+LAYOUT.md,file,5,15772,2026-11-20 17:23:52
+MRF_GAIN_MECHANISM_20261112,junction,0,0,
+OTFS_PREFLIGHT_SCRATCH,junction,0,0,
+STCS2D_REPRO_20261111,junction,0,0,
+STCS2D_REPRO_V2_20261112,junction,0,0,
+_aniso_calib_neutral,junction,0,0,
+_aniso_calib_scratch,junction,0,0,
+_c3750conv,junction,0,0,
+_channel_summary_tools,dir,6749,270467077,2026-11-11 18:02:20
+_ext_neutral_cwd,junction,0,0,
+_ns_pre_scratch,junction,0,0,
+_ns_s1_scratch,junction,0,0,
+_ns_s2_scratch,junction,0,0,
+_ns_s3_scratch,junction,0,0,
+_ns_seed_scratch,junction,0,0,
+_onl_scratch,junction,0,0,
+_ppt_work,junction,0,0,
+_qa_scratch_figs,junction,0,0,
+_scratch_2dtcs,junction,0,0,
+_verify_scratch_20261012,junction,0,0,
+after_reboot.ps1,file,5,15772,2026-11-20 17:23:52
+channel_heatmaps_20261028,junction,0,0,
+channel_rerun_20261026,junction,0,0,
+channel_research_integer_20261026,junction,0,0,
+channel_tdlc_B_final_20261111,junction,0,0,
+channel_tdlc_B_physical_20261111,junction,0,0,
+channel_tdlc_Bplus_cluster_20261111,junction,0,0,
+channel_tdlc_angle_aware_dd_20261111,junction,0,0,
+channel_tdlc_fractional_heatmap_20261111,junction,0,0,
+channel_tdlc_joint_cluster_20261111,junction,0,0,
+channel_tdlc_pertap_doppler_20261110,junction,0,0,
+channel_tdlc_physical_expansion_20261110,junction,0,0,
+channel_tdlc_ray_doppler_20261110,junction,0,0,
+channel_tdlc_ray_fractional_quick_20261111,junction,0,0,
+channel_tdlc_tapdoppler_integral_20261110,junction,0,0,
+eva_physical_validation_20261028,junction,0,0,
+eva_pq_audit_20261029,junction,0,0,
+eva_pq_channel_figs_20261102,junction,0,0,
+eva_pq_five_arm_20261028,junction,0,0,
+eva_pq_four_arm_audit_20261030,junction,0,0,
+eva_pq_plot_delivery_20261030,junction,0,0,
+fw04_refreeze_check.ps1,file,5,15772,2026-11-20 17:23:52
+perfwork,junction,0,0,
+research,junction,0,0,
+results,junction,0,0,
+tmp_pdfread,junction,0,0,
+verify_audit_manifest.ps1,file,5,15772,2026-11-20 17:23:52
+verify_migration_sha.ps1,file,5,15772,2026-11-20 17:23:52
+开题报告,junction,0,0,
+项目迁移,dir,318911,81774601816,2026-11-16 12:16:34

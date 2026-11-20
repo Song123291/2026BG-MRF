@@ -1,0 +1,90 @@
+experiment_id: "EXP-20261112-MRF-GAIN-MECH"
+frozen_on: "2026-11-12"
+
+# ---- 回溯登记声明 ----
+# 本快照为 2026-11-13 初始化时**事后重建**，不是执行当时的连续冻结。
+# 执行当时的协议冻结件是原始轮次的 PROTOCOL.md 与 results_full/source_sha256.csv。
+# 登记时未修改原始轮次任何文件。
+snapshot_provenance: "RECONSTRUCTED_POST_HOC_2026-11-13"
+reconstructed_from:
+  - "04_experiments/executed/MRF_GAIN_MECHANISM_20261112/PROTOCOL.md"
+  - "04_experiments/executed/MRF_GAIN_MECHANISM_20261112/results_full/configs.csv"
+  - "04_experiments/executed/MRF_GAIN_MECHANISM_20261112/results_full/samples.csv"
+  - "04_experiments/executed/MRF_GAIN_MECHANISM_20261112/results_full/source_sha256.csv"
+
+# ---- 16 项必填 ----
+algorithm_version: "ALG-MRF-GAIN-MECH-v1.0"
+channel_model: "7 scenes: SYNTH_CLUSTER / SYNTH_SHUFFLED / ETU9_SPECULAR_GRID / ETU9_SPECULAR_FRAC / ETU9_CLASSICAL_TF / PROJECT_PATCH / PROJECT_SHUFFLED"
+dataset: "in-round synthetic + ETU9 (TS36.104 B.2-3) + project TDL-C patch (21x40 signed-Doppler)"
+snr_range: "-10, 0, 10 dB (per-observation SNR calibrated by per-observed-sample energy, NOT the disputed paper SNR label)"
+seeds:
+  synthetic_and_etu_eval: "20001-20016"
+  project_patch_eval: "151-166"
+  training_set: "NOT_ENUMERATED_IN_DELIVERED_ARTIFACTS (see OI-005)"
+n_channels:
+  train: 16
+  eval: 16
+split:
+  tuning: "training channels used for alpha/variance calibration (seed range not enumerated in delivered artifacts; project train = TEST_c111-c126)"
+  holdout: "evaluation channels (project eval = TEST_c151-c166; synthetic/ETU seeds 20001-20016)"
+initialization:
+  note: "alpha 由二分法校准到中性 BP 平均边缘；活跃方差由训练集拟合；beta 固定 0.4"
+  paper_arm: "alpha=0.4, beta=0.4, variance=1"
+learning_mode:
+  alpha_cal_method: "learned_offline__bisection_to_neutral_bp_marginal"
+  active_variance: "learned_offline__training_set_fit"
+  beta: "fixed"
+  alpha_paper_arm: "fixed"
+max_iter:
+  outer: 30
+  inner_bp: 150
+stopping_tol:
+  bp_tol: "budget-limited; BP non-convergence count recorded (7207) and NOT claimed as exact posterior"
+metrics:
+  - name: "NMSE_dB"
+    definition: "10*log10(sum|x-xhat|^2 / sum|x|^2)"
+    direction: "lower is better"
+    normalization: "per-scene ground truth energy"
+  - name: "paired_gain_db"
+    definition: "NMSE_dB(control) - NMSE_dB(treatment)"
+    direction: "POSITIVE favours MRF / correct graph"
+    normalization: "same channel instance, paired"
+  - name: "excess_neighbour_activity"
+    definition: "P(neighbour active | this active) - P(active), K99 mask"
+    direction: "larger = more structure"
+baselines:
+  - id: "PAPER_MRF"
+    identity: "paper alpha=beta=0.4, variance=1"
+    source: "04_experiments/executed/MRF_GAIN_MECHANISM_20261112/PROTOCOL.md"
+  - id: "BG_SAME_UNARY"
+    identity: "independent BG, same unary field"
+    source: "04_experiments/executed/MRF_GAIN_MECHANISM_20261112/PROTOCOL.md"
+  - id: "BG_MARGINAL_MATCH"
+    identity: "independent BG, same per-node prior BP marginal"
+    source: "04_experiments/executed/MRF_GAIN_MECHANISM_20261112/PROTOCOL.md"
+  - id: "BG_TRAIN_CAL"
+    identity: "BG calibrated on training channels"
+    source: "04_experiments/executed/MRF_GAIN_MECHANISM_20261112/PROTOCOL.md"
+  - id: "MRF_TRAIN_CAL"
+    identity: "MRF, alpha calibrated to the same training activity rate and variance"
+    source: "04_experiments/executed/MRF_GAIN_MECHANISM_20261112/PROTOCOL.md"
+  - id: "MRF_WRONG_EDGES"
+    identity: "MRF with a fixed randomly permuted graph (NEGATIVE CONTROL)"
+    source: "04_experiments/executed/MRF_GAIN_MECHANISM_20261112/PROTOCOL.md"
+environment:
+  os: "Windows 11 Pro 10.0.26200"
+  matlab: "R2023b (<MATLAB>/bin/matlab.exe)"
+  python: "used only for analyze_results.py (post-processing)"
+  hardware: "not recorded in the round"
+git_commit: "NOT_A_GIT_REPO"
+git_commit_note: "<WORKTREE> 不是 git 仓库；代码身份由 results_full/source_sha256.csv 承担"
+
+parameters:
+  alpha_paper: 0.4
+  beta_paper: 0.4
+  alpha_cal_method: "bisection_to_neutral_bp_marginal"
+  bp_budget_main: 150
+  n_train_channels: 16
+  n_eval_channels: 16
+
+config_hash: 0a43d9b7ab6b937d416267012013f7936bfcb6a8550356e43e0988682b446481

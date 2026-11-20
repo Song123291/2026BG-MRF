@@ -1,0 +1,79 @@
+experiment_id: "EXP-20261112-NTN-SCENARIO"
+frozen_on: "2026-11-12"
+
+# ---- 回溯登记声明 ----
+# 本快照为 2026-11-13 初始化时**事后重建**，不是执行当时的连续冻结。
+# 执行当时的权威冻结件是原始轮次的 protocol/ 目录（FROZEN_SHA256.csv / CONFIG.json / SEEDS.csv）。
+# 登记时未修改原始轮次任何文件。
+snapshot_provenance: "RECONSTRUCTED_POST_HOC_2026-11-13"
+reconstructed_from:
+  - "项目迁移/experiments/NTN_SCENARIO_CHANNEL_IMPLEMENTATION_20261112/protocol/CONFIG.json"
+  - "项目迁移/experiments/NTN_SCENARIO_CHANNEL_IMPLEMENTATION_20261112/parameters.csv"
+  - "项目迁移/experiments/NTN_SCENARIO_CHANNEL_IMPLEMENTATION_20261112/protocol/SEEDS.csv"
+  - "项目迁移/experiments/NTN_SCENARIO_CHANNEL_IMPLEMENTATION_20261112/protocol/ENVIRONMENT.json"
+
+# ---- 16 项必填 ----
+algorithm_version: "ALG-NTN-CDL-B-CHANNEL-v1.0"
+channel_model: "NTN-CDL-B (TR 38.811 V15.4.0 Sec.6.9.1 Table 6.9.1-2, p89); 4 clusters x 20 rays"
+dataset: "generated in-round; 512 short PDP records + 16 main physical conditions"
+snr_range: "not applicable (channel realisation round; noise diagnostics separate: THIS_ROUND_NOISE 4 bases)"
+seeds:
+  main_physical_conditions: "612012001-612012016"
+  short_pdp_records: "612013001-612013512"
+  noise_diagnostics: "612014001-612014004"
+n_channels:
+  train: 0
+  eval: 16
+split:
+  tuning: "none__physical_channel_realisation_round__no_tuning_set"
+  holdout: "612012001-612012016__main_physical_conditions"
+initialization:
+  note: "本轮不学习任何参数；大尺度参数按标准/研究设计固定"
+  profile: "NTN-CDL-B reference profile (4 clusters, cASD=0, cASA=15, cZSD=0, cZSA=7, XPR=10 dB)"
+learning_mode:
+  note: "no learnable parameter in this round"
+max_iter:
+  outer: 0
+  inner: 0
+stopping_tol:
+  note: "确定性生成，无迭代；判据为 ACCEPTANCE.md 中逐项容差"
+metrics:
+  - name: "RMS_delay_spread_s"
+    reference: "TR 38.811 Table 6.7.2-2a median 10^-7.34 s"
+    tolerance: "1e-12 relative"
+  - name: "RMS_azimuth_spread_deg"
+    reference: "10^1.48 deg"
+    tolerance: "3.0 deg"
+  - name: "RMS_zenith_spread_deg"
+    reference: "10^1.44 deg"
+    tolerance: "3.0 deg"
+  - name: "per_cluster_power_mean_deviation_dB"
+    reference: "TR 38.811 Table 6.9.1-2"
+    tolerance: "1 dB over 512 short records"
+baselines:
+  - id: "TR38.811_TABLE_6.9.1-2"
+    identity: "external_standard"
+    source: "3GPP TR 38.811 V15.4.0, p89"
+    sha256: "BE9E45BB72D631B1136C923AB9946D49B65D58C69F3FF3784BFFF14B31CD21D1"
+  - id: "TR38.811_TABLE_6.7.2-2a"
+    identity: "external_standard"
+    source: "3GPP TR 38.811 V15.4.0, p64"
+    sha256: "BE9E45BB72D631B1136C923AB9946D49B65D58C69F3FF3784BFFF14B31CD21D1"
+environment:
+  os: "Windows 11 Pro 10.0.26200, win64"
+  matlab: "23.2.0.2365128 (R2023b) at <MATLAB>/bin/matlab.exe"
+  python: "n/a (MATLAB round)"
+  hardware: "not recorded in the round's ENVIRONMENT.json beyond platform win64"
+  toolboxes: "5G Toolbox 23.2 and others (full list in protocol/ENVIRONMENT.json)"
+git_commit: "NOT_A_GIT_REPO"
+git_commit_note: "<WORKTREE> 不是 git 仓库；版本身份由 protocol/FROZEN_SHA256.csv (36 files) 承担"
+
+parameters:
+  carrier_frequency_hz: 2000000000
+  satellite_altitude_m: 600000
+  satellite_orbit_speed_mps: 7562.2
+  earth_radius_m: 6371000
+  speed_of_light_mps: 299792458
+  elevation_deg: 50
+
+config_hash: 11050b9541f072f20d803ce203428419b9cb27a890e1726f270118bffdfcf526

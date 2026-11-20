@@ -1,0 +1,92 @@
+﻿from,to,status,category,note,files,bytes
+research,00_research,MOVED,ACTIVE,研究档案唯一事实源；ralib 支持 00_research 与 research 双名,224,999011
+BGMRF_ALGO_PACKAGE_20261113,01_algorithms\bgmrf_package,MOVED,ACTIVE,当前主算法包工作副本（与 20261120.zip 逐字节一致）,79,599600
+BGMRF_ALGO_PACKAGE_20261120.zip,01_algorithms\BGMRF_ALGO_PACKAGE_20261120.zip,MOVED,ACTIVE,与工作副本 79/79 相同、清单 77/77 覆盖 0 违反,1,256257
+BGMRF_ALGO_PACKAGE_20261113.zip,90_archive\superseded_algorithms\BGMRF_ALGO_PACKAGE_20261113.zip,MOVED,SUPERSEDED,缺 modified_mrf/ 且违反清单 3 项,1,202426
+channel_tdlc_B_final_20261111,02_channels\synthetic\tdlc\channel_tdlc_B_final_20261111,MOVED,ACTIVE,TDL-C B 场景最终轮,29,673256
+channel_tdlc_B_physical_20261111,02_channels\synthetic\tdlc\channel_tdlc_B_physical_20261111,MOVED,ACTIVE,TDL-C B 物理扩展轮,35,2157397
+channel_tdlc_Bplus_cluster_20261111,02_channels\synthetic\tdlc\channel_tdlc_Bplus_cluster_20261111,MOVED,ACTIVE,簇内结构轮,25,5182759
+channel_tdlc_angle_aware_dd_20261111,02_channels\synthetic\tdlc\channel_tdlc_angle_aware_dd_20261111,MOVED,ACTIVE,角度感知整数 DD 轮,33,1807021
+channel_tdlc_joint_cluster_20261111,02_channels\synthetic\tdlc\channel_tdlc_joint_cluster_20261111,MOVED,ACTIVE,联合时延-多普勒轮,35,13500095
+channel_tdlc_ray_integer_delivery_20261111,02_channels\synthetic\tdlc\channel_tdlc_ray_integer_delivery_20261111,MOVED,ACTIVE,射线整数多普勒交付轮,6,408487
+channel_tdlc_pertap_doppler_20261110,02_channels\synthetic\doppler\channel_tdlc_pertap_doppler_20261110,MOVED,ACTIVE,逐抽头多普勒谱扩展轮,21,1064130
+channel_tdlc_ray_doppler_20261110,02_channels\synthetic\doppler\channel_tdlc_ray_doppler_20261110,MOVED,ACTIVE,射线多普勒轮,42,1849389
+channel_tdlc_tapdoppler_integral_20261110,02_channels\synthetic\doppler\channel_tdlc_tapdoppler_integral_20261110,MOVED,ACTIVE,逐抽头区间积分轮,32,1649331
+channel_tdlc_fractional_heatmap_20261111,02_channels\synthetic\fractional_grid\channel_tdlc_fractional_heatmap_20261111,MOVED,ACTIVE,分数多普勒热力图轮,41,2333476
+channel_tdlc_ray_fractional_quick_20261111,02_channels\synthetic\fractional_grid\channel_tdlc_ray_fractional_quick_20261111,MOVED,ACTIVE,射线分数多普勒快速轮,35,2035791
+channel_heatmaps_20261028,02_channels\synthetic\fractional_grid\channel_heatmaps_20261028,MOVED,ACTIVE,DD 热力图与 SCM 抽取轮,64,3698327
+channel_research_integer_20261026,02_channels\synthetic\integer_grid\channel_research_integer_20261026,MOVED,ACTIVE,整数时延-多普勒研究轮,13,325807
+channel_rerun_20261026,02_channels\synthetic\integer_grid\channel_rerun_20261026,MOVED,ACTIVE,整数网格重跑轮,16,1992368
+channel_tdlc_physical_expansion_20261110,02_channels\physical\ntn_cdl_b\channel_tdlc_physical_expansion_20261110,MOVED,ACTIVE,物理场景信道扩展轮,53,5348234
+eva_pq_channel_figs_20261102,02_channels\figures\eva_pq_channel_figs_20261102,MOVED,ACTIVE,通道 DD 真值图件交付,15,3175459
+eva_pq_plot_delivery_20261030,05_results\figures\eva_pq_plot_delivery_20261030,MOVED,ACTIVE,EVA NMSE 诊断图件交付,11,1744993
+eva_pq_audit_20261029,04_experiments\active\eva_pq_audit_20261029,MOVED,UNKNOWN,EVA P<Q 审计轮；未按协议复核（OI-001）,261,16348018
+eva_pq_five_arm_20261028,04_experiments\active\eva_pq_five_arm_20261028,MOVED,UNKNOWN,EVA P<Q 五臂轮；未按协议复核（OI-001）,171,2851135
+eva_pq_four_arm_audit_20261030,04_experiments\active\eva_pq_four_arm_audit_20261030,MOVED,UNKNOWN,EVA P<Q 四臂复核轮；未按协议复核（OI-001）,28,7268292
+eva_physical_validation_20261028,04_experiments\active\eva_physical_validation_20261028,MOVED,UNKNOWN,EVA 物理验证轮；未按协议复核（OI-001）,104,18567012
+MRF_GAIN_MECHANISM_20261112,04_experiments\executed\MRF_GAIN_MECHANISM_20261112,MOVED,ACTIVE,MRF 收益机制六臂受控对照（档案状态 EXECUTED）,41,1539017
+STCS2D_REPRO_20261111,04_experiments\superseded\STCS2D_REPRO_20261111,MOVED,SUPERSEDED,2D TCS 复现 V1；V2 严格版已撤回 V1 结论,51,823850
+STCS2D_REPRO_V2_20261112,04_experiments\active\STCS2D_REPRO_V2_20261112,MOVED,ACTIVE,2D TCS 复现 V2（严格版）,58,644983
+results,05_results\topics,MOVED,ACTIVE,对外结果汇总（5 个专题目录）,334,28589874
+preview_3750Hz_20261027.png,05_results\figures\preview_3750Hz_20261027.png,MOVED,ACTIVE,3750 Hz 收敛预览图,1,101443
+tdlc3750_gain_20261027.png,05_results\figures\tdlc3750_gain_20261027.png,MOVED,ACTIVE,3750 Hz 增益图,1,57487
+tdlc3750_nmse_20261027.png,05_results\figures\tdlc3750_nmse_20261027.png,MOVED,ACTIVE,3750 Hz NMSE 图,1,75098
+preview_original_plan,05_results\previews\preview_original_plan,MOVED,REFERENCE_ONLY,原始方案预览图（开题答辩引用）,6,444270
+preview_current_channel,02_channels\previews\preview_current_channel,MOVED,ACTIVE,当前信道三维/热力预览,5,278169
+preview_channel_surface_20261026,02_channels\previews\preview_channel_surface_20261026,MOVED,ACTIVE,信道面预览与作图数据,12,1923494
+tmp_pdfread,06_references\papers\extracted_text,MOVED,REFERENCE_ONLY,论文正文抽取文本,13,530877
+_scratch_ext_audit/walter2020.pdf,06_references\papers\walter2020.pdf,MOVED,REFERENCE_ONLY,Walter2020 原文 PDF（误置于 scratch，须保留）,1,12470994
+_scratch_ext_audit/walter2020.txt,06_references\papers\extracted_text\walter2020.txt,MOVED,REFERENCE_ONLY,Walter2020 抽取文本,1,171145
+_scratch_ext_audit/walter_page.html,06_references\papers\walter_page.html,MOVED,REFERENCE_ONLY,Walter2020 网页存档,1,38811
+_scratch_ext_audit,99_quarantine\_scratch_ext_audit,MOVED,SCRATCH,已取出 Walter2020 文献后剩余的审计草稿,160,86139032
+开题报告,07_documents\开题报告,MOVED,ACTIVE,开题报告与答辩材料,704,221355548
+_ppt_work,07_documents\开题答辩PPT,MOVED,ACTIVE,开题答辩 PPT 构建脚本与成品 out.pptx,126,48056899
+六算法_TDLC_修复版重跑执行指令_20261111.md,07_documents\六算法_TDLC_修复版重跑执行指令_20261111.md,MOVED,ACTIVE,研究者指令（档案按 SHA 引用，需同步改引用）,1,8866
+分数时延多普勒与二维MRF研究建议_20261119.md,07_documents\分数时延多普勒与二维MRF研究建议_20261119.md,MOVED,ACTIVE,研究建议书,1,10634
+嵌入式导频代码与公式_20261116.md,07_documents\嵌入式导频代码与公式_20261116.md,MOVED,ACTIVE,嵌入式导频公式文档,1,7057
+真实场景_NTN信道与参数落地执行指令_20261112.md,07_documents\真实场景_NTN信道与参数落地执行指令_20261112.md,MOVED,ACTIVE,研究者指令（档案按 SHA 引用，需同步改引用）,1,18362
+finalize_junction.ps1,08_tools\finalize_junction.ps1,MOVED,ACTIVE,目录联接构建脚本（带 BOM）,1,2126
+scan_c.ps1,08_tools\scan_c.ps1,MOVED,ACTIVE,C 盘路径扫描脚本（带 BOM）,1,1773
+freeze_inputs_check.ps1,08_tools\freeze_inputs_check.ps1,MOVED,ACTIVE,冻结输入自检脚本（纯 ASCII）,1,3575
+fw04_refreeze_check.ps1,08_tools\fw04_refreeze_check.ps1,MOVED,ACTIVE,FW04 重冻结自检（纯 ASCII）,1,2893
+fw05_launch_manifest_check.ps1,08_tools\fw05_launch_manifest_check.ps1,MOVED,ACTIVE,FW05 启动清单自检（纯 ASCII）,1,3121
+verify_audit_manifest.ps1,08_tools\verify_audit_manifest.ps1,MOVED,ACTIVE,迁移清单对账脚本（纯 ASCII）,1,1648
+verify_migration_sha.ps1,08_tools\verify_migration_sha.ps1,MOVED,ACTIVE,冻结契约对账脚本（纯 ASCII）,1,2223
+项目迁移,,KEEP,ACTIVE,锚定项：C 盘 Junction 目标 + 六臂实验按内容查找 experiments + 冻结契约所在；不移动不改名,0,0
+.btsgm_venv,,KEEP,ACTIVE,锚定项：Python 虚拟环境含绝对路径，移动即失效,0,0
+.claude,,KEEP,ACTIVE,锚定项：Skill 与工装配置,0,0
+.agents,,KEEP,ACTIVE,锚定项：另一套 skills 目录,0,0
+_channel_summary_tools,,KEEP,ACTIVE,锚定项：内含 site-packages 的 Python 环境,0,0
+_c3750conv,,KEEP,ACTIVE,锚定项：指向 项目迁移/experiments 的联接,0,0
+research,00_research,LINK_PENDING,ACTIVE,旧名兼容联接：research/ 仍可解析,0,0
+_aniso_calib_neutral,99_quarantine\_aniso_calib_neutral,MOVED,SCRATCH,空目录,0,0
+_aniso_calib_scratch,99_quarantine\_aniso_calib_scratch,MOVED,SCRATCH,各向异性校准草稿,43,14212074
+_descr_scratch,99_quarantine\_descr_scratch,MOVED,SCRATCH,描述子草稿,6,30867
+_descr_scratch2,99_quarantine\_descr_scratch2,MOVED,SCRATCH,描述子草稿 2,22,19073
+_ext_neutral_cwd,99_quarantine\_ext_neutral_cwd,MOVED,SCRATCH,空目录,0,0
+_gates_neutral,99_quarantine\_gates_neutral,MOVED,SCRATCH,空目录,0,0
+_mchk_tmp,99_quarantine\_mchk_tmp,MOVED,SCRATCH,临时检查脚本,1,346
+_ns_pre_scratch,99_quarantine\_ns_pre_scratch,MOVED,SCRATCH,NS 预实验草稿,6,42917
+_ns_s1_scratch,99_quarantine\_ns_s1_scratch,MOVED,SCRATCH,NS S1 草稿,50,22220939
+_ns_s2_scratch,99_quarantine\_ns_s2_scratch,MOVED,SCRATCH,NS S2 草稿,56,537731973
+_ns_s3_scratch,99_quarantine\_ns_s3_scratch,MOVED,SCRATCH,NS S3 草稿,30,191570311
+_ns_seed_scratch,99_quarantine\_ns_seed_scratch,MOVED,SCRATCH,种子扫描草稿与 token 转储,12,12899286
+_onl_scratch,99_quarantine\_onl_scratch,MOVED,SCRATCH,在线轮草稿,34,2799288
+_qa_scratch_figs,99_quarantine\_qa_scratch_figs,MOVED,SCRATCH,图件 QA 草稿,22,35895
+_sblval_scratch,99_quarantine\_sblval_scratch,MOVED,SCRATCH,SBL 验证草稿,3,1403
+_scrapec,99_quarantine\_scrapec,MOVED,SCRATCH,中间统计转储,2,438432
+_scratch_2dtcs,99_quarantine\_scratch_2dtcs,MOVED,SCRATCH,2D TCS 论文文本草稿,1,28407
+_seedchk,99_quarantine\_seedchk,MOVED,SCRATCH,种子检查草稿,2,2822
+_verify_scratch_20261012,99_quarantine\_verify_scratch_20261012,MOVED,SCRATCH,验证草稿,14,846197
+_chk2.py,99_quarantine\_chk2.py,MOVED,SCRATCH,临时检查脚本,1,1079
+_iso_aniso.py,99_quarantine\_iso_aniso.py,MOVED,SCRATCH,临时脚本,1,992
+_ss.py,99_quarantine\_ss.py,MOVED,SCRATCH,临时脚本,1,511
+_vg.py,99_quarantine\_vg.py,MOVED,SCRATCH,临时脚本,1,254
+_vg2.py,99_quarantine\_vg2.py,MOVED,SCRATCH,临时脚本,1,1113
+_vg3.py,99_quarantine\_vg3.py,MOVED,SCRATCH,临时脚本,1,1402
+after_reboot.ps1,99_quarantine\after_reboot.ps1,MOVED,SCRATCH,无 BOM 且含中文注释，PS 5.1 下解析失败（记忆已记录）,1,2864
+perfwork,99_quarantine\perfwork,MOVED,SCRATCH,性能探针临时脚本,9,9249
+OTFS_PREFLIGHT_SCRATCH,99_quarantine\OTFS_PREFLIGHT_SCRATCH,MOVED,SCRATCH,OTFS 预检草稿,39,60072011
+项目迁移/_TRASH_quarantine_20261010,99_quarantine\migration_trash_20261010,MOVED,SCRATCH,迁移期隔离区,396,12454104
+_channel_summary_work,02_channels\tools\channel_summary,MOVED,ACTIVE,通道摘要复现工具,5,7944
+项目迁移/experiments/BGMRF_LEO_NTN_OTFS_20261109/standard,06_references/standards/3gpp_tr38811_38901,MOVED,REFERENCE_ONLY,TR 38.811 f40 与 TR 38.901 e00/e30 原文、抽取文本与表格产物,20,33948677

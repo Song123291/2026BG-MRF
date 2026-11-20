@@ -1,0 +1,96 @@
+experiment_id: "EXP-20261120-NTN-SIX-ARM"
+frozen_on: "2026-11-20"
+
+# ---- 16 项必填（references/parameter-consistency.md）----
+algorithm_version: "ALG-SIXARM-REPAIRED-v1.0"
+channel_model: "NTN-CDL-B (TR 38.811 V15.4.0 Sec.6.9.1 Table 6.9.1-2, p89), 4 clusters x 20 rays, S-band LEO downlink; OTFS reduced-CP; DD grid 128 Doppler rows x 1024 delay columns; df = 15 kHz; dnu = 117.1875 Hz; dtau = 65.104167 ns; the public satellite Doppler is applied at the transmitter and COMPENSATED at the receiver (IDEAL_CFO = perfect Doppler knowledge, TIV-006)"
+dataset: "项目迁移/experiments/NTN_SCENARIO_CHANNEL_IMPLEMENTATION_20261112/data/cases/*.mat (40 cases) + the QPSK observation regenerated from that round's frozen config and seeds (only MAIN01 is on disk; the other 39 are regenerated and bit-compared against it)"
+snr_range: "0:10:20 dB (DD-grid occupied-cell SNR; the NTN round's registered noise points)"
+seeds:
+  channel_reused_from_EXP_20261112_NTN_SCENARIO: "612012001-612012016"
+  observation_qpsk: "612512001-612512040"
+  noise_draws: "TBD_DEV (must avoid the consumed and reserved intervals in the NTN round's protocol/SEEDS.csv)"
+n_channels:
+  train: 0
+  eval: 40
+split:
+  tuning: "none__the arm hyper-parameters are frozen and are NOT tuned on this channel"
+  holdout: "612012001-612012016__the 40 NTN cases (16 main seeds reused by the SPEED and DS sensitivity cases); every arm sees every case"
+initialization:
+  mrf_eta: 0.4
+  mrf_beta: 0.3
+  v3_beta: 0.5
+  v3_b: 0.01
+  v3_a: 1
+  gmd_a: 1
+  gmd_b: 1e-8
+  es_nu: 1
+  es_theta: 0.01
+  es_kappa: 0.3
+  note: "the per-arm full initialisation is governed by ALG-SIXARM-REPAIRED-v1.0's initialisation table and each arm's own config file; the values above are the source defaults of the per-arm configs"
+learning_mode:
+  sixarm_gmd_alpha: "learned (EM)"
+  sixarm_mrf_field: "learned (M step)"
+  note: "the noise variance tau is KNOWN and is never learned; every other arm's hyper-parameter is frozen"
+max_iter:
+  outer: 30
+  inner: 30
+stopping_tol:
+  bp_tol: 1e-6
+  outer_tol: 1e-6
+  note: "the per-arm stopping rules are the baseline's own; the MRF arm additionally has a per-component stability gate and a closing undamped residual check"
+metrics:
+  - "linear NMSE on the full 128x1024 grid (the estimate is zero outside the candidate cells)"
+  - "NMSE_dB = 10*log10(linear NMSE)"
+  - "paired gain in dB (reference minus treatment, the same channel)"
+  - "occupied-cell NMSE (secondary; the cells carrying 99 % of the true energy)"
+  - "K99 (a structure quantity, NOT a performance metric)"
+  - "wall clock per arm per case"
+baselines:
+  - id: "BG+MRF"
+    algorithm_id: "MCL_CLOSED_LOOP_V1"
+    engine: "MRF_CLOSED_LOOP_REPAIR_20261111/src/mcl_arm.m (closed-loop repair)"
+  - id: "BG"
+    algorithm_id: "UAMP_BG_EMV"
+    engine: "FROZEN tud_solve.m"
+  - id: "HB-VBI"
+    algorithm_id: "HB_CANDIDATE_BC"
+    engine: "CONTINUOUS_REPAIR_V3_20261110/src/v3_hb_*.m (closed_joint_bc)"
+  - id: "E-SBL"
+    algorithm_id: "UAMP_NIGPRIOR"
+    engine: "FROZEN fun5_nigprior_uamp_v2.m"
+  - id: "PC-SBL"
+    algorithm_id: "PC_CANDIDATE_UAMPE"
+    engine: "CONTINUOUS_REPAIR_V3_20261110/src/v3_pc_*.m (uamp E step + exact MAP M step)"
+  - id: "GMD-GAMP-SBL"
+    algorithm_id: "GMD_GAMP_SBL"
+    engine: "FROZEN fun1_gmd_gamp_sbl_v2.m"
+environment:
+  os: "Windows 11 Pro 10.0.26200, win64"
+  matlab: "23.2.0.2365128 (R2023b) at <MATLAB>/bin/matlab.exe"
+  python: "n/a (MATLAB round; the archive scripts use the project venv)"
+  hardware: "TBD_DEV (must be recorded before MAIN; the wall clock is a reported metric)"
+git_commit: "NOT_A_GIT_REPO"
+git_commit_note: "<WORKTREE> 不是 git 仓库（OI-004）；本轮的身份由 source_sha256.csv 承担"
+
+# 实际取值：每个键必须登记在 00_research/PARAMETER_REGISTRY.yaml 中
+# 键名即参数名；初值不得冒充固定值（可学习项另在 learning_mode 标注）
+parameters:
+  sixarm_outer_budget: 30
+  sixarm_tau_rule: "tau = norm(A*h)^2/P * 10^(-SNR/10); the complex noise variance is KNOWN, never learned, never re-drawn"
+  sixarm_gmd_alpha: "learned_by_EM"
+  sixarm_mrf_field: "learned_by_mstep"
+  ntn_grid_N: 128
+  ntn_grid_M: 1024
+  ntn_Q_candidates: "TBD_DEV (the RULE is frozen in card §6; the number is computed by DEV and must not be derived from the truth)"
+  ntn_P_pilots: "TBD_DEV"
+  observation_doppler_condition: "IDEAL_CFO"
+  common_doppler_f_sat_hz: 29637.220476
+  carrier_frequency_hz: 2000000000
+  satellite_altitude_m: 600000
+  satellite_orbit_speed_mps: 7562.2
+  earth_radius_m: 6371000
+  speed_of_light_mps: 299792458
+  elevation_deg: 50
+
+config_hash: d515b6c3e698511d68ef00f88f8158d69eac4588dbf2c9edf0fbaf53aca03db5
