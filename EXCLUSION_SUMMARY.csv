@@ -1,0 +1,68 @@
+﻿scope,decision,decision_class,reason,files,bytes
+rule,DENY,denied_dir,冻结生产件 current_program_r2 与 176 个历史轮次，约 76 GB,318891,81740653139
+rule,DENY,not_allowlisted,顶层不在允许清单内,4347,211701668
+rule,DENY,denied_dir,Python 虚拟环境（含绝对路径与第三方包）,3114,100170445
+rule,DENY,denied_ext,扩展名 .pyc：编译缓存,2295,58704143
+rule,DENY,denied_dir,待确认删除区,698,44041028
+rule,ALLOW,研究档案（唯一事实源）,位于允许清单目录 00_research,493,3753234
+rule,ALLOW,未登记轮次,位于允许清单目录 04_experiments,417,8252100
+rule,ALLOW,信道模型族,位于允许清单目录 02_channels,394,14079313
+rule,DENY,scratch_dir,目录名含 '_work'，属工作/缓存区,352,153697563
+rule,ALLOW,项目文档,位于允许清单目录 07_documents,285,57068294
+rule,DENY,denied_ext,扩展名 .mat：MATLAB 数据（默认全量排除，另行评估 LFS 或外部存储）,274,59485951
+rule,DENY,denied_ext,扩展名 .log：运行日志,254,524741
+rule,DENY,denied_ext,扩展名 .fig：MATLAB 图形私有格式（二进制、不可复现）,199,16470705
+rule,DENY,third_party,PDF 默认不外发（版权未确认）,158,17053149
+rule,ALLOW,对外结果,位于允许清单目录 05_results,155,15591754
+rule,ALLOW,算法包与版本,位于允许清单目录 01_algorithms,77,592606
+rule,DENY,denied_dir,本地 Agent 配置与个人 Skill（project-layout 另作精选复制）,66,466170
+rule,DENY,scratch_dir,目录名 'render_def' 属解包/模板渲染工作区,48,13596189
+rule,DENY,denied_dir,Agent 工具配置,37,311734
+rule,DENY,scratch_dir,目录名 'render_tpl' 属解包/模板渲染工作区,19,7873690
+rule,DENY,third_party,第三方文献/标准原文，无再分发授权,17,23003502
+rule,DENY,denied_ext,扩展名 .zip：打包副本（与展开内容重复）,14,35142508
+rule,DENY,third_party,第三方文献抽取文本，不可再分发,10,13165916
+rule,DENY,scratch_dir,目录名 'txt' 属解包/模板渲染工作区,8,226653
+rule,ALLOW,文献与标准（仅自撰笔记与引用信息）,位于允许清单目录 06_references,7,49078
+rule,ALLOW,项目运维脚本,位于允许清单目录 08_tools,7,17359
+rule,DENY,scratch_dir,目录名 'ppx' 属解包/模板渲染工作区,6,232771
+rule,DENY,scratch_dir,目录名含 'debug'，属工作/缓存区,5,6162
+rule,DENY,denied_dir,被取代的版本归档区,2,203196
+rule,DENY,credential_name,文件名含疑似凭据片段 'token'（按默认拒绝处理）,2,14154
+rule,LFS_CANDIDATE,size,12.1 MB，超过 5 MB 普通 Git 上限，需 LFS 或外部存储决策,1,12050169
+rule,LFS_CANDIDATE,size,65.3 MB，超过 5 MB 普通 Git 上限，需 LFS 或外部存储决策,1,65287491
+rule,LFS_CANDIDATE,size,5.7 MB，超过 5 MB 普通 Git 上限，需 LFS 或外部存储决策,1,5746648
+rule,LFS_CANDIDATE,size,5.5 MB，超过 5 MB 普通 Git 上限，需 LFS 或外部存储决策,1,5504965
+rule,LFS_CANDIDATE,size,8.3 MB，超过 5 MB 普通 Git 上限，需 LFS 或外部存储决策,1,8280005
+rule,DENY,denied_dir,数据主体目录，内容为空且属原始数据范畴,1,2404
+rule,LFS_CANDIDATE,size,10.0 MB，超过 5 MB 普通 Git 上限，需 LFS 或外部存储决策,1,10002542
+top_dir,DENY,项目迁移,,318891,81740653139
+top_dir,DENY,_channel_summary_tools,,6749,270467077
+top_dir,DENY,07_documents,,548,202386530
+top_dir,DENY,.btsgm_venv,,3114,100170445
+top_dir,LFS_CANDIDATE,00_research,,5,96869278
+top_dir,ALLOW,07_documents,,285,57068294
+top_dir,DENY,06_references,,30,47114593
+top_dir,DENY,99_quarantine,,698,44041028
+top_dir,DENY,04_experiments,,298,39791536
+top_dir,DENY,02_channels,,124,35335499
+top_dir,ALLOW,05_results,,155,15591754
+top_dir,DENY,05_results,,200,15422687
+top_dir,ALLOW,02_channels,,394,14079313
+top_dir,LFS_CANDIDATE,07_documents,,1,10002542
+top_dir,ALLOW,04_experiments,,417,8252100
+top_dir,ALLOW,00_research,,493,3753234
+top_dir,ALLOW,01_algorithms,,77,592606
+top_dir,DENY,.claude,,66,466170
+top_dir,DENY,.agents,,37,311734
+top_dir,DENY,01_algorithms,,4,264211
+top_dir,DENY,90_archive,,2,203196
+top_dir,DENY,00_research,,50,96929
+top_dir,ALLOW,06_references,,7,49078
+top_dir,ALLOW,08_tools,,7,17359
+top_dir,DENY,LAYOUT.md,,1,10775
+top_dir,DENY,fw04_refreeze_check.ps1,,1,2893
+top_dir,DENY,after_reboot.ps1,,1,2864
+top_dir,DENY,03_data,,1,2404
+top_dir,DENY,verify_migration_sha.ps1,,1,2223
+top_dir,DENY,verify_audit_manifest.ps1,,1,1648
