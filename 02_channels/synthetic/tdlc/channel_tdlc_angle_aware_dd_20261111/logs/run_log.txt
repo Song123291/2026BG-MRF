@@ -1,0 +1,21 @@
+channel_tdlc_angle_aware_dd_20261111
+started: 11-Nov-2026 12:52:11
+
+the model: the angle-aware integer DD extension model based on the TDL-C PDP (the continuous angular spectrum of every tap is a RESEARCH ASSUMPTION; this is NOT a complete NTN channel model)
+
+THE BUILD
+  fd = 7412.535448848 Hz = 31.626818 dnu
+  the occupied delay columns : 13 ([0 1 2 3 4 5 8 9 11 12 13 14 17])
+  the occupied Doppler rows  : 64
+  the occupied cells         : 351
+  the total expected power   : 1.000000000000000
+  the closure error          : 8.327e-17
+  the L1 of the node counts  : 5.990838550e-06 (the supports identical: 1)
+  the raw energy             : 0.900555977
+
+  the baseline drops 0.028514969 of the Jakes power (fd < 7382.812500 Hz is violated)
+the figures
+  <WORKTREE>\channel_tdlc_angle_aware_dd_20261111\figures\channel_heatmap_angle_aware.png
+  <WORKTREE>\channel_tdlc_angle_aware_dd_20261111\figures\channel_heatmap_angle_aware_comparison.png
+
+the check: PASS 31, FAIL 0, NOTE 4

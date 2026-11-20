@@ -1,0 +1,40 @@
+
+=== fd = 1875.000000 Hz  (fd/dnu = 8.0000) ===
+  this round : the closure error max 8.327e-17 (rel 1.420e-15)
+  the source : the closure error max 8.327e-17 (rel 1.420e-15)
+  the source : no tap loses power
+  the L1 difference of the two power matrices : 0.000000e+00
+  the Nyquist half bands : the negative 0.000000e+00, the positive 0.000000e+00
+  the support (this round) : rows -8..8 ; (the source) : rows -8..8
+  the occupied signed rows : 17 (this round), 17 (the source)
+  the supports are identical
+
+=== fd = 3750.000000 Hz  (fd/dnu = 16.0000) ===
+  this round : the closure error max 4.163e-17 (rel 1.420e-15)
+  the source : the closure error max 4.163e-17 (rel 1.420e-15)
+  the source : no tap loses power
+  the L1 difference of the two power matrices : 0.000000e+00
+  the Nyquist half bands : the negative 0.000000e+00, the positive 0.000000e+00
+  the support (this round) : rows -16..16 ; (the source) : rows -16..16
+  the occupied signed rows : 33 (this round), 33 (the source)
+  the supports are identical
+
+=== fd = 5625.000000 Hz  (fd/dnu = 24.0000) ===
+  this round : the closure error max 8.327e-17 (rel 1.420e-15)
+  the source : the closure error max 8.327e-17 (rel 1.420e-15)
+  the source : no tap loses power
+  the L1 difference of the two power matrices : 0.000000e+00
+  the Nyquist half bands : the negative 0.000000e+00, the positive 0.000000e+00
+  the support (this round) : rows -24..24 ; (the source) : rows -24..24
+  the occupied signed rows : 49 (this round), 49 (the source)
+  the supports are identical
+
+=== fd = 7412.535449 Hz  (fd/dnu = 31.6268) ===
+  this round : the closure error max 8.327e-17 (rel 1.014e-15)
+  the source : the closure error max 1.176e-04 (rel 1.444e-02)
+  the source : tap 16 loses 1.176246e-04 (rel 1.444e-02)
+  the L1 difference of the two power matrices : 1.176246e-04
+  the Nyquist half bands : the negative 9.861083e-03, the positive 1.176246e-04
+  the support (this round) : rows -32..32 ; (the source) : rows -32..31
+  the occupied signed rows : 64 (this round), 64 (the source)
+  the supports are identical

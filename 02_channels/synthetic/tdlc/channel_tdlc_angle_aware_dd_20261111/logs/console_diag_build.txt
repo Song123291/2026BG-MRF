@@ -1,0 +1,46 @@
+the model : the angle-aware integer DD extension model based on the TDL-C PDP (the continuous angular spectrum of every tap is a RESEARCH ASSUMPTION; this is NOT a complete NTN channel model)
+fd = 7412.535448848 Hz (fd/dnu = 31.626818), fc = 20.000 GHz, v = 400 km/h
+the delay grid : dtau = 520.833333333 ns, dnu = 234.375000 Hz
+the delay scaling : the model RMS 0.999995822 -> the scale 1000.004178 ns
+the occupied delay columns : 13  -> [0 1 2 3 4 5 8 9 11 12 13 14 17]
+the column powers : the max error 2.220e-16, the sum 1.000000000000000
+the total expected power : 1.000000000000000
+the occupied cells : 351
+the occupied rows : 64
+the row powers : the min 1.608e-03
+the 3201 vs 1601 nodes : the L1 5.990839e-06 (rel 5.991e-06)
+the closure error : 8.327e-17
+the raw energy : 0.900556 ; the unit-energy version : 1.000000000000000
+the Nyquist row : the native 33, the signed 1
+the Nyquist row power : 9.978707e-03
+
+the per-column Doppler statistics
+  col   l      bins   kmin    kmax   centroid   rms   k99lo  k99hi
+    1    0       45     -30      14   -13.744   7.672    -29      8
+    2    1       46     -32      30   -25.065  12.626    -32     23
+    3    2       40      -8      31    12.898   7.590     -7     28
+    4    3       35      -8      26     9.500   6.610     -7     24
+    5    4       38     -15      22     3.900   7.011    -13     20
+    6    5       22     -32      31    24.564   8.060    -32     31
+    7    8       18      14      31    25.623   3.186     17     31
+    8    9       13      19      31    27.650   2.384     21     31
+    9   11       20      12      31    24.582   3.432     16     31
+   10   12       16      14      29    23.628   3.164     17     29
+   11   13       14      18      31    26.559   2.599     20     31
+   12   14       20      11      30    23.739   3.645     14     30
+   13   17       24       7      30    21.074   4.447      8     29
+
+the quantised PDP (the original delay columns)
+  l =   0 : the power 0.41410736
+  l =   1 : the power 0.37312250
+  l =   2 : the power 0.11349936
+  l =   3 : the power 0.03556548
+  l =   4 : the power 0.02296301
+  l =   5 : the power 0.00814758
+  l =   8 : the power 0.00693472
+  l =   9 : the power 0.00693472
+  l =  11 : the power 0.00779659
+  l =  12 : the power 0.00427591
+  l =  13 : the power 0.00458172
+  l =  14 : the power 0.00117768
+  l =  17 : the power 0.00089336

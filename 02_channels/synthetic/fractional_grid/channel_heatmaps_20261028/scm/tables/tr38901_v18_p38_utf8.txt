@@ -1,0 +1,66 @@
+3GPP TR 38.901 version 18.0.0 Release 18         37                             ETSI TR 138 901 V18.0.0 (2024-05)
+
+                   Table 7.5-2: Scaling factors for AOA, AOD generation
+
+# clusters    4      5      8      10       11     12     14               15     16          19         20     25
+            0.779  0.860  1.018  1.090    1.123  1.146  1.190            1.211  1.226       1.273      1.289  1.358
+ CφNLOS
+
+In the LOS case, constant Cφ also depends on the Ricean K-factor K in [dB], as generated in Step 4. Additional scaling
+
+of the angles is required to compensate for the effect of LOS peak addition to the angle spread.
+
+( ) Assign positive or negative sign to the angles by multiplying with a random variable Xn with uniform distribution to the
+
+discrete set of {1,–1}, and add component Yn ~ N 0, (ASA 7)2 to introduce random variation
+
+                                 φn,AOA = X nφn′,AOA + Yn + φLOS,AOA ,                                        (7.5-11)
+
+where ϕLOS,AOA is the LOS direction defined in the network layout description, see Step1c.
+
+In the LOS case, substitute (7.5-11) by (7.5-12) to enforce the first cluster to the LOS direction ϕLOS, AOA
+
+                   φn,AOA = (X nφn′,AOA + Yn )− (X1φ1′,AOA + Y1 − φLOS,AOA )                                  (7.5-12)
+
+Finally add offset angles αm from Table 7.5-3 to the cluster angles                                           (7.5-13)
+
+                                          φn,m,AOA = φn,AOA + cASAα m ,
+
+where cASA is the cluster-wise rms azimuth spread of arrival angles (cluster ASA) in Table 7.5-6.
+
+Table 7.5-3: Ray offset angles within a cluster, given for rms angle spread normalized to 1
+
+                          Ray number m    Basis vector of offset angles αm
+                                                           ± 0.0447
+                                  1,2                      ± 0.1413
+                                  3,4                      ± 0.2492
+                                  5,6                      ± 0.3715
+                                  7,8                      ± 0.5129
+                                 9,10                      ± 0.6797
+                                11,12                      ± 0.8844
+                                13,14                      ± 1.1481
+                                15,16                      ± 1.5195
+                                17,18                      ± 2.1551
+                                19,20
+
+The generation of AOD ( φn,m,AOD ) follows a procedure similar to AOA as described above.
+
+The generation of ZOA assumes that the composite PAS in the zenith dimension of all clusters is Laplacian (see Table
+7.5-6). The ZOAs are determined by applying the inverse Laplacian function (7.5-14) with input parameters Pn and
+RMS angle spread ZSA
+
+                                 θn′,ZOA = − ZSAln(Pn max(Pn )) ,                                             (7.5-14)
+
+                                                       Cθ
+
+with Cθ defined as                                                              , for LOS                     (7.5-15)
+
+              CθNLOS ⋅ (1.3086 + 0.0339K − 0.0077K 2 + 0.0002K 3 )                             ,
+
+                 Cθ =  NLOS                                                    , for NLOS
+                       Cθ
+
+Where CθNLOS is a scaling factor related to the total number of clusters and is given in Table 7.5-4:
+
+                                                 ETSI
+

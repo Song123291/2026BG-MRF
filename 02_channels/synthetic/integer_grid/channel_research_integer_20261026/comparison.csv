@@ -1,0 +1,7 @@
+Model,ExactNonzeros,AboveMinus40dB,OccupiedDelayBins,MaxDelayBin,MinDopplerBin,MaxDopplerBin,OldW1EnergyFraction
+"Original custom BASE",43,43,8,7,-9,4,1
+"ETU PDP, fd=300 Hz",15,15,5,10,-1,1,0.986486773090075
+"ETU PDP, fd=1875 Hz",85,83,5,10,-8,8,0.957261025368589
+"TDL-B PDP, DS=1000 ns",170,156,10,9,-8,8,0.967641999350386
+"TDL-C PDP, DS=300 ns",102,78,6,5,-8,8,1
+"TDL-C PDP, DS=1000 ns",221,164,13,17,-8,8,0.972109315114099

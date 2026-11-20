@@ -1,0 +1,396 @@
+3GPP TR 38.901 version 18.0.0 Release 18                                                   43                                                ETSI TR 138 901 V18.0.0 (2024-05)
+
+Scenarios                                                            UMi - Street Canyon                                                           UMa
+
+                                              LOS                                    NLOS               O2I      LOS                                    NLOS                 O2I
+
+Cluster DS (cDS ) in [ns]                     5                                      11                 11       max(0.25, 6.5622                  max(0.25, 6.5622          11
+
+                                                                                                                 -3.4084 log10(fc))                -3.4084 log10(fc))
+
+Cluster ASD (cASD ) in [deg]                  3                                      10                 5        5                                      2                    5
+
+Cluster ASA (cASA) in [deg]                   17                                     22                 8        11                                     15                   8
+
+Cluster ZSA (cZSA ) in [deg]                  7                                      7                  3        7                                      7                    3
+
+Per cluster shadowing std  [dB]               3                                      3                  4        3                                      3                    4
+
+                           DS                 7                                      10                 10       30                                     40                   10
+
+                           ASD                8                                      10                 11       18                                     50                   11
+
+Correlation distance in    ASA                8                                      9                  17       15                                     50                   17
+
+the horizontal plane [m]   SF                 10                                     13                 7        37                                     50                   7
+
+                                              15                                     N/A                N/A      12                                     N/A                  N/A
+
+                           ZSA                12                                     10                 25       15                                     50                   25
+
+                           ZSD                12                                     10                 25       15                                     50                   25
+
+fc is carrier frequency in GHz; d2D is BS-UT distance in km.
+
+NOTE 1: DS = rms delay spread, ASD = rms azimuth spread of departure angles, ASA = rms azimuth spread of arrival angles, ZSD = rms zenith spread of departure angles,
+
+ZSA = rms zenith spread of arrival angles, SF = shadow fading, and K = Ricean K-factor.
+
+NOTE 2: The sign of the shadow fading is defined so that positive SF means more received power at UT than predicted by the path loss model.
+
+NOTE 3: All large scale parameters are assumed to have no correlation between different floors.
+
+NOTE 4: The following notation for mean (lgX=mean{log10(X) }) and standard deviation (lgX=std{log10(X) }) is used for logarithmized parameters X.
+
+NOTE 5: For all considered scenarios the AOD/AOA distributions are modelled by a wrapped Gaussian distribution, the ZOD/ZOA distributions are modelled by a Laplacian
+
+distribution and the delay distribution is modelled by an exponential distribution.
+
+NOTE 6: For UMa and frequencies below 6 GHz, use fc = 6 when determining the values of the frequency-dependent LSP values
+
+NOTE 7: For UMi and frequencies below 2 GHz, use fc = 2 when determining the values of the frequency-dependent LSP values
+
+                                 Table 7.5-6  Part-2:         Channel model parameters         for RMa  (up  to  7GHz) and Indoor-Office
+
+Scenarios                                                                   RMa                                                      Indoor-Office
+
+                                                              LOS           NLOS                 O2I             LOS                                                   NLOS
+
+Delay spread (DS)                lgDS                         -7.49         -7.43                -7.47           -0.01 log10(1+fc) - 7.692                 -0.28 log10(1+fc) - 7.173
+
+lgDS=log10(DS/1s)                lgDS                         0.55          0.48                 0.24            0.18                                       0.10 log10(1+fc) + 0.055
+
+AOD spread (ASD)                 lgASD                        0.90          0.95                 0.67            1.60                                                  1.62
+
+lgASD=log10(ASD/1°)              lgASD                        0.38          0.45                 0.18            0.18                                                  0.25
+
+AOA spread (ASA)                 lgASA                        1.52          1.52                 1.66            -0.19 log10(1+fc) + 1.781                 -0.11 log10(1+fc) + 1.863
+
+lgASA=log10(ASA/1°)              lgASA                        0.24          0.13                 0.21            0.12 log10(1+fc) + 0.119                   0.12 log10(1+fc) + 0.059
+
+ZOA spread (ZSA)                 lgZSA                        0.47          0.58                 0.93            -0.26 log10(1+fc) + 1.44                  -0.15 log10(1+fc) + 1.387
+
+lgZSA=log10(ZSA/1°)              lgZSA                        0.40          0.37                 0.22            -0.04 log10(1+fc) + 0.264                 -0.09 log10(1+fc) + 0.746
+
+Shadow fading (SF) [dB]          SF                           See    Table  7.4.1-1              8                                   See Table 7.4.1-1
+
+K-factor (K) [dB]                K                            7             N/A                  N/A                       7                                           N/A
+
+                                 K                            4             N/A                  N/A                       4                                           N/A
+
+                                                                                         ETSI
+3GPP TR 38.901 version 18.0.0 Release 18                      44                 ETSI TR        138  901  V18.0.0  (2024-05)
+
+          Scenarios                                    RMa                       Indoor-Office
+
+                                                LOS    NLOS         O2I    LOS                            NLOS
+
+                                    ASD vs DS   0      -0.4         0      0.6                            0.4
+
+                                    ASA vs DS   0      0            0      0.8                            0
+
+                                    ASA vs SF   0      0            0      -0.5                           -0.4
+
+                                    ASD vs SF   0      0.6          0      -0.4                           0
+
+Cross-Correlations                  DS vs SF    -0.5   -0.5         0      -0.8                           -0.5
+
+                                    ASD vs ASA  0      0            -0.7   0.4                            0
+
+                                    ASD vs      0      N/A          N/A    0                              N/A
+
+                                    ASA vs      0      N/A          N/A    0                              N/A
+
+                                    DS vs       0      N/A          N/A    -0.5                           N/A
+
+                                    SF vs       0      N/A          N/A    0.5                            N/A
+
+                                    ZSD vs SF   0.01   -0.04        0      0.2                            0
+
+                                    ZSA vs SF   -0.17  -0.25        0      0.3                            0
+
+                                    ZSD vs K    0      N/A          N/A    0                              N/A
+
+                                    ZSA vs K    -0.02  N/A          N/A    0.1                            N/A
+
+                                    ZSD vs DS   -0.05  -0.10        0      0.1                            -0.27
+
+Cross-Correlations 1)               ZSA vs DS   0.27   -0.40        0      0.2                            -0.06
+
+                                    ZSD vs ASD  0.73   0.42         0.66   0.5                            0.35
+
+                                    ZSA vs ASD  -0.14  -0.27        0.47   0                              0.23
+
+                                    ZSD vs ASA  -0.20  -0.18        -0.55  0                              -0.08
+
+                                    ZSA vs ASA  0.24   0.26         -0.22  0.5                            0.43
+
+                                    ZSD vs ZSA  -0.07  -0.27        0      0                              0.42
+
+Delay scaling parameter r                       3.8    1.7          1.7    3.6                            3
+
+XPR [dB]                            XPR         12     7            7      11                             10
+
+                                    XPR         4      3            3      4                              4
+
+Number of clusters N                            11     10           10     15                             19
+
+Number of rays per cluster M                    20     20           20     20                             20
+
+Cluster DS (cDS ) in [ns]                       N/A    N/A          N/A    N/A                            N/A
+
+Cluster ASD (cASD ) in [deg]                    2      2            2      5                              5
+
+Cluster ASA (cASA) in [deg]                     3      3            3      8                              11
+
+Cluster ZSA (cZSA ) in [deg]                    3      3            3      9                              9
+
+Per cluster shadowing        std    [dB]        3      3            3      6                              3
+
+                                          DS    50     36           36     8                              5
+
+                                    ASD         25     30           30     7                              3
+
+Correlation distance in the         ASA         35     40           40     5                              3
+
+horizontal plane [m]                      SF    37     120          120    10                             6
+
+                                                40     N/A          N/A    4                              N/A
+
+                                    ZSA         15     50           50     4                              4
+
+                                    ZSD         15     50           50     4                              4
+
+                                                              ETSI
+3GPP TR 38.901 version 18.0.0 Release 18                                             45                                                            ETSI TR 138 901 V18.0.0 (2024-05)
+
+               Scenarios                                           RMa                                                                       Indoor-Office
+
+                                                              LOS  NLOS                    O2I                             LOS                              NLOS
+
+fc is carrier frequency in GHz; d2D is BS-UT distance in km.
+
+NOTE 1: DS = rms delay spread, ASD = rms azimuth spread of departure angles, ASA = rms azimuth spread of arrival angles, ZSD = rms zenith spread of departure angles,  ZSA            =
+
+rms zenith spread of arrival angles, SF = shadow fading, and K = Ricean K-factor.
+
+NOTE 2: The sign of the shadow fading is defined so that positive SF means more received power at UT than predicted by the path loss model.
+
+NOTE 3: The following notation for mean (lgX=mean{log10(X) }) and standard deviation (lgX=std{log10(X) }) is used for logarithmized parameters X.
+
+NOTE 4: Void.
+
+NOTE 5: For all considered scenarios the AOD/AOA distributions are modelled by a wrapped Gaussian distribution, the ZOD/ZOA distributions are modelled by a Laplacian
+
+distribution and the delay distribution is modelled by an exponential distribution.
+
+NOTE 6: For InH and frequencies below 6 GHz, use fc = 6 when determining the values of the frequency-dependent LSP values
+
+                                                                                     ETSI
+3GPP TR 38.901 version 18.0.0 Release  18  46                                  ETSI TR 138 901 V18.0.0 (2024-05)
+
+                         Table 7.5-6   Part-3: Channel model parameters for         InF
+
+              Scenarios                                                        InF
+
+                                           LOS                                                  NLOS
+
+Delay spread (DS)        lgDS              log10(26(V/S)+14)-9.35                   log10(30(V/S)+32)-9.44
+
+lgDS=log10(DS/1s) 4)     lgDS              0.15                                                 0.19
+
+AOD spread (ASD)         lgASD             1.56                                                 1.57
+
+lgASD=log10(ASD/1°)      lgASD             0.25                                                 0.2
+
+AOA spread (ASA)         lgASA             -0.18*log10(1+fc) + 1.78                             1.72
+
+lgASA=log10(ASA/1°)      lgASA             0.12*log10(1+fc) + 0.2                               0.3
+
+ZOA spread (ZSA)         lgZSA             -0.2*log10(1+fc) + 1.5                   -0.13*log10(1+fc)   +  1.45
+
+lgZSA=log10(ZSA/1°)      lgZSA             0.35                                                 0.45
+
+Shadow fading (SF)       SF                      Specified           as  part  of   path  loss  models
+
+[dB]
+
+K-factor (K) [dB]        K                 7                                                    N/A
+
+                         K                 8                                                    N/A
+
+                         ASD vs DS         0                                                    0
+
+                         ASA vs DS         0                                                    0
+
+                         ASA vs SF         0                                                    0
+
+                         ASD vs SF         0                                                    0
+
+Cross-Correlations       DS vs SF          0                                                    0
+
+                         ASD vs ASA        0                                                    0
+
+                         ASD vs            -0.5                                                 N/A
+
+                         ASA vs            0                                                    N/A
+
+                         DS vs             -0.7                                                 N/A
+
+                         SF vs             0                                                    N/A
+
+                         ZSD vs SF         0                                                    0
+
+                         ZSA vs SF         0                                                    0
+
+                         ZSD vs K          0                                                    N/A
+
+                         ZSA vs K          0                                                    N/A
+
+                         ZSD vs DS         0                                                    0
+
+Cross-Correlations 1)    ZSA vs DS         0                                                    0
+
+                         ZSD vs ASD        0                                                    0
+
+                         ZSA vs ASD        0                                                    0
+
+                         ZSD vs ASA        0                                                    0
+
+                         ZSA vs ASA        0                                                    0
+
+                         ZSD vs ZSA        0                                                    0
+
+Delay scaling parameter r                  2.7                                                  3
+
+XPR [dB]                 XPR               12                                                   11
+
+                         XPR               6                                                    6
+
+Number of clusters N                       25                                                   25
+
+Number of rays per cluster M               20                                                   20
+
+Cluster DS (cDS ) in [ns]                  N/A                                                  N/A
+
+Cluster ASD (cASD ) in [deg]               5                                                    5
+
+Cluster ASA (cASA) in [deg]                8                                                    8
+
+Cluster ZSA (cZSA) in [deg]                9                                                    9
+
+Per cluster shadowing    std  [dB]         4                                                    3
+
+                         DS                10                                                   10
+
+                         ASD               10                                                   10
+
+Correlation distance     ASA               10                                                   10
+
+in the horizontal        SF                10                                                   10
+
+plane [m] 5)                               10                                                   N/A
+
+                         ZSA               10                                                   10
+
+                         ZSD               10                                                   10
+
+                                           ETSI
+3GPP TR 38.901 version 18.0.0 Release 18                                47                 ETSI TR 138 901 V18.0.0 (2024-05)
+
+fc is carrier frequency in GHz; d2D is BS-UT distance in km.
+
+NOTE 1: DS = rms delay spread, ASD = rms azimuth spread of departure angles, ASA = rms azimuth spread of arrival
+
+            angles, ZSD = rms zenith spread of departure angles, ZSA = rms zenith spread of arrival angles, SF = shadow
+
+            fading, and K = Ricean K-factor.
+
+NOTE 2: The sign of the shadow fading is defined so that positive SF means more received power at UT than predicted
+
+            by the path loss model.
+
+NOTE 3: The following notation for mean (lgX=mean{log10(X) }) and standard deviation (lgX=std{log10(X) }) is used for
+
+            logarithmized parameters X.
+
+NOTE 4: V = hall volume in m3, S = total surface area of hall in m2 (walls+floor+ceiling)
+
+NOTE 5: When the simulation scenario is small it is recommended to consider methods to improve the statistical
+
+            confidence, such as using multiple random seeds in simulations.
+
+                                Table     7.5-7:  ZSD and ZOD offset           parameters for UMa
+
+             Scenarios                                         LOS                                        NLOS
+
+ZOD spread (ZSD)              lgZSD               max[-0.5, -2.1(d2D/1000)                 max[-0.5, -2.1(d2D/1000)
+
+lgZSD=log10(ZSD/1°)                               -0.01 (hUT - 1.5)+0.75]                                 -0.01(hUT - 1.5)+0.9]
+
+                              lgZSD                            0.40                                       0.49
+
+       ZOD offset            µoffset,ZOD                       0                     e(fc)-10^{a(fc) log10(max(b(fc), d2D))
+
+                                                                                                          +c(fc) -0.07(hUT-1.5)}
+
+Note:        For NLOS ZOD offset:
+
+a(fc) = 0.208log10(fc)- 0.782;
+
+b(fc) = 25;
+
+c(fc) = -0.13log10(fc)+2.03;
+
+e(fc) = 7.66log10(fc)-5.96.
+
+                    Table 7.5-8: ZSD         and  ZOD offset parameters        for  UMi - Street Canyon
+
+             Scenarios                                            LOS                                     NLOS
+
+       ZOD spread (ZSD)         lgZSD             max[-0.21, -14.8(d2D/1000)               max[-0.5, -3.1(d2D/1000)
+
+lgZSD=log10(ZSD/1°)                               + 0.01|hUT-hBS| + 0.83]                  + 0.01 max(hUT-hBS,0) +0.2]
+
+                                lgZSD                             0.35                                    0.35
+
+            ZOD offset          µoffset,ZOD                          0               -10^{-1.5log10(max(10, d2D))+3.3}
+
+                                Table     7.5-9: ZSD and ZOD offset parameters for RMa
+
+             Scenarios                            LOS                          NLOS                             O2I
+
+ZOD spread (ZSD)             lgZSD        max[-1, -0.17(d2D/1000)              max[-1, -0.19(d2D/1000)    max[-1, -0.19(d2D/1000)
+
+lgZSD=log10(ZSD/1°)                          -0.01(hUT - 1.5) + 0.22]          -0.01(hUT - 1.5) + 0.28]   -0.01(hUT - 1.5) + 0.28]
+
+                             lgZSD                0.34                         0.30                             0.30
+
+       ZOD offset        µoffset,ZOD              0                            arctan((35 - 3.5)/d2D)     arctan((35 - 3.5)/d2D)
+
+                                                                               -arctan((35 - 1.5)/d2D)    -arctan((35 - 1.5)/d2D)
+
+                        Table 7.5-10:        ZSD  and ZOD offset parameters         for  Indoor-Office
+
+             Scenarios                                            LOS                                     NLOS
+
+       ZOD spread (ZSD)         lgZSD             -1.43 log10(1+ fc)+2.228                                1.08
+
+lgZSD=log10(ZSD/1°)             lgZSD             0.13 log10(1+fc)+0.30                                   0.36
+
+            ZOD offset          µoffset,ZOD                          0                                    0
+
+                                Table 7.5-11: ZSD and          ZOD offset      parameters  for InF
+
+                                Scenarios                               LOS                NLOS
+
+                    ZOD spread (ZSD)              lgZSD                 1.35               1.2
+
+                    lgZSD=log10(ZSD/1°)           lgZSD                 0.35               0.55
+
+                         ZOD offset               µoffset,ZOD               0                          0
+
+Notes  for  Tables  7.5-7, 7.5-8, 7.5-9, 7.5-10, 7.5-11:
+
+                                                                     ETSI
+

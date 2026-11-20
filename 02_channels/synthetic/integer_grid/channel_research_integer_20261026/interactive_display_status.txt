@@ -1,0 +1,6 @@
+MATLAB_CHANNEL_DISPLAY_OK
+DS_ns=1000
+nonzeros=221
+window=21x18
+figure_visible=on
+workspace=tdlC_integer

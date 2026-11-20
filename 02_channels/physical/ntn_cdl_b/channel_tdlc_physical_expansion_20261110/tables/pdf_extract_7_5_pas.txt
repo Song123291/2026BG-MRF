@@ -1,0 +1,41 @@
+
+In the LOS case, constant C also depends on the Ricean K-factor K in [dB], as generated in Step 4. Additional scaling
+
+of the angles is required to compensate for the effect of LOS peak addition to the angle spread.
+
+( ) Assign positive or negative sign to the angles by multiplying with a random variable Xn with uniform distribution to the
+discrete set of {1,-1}, and add component Yn ~ N 0,(ASA 7)2 to introduce random variation
+
+                                           n,AOA = Xnn,AOA +Yn +LOS,AOA,                                            (7.5-11)
+
+where LOS,AOA is the LOS direction defined in the network layout description, see Step1c.
+
+In the LOS case, substitute (7.5-11) by (7.5-12) to enforce the first cluster to the LOS direction LOS, AOA
+
+                                n,AOA = (Xnn,AOA +Yn)- (X11,AOA +Y1 -LOS,AOA)                                       (7.5-12)
+
+Finally add offset angles m from Table 7.5-3 to the cluster angles
+
+                                                n,m,AOA = n,AOA + cASAm ,                                           (7.5-13)
+
+where cASA is the cluster-wise rms azimuth spread of arrival angles (cluster ASA) in Table 7.5-6.
+
+      Table     7.5-3:  Ray  offset angles within      a cluster, given for rms angle            spread  normalized     to    1
+
+                                    Ray  number     m  Basis   vector of offset  angles      m
+
+                                           1,2                         � 0.0447
+
+                                           3,4                         � 0.1413
+
+                                           5,6                         � 0.2492
+
+                                           7,8                         � 0.3715
+
+                                         9,10                          � 0.5129
+
+                                         11,12                         � 0.6797
+
+                                         13,14                         � 0.8844
+
+                                         15,16                         � 1.1481

@@ -1,0 +1,8 @@
+item,value
+n_theta_nodes,3201
+n_theta_nodes_ref,1601
+L1_the_power_matrices,5.990838550e-06
+L1_relative,5.990838550e-06
+the_support_is_identical,1
+the_non_zero_cell_set_is_identical,1
+the_read_only_precheck_L1,5.98e-06

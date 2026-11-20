@@ -1,0 +1,86 @@
+3GPP TR 38.901 version 18.0.0 Release  18                                               42                                               ETSI TR 138 901 V18.0.0    (2024-05)
+
+                                       Table 7.5-6 Part-1: Channel model parameters                 for  UMi-Street Canyon and UMa
+
+Scenarios                                                     UMi     -  Street Canyon                                                   UMa
+
+                                           LOS                           NLOS                            O2I    LOS                           NLOS                  O2I
+
+Delay spread (DS)        lgDS              -0.24 log10(1+ fc) - 7.14     -0.24 log10(1+ fc) - 6.83       -6.62  -6.955 - 0.0963          -6.28 - 0.204 log10(fc)    -6.62
+
+lgDS=log10(DS/1s)                                                                                               log10(fc)
+
+                         lgDS              0.38                          0.16 log10(1+ fc) + 0.28        0.32   0.66                          0.39                  0.32
+
+AOD spread (ASD)         lgASD             -0.05 log10(1+ fc) + 1.21     -0.23 log10(1+ fc) + 1.53       1.25   1.06 + 0.1114 log10(fc)  1.5 - 0.1144 log10(fc)     1.25
+
+lgASD=log10(ASD/1°)      lgASD             0.41                          0.11 log10(1+ fc) + 0.33        0.42   0.28                          0.28                  0.42
+
+AOA spread (ASA)         lgASA             -0.08 log10(1+ fc) + 1.73     -0.08 log10(1+ fc) + 1.81       1.76   1.81                     2.08 - 0.27 log10(fc)      1.76
+
+lgASA=log10(ASA/1°)      lgASA         0.014 log10(1+ fc) + 0.28         0.05 log10(1+ fc) + 0.3         0.16   0.20                          0.11                  0.16
+
+ZOA spread (ZSA)         lgZSA             -0.1 log10(1+ fc) + 0.73      -0.04 log10(1+ fc) + 0.92       1.01   0.95                     -0.3236 log10(fc) + 1.512  1.01
+
+lgZSA=log10(ZSA/1°)      lgZSA             -0.04 log10(1+ fc) + 0.34     -0.07 log10(1+ fc) + 0.41       0.43   0.16                          0.16                  0.43
+
+Shadow fading (SF) [dB]    SF              See Table 7.4.1-1             See Table 7.4.1-1               7      See Table 7.4.1-1        See Table 7.4.1-1          7
+
+K-factor (K) [dB]          K               9                             N/A                             N/A    9                             N/A                   N/A
+
+                           K               5                             N/A                             N/A    3.5                           N/A                   N/A
+
+                         ASD vs DS         0.5                           0                               0.4    0.4                           0.4                   0.4
+
+                         ASA vs DS         0.8                           0.4                             0.4    0.8                           0.6                   0.4
+
+                         ASA vs SF         -0.4                          -0.4                            0      -0.5                          0                     0
+
+                         ASD vs SF         -0.5                          0                               0.2    -0.5                          -0.6                  0.2
+
+Cross-Correlations       DS vs SF          -0.4                          -0.7                            -0.5   -0.4                          -0.4                  -0.5
+
+                         ASD vs ASA        0.4                           0                               0      0                             0.4                   0
+
+                         ASD vs            -0.2                          N/A                             N/A    0                             N/A                   N/A
+
+                         ASA vs            -0.3                          N/A                             N/A    -0.2                          N/A                   N/A
+
+                         DS vs             -0.7                          N/A                             N/A    -0.4                          N/A                   N/A
+
+                         SF vs             0.5                           N/A                             N/A    0                             N/A                   N/A
+
+                         ZSD vs SF         0                             0                               0      0                             0                     0
+
+                         ZSA vs SF         0                             0                               0      -0.8                          -0.4                  0
+
+                         ZSD vs K          0                             N/A                             N/A    0                             N/A                   N/A
+
+                         ZSA vs K          0                             N/A                             N/A    0                             N/A                   N/A
+
+                         ZSD vs DS         0                             -0.5                            -0.6   -0.2                          -0.5                  -0.6
+
+Cross-Correlations 1)    ZSA vs DS         0.2                           0                               -0.2   0                             0                     -0.2
+
+                         ZSD vs ASD        0.5                           0.5                             -0.2   0.5                           0.5                   -0.2
+
+                         ZSA vs ASD        0.3                           0.5                             0      0                             -0.1                  0
+
+                         ZSD vs ASA        0                             0                               0      -0.3                          0                     0
+
+                         ZSA vs ASA        0                             0.2                             0.5    0.4                           0                     0.5
+
+                         ZSD vs ZSA        0                             0                               0.5    0                             0                     0.5
+
+Delay scaling parameter r                  3                             2.1                             2.2    2.5                           2.3                   2.2
+
+XPR [dB]                 XPR               9                             8.0                             9      8                             7                     9
+
+                         XPR               3                             3                               5      4                             3                     5
+
+Number of clusters N                       12                            19                              12     12                            20                    12
+
+Number of rays per cluster M               20                            20                              20     20                            20                    20
+
+                                                                              ETSI
+

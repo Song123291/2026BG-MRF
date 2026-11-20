@@ -1,0 +1,16 @@
+channel_tdlc_Bplus_cluster_20261111
+started: 11-Nov-2026 11:47:58
+
+the physical conditions (the registered ones of the previous round)
+  fc = 2e+10 Hz, vUE = 500 km/h, fd = 9265.669311 Hz, f_sat = 296372.2048 Hz (ideally compensated)
+  the nominal cluster delay scale DS = 1000 ns, N = 64, df = 30000 Hz
+
+THE RESOLVABILITY CHECK
+
+THE RAY-COUNT CONVERGENCE
+
+THE CASES
+
+the cases are stored
+
+the main figure: <WORKTREE>\channel_tdlc_Bplus_cluster_20261111\figures\channel_heatmap_Bplus.png

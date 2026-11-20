@@ -1,0 +1,91 @@
+=== VERIFICATION (independent re-read from disk) ===
+dir: <WORKTREE>\channel_tdlc_pertap_doppler_20261110
+date: 2026-11-10 17:06:04
+
+shape HA   : [64 128]  PASS
+shape HAc  : [64 128]  PASS
+shape PA   : [64 128]  PASS
+shape PAc  : [64 128]  PASS
+shape HB   : [64 128]  PASS
+shape HBc  : [64 128]  PASS
+shape PB   : [64 128]  PASS
+shape PBc  : [64 128]  PASS
+shape Z    : [64 128]  PASS
+
+total energy model A : 1.000000000000000  (|E-1| = 2.220e-16)  PASS
+total energy model B : 1.000000000000000  (|E-1| = 1.110e-16)  PASS
+same normalisation rule: both divided by their own realisation norm (scale A = 1.075116368600, scale B = 0.994416113390)
+
+model A vs integer_tdl_channel.m (20261026, read-only call) : max|H-Hold| = 0.000e+00  PASS
+model A vs channel_heatmaps_20261028/data/TDL-C_1000ns.mat : max|H-H| = 0.000e+00  PASS
+  -> model A IS the original public Jakes-spectrum model, bit for bit.
+
+rank(expected_power) model A : 1  PASS (must be 1 = separable wk*pl.')
+rank(expected_power) model B : 13  PASS (must be > 1 = not separable)
+model B column Doppler profiles: max deviation between delay columns = 2.398178e-01  PASS
+  -> no single public Doppler profile reproduces model B; the separable
+     construction wk*pl.' is NOT reused in model B.
+
+model B column power preserved (sum_k PB(:,l) = pl(l)) : max dev = 5.551e-17  PASS
+model A column power preserved                             : max dev = 6.939e-18  PASS
+
+shared complex Gaussian field re-generated from seed 621000001 : max|Z-Zchk| = 0.000e+00  PASS
+model A rebuilt from that field : max diff = 0.000e+00  PASS
+model B rebuilt from that field : max diff = 0.000e+00  PASS
+  -> both models are driven by the SAME underlying complex Gaussian field.
+
+cp_q integers in {-5..5} : PASS  [5 2 -1 4 2 -4 2 2 -3 -5 0 -1 0 3 -4 -2 -2 3 3 2 2 -4 3 -2]
+sp_q in [1.2,2.8]     : PASS  min = 1.384698, max = 2.757270
+each per-tap spectrum sums to 1 on k=-8:8 : max|sum-1| = 4.441e-16  PASS
+per-tap support is exactly k = -8:8 (17 bins), zero power outside
+model B occupied Doppler rows (signed) : [25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41]  PASS
+model A occupied Doppler rows (signed) : [25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41]  PASS
+plotted channel, centred layout: occupied Doppler rows = [25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41]  PASS
+plotted channel, centred layout: occupied Doppler rows = [25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41]  PASS
+
+delay cells : [0;0;0;0;0;1;1;1;1;2;2;2;2;3;4;5;8;9;11;11;12;13;14;17]
+occupied delay cells : [0 1 2 3 4 5 8 9 11 12 13 14 17]  (13 columns)
+taps per occupied delay cell : [5 4 4 1 1 1 1 1 2 1 1 1 1]
+RMS delay spread un-quantised 1000.00 ns / quantised 1059.82 ns
+max delay un-quantised 8652.30 ns / quantised 8854.17 ns
+
+nonzero cells  A: realised 221, expected 221  (of 8192)   PASS
+nonzero cells  B: realised 221, expected 221  (of 8192)   PASS
+nonzero fraction A: 2.6978 %,  B: 2.6978 %
+aggregate Doppler peak bin  A: k = -8   B: k = 2
+aggregate edge/centre ratio (k=+8 over k=0)  A: 2.8415   B: 0.0540
+max Doppler-profile deviation between OCCUPIED delay columns  A: 4.163336e-17  B: 2.398178e-01
+  -> model A has ONE profile for every delay column (deviation ~ 0); model B does not.
+
+figure fig1_AB_full_grid_64x128.png           exists,   106496 bytes, 2907x1202 px  PASS
+figure fig1a_modelA_full_grid_64x128.png      exists,    74737 bytes, 1819x1201 px  PASS
+figure fig1b_modelB_full_grid_64x128.png      exists,    75522 bytes, 1819x1201 px  PASS
+figure fig2_per_tap_doppler_spectra.png       exists,   297733 bytes, 2346x983 px  PASS
+figure fig3_AB_expected_power_64x128.png      exists,    80896 bytes, 2907x1202 px  PASS
+display path: imagesc CData is [64 128] (full matrix), xlim = [1 128], ylim = [1 64]  PASS
+file data/model_A_common_jakes.mat              PASS
+file data/model_B_per_tap_spectra.mat           PASS
+file data/shared_gaussian_field.mat             PASS
+file data/all_models.mat                        PASS
+file tap_spectra.csv                            PASS
+file tap_spectrum_weights_long.csv              PASS
+file parameter_sources.csv                      PASS
+file run_summary.mat                            PASS
+file model_comparison.csv                       PASS
+
+=== NOTES ===
+1. cp_q in {-5..5} and sp_q ~ U[1.2,2.8] are RESEARCHER ASSUMPTIONS.
+   They are not prescribed by 3GPP TR 38.901 for TDL-C and must not be
+   described as TDL-C specified values.
+2. Model B replaces the common Jakes Doppler spectrum entirely; no 1%
+   diffuse component was added.
+3. Both realisations are normalised to unit total energy, so the common
+   [-60,0] dB colour scale is absolute for both panels.
+4. The -60 dB floor is a display limit only: the saved channel and
+   expected-power matrices keep every value, including the weak ones.
+5. Seeds were fixed a priori (621000001 for the Gaussian field,
+   621000002 for the per-tap spectra) and were not searched.
+6. Zero estimator calls. Historical generators and results are read-only.
+7. Row layout of the saved matrices: NATIVE (row r <-> k = mod(k,64)+1,
+   row 1 = k = 0). The *_centred variants (row r <-> k = r-33) are the
+   ones plotted, with x = 1..128 (l = x-1) and y = 1..64.

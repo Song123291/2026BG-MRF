@@ -1,0 +1,41 @@
+parameter,UMi_LOS,UMi_NLOS,UMi_O2I,UMa_LOS,UMa_NLOS,UMa_O2I,RMa_LOS,RMa_NLOS,RMa_O2I,InH_LOS,InH_NLOS,InF_LOS,InF_NLOS,InF_O2I,spec_label,source
+UNMAPPED_row_asdvsds,0.5,0,0.4,0.4,0.4,0.4,,,,,,,,,"ASD vs DS",p43 L33
+UNMAPPED_row_asdvs,-0.2,N/A,N/A,0,N/A,N/A,,,,,,,,,"ASD vs",p43 L45
+UNMAPPED_row_asavs,-0.3,N/A,N/A,-0.2,N/A,N/A,,,,,,,,,"ASA vs",p43 L47
+UNMAPPED_row_dsvs,-0.7,N/A,N/A,-0.4,N/A,N/A,,,,,,,,,"DS vs",p43 L49
+UNMAPPED_row_sfvs,0.5,N/A,N/A,0,N/A,N/A,,,,,,,,,"SF vs",p43 L51
+XPR_std_dB,3,3,5,4,3,5,,,,,,,,,"XPR",p43 L79
+UNMAPPED_row_perclustershadowingstd[db],3,3,4,3,3,4,,,,,,,,,"Per cluster shadowing std [dB]",p44 L103
+UNMAPPED_row_ds,7,10,10,30,40,10,,,,,,,,,"DS",p44 L105
+UNMAPPED_row_asd,8,10,11,18,50,11,,,,,,,,,"ASD",p44 L107
+UNMAPPED_row_correlationdistanceinasa,8,9,17,15,50,17,,,,,,,,,"Correlation distance in ASA",p44 L109
+UNMAPPED_row_thehorizontalplane[m]sf,10,13,7,37,50,7,,,,,,,,,"the horizontal plane [m] SF",p44 L111
+UNMAPPED_row_,15,N/A,N/A,12,N/A,N/A,,,,,,,,,"",p44 L113
+UNMAPPED_row_zsa,12,10,25,15,50,25,,,,,,,,,"ZSA",p44 L115
+UNMAPPED_row_zsd,12,10,25,15,50,25,,,,,,,,,"ZSD ZSA = rms zenith spread of arrival angles, SF = shadow fading, and K = Ricean K-factor. distribution and the delay distribution is modelled by an exponential distribution.",p44 L117
+UNMAPPED_row_asdvsds,,,,,,,0,-0.4,0,0.6,0.4,,,,"ASD vs DS",p45 L174
+UNMAPPED_row_asdvs,,,,,,,0,N/A,N/A,0,N/A,,,,"ASD vs",p45 L186
+UNMAPPED_row_asavs,,,,,,,0,N/A,N/A,0,N/A,,,,"ASA vs",p45 L188
+UNMAPPED_row_dsvs,,,,,,,0,N/A,N/A,-0.5,N/A,,,,"DS vs",p45 L190
+UNMAPPED_row_sfvs,,,,,,,0,N/A,N/A,0.5,N/A,,,,"SF vs",p45 L192
+XPR_std_dB,,,,,,,4,3,3,4,4,,,,"XPR",p45 L220
+UNMAPPED_row_ds,,,,,,,50,36,36,8,5,,,,"DS",p45 L236
+UNMAPPED_row_asd,,,,,,,25,30,30,7,3,,,,"ASD",p45 L238
+UNMAPPED_row_correlationdistanceintheasa,,,,,,,35,40,40,5,3,,,,"Correlation distance in the ASA",p45 L240
+UNMAPPED_row_horizontalplane[m]sf,,,,,,,37,120,120,10,6,,,,"horizontal plane [m] SF",p45 L242
+UNMAPPED_row_,,,,,,,40,N/A,N/A,4,N/A,,,,"",p45 L244
+UNMAPPED_row_zsa,,,,,,,15,50,50,4,4,,,,"ZSA",p45 L246
+UNMAPPED_row_zsd,,,,,,,15,50,50,4,4,,,,"ZSD rms zenith spread of arrival angles, SF = shadow fading, and K = Ricean K-factor. distribution and the delay distribution is modelled by an exponential distribution.",p45 L248
+UNMAPPED_row_asdvsds,,,,,,,,,,,,0,0,,"ASD vs DS",p47 L308
+UNMAPPED_row_asdvs,,,,,,,,,,,,-0.5,N/A,,"ASD vs",p47 L320
+UNMAPPED_row_asavs,,,,,,,,,,,,0,N/A,,"ASA vs",p47 L322
+UNMAPPED_row_dsvs,,,,,,,,,,,,-0.7,N/A,,"DS vs",p47 L324
+UNMAPPED_row_sfvs,,,,,,,,,,,,0,N/A,,"SF vs",p47 L326
+XPR_std_dB,,,,,,,,,,,,6,6,,"XPR",p47 L354
+UNMAPPED_row_ds,,,,,,,,,,,,10,10,,"DS",p47 L370
+UNMAPPED_row_asd,,,,,,,,,,,,10,10,,"ASD",p47 L372
+UNMAPPED_row_correlationdistanceasa,,,,,,,,,,,,10,10,,"Correlation distance ASA",p47 L374
+UNMAPPED_row_inthehorizontalsf,,,,,,,,,,,,10,10,,"in the horizontal SF",p47 L376
+UNMAPPED_row_plane[m]5),,,,,,,,,,,,10,N/A,,"plane [m] 5)",p47 L378
+UNMAPPED_row_zsa,,,,,,,,,,,,10,10,,"ZSA",p47 L380
+UNMAPPED_row_zsd,,,,,,,,,,,,10,10,,"ZSD angles, ZSD = rms zenith spread of departure angles, ZSA = rms zenith spread of arrival angles, SF = shadow fading, and K = Ricean K-factor. by the path loss model. logarithmized parameters X. confidence, such as using multiple random seeds in simulations.",p47 L382

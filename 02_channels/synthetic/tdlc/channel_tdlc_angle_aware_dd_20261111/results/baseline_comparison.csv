@@ -1,0 +1,13 @@
+item,value
+the_baseline_source,"channel_research_integer_20261026/integer_tdl_channel.m"
+the_baseline_precondition_fd_lt_7382.812500,0
+the_baseline_sum_of_wk,0.971485030747
+the_baseline_lost_power_fraction,0.028514969253
+the_baseline_lost_power_absolute,2.851496925305e-02
+the_expected_power_of_this_round,1.000000000000
+the_expected_power_of_the_baseline,0.971485030747
+the_L1_of_the_two_expected_power_maps,1.224960844e+00
+the_cells_of_this_round,351
+the_cells_of_the_baseline,832
+the_rows_of_this_round,64
+the_rows_of_the_baseline,64

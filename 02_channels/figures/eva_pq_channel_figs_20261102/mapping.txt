@@ -1,0 +1,133 @@
+=== M1  a pure TIME DELAY of the transmitted waveform ===
+  the DD grid response of RX(delay_l(tx)); where does the energy land?
+  lag l =  0 samples -> DD peak (row  11, col  48); row centroid   70.000; col centroid  113.000
+  lag l = 48 samples -> DD peak (row  84, col   5); row centroid    9.000; col centroid   30.000
+  lag l = 38 samples -> DD peak (row  40, col  48); row centroid   54.000; col centroid   73.000
+  lag l = 80 samples -> DD peak (row  84, col 106); row centroid  114.000; col centroid  119.000
+  lag l = 120 samples -> DD peak (row 122, col  52); row centroid  123.000; col centroid   86.000
+  lag l = 17 samples -> DD peak (row  22, col  46); row centroid   47.000; col centroid   50.000
+  lag l = 73 samples -> DD peak (row  80, col 108); row centroid  114.000; col centroid  118.000
+  lag l = 10 samples -> DD peak (row  12, col  22); row centroid   44.000; col centroid   52.000
+  lag l = 72 samples -> DD peak (row  82, col  83); row centroid   88.000; col centroid   89.000
+  lag l = 108 samples -> DD peak (row 124, col  59); row centroid  104.000; col centroid  124.000
+  lag l = 124 samples -> DD peak (row 124, col 124); row centroid  126.000; col centroid  126.000
+  lag l = 127 samples -> DD peak (row 127, col 127); row centroid  127.000; col centroid  127.000
+  lag l = 127 samples -> DD peak (row 127, col 127); row centroid  127.000; col centroid  127.000
+  lag l = 127 samples -> DD peak (row 127, col 127); row centroid  127.000; col centroid  127.000
+  lag l = 128 samples -> DD peak (row 128, col 129); row centroid  130.000; col centroid  130.000
+  lag l = 130 samples -> DD peak (row 130, col 130); row centroid  130.000; col centroid  130.000
+  lag l = 130 samples -> DD peak (row 130, col 130); row centroid  131.000; col centroid  131.000
+  lag l = 131 samples -> DD peak (row 131, col 131); row centroid  131.000; col centroid  131.000
+  lag l = 131 samples -> DD peak (row 131, col 131); row centroid  131.000; col centroid  131.000
+  lag l = 132 samples -> DD peak (row 132, col 6.450000e+01); row centroid  128.000; col centroid   lag l =  1 samples -> DD peak (row  18, col   5); row centroid   26.000; col centroid   38.000
+  lag l = 40 samples -> DD peak (row  53, col  80); row centroid   96.000; col centroid  104.000
+  lag l = 17 samples -> DD peak (row  50, col 100); row centroid  108.000; col centroid   27.000
+  lag l = 113 samples -> DD peak (row 126, col 127); row centroid  127.000; col centroid  127.000
+  lag l = 127 samples -> DD peak (row 127, col 127); row centroid  128.000; col centroid  128.000
+  lag l = 130 samples -> DD peak (row 130, col 130); row centroid  131.000; col centroid  132.000
+  lag l = 132 samples -> DD peak (row 6.450000e+01, col 128); row centroid   lag l =  2 samples -> DD peak (row  77, col 113); row centroid   12.000; col centroid   18.000
+  lag l = 19 samples -> DD peak (row  20, col  24); row centroid   26.000; col centroid   30.000
+  lag l = 38 samples -> DD peak (row  40, col  42); row centroid   45.000; col centroid   53.000
+  lag l = 54 samples -> DD peak (row  68, col  80); row centroid   84.000; col centroid  103.000
+  lag l = 106 samples -> DD peak (row 108, col 110); row centroid  117.000; col centroid  118.000
+  lag l = 30 samples -> DD peak (row  45, col  52); row centroid   17.000; col centroid  100.000
+  lag l = 44 samples -> DD peak (row  77, col  92); row centroid  114.000; col centroid  124.000
+  lag l = 124 samples -> DD peak (row 125, col 126); row centroid  127.000; col centroid  127.000
+  lag l = 127 samples -> DD peak (row 127, col 127); row centroid  127.000; col centroid  127.000
+  lag l = 127 samples -> DD peak (row 127, col 127); row centroid  127.000; col centroid  127.000
+  lag l = 127 samples -> DD peak (row 127, col 127); row centroid  127.000; col centroid  127.000
+  lag l = 127 samples -> DD peak (row 127, col 127); row centroid  128.000; col centroid  128.000
+  lag l = 128 samples -> DD peak (row 130, col 130); row centroid  131.000; col centroid  131.000
+  lag l = 131 samples -> DD peak (row 131, col 6.450000e+01); row centroid  128.000; col centroid   lag l =  4 samples -> DD peak (row  16, col 113); row centroid   42.000; col centroid    9.000
+  lag l = 19 samples -> DD peak (row  54, col  63); row centroid   73.000; col centroid   84.000
+  lag l = 52 samples -> DD peak (row  17, col  50); row centroid   73.000; col centroid   79.000
+  lag l = 108 samples -> DD peak (row 114, col  22); row centroid   44.000; col centroid   89.000
+  lag l = 124 samples -> DD peak (row 124, col 125); row centroid  127.000; col centroid  127.000
+  lag l = 127 samples -> DD peak (row 127, col 127); row centroid  127.000; col centroid  128.000
+  lag l = 130 samples -> DD peak (row 130, col 130); row centroid  130.000; col centroid  130.000
+  lag l = 130 samples -> DD peak (row 131, col 131); row centroid  131.000; col centroid   64.500
+  lag l = 128 samples -> DD peak (row   lag l =  8 samples -> DD peak (row  24, col  36); row centroid  113.000; col centroid   24.000
+  lag l = 16 samples -> DD peak (row  44, col  84); row centroid    5.000; col centroid    9.000
+  lag l = 19 samples -> DD peak (row  40, col  73); row centroid   84.000; col centroid   92.000
+  lag l = 108 samples -> DD peak (row 119, col  17); row centroid   50.000; col centroid   73.000
+  lag l = 114 samples -> DD peak (row  22, col  44); row centroid   82.000; col centroid   86.000
+  lag l = 89 samples -> DD peak (row 114, col 124); row centroid  124.000; col centroid  124.000
+  lag l = 125 samples -> DD peak (row 126, col 126); row centroid  126.000; col centroid  127.000
+  lag l = 127 samples -> DD peak (row 127, col 127); row centroid  127.000; col centroid  127.000
+  lag l = 127 samples -> DD peak (row 127, col 127); row centroid  130.000; col centroid  130.000
+  lag l = 130 samples -> DD peak (row 130, col 131); row centroid  131.000; col centroid  131.000
+  lag l = 131 samples -> DD peak (row 131, col 131); row centroid   64.500; col centroid  128.000
+  lag l = 12 samples -> DD peak (row 110, col 113); row centroid   22.000; col centroid   84.000
+  lag l =  9 samples -> DD peak (row  54, col  73); row centroid   84.000; col centroid  106.000
+  lag l = 119 samples -> DD peak (row 122, col  43); row centroid   17.000; col centroid   50.000
+  lag l = 73 samples -> DD peak (row  22, col  44); row centroid   52.000; col centroid   89.000
+  lag l = 14 samples -> DD peak (row  36, col  52); row centroid  124.000; col centroid  124.000
+  lag l = 126 samples -> DD peak (row 126, col 127); row centroid  127.000; col centroid  127.000
+  lag l = 127 samples -> DD peak (row 127, col 127); row centroid  127.000; col centroid  128.000
+  lag l = 130 samples -> DD peak (row 130, col 130); row centroid  131.000; col centroid  131.000
+  lag l = 131 samples -> DD peak (row 131, col 132); row centroid  132.000; col centroid  132.000
+  lag l = 6.450000e+01 samples -> DD peak (row 128, col   lag l = 16 samples -> DD peak (row  11, col  52); row centroid  108.000; col centroid  113.000
+  lag l =  5 samples -> DD peak (row   9, col  24); row centroid   73.000; col centroid  119.000
+  lag l = 122 samples -> DD peak (row  30, col 123); row centroid   17.000; col centroid   47.000
+  lag l = 73 samples -> DD peak (row  62, col  82); row centroid   83.000; col centroid   89.000
+  lag l = 14 samples -> DD peak (row  59, col 124); row centroid  124.000; col centroid  124.000
+  lag l = 124 samples -> DD peak (row 127, col 127); row centroid  127.000; col centroid  127.000
+  lag l = 127 samples -> DD peak (row 127, col 128); row centroid  128.000; col centroid  130.000
+  lag l = 130 samples -> DD peak (row 130, col 131); row centroid  131.000; col centroid  131.000
+  lag l = 131 samples -> DD peak (row 132, col 132); row centroid   64.500; col centroid  128.000
+  lag l = 20 samples -> DD peak (row  36, col 113); row centroid   44.000; col centroid    9.000
+  lag l = 19 samples -> DD peak (row  54, col  63); row centroid   73.000; col centroid   84.000
+  lag l = 122 samples -> DD peak (row  17, col  73); row centroid   79.000; col centroid   82.000
+  lag l = 108 samples -> DD peak (row  12, col  22); row centroid   44.000; col centroid   54.000
+  lag l = 86 samples -> DD peak (row  89, col 108); row centroid   52.000; col centroid  124.000
+  lag l = 124 samples -> DD peak (row 125, col 127); row centroid  127.000; col centroid  127.000
+  lag l = 127 samples -> DD peak (row 127, col 127); row centroid  127.000; col centroid  130.000
+  lag l = 130 samples -> DD peak (row 130, col 130); row centroid  130.000; col centroid  131.000
+  lag l = 131 samples -> DD peak (row 131, col 131); row centroid  131.000; col centroid  131.000
+  lag l = 131 samples -> DD peak (row 132, col 6.450000e+01); row centroid  128.000; col centroid   lag l = 24 samples -> DD peak (row 113, col  48); row centroid   84.000; col centroid    5.000
+  lag l =  9 samples -> DD peak (row  19, col  42); row centroid   54.000; col centroid   73.000
+  lag l = 88 samples -> DD peak (row 119, col 122); row centroid   17.000; col centroid   50.000
+  lag l = 73 samples -> DD peak (row  22, col  26); row centroid   30.000; col centroid   44.000
+  lag l = 82 samples -> DD peak (row  86, col  89); row centroid  108.000; col centroid  124.000
+  lag l = 126 samples -> DD peak (row 126, col 127); row centroid  127.000; col centroid  127.000
+  lag l = 127 samples -> DD peak (row 127, col 127); row centroid  127.000; col centroid  127.000
+  lag l = 127 samples -> DD peak (row 130, col 130); row centroid  130.000; col centroid  131.000
+  lag l = 131 samples -> DD peak (row 131, col 131); row centroid  131.000; col centroid  131.000
+  lag l = 131 samples -> DD peak (row 131, col 6.450000e+01); row centroid  128.000; col centroid   (the pilot band is columns [124 125 126 127 128 129 130 131 132]; the DD-Doppler centroid should stay at 128)
+
+=== M2  a pure DOPPLER shift of the transmitted waveform ===
+  the DD grid response of RX(tx .* exp(j2pi k n/ns))
+  Doppler k =  -8 bins ( -789.47 Hz) -> DD peak (row 100, col 136); col centroid  136.000 (128-k =  136)
+  Doppler k =  -4 bins ( -394.74 Hz) -> DD peak (row 100, col 132); col centroid  132.000 (128-k =  132)
+  Doppler k =  -1 bins (  -98.68 Hz) -> DD peak (row 100, col 129); col centroid  129.000 (128-k =  129)
+  Doppler k =  +1 bins (  +98.68 Hz) -> DD peak (row 101, col 127); col centroid  127.000 (128-k =  127)
+  Doppler k =  +4 bins ( +394.74 Hz) -> DD peak (row 101, col 124); col centroid  124.000 (128-k =  124)
+  Doppler k =  +8 bins ( +789.47 Hz) -> DD peak (row 101, col 120); col centroid  120.000 (128-k =  120)
+
+=== M3  the DICTIONARY column for a representative candidate (k,l) ===
+  A(:,q) = RX(delay_l(tx) .* exp(j2pi k n/ns)); where does it live in the DD grid?
+  (this is exactly what the estimators see; the observations are the pilot band)
+  k =  -8, l =  0 -> row centroid   64.486, col centroid  136.000; energy in the observed cells   2.19 %; in the band  11.11 %
+  k =  -8, l =  4 -> row centroid   64.493, col centroid  136.000; energy in the observed cells   2.19 %; in the band  11.11 %
+  k =  -8, l = 12 -> row centroid   64.467, col centroid  136.000; energy in the observed cells   2.19 %; in the band  11.11 %
+  k =  -8, l = 24 -> row centroid   64.571, col centroid  136.000; energy in the observed cells   2.22 %; in the band  11.11 %
+  k =  -4, l =  0 -> row centroid   64.493, col centroid  132.000; energy in the observed cells  12.63 %; in the band  55.56 %
+  k =  -4, l =  4 -> row centroid   64.497, col centroid  132.000; energy in the observed cells  12.63 %; in the band  55.56 %
+  k =  -4, l = 12 -> row centroid   64.484, col centroid  132.000; energy in the observed cells  12.67 %; in the band  55.56 %
+  k =  -4, l = 24 -> row centroid   64.535, col centroid  132.000; energy in the observed cells  12.65 %; in the band  55.56 %
+  k =  +0, l =  0 -> row centroid   64.500, col centroid  128.000; energy in the observed cells  22.22 %; in the band 100.00 %
+  k =  +0, l =  4 -> row centroid   64.500, col centroid  128.000; energy in the observed cells  22.22 %; in the band 100.00 %
+  k =  +0, l = 12 -> row centroid   64.500, col centroid  128.000; energy in the observed cells  22.22 %; in the band 100.00 %
+  k =  +0, l = 24 -> row centroid   64.500, col centroid  128.000; energy in the observed cells  22.22 %; in the band 100.00 %
+  k =  +4, l =  0 -> row centroid   64.507, col centroid  124.000; energy in the observed cells  12.49 %; in the band  55.56 %
+  k =  +4, l =  4 -> row centroid   64.501, col centroid  124.000; energy in the observed cells  12.51 %; in the band  55.56 %
+  k =  +4, l = 12 -> row centroid   64.514, col centroid  124.000; energy in the observed cells  12.49 %; in the band  55.56 %
+  k =  +4, l = 24 -> row centroid   64.465, col centroid  124.000; energy in the observed cells  12.48 %; in the band  55.56 %
+  k =  +8, l =  0 -> row centroid   64.515, col centroid  120.000; energy in the observed cells   2.69 %; in the band  11.11 %
+  k =  +8, l =  4 -> row centroid   64.501, col centroid  120.000; energy in the observed cells   2.66 %; in the band  11.11 %
+  k =  +8, l = 12 -> row centroid   64.527, col centroid  120.000; energy in the observed cells   2.68 %; in the band  11.11 %
+  k =  +8, l = 24 -> row centroid   64.431, col centroid  120.000; energy in the observed cells   2.71 %; in the band  11.11 %
+
+=== M4  the same, for the FULL EVA channel (the physical truth) ===
+  the received grid: row centroid   57.975, col centroid  128.554
+  energy in the observed cells: 17.609 % of the whole grid

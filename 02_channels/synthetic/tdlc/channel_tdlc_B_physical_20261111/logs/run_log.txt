@@ -1,0 +1,42 @@
+channel_tdlc_B_physical_20261111
+started: 11-Nov-2026 11:35:38
+
+the shared rays: 24 clusters x 20 rays = 480
+  the azimuth wraps: 15, the zenith reflections: 0
+  the seeds: the angle pairing 2026111101, the phases 2026111102
+
+the public satellite Doppler:
+  R0: f_sat =       0.0000 Hz, the local fd =    1875.0000 Hz, the half grid =    7500.0 Hz
+  P1: f_sat =   29637.2205 Hz, the local fd =     926.5669 Hz, the half grid =    7500.0 Hz
+  P2: f_sat =  296372.2048 Hz, the local fd =    9265.6693 Hz, the half grid =   15000.0 Hz
+  the compensation checks: 9 rows
+
+case R0: the grid 64 x 128, df = 15 kHz (dtau = 520.833333 ns, dnu = 234.375 Hz)
+  the frame without CP: N/df = 0.004266667 s
+  the non-zero rows 17, the non-zero columns 13, the occupied cells 81
+  the empty rows inside the support: 0, the empty columns: 5
+  the realised energy (NOT normalised): 1.058113
+  the RMS delay spread: 999.995822 ns -> 1059.817394 ns after the delay rounding
+  the Doppler drift inside one frame: NaN Hz = NaN of a cell
+
+case P1: the grid 64 x 128, df = 15 kHz (dtau = 520.833333 ns, dnu = 234.375 Hz)
+  the frame without CP: N/df = 0.004266667 s
+  the non-zero rows 9, the non-zero columns 13, the occupied cells 46
+  the empty rows inside the support: 0, the empty columns: 5
+  the realised energy (NOT normalised): 0.513965
+  the RMS delay spread: 999.995822 ns -> 1059.817394 ns after the delay rounding
+  the Doppler drift inside one frame: 3.9534 Hz = 0.0169 of a cell
+
+case P2: the grid 64 x 128, df = 30 kHz (dtau = 260.416667 ns, dnu = 468.750 Hz)
+  the frame without CP: N/df = 0.002133333 s
+  the non-zero rows 41, the non-zero columns 16, the occupied cells 168
+  the empty rows inside the support: 0, the empty columns: 18
+  the realised energy (NOT normalised): 0.898703
+  the RMS delay spread: 999.995822 ns -> 991.526181 ns after the delay rounding
+  the Doppler drift inside one frame: 19.7668 Hz = 0.0422 of a cell
+
+the global rng state difference: 0.000e+00
+the main figure: <WORKTREE>\channel_tdlc_B_physical_20261111\figures\channel_heatmap_physical.png
+the comparison figure: <WORKTREE>\channel_tdlc_B_physical_20261111\figures\channel_heatmap_comparison_R0_P1_P2.png
+
+the tables were written

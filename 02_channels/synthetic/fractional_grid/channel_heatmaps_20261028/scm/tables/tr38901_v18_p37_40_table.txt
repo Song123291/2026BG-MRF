@@ -1,0 +1,281 @@
+3GPP TR 38.901 version 18.0.0 Release 18                    36                              ETSI TR 138 901 V18.0.0 (2024-05)
+
+are not to be used in cluster power generation.
+
+Step 6: Generate cluster powers Pn .
+
+Cluster powers are calculated assuming a single slope exponential power delay profile. Power assignment depends on
+
+the delay distribution defined in Table 7.5-6. With exponential delay distribution the cluster powers are determined by
+
+                                         Pn = exp-n  r -1                 -n
+
+                                                         r DS            10 10                                       (7.5-5)
+
+                                                    
+
+where    Zn ~ N(0, 2) is the      per cluster  shadowing term in  [dB].   Normalize  the  cluster  powers  so  that  the sum of  all
+
+cluster  powers is equal to one,  i.e.,
+
+                                                 Pn   =     Pn                                                       (7.5-6)
+
+                                                         n=1 N    Pn
+
+In the case of LOS condition an additional specular component is added to the first cluster. Power of the single LOS ray
+
+is:
+
+                                                    P1,LOS =          KR
+
+                                                                  KR +1                                              (7.5-7)
+
+and the cluster powers are not normalized as in equation (7.5-6) , but:
+
+                                         Pn =    1       Pn           +(n -1)P1,LOS
+
+                                                 KR +1   N        Pn
+
+                                                         n=1                                                         (7.5-8)
+
+where (.) is Dirac's delta function and KR is the Ricean K-factor as generated in Step 4 converted to linear scale. These
+
+power values are used only in equations (7.5-9) and (7.5-14), but not in equation (7.5-22).
+
+Assign the power of each ray within a cluster as Pn / M, where M is the number of rays per cluster.
+
+Remove clusters with less than -25 dB power compared to the maximum cluster power. The scaling factors need not be
+
+changed after cluster elimination.
+
+Step 7: Generate arrival angles and departure angles for both azimuth and elevation.
+
+The composite PAS in azimuth of all clusters is modelled as wrapped Gaussian. The AOAs             are  determined by applying
+
+the inverse Gaussian function (7.5-9) with input parameters Pn and RMS angle spread ASA
+
+                                         n,AOA = 2(ASA/1.4)           - ln(Pn   max(Pn)) ,                           (7.5-9)
+
+                                                                      C
+
+with  C   defined as
+
+                      CNLOS(1.1035-0.028K -0.002K2 +0.0001K3)                                , for LOS
+          C           =  NLOS
+                      C                                                                      ,for NLOS         ,     (7.5-10)
+
+where CNLOS is defined as a scaling factor related to the total number of clusters and is given in Table 7.5-2:
+
+                                                         ETSI
+3GPP  TR 38.901  version  18.0.0 Release 18                    37                            ETSI TR 138 901 V18.0.0 (2024-05)
+
+                                Table 7.5-2: Scaling factors for          AOA,   AOD generation
+
+#     clusters      4        5      8           10     11          12     14     15             16  19           20     25
+
+      CNLOS      0.779    0.860     1.018  1.090       1.123   1.146      1.190  1.211       1.226  1.273        1.289  1.358
+
+In the LOS case, constant C also depends on the Ricean K-factor K in [dB], as generated in Step 4. Additional scaling
+
+of the angles is required to compensate for the effect of LOS peak addition to the angle spread.
+
+( ) Assign positive or negative sign to the angles by multiplying with a random variable Xn with uniform distribution to the
+discrete set of {1,-1}, and add component Yn ~ N 0,(ASA 7)2 to introduce random variation
+
+                                           n,AOA = Xnn,AOA +Yn +LOS,AOA,                                            (7.5-11)
+
+where LOS,AOA is the LOS direction defined in the network layout description, see Step1c.
+
+In the LOS case, substitute (7.5-11) by (7.5-12) to enforce the first cluster to the LOS direction LOS, AOA
+
+                                n,AOA = (Xnn,AOA +Yn)- (X11,AOA +Y1 -LOS,AOA)                                       (7.5-12)
+
+Finally add offset angles m from Table 7.5-3 to the cluster angles
+
+                                                n,m,AOA = n,AOA + cASAm ,                                           (7.5-13)
+
+where cASA is the cluster-wise rms azimuth spread of arrival angles (cluster ASA) in Table 7.5-6.
+
+      Table     7.5-3:  Ray  offset angles within      a cluster, given for rms angle            spread  normalized     to    1
+
+                                    Ray  number     m  Basis   vector of offset  angles      m
+
+                                           1,2                         ± 0.0447
+
+                                           3,4                         ± 0.1413
+
+                                           5,6                         ± 0.2492
+
+                                           7,8                         ± 0.3715
+
+                                         9,10                          ± 0.5129
+
+                                         11,12                         ± 0.6797
+
+                                         13,14                         ± 0.8844
+
+                                         15,16                         ± 1.1481
+
+                                         17,18                         ± 1.5195
+
+                                         19,20                         ± 2.1551
+
+The generation of AOD (n,m,AOD) follows a procedure similar to AOA as described above.
+
+The generation of ZOA assumes that the composite PAS in the zenith dimension of all clusters is Laplacian (see Table
+
+7.5-6). The ZOAs are determined by applying the inverse Laplacian function (7.5-14) with input parameters Pn and
+
+RMS angle spread ZSA
+
+                                           n,ZOA = - ZSAln(Pn max(Pn)),                                             (7.5-14)
+                                                                       C
+
+with C defined as
+
+                        CNLOS       (1.3086+0.0339K -          0.0077K 2       + 0.0002K     3)     ,for LOS
+                 C     =  NLOS                                                                                   ,  (7.5-15)
+
+                        C                                                                           ,for NLOS
+
+Where CNLOS is a scaling facto   r  related to the total numb  er of clusters  and is given  in  T  able 7.5-4:
+
+                                                               ETSI
+3GPP  TR  38.901  version 18.0.0 Release 18                     38                     ETSI TR    138 901   V18.0.0  (2024-05)
+
+                           Table 7.5-4: Scaling factors for            ZOA, ZOD generation
+
+                    # clusters  8            10       11        12        15       19  20         25
+
+                    CNLOS       0.889    0.957        1.031     1.104  1.1088  1.184   1.178      1.282
+
+In the LOS case, constant C also depends on the Ricean K-factor K in [dB], as generated in Step 4. Additional scaling
+
+of the angles is required to compensate for the effect of LOS peak addition to the angle spread.
+
+( ) Assign positive or negative sign to the angles by multiplying with a random variable Xn with uniform distribution to the
+discrete set of {1,-1}, and add component Yn ~ N 0,(ZSA 7)2 to introduce random variation
+
+                                         n,ZOA = Xnn,ZOA +Yn + ZOA ,                                        (7.5-16)
+
+where  ZOA = 90° if the BS-UT link is O2I and  ZOA =LOS,ZOA otherwise. The LOS direction is defined in the
+
+network layout description, see Step1c.
+
+In the LOS case, substitute (7.5-16) by (7.5-17) to enforce the first cluster to the LOS direction LOS,ZOA
+
+                                n,ZOA = (Xnn,ZOA +Yn)-(X11,ZOA +Y1 -LOS,ZOA).                               (7.5-17)
+
+Finally add offset angles m from Table 7.5-3 to the cluster angles
+
+                                             n,m,ZOA = n,ZOA + cZSAm ,                                      (7.5-18)
+
+where cZSA is the cluster-wise rms spread of ZOA (cluster ZSA) in Table 7.5-6. Assuming that n,m,ZOAis wrapped
+
+within [0, 360°], if n,m,ZOA [180°,360°], thenn,m,ZOAis set to (360°-n,m,ZOA) .
+
+The generation of ZOD follows the same procedure as ZOA described above except equation (7.5-16) is replaced by
+
+                                n,ZOD = Xnn,ZOD +Yn +LOS,ZOD + offset,ZOD ,                                 (7.5-19)
+
+where variable Xn is with uniform distribution to the discrete set of {1,-1},  Yn  ~   N(0,(ZSD   7)2 ),    offset,ZOD is given
+
+in Tables 7.5-6/7/8 and equation (7.5-18) is replaced by
+
+                                         n,m,ZOD =n,ZOD + (3/8)(10lgZSD )m                                  (7.5-20)
+
+where lgZSD is the mean of the ZSD log-normal distribution.
+
+In the LOS case, the generation of ZOD follows the same procedure as ZOA described above using equation (7.5-17).
+
+Step 8: Coupling of rays within a cluster for both azimuth and elevation
+
+Couple randomly AOD angles n,m,AOD to AOA angles n,m,AOA within a cluster n, or within a sub-cluster in the case of
+
+two strongest clusters (see Step 11 and Table 7.5-3). Couple randomly ZOD angles n,m,ZOD with ZOA angles
+
+n,m,ZOAusing the same procedure. Couple randomly AOD angles n,m,AOD with ZOD angles n,m,ZOD within a cluster                  n
+
+or within a sub-cluster in the case of two strongest clusters.
+
+Step 9: Generate the cross polarization power ratios
+
+Generate the cross polarization power ratios (XPR)  for each ray m of each cluster n. XPR is log-Normal distributed.
+
+Draw XPR values as
+
+                                                                ETSI
+3GPP TR 38.901 version 18.0.0 Release 18                                      39                              ETSI TR 138 901        V18.0.0 (2024-05)
+
+                                                                n,m = 10Xn,m /10 ,                                                           (7.5-21)
+
+where Xn,m ~ N(XPR,XPR 2 ) is Gaussian distributed with XPR and                                  XPR from Table        7.5-6.
+
+Note: Xn,m is independently drawn for each ray and each cluster.
+
+The outcome of Steps 1-9 shall be identical for all the links from co-sited                      sectors to a UT.
+
+Coefficient generation:
+
+Step 10: Draw initial random phases
+
+{ Draw random initial phase n,m  ,n,m  ,n,m  ,               n,m  } for each ray      m of each cluster n and      for  four    different       polarisation
+
+combinations (, , , ). The distribution                      for initial phases is    uniform within (-,).
+
+Step 11: Generate channel coefficients for each cluster n and each receiver and transmitter element pair u, s.
+
+The method described below is used at least for drop-based evaluations irrespective of UT speeds. Relevant cases for
+
+drop-based evaluations are:
+
+-    Case 1: For low complexity evaluations
+
+- Case 2: To compare with earlier simulation results,
+
+-    Case 3: When none of the additional modelling components are turned on.
+
+-    Case 4: When spatial consistency and/or blockage is modeled for MU-MIMO simulations
+
+- Other cases are not precluded
+
+For the N - 2 weakest clusters, say n = 3, 4,..., N, the channel coefficients are given by:
+
+                          Pn M       Frx,u  (,n,m,ZOA     ,n,m,AOA      )T        ex  p  (  j         )            ( n,m-1 exp jn,m          )
+                                                                                                                                              
+   H u ,s,n NLOS  (t  )=                    (,                          )                        n,m
+
+                          M m=1      Frx,u    n,m,ZOA     ,n,m,AOA                n,m-1 exp(jn,m  )                ex  p(  j         )        
+
+                                                                                                                                n,m
+
+   Ftx,s,         (   n,m,ZOD ,n,m,  AOD )  exp  j2       (r^rTx,n,m.d  rx,u )        j2 (r^tTx,n,m .dtx,     )               r^rx,n,m T .v   
+                                                                                exp                        s       exp j2                    t
+                  (                  AOD )                                                                                                    
+   Ftx,s,             n,m,ZOD ,n,m,                          0                                   0                                0           
+                                                                                                                                                (7.5-22)
+
+where Frx,u, and Frx,u, are the field patterns of receive antenna element u according to (7.1-11) and in the direction of
+
+the spherical basis vectors, ^ and ^ respectively, Ftx,s, and Ftx,s, are the field patterns of transmit antenna element s in
+
+the direction of the spherical basis vectors, ^ and ^ respectively. Note that the patterns are given in the GCS and
+
+therefore include transformations with respect to antenna orientation as described in Clause 7.1. r^rx,n,m is the spherical
+
+unit vector with azimuth arrival angle n,m,AOA and elevation arrival angle n,m,ZOA, given by
+
+                                                             sinn,m,ZOA cosn,m,AOA
+
+                                                r^rx,n,m  =  sinn,m,ZOA sinn,m,AOA 
+
+                                                                        cosn,m,ZOA               
+                                                                                                 ,
+                                                                                                                                             (7.5-23)
+
+where n denotes a cluster and m denotes a ray within cluster n. r^tx,n,m is the spherical unit vector with azimuth departure
+
+angle n,m,AOD and elevation departure angle n,m,ZOD, given by
+
+                                                                        ETSI
+

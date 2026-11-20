@@ -1,0 +1,35 @@
+parameter,value,source_table,docx_table_index
+lgDS_mean,-0.24 log10(1+ fc) - 6.83,"Table 7.5-6 Part-1, UMi-street canyon NLOS column",21
+lgDS_std,0.16 log10(1+ fc) + 0.28,"Table 7.5-6 Part-1, UMi-street canyon NLOS column",21
+lgASD_mean,-0.23 log10(1+ fc) + 1.53,"Table 7.5-6 Part-1, UMi-street canyon NLOS column",21
+lgASD_std,0.11 log10(1+ fc) + 0.33,"Table 7.5-6 Part-1, UMi-street canyon NLOS column",21
+lgASA_mean,-0.08 log10(1+ fc) + 1.81,"Table 7.5-6 Part-1, UMi-street canyon NLOS column",21
+lgASA_std,0.05 log10(1+ fc) + 0.3,"Table 7.5-6 Part-1, UMi-street canyon NLOS column",21
+lgZSA_mean,-0.04 log10(1+ fc) + 0.92,"Table 7.5-6 Part-1, UMi-street canyon NLOS column",21
+lgZSA_std,-0.07 log10(1+ fc) + 0.41,"Table 7.5-6 Part-1, UMi-street canyon NLOS column",21
+SF_std_dB,7.82,"Table 7.4.1-1 UMi-street canyon NLOS (value from the PDF text extract: the .docx stores this table as an image); the Table 7.5-6 Part-1 cell points to it (docx table 21)",21
+corr_ASD_DS,0 ,"Table 7.5-6 Part-1, UMi-street canyon NLOS column",21
+corr_ASA_DS,0.4 ,"Table 7.5-6 Part-1, UMi-street canyon NLOS column",21
+corr_ASA_SF,-0.4 ,"Table 7.5-6 Part-1, UMi-street canyon NLOS column",21
+corr_ASD_SF,0 ,"Table 7.5-6 Part-1, UMi-street canyon NLOS column",21
+corr_DS_SF,-0.7 ,"Table 7.5-6 Part-1, UMi-street canyon NLOS column",21
+corr_ASD_ASA,0 ,"Table 7.5-6 Part-1, UMi-street canyon NLOS column",21
+corr_ZSD_SF,0 ,"Table 7.5-6 Part-1, UMi-street canyon NLOS column",21
+corr_ZSA_SF,0 ,"Table 7.5-6 Part-1, UMi-street canyon NLOS column",21
+corr_ZSD_DS,-0.5 ,"Table 7.5-6 Part-1, UMi-street canyon NLOS column",21
+corr_ZSA_DS,0 ,"Table 7.5-6 Part-1, UMi-street canyon NLOS column",21
+corr_ZSD_ASD,0.5 ,"Table 7.5-6 Part-1, UMi-street canyon NLOS column",21
+corr_ZSA_ASD,0.5 ,"Table 7.5-6 Part-1, UMi-street canyon NLOS column",21
+corr_ZSD_ASA,0 ,"Table 7.5-6 Part-1, UMi-street canyon NLOS column",21
+corr_ZSA_ASA,0.2 ,"Table 7.5-6 Part-1, UMi-street canyon NLOS column",21
+corr_ZSD_ZSA,0 ,"Table 7.5-6 Part-1, UMi-street canyon NLOS column",21
+delay_scaling_r,2.1,"Table 7.5-6 Part-1, UMi-street canyon NLOS column",21
+XPR_mean,8.0,"Table 7.5-6 Part-1, UMi-street canyon NLOS column",21
+XPR_std,3,"Table 7.5-6 Part-1, UMi-street canyon NLOS column",21
+N_clusters,19,"Table 7.5-6 Part-1, UMi-street canyon NLOS column",21
+M_rays,20,"Table 7.5-6 Part-1, UMi-street canyon NLOS column",21
+cDS,11,"Table 7.5-6 Part-1, UMi-street canyon NLOS column",21
+cASD,10,"Table 7.5-6 Part-1, UMi-street canyon NLOS column",21
+cASA,22,"Table 7.5-6 Part-1, UMi-street canyon NLOS column",21
+cZSA,7,"Table 7.5-6 Part-1, UMi-street canyon NLOS column",21
+per_cluster_shadowing_std_dB,3,"Table 7.5-6 Part-1, UMi-street canyon NLOS column",21

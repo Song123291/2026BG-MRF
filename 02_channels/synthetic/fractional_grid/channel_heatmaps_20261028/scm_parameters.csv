@@ -1,0 +1,4 @@
+tag,fc_hz,v_ms,fd_hz,ds_target_ns,exact_nonzero_cells,above_minus40dB,realised_ds_ns,realised_aoa_spread_deg,realised_zoa_spread_deg,doppler_min_hz,doppler_max_hz
+UMiNLOS_fc3p5_v3kmh,3500000000,0.8333,9.729,NaN,1,1,48.466457,25.4906,10.5342,-1.5263,4.3704
+UMiNLOS_fc3p5_fd1875,3500000000,160.6031,1875.000,NaN,6,6,48.466457,25.4906,10.5342,-294.1554,842.2755
+UMiNLOS_fc3p5_fd1875_DS1000,3500000000,160.6031,1875.000,1000,36,36,1000.000000,25.4906,10.5342,-294.1554,842.2755

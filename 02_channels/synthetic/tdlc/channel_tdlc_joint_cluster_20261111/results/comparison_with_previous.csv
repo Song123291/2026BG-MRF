@@ -1,0 +1,9 @@
+item,value
+the_previous_round_cells,351
+the_previous_round_columns,13
+the_L1_of_the_two_expected_power_maps,2.964182139e-01
+the_max_relative_change_on_the_shared_cells,3.032980029e+00
+the_baseline_expected_power,1.000000000000001
+the_L1_of_the_baseline_and_this_round,1.315787292e+00
+the_baseline_cells,832
+this_round_cells,351

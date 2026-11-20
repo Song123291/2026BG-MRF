@@ -1,0 +1,149 @@
+SCM_PARSE_7_5_6 log
+source: ETSI TR 138 901 V18.0.0 Table 7.5-6 Parts 1-3 (pdftotext -table)
+columns: page | line | schema name | value cells | raw source line
+p43  L9    lgDS_mean                    | -0.24 log10(1+ fc) - 7.14 ~ -0.24 log10(1+ fc) - 6.83 ~ -6.62 ~ -6.955 - 0.0963 ~ -6.28 - 0.204 log10(fc) ~ -6.62 | Delay spread (DS)        lgDS              -0.24 log10(1+ fc) - 7.14     -0.24 log10(1+ fc) - 6.83       -6.62  -6.955 - 0.0963          -6.28 - 0.204 log10(fc)    -6.62
+p43  L13   lgDS_std                     | 0.38 ~ 0.16 log10(1+ fc) + 0.28 ~ 0.32 ~ 0.66 ~ 0.39 ~ 0.32 | lgDS              0.38                          0.16 log10(1+ fc) + 0.28        0.32   0.66                          0.39                  0.32
+p43  L15   lgASD_mean                   | -0.05 log10(1+ fc) + 1.21 ~ -0.23 log10(1+ fc) + 1.53 ~ 1.25 ~ 1.06 + 0.1114 log10(fc) ~ 1.5 - 0.1144 log10(fc) ~ 1.25 | AOD spread (ASD)         lgASD             -0.05 log10(1+ fc) + 1.21     -0.23 log10(1+ fc) + 1.53       1.25   1.06 + 0.1114 log10(fc)  1.5 - 0.1144 log10(fc)     1.25
+p43  L17   lgASD_std                    | 0.41 ~ 0.11 log10(1+ fc) + 0.33 ~ 0.42 ~ 0.28 ~ 0.28 ~ 0.42 | lgASD=log10(ASD/1�)      lgASD             0.41                          0.11 log10(1+ fc) + 0.33        0.42   0.28                          0.28                  0.42
+p43  L19   lgASA_mean                   | -0.08 log10(1+ fc) + 1.73 ~ -0.08 log10(1+ fc) + 1.81 ~ 1.76 ~ 1.81 ~ 2.08 - 0.27 log10(fc) ~ 1.76 | AOA spread (ASA)         lgASA             -0.08 log10(1+ fc) + 1.73     -0.08 log10(1+ fc) + 1.81       1.76   1.81                     2.08 - 0.27 log10(fc)      1.76
+p43  L21   lgASA_std                    | 0.014 log10(1+ fc) + 0.28 ~ 0.05 log10(1+ fc) + 0.3 ~ 0.16 ~ 0.20 ~ 0.11 ~ 0.16 | lgASA=log10(ASA/1�)      lgASA         0.014 log10(1+ fc) + 0.28         0.05 log10(1+ fc) + 0.3         0.16   0.20                          0.11                  0.16
+p43  L23   lgZSA_mean                   | -0.1 log10(1+ fc) + 0.73 ~ -0.04 log10(1+ fc) + 0.92 ~ 1.01 ~ 0.95 ~ -0.3236 log10(fc) + 1.512 ~ 1.01 | ZOA spread (ZSA)         lgZSA             -0.1 log10(1+ fc) + 0.73      -0.04 log10(1+ fc) + 0.92       1.01   0.95                     -0.3236 log10(fc) + 1.512  1.01
+p43  L25   lgZSA_std                    | -0.04 log10(1+ fc) + 0.34 ~ -0.07 log10(1+ fc) + 0.41 ~ 0.43 ~ 0.16 ~ 0.16 ~ 0.43 | lgZSA=log10(ZSA/1�)      lgZSA             -0.04 log10(1+ fc) + 0.34     -0.07 log10(1+ fc) + 0.41       0.43   0.16                          0.16                  0.43
+p43  L27   SF_std_dB                    | See Table 7.4.1-1 ~ See Table 7.4.1-1 ~ 7 ~ See Table 7.4.1-1 ~ See Table 7.4.1-1 ~ 7 | Shadow fading (SF) [dB]    SF              See Table 7.4.1-1             See Table 7.4.1-1               7      See Table 7.4.1-1        See Table 7.4.1-1          7
+p43  L29   K_dB                         | 9 ~ N/A ~ N/A ~ 9 ~ N/A ~ N/A | K-factor (K) [dB]          K               9                             N/A                             N/A    9                             N/A                   N/A
+p43  L31   K_std_dB                     | 5 ~ N/A ~ N/A ~ 3.5 ~ N/A ~ N/A | K               5                             N/A                             N/A    3.5                           N/A                   N/A
+p43  L33   UNMAPPED_row_asdvsds         | 0.5 ~ 0 ~ 0.4 ~ 0.4 ~ 0.4 ~ 0.4 | ASD vs DS         0.5                           0                               0.4    0.4                           0.4                   0.4
+p43  L35   corr_ASA_DS                  | 0.8 ~ 0.4 ~ 0.4 ~ 0.8 ~ 0.6 ~ 0.4 | ASA vs DS         0.8                           0.4                             0.4    0.8                           0.6                   0.4
+p43  L37   corr_ASA_SF                  | -0.4 ~ -0.4 ~ 0 ~ -0.5 ~ 0 ~ 0 | ASA vs SF         -0.4                          -0.4                            0      -0.5                          0                     0
+p43  L39   corr_ASD_SF                  | -0.5 ~ 0 ~ 0.2 ~ -0.5 ~ -0.6 ~ 0.2 | ASD vs SF         -0.5                          0                               0.2    -0.5                          -0.6                  0.2
+p43  L41   corr_DS_SF                   | -0.4 ~ -0.7 ~ -0.5 ~ -0.4 ~ -0.4 ~ -0.5 | Cross-Correlations       DS vs SF          -0.4                          -0.7                            -0.5   -0.4                          -0.4                  -0.5
+p43  L43   corr_ASD_ASA                 | 0.4 ~ 0 ~ 0 ~ 0 ~ 0.4 ~ 0 | ASD vs ASA        0.4                           0                               0      0                             0.4                   0
+p43  L45   UNMAPPED_row_asdvs           | -0.2 ~ N/A ~ N/A ~ 0 ~ N/A ~ N/A | ASD vs            -0.2                          N/A                             N/A    0                             N/A                   N/A
+p43  L47   UNMAPPED_row_asavs           | -0.3 ~ N/A ~ N/A ~ -0.2 ~ N/A ~ N/A | ASA vs            -0.3                          N/A                             N/A    -0.2                          N/A                   N/A
+p43  L49   UNMAPPED_row_dsvs            | -0.7 ~ N/A ~ N/A ~ -0.4 ~ N/A ~ N/A | DS vs             -0.7                          N/A                             N/A    -0.4                          N/A                   N/A
+p43  L51   UNMAPPED_row_sfvs            | 0.5 ~ N/A ~ N/A ~ 0 ~ N/A ~ N/A | SF vs             0.5                           N/A                             N/A    0                             N/A                   N/A
+p43  L53   corr_ZSD_SF                  | 0 ~ 0 ~ 0 ~ 0 ~ 0 ~ 0 | ZSD vs SF         0                             0                               0      0                             0                     0
+p43  L55   corr_ZSA_SF                  | 0 ~ 0 ~ 0 ~ -0.8 ~ -0.4 ~ 0 | ZSA vs SF         0                             0                               0      -0.8                          -0.4                  0
+p43  L57   corr_ZSD_K                   | 0 ~ N/A ~ N/A ~ 0 ~ N/A ~ N/A | ZSD vs K          0                             N/A                             N/A    0                             N/A                   N/A
+p43  L59   corr_ZSA_K                   | 0 ~ N/A ~ N/A ~ 0 ~ N/A ~ N/A | ZSA vs K          0                             N/A                             N/A    0                             N/A                   N/A
+p43  L61   corr_ZSD_DS                  | 0 ~ -0.5 ~ -0.6 ~ -0.2 ~ -0.5 ~ -0.6 | ZSD vs DS         0                             -0.5                            -0.6   -0.2                          -0.5                  -0.6
+p43  L63   corr_ZSA_DS                  | 0.2 ~ 0 ~ -0.2 ~ 0 ~ 0 ~ -0.2 | Cross-Correlations 1)    ZSA vs DS         0.2                           0                               -0.2   0                             0                     -0.2
+p43  L65   corr_ZSD_ASD                 | 0.5 ~ 0.5 ~ -0.2 ~ 0.5 ~ 0.5 ~ -0.2 | ZSD vs ASD        0.5                           0.5                             -0.2   0.5                           0.5                   -0.2
+p43  L67   corr_ZSA_ASD                 | 0.3 ~ 0.5 ~ 0 ~ 0 ~ -0.1 ~ 0 | ZSA vs ASD        0.3                           0.5                             0      0                             -0.1                  0
+p43  L69   corr_ZSD_ASA                 | 0 ~ 0 ~ 0 ~ -0.3 ~ 0 ~ 0 | ZSD vs ASA        0                             0                               0      -0.3                          0                     0
+p43  L71   corr_ZSA_ASA                 | 0 ~ 0.2 ~ 0.5 ~ 0.4 ~ 0 ~ 0.5 | ZSA vs ASA        0                             0.2                             0.5    0.4                           0                     0.5
+p43  L73   corr_ZSD_ZSA                 | 0 ~ 0 ~ 0.5 ~ 0 ~ 0 ~ 0.5 | ZSD vs ZSA        0                             0                               0.5    0                             0                     0.5
+p43  L75   delay_scaling_r              | 3 ~ 2.1 ~ 2.2 ~ 2.5 ~ 2.3 ~ 2.2 | Delay scaling parameter r                  3                             2.1                             2.2    2.5                           2.3                   2.2
+p43  L77   XPR_dB                       | 9 ~ 8.0 ~ 9 ~ 8 ~ 7 ~ 9 | XPR [dB]                 XPR               9                             8.0                             9      8                             7                     9
+p43  L79   XPR_std_dB                   | 3 ~ 3 ~ 5 ~ 4 ~ 3 ~ 5 | XPR               3                             3                               5      4                             3                     5
+p43  L81   N_clusters                   | 12 ~ 19 ~ 12 ~ 12 ~ 20 ~ 12 | Number of clusters N                       12                            19                              12     12                            20                    12
+p43  L83   M_rays                       | 20 ~ 20 ~ 20 ~ 20 ~ 20 ~ 20 | Number of rays per cluster M               20                            20                              20     20                            20                    20
+p44  L93   cDS_ns                       | 5 ~ 11 ~ 11 ~ max(0.25, 6.5622 ~ max(0.25, 6.5622 ~ 11 | Cluster DS (cDS ) in [ns]                     5                                      11                 11       max(0.25, 6.5622                  max(0.25, 6.5622          11
+p44  L97   cASD_deg                     | 3 ~ 10 ~ 5 ~ 5 ~ 2 ~ 5 | Cluster ASD (cASD ) in [deg]                  3                                      10                 5        5                                      2                    5
+p44  L99   cASA_deg                     | 17 ~ 22 ~ 8 ~ 11 ~ 15 ~ 8 | Cluster ASA (cASA) in [deg]                   17                                     22                 8        11                                     15                   8
+p44  L101  cZSA_deg                     | 7 ~ 7 ~ 3 ~ 7 ~ 7 ~ 3 | Cluster ZSA (cZSA ) in [deg]                  7                                      7                  3        7                                      7                    3
+p44  L103  UNMAPPED_row_perclustershadowingstd[db] | 3 ~ 3 ~ 4 ~ 3 ~ 3 ~ 4 | Per cluster shadowing std  [dB]               3                                      3                  4        3                                      3                    4
+p44  L105  UNMAPPED_row_ds              | 7 ~ 10 ~ 10 ~ 30 ~ 40 ~ 10 | DS                 7                                      10                 10       30                                     40                   10
+p44  L107  UNMAPPED_row_asd             | 8 ~ 10 ~ 11 ~ 18 ~ 50 ~ 11 | ASD                8                                      10                 11       18                                     50                   11
+p44  L109  UNMAPPED_row_correlationdistanceinasa | 8 ~ 9 ~ 17 ~ 15 ~ 50 ~ 17 | Correlation distance in    ASA                8                                      9                  17       15                                     50                   17
+p44  L111  UNMAPPED_row_thehorizontalplane[m]sf | 10 ~ 13 ~ 7 ~ 37 ~ 50 ~ 7 | the horizontal plane [m]   SF                 10                                     13                 7        37                                     50                   7
+p44  L113  UNMAPPED_row_                | 15 ~ N/A ~ N/A ~ 12 ~ N/A ~ N/A | 15                                     N/A                N/A      12                                     N/A                  N/A
+p44  L115  UNMAPPED_row_zsa             | 12 ~ 10 ~ 25 ~ 15 ~ 50 ~ 25 | ZSA                12                                     10                 25       15                                     50                   25
+p44  L117  UNMAPPED_row_zsd             | 12 ~ 10 ~ 25 ~ 15 ~ 50 ~ 25 | ZSD                12                                     10                 25       15                                     50                   25
+p44  L145  lgDS_mean                    | -7.49 ~ -7.43 ~ -7.47 ~ -0.01 log10(1+fc) - 7.692 ~ -0.28 log10(1+fc) - 7.173 | Delay spread (DS)                lgDS                         -7.49         -7.43                -7.47           -0.01 log10(1+fc) - 7.692                 -0.28 log10(1+fc) - 7.173
+p44  L147  lgDS_std                     | 0.55 ~ 0.48 ~ 0.24 ~ 0.18 ~ 0.10 log10(1+fc) + 0.055 | lgDS=log10(DS/1s)                lgDS                         0.55          0.48                 0.24            0.18                                       0.10 log10(1+fc) + 0.055
+p44  L149  lgASD_mean                   | 0.90 ~ 0.95 ~ 0.67 ~ 1.60 ~ 1.62 | AOD spread (ASD)                 lgASD                        0.90          0.95                 0.67            1.60                                                  1.62
+p44  L151  lgASD_std                    | 0.38 ~ 0.45 ~ 0.18 ~ 0.18 ~ 0.25 | lgASD=log10(ASD/1�)              lgASD                        0.38          0.45                 0.18            0.18                                                  0.25
+p44  L153  lgASA_mean                   | 1.52 ~ 1.52 ~ 1.66 ~ -0.19 log10(1+fc) + 1.781 ~ -0.11 log10(1+fc) + 1.863 | AOA spread (ASA)                 lgASA                        1.52          1.52                 1.66            -0.19 log10(1+fc) + 1.781                 -0.11 log10(1+fc) + 1.863
+p44  L155  lgASA_std                    | 0.24 ~ 0.13 ~ 0.21 ~ 0.12 log10(1+fc) + 0.119 ~ 0.12 log10(1+fc) + 0.059 | lgASA=log10(ASA/1�)              lgASA                        0.24          0.13                 0.21            0.12 log10(1+fc) + 0.119                   0.12 log10(1+fc) + 0.059
+p44  L157  lgZSA_mean                   | 0.47 ~ 0.58 ~ 0.93 ~ -0.26 log10(1+fc) + 1.44 ~ -0.15 log10(1+fc) + 1.387 | ZOA spread (ZSA)                 lgZSA                        0.47          0.58                 0.93            -0.26 log10(1+fc) + 1.44                  -0.15 log10(1+fc) + 1.387
+p44  L159  lgZSA_std                    | 0.40 ~ 0.37 ~ 0.22 ~ -0.04 log10(1+fc) + 0.264 ~ -0.09 log10(1+fc) + 0.746 | lgZSA=log10(ZSA/1�)              lgZSA                        0.40          0.37                 0.22            -0.04 log10(1+fc) + 0.264                 -0.09 log10(1+fc) + 0.746
+p44  L161  SF_std_dB                    | See ~ Table ~ 7.4.1-1 ~ 8 ~ See Table 7.4.1-1 | Shadow fading (SF) [dB]          SF                           See    Table  7.4.1-1              8                                   See Table 7.4.1-1
+p44  L163  K_dB                         | 7 ~ N/A ~ N/A ~ 7 ~ N/A | K-factor (K) [dB]                K                            7             N/A                  N/A                       7                                           N/A
+p44  L165  K_std_dB                     | 4 ~ N/A ~ N/A ~ 4 ~ N/A | K                            4             N/A                  N/A                       4                                           N/A
+p45  L174  UNMAPPED_row_asdvsds         | 0 ~ -0.4 ~ 0 ~ 0.6 ~ 0.4 | ASD vs DS   0      -0.4         0      0.6                            0.4
+p45  L176  corr_ASA_DS                  | 0 ~ 0 ~ 0 ~ 0.8 ~ 0 | ASA vs DS   0      0            0      0.8                            0
+p45  L178  corr_ASA_SF                  | 0 ~ 0 ~ 0 ~ -0.5 ~ -0.4 | ASA vs SF   0      0            0      -0.5                           -0.4
+p45  L180  corr_ASD_SF                  | 0 ~ 0.6 ~ 0 ~ -0.4 ~ 0 | ASD vs SF   0      0.6          0      -0.4                           0
+p45  L182  corr_DS_SF                   | -0.5 ~ -0.5 ~ 0 ~ -0.8 ~ -0.5 | Cross-Correlations                  DS vs SF    -0.5   -0.5         0      -0.8                           -0.5
+p45  L184  corr_ASD_ASA                 | 0 ~ 0 ~ -0.7 ~ 0.4 ~ 0 | ASD vs ASA  0      0            -0.7   0.4                            0
+p45  L186  UNMAPPED_row_asdvs           | 0 ~ N/A ~ N/A ~ 0 ~ N/A | ASD vs      0      N/A          N/A    0                              N/A
+p45  L188  UNMAPPED_row_asavs           | 0 ~ N/A ~ N/A ~ 0 ~ N/A | ASA vs      0      N/A          N/A    0                              N/A
+p45  L190  UNMAPPED_row_dsvs            | 0 ~ N/A ~ N/A ~ -0.5 ~ N/A | DS vs       0      N/A          N/A    -0.5                           N/A
+p45  L192  UNMAPPED_row_sfvs            | 0 ~ N/A ~ N/A ~ 0.5 ~ N/A | SF vs       0      N/A          N/A    0.5                            N/A
+p45  L194  corr_ZSD_SF                  | 0.01 ~ -0.04 ~ 0 ~ 0.2 ~ 0 | ZSD vs SF   0.01   -0.04        0      0.2                            0
+p45  L196  corr_ZSA_SF                  | -0.17 ~ -0.25 ~ 0 ~ 0.3 ~ 0 | ZSA vs SF   -0.17  -0.25        0      0.3                            0
+p45  L198  corr_ZSD_K                   | 0 ~ N/A ~ N/A ~ 0 ~ N/A | ZSD vs K    0      N/A          N/A    0                              N/A
+p45  L200  corr_ZSA_K                   | -0.02 ~ N/A ~ N/A ~ 0.1 ~ N/A | ZSA vs K    -0.02  N/A          N/A    0.1                            N/A
+p45  L202  corr_ZSD_DS                  | -0.05 ~ -0.10 ~ 0 ~ 0.1 ~ -0.27 | ZSD vs DS   -0.05  -0.10        0      0.1                            -0.27
+p45  L204  corr_ZSA_DS                  | 0.27 ~ -0.40 ~ 0 ~ 0.2 ~ -0.06 | Cross-Correlations 1)               ZSA vs DS   0.27   -0.40        0      0.2                            -0.06
+p45  L206  corr_ZSD_ASD                 | 0.73 ~ 0.42 ~ 0.66 ~ 0.5 ~ 0.35 | ZSD vs ASD  0.73   0.42         0.66   0.5                            0.35
+p45  L208  corr_ZSA_ASD                 | -0.14 ~ -0.27 ~ 0.47 ~ 0 ~ 0.23 | ZSA vs ASD  -0.14  -0.27        0.47   0                              0.23
+p45  L210  corr_ZSD_ASA                 | -0.20 ~ -0.18 ~ -0.55 ~ 0 ~ -0.08 | ZSD vs ASA  -0.20  -0.18        -0.55  0                              -0.08
+p45  L212  corr_ZSA_ASA                 | 0.24 ~ 0.26 ~ -0.22 ~ 0.5 ~ 0.43 | ZSA vs ASA  0.24   0.26         -0.22  0.5                            0.43
+p45  L214  corr_ZSD_ZSA                 | -0.07 ~ -0.27 ~ 0 ~ 0 ~ 0.42 | ZSD vs ZSA  -0.07  -0.27        0      0                              0.42
+p45  L216  delay_scaling_r              | 3.8 ~ 1.7 ~ 1.7 ~ 3.6 ~ 3 | Delay scaling parameter r                       3.8    1.7          1.7    3.6                            3
+p45  L218  XPR_dB                       | 12 ~ 7 ~ 7 ~ 11 ~ 10 | XPR [dB]                            XPR         12     7            7      11                             10
+p45  L220  XPR_std_dB                   | 4 ~ 3 ~ 3 ~ 4 ~ 4 | XPR         4      3            3      4                              4
+p45  L222  N_clusters                   | 11 ~ 10 ~ 10 ~ 15 ~ 19 | Number of clusters N                            11     10           10     15                             19
+p45  L224  M_rays                       | 20 ~ 20 ~ 20 ~ 20 ~ 20 | Number of rays per cluster M                    20     20           20     20                             20
+p45  L226  cDS_ns                       | N/A ~ N/A ~ N/A ~ N/A ~ N/A | Cluster DS (cDS ) in [ns]                       N/A    N/A          N/A    N/A                            N/A
+p45  L228  cASD_deg                     | 2 ~ 2 ~ 2 ~ 5 ~ 5 | Cluster ASD (cASD ) in [deg]                    2      2            2      5                              5
+p45  L230  cASA_deg                     | 3 ~ 3 ~ 3 ~ 8 ~ 11 | Cluster ASA (cASA) in [deg]                     3      3            3      8                              11
+p45  L232  cZSA_deg                     | 3 ~ 3 ~ 3 ~ 9 ~ 9 | Cluster ZSA (cZSA ) in [deg]                    3      3            3      9                              9
+p45  L234  cluster_shadowing_std_dB     | 3 3 3 6 3 ~ 3 3 3 6 3 ~ 3 3 3 6 3 ~ 3 3 3 6 3 ~ 3 3 3 6 3 | Per cluster shadowing        std    [dB]        3      3            3      6                              3
+p45  L236  UNMAPPED_row_ds              | 50 ~ 36 ~ 36 ~ 8 ~ 5 | DS    50     36           36     8                              5
+p45  L238  UNMAPPED_row_asd             | 25 ~ 30 ~ 30 ~ 7 ~ 3 | ASD         25     30           30     7                              3
+p45  L240  UNMAPPED_row_correlationdistanceintheasa | 35 ~ 40 ~ 40 ~ 5 ~ 3 | Correlation distance in the         ASA         35     40           40     5                              3
+p45  L242  UNMAPPED_row_horizontalplane[m]sf | 37 ~ 120 ~ 120 ~ 10 ~ 6 | horizontal plane [m]                      SF    37     120          120    10                             6
+p45  L244  UNMAPPED_row_                | 40 ~ N/A ~ N/A ~ 4 ~ N/A | 40     N/A          N/A    4                              N/A
+p45  L246  UNMAPPED_row_zsa             | 15 ~ 50 ~ 50 ~ 4 ~ 4 | ZSA         15     50           50     4                              4
+p45  L248  UNMAPPED_row_zsd             | 15 ~ 50 ~ 50 ~ 4 ~ 4 | ZSD         15     50           50     4                              4
+p47  L284  lgDS_mean                    | log10(26(V/S)+14)-9.35 ~ log10(30(V/S)+32)-9.44 | Delay spread (DS)        lgDS              log10(26(V/S)+14)-9.35                   log10(30(V/S)+32)-9.44
+p47  L286  lgDS_std                     | 0.15 ~ 0.19 | lgDS=log10(DS/1s) 4)     lgDS              0.15                                                 0.19
+p47  L288  lgASD_mean                   | 1.56 ~ 1.57 | AOD spread (ASD)         lgASD             1.56                                                 1.57
+p47  L290  lgASD_std                    | 0.25 ~ 0.2 | lgASD=log10(ASD/1�)      lgASD             0.25                                                 0.2
+p47  L292  lgASA_mean                   | -0.18*log10(1+fc) + 1.78 ~ 1.72 | AOA spread (ASA)         lgASA             -0.18*log10(1+fc) + 1.78                             1.72
+p47  L294  lgASA_std                    | 0.12*log10(1+fc) + 0.2 ~ 0.3 | lgASA=log10(ASA/1�)      lgASA             0.12*log10(1+fc) + 0.2                               0.3
+p47  L296  lgZSA_mean                   | + 1.45 ~ + 1.45 | ZOA spread (ZSA)         lgZSA             -0.2*log10(1+fc) + 1.5                   -0.13*log10(1+fc)   +  1.45
+p47  L298  lgZSA_mean                   | 0.35 ~ 0.45 | lgZSA=log10(ZSA/1�)      lgZSA             0.35                                                 0.45
+p47  L304  K_dB                         | 7 ~ N/A | K-factor (K) [dB]        K                 7                                                    N/A
+p47  L306  K_std_dB                     | 8 ~ N/A | K                 8                                                    N/A
+p47  L308  UNMAPPED_row_asdvsds         | 0 ~ 0 | ASD vs DS         0                                                    0
+p47  L310  corr_ASA_DS                  | 0 ~ 0 | ASA vs DS         0                                                    0
+p47  L312  corr_ASA_SF                  | 0 ~ 0 | ASA vs SF         0                                                    0
+p47  L314  corr_ASD_SF                  | 0 ~ 0 | ASD vs SF         0                                                    0
+p47  L316  corr_DS_SF                   | 0 ~ 0 | Cross-Correlations       DS vs SF          0                                                    0
+p47  L318  corr_ASD_ASA                 | 0 ~ 0 | ASD vs ASA        0                                                    0
+p47  L320  UNMAPPED_row_asdvs           | -0.5 ~ N/A | ASD vs            -0.5                                                 N/A
+p47  L322  UNMAPPED_row_asavs           | 0 ~ N/A | ASA vs            0                                                    N/A
+p47  L324  UNMAPPED_row_dsvs            | -0.7 ~ N/A | DS vs             -0.7                                                 N/A
+p47  L326  UNMAPPED_row_sfvs            | 0 ~ N/A | SF vs             0                                                    N/A
+p47  L328  corr_ZSD_SF                  | 0 ~ 0 | ZSD vs SF         0                                                    0
+p47  L330  corr_ZSA_SF                  | 0 ~ 0 | ZSA vs SF         0                                                    0
+p47  L332  corr_ZSD_K                   | 0 ~ N/A | ZSD vs K          0                                                    N/A
+p47  L334  corr_ZSA_K                   | 0 ~ N/A | ZSA vs K          0                                                    N/A
+p47  L336  corr_ZSD_DS                  | 0 ~ 0 | ZSD vs DS         0                                                    0
+p47  L338  corr_ZSA_DS                  | 0 ~ 0 | Cross-Correlations 1)    ZSA vs DS         0                                                    0
+p47  L340  corr_ZSD_ASD                 | 0 ~ 0 | ZSD vs ASD        0                                                    0
+p47  L342  corr_ZSA_ASD                 | 0 ~ 0 | ZSA vs ASD        0                                                    0
+p47  L344  corr_ZSD_ASA                 | 0 ~ 0 | ZSD vs ASA        0                                                    0
+p47  L346  corr_ZSA_ASA                 | 0 ~ 0 | ZSA vs ASA        0                                                    0
+p47  L348  corr_ZSD_ZSA                 | 0 ~ 0 | ZSD vs ZSA        0                                                    0
+p47  L350  delay_scaling_r              | 2.7 ~ 3 | Delay scaling parameter r                  2.7                                                  3
+p47  L352  XPR_dB                       | 12 ~ 11 | XPR [dB]                 XPR               12                                                   11
+p47  L354  XPR_std_dB                   | 6 ~ 6 | XPR               6                                                    6
+p47  L356  N_clusters                   | 25 ~ 25 | Number of clusters N                       25                                                   25
+p47  L358  M_rays                       | 20 ~ 20 | Number of rays per cluster M               20                                                   20
+p47  L360  cDS_ns                       | N/A ~ N/A | Cluster DS (cDS ) in [ns]                  N/A                                                  N/A
+p47  L362  cASD_deg                     | 5 ~ 5 | Cluster ASD (cASD ) in [deg]               5                                                    5
+p47  L364  cASA_deg                     | 8 ~ 8 | Cluster ASA (cASA) in [deg]                8                                                    8
+p47  L366  cZSA_deg                     | 9 ~ 9 | Cluster ZSA (cZSA) in [deg]                9                                                    9
+p47  L368  cluster_shadowing_std_dB     | 4 3 ~ 4 3 | Per cluster shadowing    std  [dB]         4                                                    3
+p47  L370  UNMAPPED_row_ds              | 10 ~ 10 | DS                10                                                   10
+p47  L372  UNMAPPED_row_asd             | 10 ~ 10 | ASD               10                                                   10
+p47  L374  UNMAPPED_row_correlationdistanceasa | 10 ~ 10 | Correlation distance     ASA               10                                                   10
+p47  L376  UNMAPPED_row_inthehorizontalsf | 10 ~ 10 | in the horizontal        SF                10                                                   10
+p47  L378  UNMAPPED_row_plane[m]5)      | 10 ~ N/A | plane [m] 5)                               10                                                   N/A
+p47  L380  UNMAPPED_row_zsa             | 10 ~ 10 | ZSA               10                                                   10
+p47  L382  UNMAPPED_row_zsd             | 10 ~ 10 | ZSD               10                                                   10

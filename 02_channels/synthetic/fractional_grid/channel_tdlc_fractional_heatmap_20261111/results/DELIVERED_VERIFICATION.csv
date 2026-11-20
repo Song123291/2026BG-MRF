@@ -1,0 +1,11 @@
+id,name,value,pass,detail
+V01,power_matches_response,0,1,the delivered |Y|^2 equals |Y|^2 recomputed from the delivered complex Y (max difference 0.000e+00)
+V02,row_profile_csv,3.937277301e-10,1,the delivered doppler_row_profile.csv matches the power recomputed from the MAT (max RELATIVE difference 3.937e-10 over 64 rows; the CSV stores 10 significant digits)
+V03,column_profile_csv,3.478055141e-10,1,the delivered delay_column_profile.csv matches the power recomputed from the MAT (max RELATIVE difference 3.478e-10 over 128 columns)
+V04,delay_axis_csv,1.000002214e-10,1,the delay axis of the delivered CSV equals (col - 65) * dtau recomputed from the parameters (max RELATIVE difference 1.000e-10)
+V05,local_window_rule,1,1,"the local window recomputed by brute force over all contiguous intervals is rows 21..43, cols 65..86; the delivered window is rows 21..43, cols 65..86"
+V06,local_coverage,0.9933626209,1,the local window carries 99.3363% of the response energy (the delivered value differs by 0.000e+00)
+V07,display_rule_counts,1,1,recomputed from the delivered power: 0 exact-zero cells and 6806 non-zero cells below the -60 dB floor; the delivered record says 0 and 6806
+V08,singlepath_summary_csv,1,1,every single-path case in the delivered CSV matches the stored response (max RELATIVE energy difference 8.268e-12)
+V09,path_table_csv,1.776356839e-15,1,the delivered path_table.csv carries 24 paths and its effective delays match the channel metadata (max difference 1.776e-15 samples)
+V10,figure_files,1,1,"all 3 figures are present as PNG, PDF and FIG with a non-trivial size"

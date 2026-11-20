@@ -1,0 +1,26 @@
+3GPP TR 38.901 version 18.0.0 Release 18                                             45                                                            ETSI TR 138 901 V18.0.0 (2024-05)
+
+               Scenarios                                           RMa                                                                       Indoor-Office
+
+                                                              LOS  NLOS                    O2I                             LOS                              NLOS
+
+fc is carrier frequency in GHz; d2D is BS-UT distance in km.
+
+NOTE 1: DS = rms delay spread, ASD = rms azimuth spread of departure angles, ASA = rms azimuth spread of arrival angles, ZSD = rms zenith spread of departure angles,  ZSA            =
+
+rms zenith spread of arrival angles, SF = shadow fading, and K = Ricean K-factor.
+
+NOTE 2: The sign of the shadow fading is defined so that positive SF means more received power at UT than predicted by the path loss model.
+
+NOTE 3: The following notation for mean (lgX=mean{log10(X) }) and standard deviation (lgX=std{log10(X) }) is used for logarithmized parameters X.
+
+NOTE 4: Void.
+
+NOTE 5: For all considered scenarios the AOD/AOA distributions are modelled by a wrapped Gaussian distribution, the ZOD/ZOA distributions are modelled by a Laplacian
+
+distribution and the delay distribution is modelled by an exponential distribution.
+
+NOTE 6: For InH and frequencies below 6 GHz, use fc = 6 when determining the values of the frequency-dependent LSP values
+
+                                                                                     ETSI
+

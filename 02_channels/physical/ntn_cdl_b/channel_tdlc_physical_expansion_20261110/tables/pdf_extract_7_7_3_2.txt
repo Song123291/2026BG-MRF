@@ -1,0 +1,29 @@
+                Table 7.7.3-2.      Scenario specific     scaling factors - for       information only
+
+           Proposed Scaling Factor  DSdesired in [ns]                                 Frequency [GHz]
+
+                                                                   2          6       15      28       39         60       70
+
+                                    Short-delay profile         20         16         16      16       16         16       16
+
+           Indoor office            Normal-delay profile        39         30         24      20       18         16       16
+
+                                    Long-delay profile          59         53         47      43       41         38       37
+
+                                    Short-delay profile         65         45         37      32       30         27       26
+
+      UMi Street-canyon             Normal-delay profile        129        93         76      66       61         55       53
+
+                                    Long-delay profile          634        316        307     301      297        293      291
+
+                                    Short-delay profile         93         93         85      80       78         75       74
+
+           UMa                      Normal-delay profile        363        363        302     266      249        228      221
+
+                                    Long-delay profile          1148       1148       955     841      786        720      698
+
+                                    Short-delay profile         32         32         N/A     N/A      N/A        N/A      N/A
+
+       RMa & RMa O2I                Normal-delay profile        37         37         N/A     N/A      N/A        N/A      N/A
+
+                                    Long-delay profile          153        153        N/A     N/A      N/A        N/A      N/A

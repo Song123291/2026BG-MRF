@@ -1,0 +1,110 @@
+3GPP TR 38.901 version 18.0.0 Release  18  46                                  ETSI TR 138 901 V18.0.0 (2024-05)
+
+                         Table 7.5-6   Part-3: Channel model parameters for         InF
+
+              Scenarios                                                        InF
+
+                                           LOS                                                  NLOS
+
+Delay spread (DS)        lgDS              log10(26(V/S)+14)-9.35                   log10(30(V/S)+32)-9.44
+
+lgDS=log10(DS/1s) 4)     lgDS              0.15                                                 0.19
+
+AOD spread (ASD)         lgASD             1.56                                                 1.57
+
+lgASD=log10(ASD/1°)      lgASD             0.25                                                 0.2
+
+AOA spread (ASA)         lgASA             -0.18*log10(1+fc) + 1.78                             1.72
+
+lgASA=log10(ASA/1°)      lgASA             0.12*log10(1+fc) + 0.2                               0.3
+
+ZOA spread (ZSA)         lgZSA             -0.2*log10(1+fc) + 1.5                   -0.13*log10(1+fc)   +  1.45
+
+lgZSA=log10(ZSA/1°)      lgZSA             0.35                                                 0.45
+
+Shadow fading (SF)       SF                      Specified           as  part  of   path  loss  models
+
+[dB]
+
+K-factor (K) [dB]        K                 7                                                    N/A
+
+                         K                 8                                                    N/A
+
+                         ASD vs DS         0                                                    0
+
+                         ASA vs DS         0                                                    0
+
+                         ASA vs SF         0                                                    0
+
+                         ASD vs SF         0                                                    0
+
+Cross-Correlations       DS vs SF          0                                                    0
+
+                         ASD vs ASA        0                                                    0
+
+                         ASD vs            -0.5                                                 N/A
+
+                         ASA vs            0                                                    N/A
+
+                         DS vs             -0.7                                                 N/A
+
+                         SF vs             0                                                    N/A
+
+                         ZSD vs SF         0                                                    0
+
+                         ZSA vs SF         0                                                    0
+
+                         ZSD vs K          0                                                    N/A
+
+                         ZSA vs K          0                                                    N/A
+
+                         ZSD vs DS         0                                                    0
+
+Cross-Correlations 1)    ZSA vs DS         0                                                    0
+
+                         ZSD vs ASD        0                                                    0
+
+                         ZSA vs ASD        0                                                    0
+
+                         ZSD vs ASA        0                                                    0
+
+                         ZSA vs ASA        0                                                    0
+
+                         ZSD vs ZSA        0                                                    0
+
+Delay scaling parameter r                  2.7                                                  3
+
+XPR [dB]                 XPR               12                                                   11
+
+                         XPR               6                                                    6
+
+Number of clusters N                       25                                                   25
+
+Number of rays per cluster M               20                                                   20
+
+Cluster DS (cDS ) in [ns]                  N/A                                                  N/A
+
+Cluster ASD (cASD ) in [deg]               5                                                    5
+
+Cluster ASA (cASA) in [deg]                8                                                    8
+
+Cluster ZSA (cZSA) in [deg]                9                                                    9
+
+Per cluster shadowing    std  [dB]         4                                                    3
+
+                         DS                10                                                   10
+
+                         ASD               10                                                   10
+
+Correlation distance     ASA               10                                                   10
+
+in the horizontal        SF                10                                                   10
+
+plane [m] 5)                               10                                                   N/A
+
+                         ZSA               10                                                   10
+
+                         ZSD               10                                                   10
+
+                                           ETSI
+

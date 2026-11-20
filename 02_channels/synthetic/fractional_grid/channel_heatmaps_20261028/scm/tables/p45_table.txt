@@ -1,0 +1,84 @@
+3GPP TR 38.901 version 18.0.0 Release 18                      44                 ETSI TR        138  901  V18.0.0  (2024-05)
+
+          Scenarios                                    RMa                       Indoor-Office
+
+                                                LOS    NLOS         O2I    LOS                            NLOS
+
+                                    ASD vs DS   0      -0.4         0      0.6                            0.4
+
+                                    ASA vs DS   0      0            0      0.8                            0
+
+                                    ASA vs SF   0      0            0      -0.5                           -0.4
+
+                                    ASD vs SF   0      0.6          0      -0.4                           0
+
+Cross-Correlations                  DS vs SF    -0.5   -0.5         0      -0.8                           -0.5
+
+                                    ASD vs ASA  0      0            -0.7   0.4                            0
+
+                                    ASD vs      0      N/A          N/A    0                              N/A
+
+                                    ASA vs      0      N/A          N/A    0                              N/A
+
+                                    DS vs       0      N/A          N/A    -0.5                           N/A
+
+                                    SF vs       0      N/A          N/A    0.5                            N/A
+
+                                    ZSD vs SF   0.01   -0.04        0      0.2                            0
+
+                                    ZSA vs SF   -0.17  -0.25        0      0.3                            0
+
+                                    ZSD vs K    0      N/A          N/A    0                              N/A
+
+                                    ZSA vs K    -0.02  N/A          N/A    0.1                            N/A
+
+                                    ZSD vs DS   -0.05  -0.10        0      0.1                            -0.27
+
+Cross-Correlations 1)               ZSA vs DS   0.27   -0.40        0      0.2                            -0.06
+
+                                    ZSD vs ASD  0.73   0.42         0.66   0.5                            0.35
+
+                                    ZSA vs ASD  -0.14  -0.27        0.47   0                              0.23
+
+                                    ZSD vs ASA  -0.20  -0.18        -0.55  0                              -0.08
+
+                                    ZSA vs ASA  0.24   0.26         -0.22  0.5                            0.43
+
+                                    ZSD vs ZSA  -0.07  -0.27        0      0                              0.42
+
+Delay scaling parameter r                       3.8    1.7          1.7    3.6                            3
+
+XPR [dB]                            XPR         12     7            7      11                             10
+
+                                    XPR         4      3            3      4                              4
+
+Number of clusters N                            11     10           10     15                             19
+
+Number of rays per cluster M                    20     20           20     20                             20
+
+Cluster DS (cDS ) in [ns]                       N/A    N/A          N/A    N/A                            N/A
+
+Cluster ASD (cASD ) in [deg]                    2      2            2      5                              5
+
+Cluster ASA (cASA) in [deg]                     3      3            3      8                              11
+
+Cluster ZSA (cZSA ) in [deg]                    3      3            3      9                              9
+
+Per cluster shadowing        std    [dB]        3      3            3      6                              3
+
+                                          DS    50     36           36     8                              5
+
+                                    ASD         25     30           30     7                              3
+
+Correlation distance in the         ASA         35     40           40     5                              3
+
+horizontal plane [m]                      SF    37     120          120    10                             6
+
+                                                40     N/A          N/A    4                              N/A
+
+                                    ZSA         15     50           50     4                              4
+
+                                    ZSD         15     50           50     4                              4
+
+                                                              ETSI
+

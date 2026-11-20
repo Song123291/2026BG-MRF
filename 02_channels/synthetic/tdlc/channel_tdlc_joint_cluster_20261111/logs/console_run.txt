@@ -1,0 +1,18 @@
+
+=== THE PHYSICAL FEASIBILITY CHECK (before any complex channel) ===
+  MAIN            : the delay spread 0.8276 ns = 0.00159 of the delay cell (520.8333 ns) -> resolvable: 0 ; the occupied columns 13
+  ALT             : the delay spread 0.8276 ns = 0.78074 of the delay cell (1.0600 ns) -> resolvable: 1 ; the occupied columns 87
+  MAIN_UMA_NLOS   : the delay spread 1.1006 ns = 0.00211 of the delay cell (520.8333 ns) -> resolvable: 0 ; the occupied columns 13
+
+=== THE MAIN AND THE ALTERNATIVE CONFIGURATION ===
+  MAIN: 64 rows, 13 columns, 351 cells ; the interior empty columns 5 ; the RMS DS 1000.0394 ns
+  ALT : 67 rows, 87 columns, 1401 cells ; the bandwidth 943.396 MHz ; the frame 4.4460 ms
+
+=== THE BASELINE AND THE PREVIOUS ROUND ===
+  the baseline: the expected power closes to 1.000000000000001
+  the previous round: 351 cells, 13 columns
+
+=== THE FIGURES AND THE DELIVERY ===
+[jc_verify] PASS 23  FAIL 0  NOTE 13  -> <WORKTREE>\channel_tdlc_joint_cluster_20261111\checks.txt
+
+=== DONE in 17.9 s: the check is PASS 23 / FAIL 0 ===

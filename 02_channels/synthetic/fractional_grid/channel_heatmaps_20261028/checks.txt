@@ -1,0 +1,34 @@
+VERIFY_CHANNEL_HEATMAPS
+All checks below re-read the saved MAT/CSV/PNG files from disk.
+No estimator was called. No historical file was modified.
+seed=621000001; N=64; M=128; df=15000 Hz; dtau=520.833333333 ns; dnu=234.375000 Hz; fd=1875 Hz
+Doppler convention: nu = k*dnu exactly, k = -8:8 (17 bins). The 208.333 Hz OTFS/CP
+Doppler convention of the other project line is NOT used here.
+-40 dB is relative to the unit total energy of the full channel, not a detection threshold.
+
+PER MODEL
+  TDL-C_300ns    bit-exact vs integer_tdl_channel (max |diff| = 0)
+  TDL-C_300ns    size 64x128 | energy 1.000000000000 | nonzero 102 (expected 102) | k = -8..8 | l bins 6 | above -40 dB: 78 | ensemble z +0.600, cell-power rel.err 0.0730
+  TDL-C_1000ns   bit-exact vs integer_tdl_channel (max |diff| = 0)
+  TDL-C_1000ns   size 64x128 | energy 1.000000000000 | nonzero 221 (expected 221) | k = -8..8 | l bins 13 | above -40 dB: 164 | ensemble z +0.744, cell-power rel.err 0.0820
+  EXP_24bins     size 64x128 | energy 1.000000000000 | nonzero 408 (expected 408) | k = -8..8 | l bins 24 | above -40 dB: 380 | ensemble z +0.470, cell-power rel.err 0.0730
+  EXP_40bins     size 64x128 | energy 1.000000000000 | nonzero 680 (expected 680) | k = -8..8 | l bins 40 | above -40 dB: 517 | ensemble z +0.410, cell-power rel.err 0.0731
+  EXP_64bins     size 64x128 | energy 1.000000000000 | nonzero 1088 (expected 1088) | k = -8..8 | l bins 64 | above -40 dB: 541 | ensemble z +0.417, cell-power rel.err 0.0731
+  TDL-B_1000ns   bit-exact vs integer_tdl_channel (max |diff| = 0)
+  TDL-B_1000ns   size 64x128 | energy 1.000000000000 | nonzero 170 (expected 170) | k = -8..8 | l bins 10 | above -40 dB: 156 | ensemble z +0.788, cell-power rel.err 0.0838
+
+COLOUR SCALE: 10log10(|H|^2), common [-60,0] dB on every panel, no per-panel normalisation.
+Exact zeros are transparent (AlphaData), so they render in the light-grey axes colour.
+Nonzero cells below -60 dB are retained and shown at the colour-scale floor.
+
+FIGURES
+  <WORKTREE>\channel_heatmaps_20261028\figures\fig1_full_grid_2x3.png (134435 bytes)
+  <WORKTREE>\channel_heatmaps_20261028\figures\fig2_local_grid_2x3.png (134267 bytes)
+  <WORKTREE>\channel_heatmaps_20261028\figures\TDL-C_300ns_full_and_local.png (76625 bytes)
+  <WORKTREE>\channel_heatmaps_20261028\figures\TDL-C_1000ns_full_and_local.png (77788 bytes)
+  <WORKTREE>\channel_heatmaps_20261028\figures\EXP_24bins_full_and_local.png (80984 bytes)
+  <WORKTREE>\channel_heatmaps_20261028\figures\EXP_40bins_full_and_local.png (84172 bytes)
+  <WORKTREE>\channel_heatmaps_20261028\figures\EXP_64bins_full_and_local.png (88335 bytes)
+  <WORKTREE>\channel_heatmaps_20261028\figures\TDL-B_1000ns_full_and_local.png (76910 bytes)
+
+RESULT: ALL CHECKS PASSED

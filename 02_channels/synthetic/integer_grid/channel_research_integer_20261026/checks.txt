@@ -1,0 +1,11 @@
+seed=621000001; no seed selection; estimator calls=0
+delta_tau_ns=520.833333333; delta_nu_hz=234.375; T_s=6.66666666667e-05
+fd_hz=1875; fc_hz=4e9; implied_speed_kmh=505.899772875
+candidate delay bins: [0 1 2 3 4 5 8 9 11 12 13 14 17]
+candidate Doppler bins: [-8 -7 -6 -5 -4 -3 -2 -1 0 1 2 3 4 5 6 7 8]
+exact_nonzeros=221; old_W1_actual_coverage=0.972109315114; old_W1_expected_raw_coverage=0.967405290799
+DS_original_ns=999.995822139; DS_after_delay_rounding_ns=1059.8173941
+raw ensemble: draws=400; mean_energy=0.996337252977; theoretical=1; sampling_SE=0.00748032287959
+mean_energy_zscore=-0.489650925808
+Expected support exact zeros preserved; unit-energy plots; original P reused unchanged.
+Window extraction, dimensions, energy and support assertions passed.

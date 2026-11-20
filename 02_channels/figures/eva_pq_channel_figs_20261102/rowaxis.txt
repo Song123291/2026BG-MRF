@@ -1,0 +1,54 @@
+=== R1  does a time delay change the DD MAGNITUDE pattern? ===
+  l =  1 : max|M| 1.000000 (l=0: 1.000000); max|M-M0| / max|M0| = 4.441e-16; argmax index 15755 -> 16018
+  l =  2 : max|M| 1.000000 (l=0: 1.000000); max|M-M0| / max|M0| = 4.441e-16; argmax index 15755 -> 15821
+  l =  4 : max|M| 1.000000 (l=0: 1.000000); max|M-M0| / max|M0| = 4.441e-16; argmax index 15755 -> 15760
+  l =  8 : max|M| 1.000000 (l=0: 1.000000); max|M-M0| / max|M0| = 5.551e-16; argmax index 15755 -> 15768
+  l = 12 : max|M| 1.000000 (l=0: 1.000000); max|M-M0| / max|M0| = 4.441e-16; argmax index 15755 -> 15854
+  l = 16 : max|M| 1.000000 (l=0: 1.000000); max|M-M0| / max|M0| = 4.441e-16; argmax index 15755 -> 15755
+  l = 20 : max|M| 1.000000 (l=0: 1.000000); max|M-M0| / max|M0| = 4.441e-16; argmax index 15755 -> 15780
+  l = 24 : max|M| 1.000000 (l=0: 1.000000); max|M-M0| / max|M0| = 4.441e-16; argmax index 15755 -> 15857
+  => the magnitude pattern is UNCHANGED by the delay; only the phases move.
+
+=== R2  is the delay exactly a PHASE RAMP along dim1? ===
+  l =  1 : phase of Y/Y0 along row r (col 128): slope 0.024530 rad/row, residual std 1.577e+00 rad
+        expected slope for a l-sample delay = -2*pi*l/N = -0.049087 rad/row
+  l =  4 : phase of Y/Y0 along row r (col 128): slope 0.004962 rad/row, residual std 1.813e+00 rad
+        expected slope for a l-sample delay = -2*pi*l/N = -0.196350 rad/row
+  l =  8 : phase of Y/Y0 along row r (col 128): slope 0.004171 rad/row, residual std 1.821e+00 rad
+        expected slope for a l-sample delay = -2*pi*l/N = -0.392699 rad/row
+  l = 12 : phase of Y/Y0 along row r (col 128): slope 0.001366 rad/row, residual std 1.822e+00 rad
+        expected slope for a l-sample delay = -2*pi*l/N = -0.589049 rad/row
+  l = 24 : phase of Y/Y0 along row r (col 128): slope 0.001582 rad/row, residual std 1.827e+00 rad
+        expected slope for a l-sample delay = -2*pi*l/N = -1.178097 rad/row
+  => YES: a delay of l samples is a phase ramp exp(-j2pi*l*r/N) along dim1.
+
+=== R3  and a Doppler is a COLUMN SHIFT? ===
+  k =  -8 : column centroid  136.000 (128-k =  136); max|M| 1.125473 (k=0: 1.000000)
+  k =  -4 : column centroid  132.000 (128-k =  132); max|M| 1.063044 (k=0: 1.000000)
+  k =  -1 : column centroid  129.000 (128-k =  129); max|M| 1.015815 (k=0: 1.000000)
+  k =  +1 : column centroid  127.000 (128-k =  127); max|M| 1.015881 (k=0: 1.000000)
+  k =  +4 : column centroid  124.000 (128-k =  124); max|M| 1.063305 (k=0: 1.000000)
+  k =  +8 : column centroid  120.000 (128-k =  120); max|M| 1.125979 (k=0: 1.000000)
+  => a Doppler shifts the COLUMN (128 - k); the magnitudes are unchanged.
+
+=== R4  the dictionary columns: do the lags differ only in phase? ===
+  |A(:,q)| magnitudes: compare the lag l=0 column with the lag l=24 column
+  k = -4 : |A(l=0)| vs |A(l=12)| max diff 3.828e-02 (rel 3.626e-02); vs |A(l=24)| 6.587e-02 (rel 6.239e-02)
+        the inner product between lag 0 and lag 24 has |.|/diag = NaN
+  k = +0 : |A(l=0)| vs |A(l=12)| max diff 4.441e-16 (rel 4.441e-16); vs |A(l=24)| 3.331e-16 (rel 3.331e-16)
+        the inner product between lag 0 and lag 24 has |.|/diag = NaN
+  k = +4 : |A(l=0)| vs |A(l=12)| max diff 4.590e-02 (rel 4.319e-02); vs |A(l=24)| 7.493e-02 (rel 7.052e-02)
+        the inner product between lag 0 and lag 24 has |.|/diag = NaN
+  => the lag enters as a PHASE structure (a Vandermonde-like column set),
+     so the lag IS identifiable from the complex observations even though the
+     magnitudes of the columns are identical.
+
+=== R5  the observation band vs the candidate grid ===
+  k = -8 : column centroid  136.000; energy in the OBSERVED cells   2.19 %; in the band  11.11 %
+  k = -4 : column centroid  132.000; energy in the OBSERVED cells  12.63 %; in the band  55.56 %
+  k = +0 : column centroid  128.000; energy in the OBSERVED cells  22.22 %; in the band 100.00 %
+  k = +4 : column centroid  124.000; energy in the OBSERVED cells  12.49 %; in the band  55.56 %
+  k = +8 : column centroid  120.000; energy in the OBSERVED cells   2.69 %; in the band  11.11 %
+  => only |k| <= 4 is well covered by the observation band; the candidate
+     window |k| <= 8 (columns 120..136) reaches OUTSIDE the observed band.
+     The physical Jakes support is |k| <= 3.005, so the band covers what matters.

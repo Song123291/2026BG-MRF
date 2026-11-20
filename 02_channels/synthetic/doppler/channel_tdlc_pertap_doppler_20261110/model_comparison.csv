@@ -1,0 +1,11 @@
+Metric,ModelA_common_Jakes,ModelB_per_tap_spectra
+rank of the expected-power matrix,1,13
+nonzero DD cells (of 8192),221,221
+aggregate Doppler peak at bin k,-8,2
+aggregate Doppler power at k = 0,0.039815,0.093847
+aggregate Doppler power at k = +8,0.113134,0.005070
+aggregate edge/centre ratio (k=+8 over k=0),2.8415,0.0540
+max Doppler-profile deviation between OCCUPIED delay columns,4.163336e-17,2.398178e-01
+total realised energy,1.000000000000,1.000000000000
+occupied delay cells,13,13
+occupied Doppler bins k,-8:8 (17 bins),-8:8 (17 bins)

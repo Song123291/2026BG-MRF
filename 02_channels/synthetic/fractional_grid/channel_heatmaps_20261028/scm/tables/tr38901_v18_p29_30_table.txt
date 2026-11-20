@@ -1,0 +1,143 @@
+3GPP                 TR        38.901 version 18.0.0 Release 18         28                    ETSI TR 138  901  V18.0.0 (2024-05)
+
+Scenario             LOS/NLOS                                                                 Shadow            Applicability range,
+
+                               Pathloss [dB], fc is in GHz and d is in meters, see note 6     fading            antenna height
+
+                                                                                              std [dB]          default values
+
+                               PL1           10m  d2D  dBP
+                               PLUMa-LOS = 
+                               PL2           dBP  d2D  5km, see note 1
+
+                     LOS                                                                                   1.5mhUT 22.5m
+
+                               PL1 = 28.0+ 22log10(d3D)+ 20log10( fc)                         SF = 4       hBS = 25m
+
+                               PL2 = 28.0 + 40log10(d3D) + 20log10( fc)
+
+UM a                           -9log10((dBP)2 + (hBS - hUT)2)
+
+                               PLUMa-NLOS = max(PLUMa-LOS,PLU Ma-NLOS)
+
+                                             for 10m  d2D  5km                                             1.5mhUT 22.5m
+
+                     NLOS                                                                     SF = 6       hBS = 25m
+
+                               PLUMa-NLOS =13.54+39.08log10(d3D)+                                          Explanations: see note
+
+                               20log10(fc)-0.6(hUT -1.5)                                                   3
+
+                               Optional PL = 32.4+20log10(fc)+30log10(d3D)                    SF = 7.8
+
+                               PL1           10m  d2D  dBP
+                               PLUMi-LOS = 
+                               PL2           dBP  d2D  5km , see note 1
+
+                     LOS                                                                      SF = 4       1.5mhUT 22.5m
+
+UMi - Street Canyon            PL1 = 32.4+21log10(d3D)+20log10( fc)                                        hBS =10m
+
+                               PL2 = 32.4+ 40log10(d3D)+ 20log10( fc)
+
+                               -9.5log10((dBP)2 + (hBS - hUT)2)
+
+                               PLUMi-NLOS = max(PLUMi-LOS,PLU Mi-NLOS)                                     1.5mhUT 22.5m
+
+                                             for 10m  d2D  5km                                SF = 7.82    hBS =10m
+
+                     NLOS      PLUMi-NLOS = 35.3log10(d3D )+ 22.4                                          Explanations: see note
+
+                               + 21.3log10(fc)- 0.3(hUT -1.5)                                              4
+
+                               Optional PL =32.4+20log10(fc)+31.9log10(d3D)                   SF =8.2
+
+InH - Office         LOS       PLInH-LOS = 32.4+17.3log10(d3D)+ 20log10( fc)                  SF = 3       1m d3D 150m
+
+                     NLOS      PLInH-NLOS = max(PLInH-LOS,PLInH-NLOS)                         SF =8.03     1m d3D 150m
+
+                               PLInH-NLOS = 38.3log10(d3D )+17.30 + 24.9log10( fc)
+
+                               Optional PLInH-NLOS = 32.4+ 20log10(fc)+31.9log10(d3D       )  SF =8.29     1m d3D 150m
+
+InF                  LOS        = 31.84+21.50log+19.00log                                      = 4.             1    600
+
+                                                                       ETSI
+3GPP      TR        38.901 version 18.0.0 Release 18         29                                 ETSI TR 138 901 V18.0.0 (2024-05)
+
+Scenario  LOS/NLOS                                                                              Shadow    Applicability range,
+
+                    Pathloss [dB], fc is in GHz and d is in meters, see note 6                  fading    antenna height
+
+                                                                                                std [dB]  default values
+
+                    InF-SL: = 33+25.5log+20log                                                   = 5.7
+
+                                           = max(,)
+
+                    InF-DL: = 18.6+35.7log+20log                                                 = 7.2
+
+          NLOS                     = max(,,)
+
+                    InF-SH:  = 32.4+23.0log+20log                                                = 5.9
+
+                                           = max(,)
+
+                    InF-DH:  = 33.63+21.9log+20log                                               = 4.0
+
+                                           = max(,)
+
+Note      1:        Breakpoint distance d'BP = 4 h'BS h'UT fc/c, where fc is the centre frequency in Hz, c = 3.0×108 m/s is the
+
+                    propagation velocity in free space, and h'BS and h'UT are the effective antenna heights at the BS and the UT,
+
+                    respectively. The effective antenna heights h'BS and h'UT are computed as follows: h'BS = hBS - hE, h'UT = hUT - hE,
+
+                    where hBS and hUT are the actual antenna heights, and hE is the effective environment height. For UMi hE = 1.0m.
+
+                    For UMa hE=1m with a probability equal to 1/(1+C(d2D, hUT)) and chosen from a discrete uniform distribution
+
+                    uniform(12,15,...,(hUT-1.5)) otherwise. With C(d2D, hUT) given by
+
+                                  0                          ,hUT < 13m
+                                  
+                    C(d2D,hUT ) =  hUT -13            1.5                                    ,
+
+                                          10     g(d2D )     ,13m  hUT  23m
+                                                
+
+                    where
+
+                               0                             ,d2D  18m
+                               
+                    g(d2D ) = 5  d2D      3    - d2D                       .
+
+                                           exp               ,18m < d2D
+                               4 100           150 
+
+                    Note that hE depends on d2D and hUT and thus needs to be independently determined for every link between BS
+
+                    sites and UTs. A BS site may be a single BS or multiple co-located BSs.
+
+Note      2:        The applicable frequency range of the PL formula in this table is 0.5 < fc < fH GHz, where fH = 30 GHz for RMa
+
+                    and fH = 100 GHz for all the other scenarios. It is noted that RMa pathloss model for >7 GHz is validated based
+
+                    on a single measurement campaign conducted at 24 GHz.
+
+Note      3:        UMa NLOS pathloss is from TR36.873 with simplified format and PLUMa-LOS = Pathloss of UMa LOS outdoor
+
+                    scenario.
+
+Note      4:        PLUMi-LOS = Pathloss of UMi-Street Canyon LOS outdoor scenario.
+
+Note      5:        Break point distance dBP = 2 hBS hUT fc/c, where fc is the centre frequency in Hz, c = 3.0 × 108 m/s is the
+
+                    propagation velocity in free space, and hBS and hUT are the antenna heights at the BS and the UT, respectively.
+
+Note      6:        fc denotes the center frequency normalized by 1GHz, all distance related values are normalized by 1m, unless it
+
+                    is stated otherwise.
+
+                                                             ETSI
+

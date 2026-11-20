@@ -1,0 +1,53 @@
+                                                 Table  7.7.2-3. TDL-C
+
+                          Tap  #  Normalized delays           Power in [dB]       Fading distribution
+
+                          1                 0                     -4.4                   Rayleigh
+
+                          2              0.2099                   -1.2                   Rayleigh
+
+                          3              0.2219                   -3.5                   Rayleigh
+
+                          4              0.2329                   -5.2                   Rayleigh
+
+                          5              0.2176                   -2.5                   Rayleigh
+
+                          6              0.6366                     0                    Rayleigh
+
+                          7              0.6448                   -2.2                   Rayleigh
+
+                          8              0.6560                   -3.9                   Rayleigh
+
+                          9              0.6584                   -7.4                   Rayleigh
+
+                          10             0.7935                   -7.1                   Rayleigh
+
+                          11             0.8213                   -10.7                  Rayleigh
+
+                          12             0.9336                   -11.1                  Rayleigh
+
+                          13             1.2285                   -5.1                   Rayleigh
+
+                          14             1.3083                   -6.8                   Rayleigh
+
+                          15             2.1704                   -8.7                   Rayleigh
+
+                          16             2.7105                   -13.2                  Rayleigh
+
+                          17             4.2589                   -13.9                  Rayleigh
+
+                          18             4.6003                   -13.9                  Rayleigh
+
+                          19             5.4902                   -15.8                  Rayleigh
+
+                          20             5.6077                   -17.1                  Rayleigh
+
+                          21             6.3065                     -16                  Rayleigh
+
+                          22             6.6374                   -15.7                  Rayleigh
+
+                          23             7.0427                   -21.6                  Rayleigh
+
+                          24             8.6523                   -22.8                  Rayleigh
+
+                                                 Table 7.7.2-4. TDL-D.

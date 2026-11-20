@@ -1,0 +1,35 @@
+RUN_SCM_FIGURES
+Scenario: UMi-street canyon NLOS (user choice).
+TR 38.901 V18.0.0, PDF SHA-256 983c5c4028f64fc41012ce4c8d20db91184e3cb80962f07d3b56615c9de7daaa.
+Zero estimator calls. No historical file was modified.
+
+PER CONFIGURATION
+  table values verified against the committed -table extracts:
+ok    Delay spread (DS)                -0.24 log10(1+ fc) - 6.83
+  ok    lgDS                             0.16 log10(1+ fc) + 0.28
+  ok    AOD spread (ASD)                 -0.23 log10(1+ fc) + 1.53
+  ok    lgASD                            0.11 log10(1+ fc) + 0.33
+  ok    AOA spread (ASA)                 -0.08 log10(1+ fc) + 1.81
+  ok    lgASA                            0.05 log10(1+ fc) + 0.3
+  ok    ZOA spread (ZSA)                 -0.04 log10(1+ fc) + 0.92
+  ok    lgZSA                            -0.07 log10(1+ fc) + 0.41
+  ok    ZSD vs DS                        -0.5
+  ok    Delay scaling parameter r        2.1
+  ok    XPR [dB]                         8.0
+  ok    Number of clusters N             19
+  ok    Number of rays per cluster M     20
+  ok    Cluster DS (cDS                  11
+  ok    Cluster ASD (cASD                10
+  ok    Cluster ASA (cASA                22
+  ok    Cluster ZSA (cZSA                7
+  ok    Per cluster shadowing std        3
+  ok    C_NLOS azimuth (7.5-2)           1.273
+  ok    C_NLOS zenith (7.5-4)            1.184
+  ok    SF std (7.4.1-1)                 7.82
+  ALL 21 TABLE VALUE CHECKS PASSED
+  UMiNLOS_fc3p5_v3kmh      DS 48.466 ns (drawn 41.773) | ASA 25.49 deg (drawn 37.63) | ZSA 10.53 deg (drawn 5.26) | rays 380 | Doppler -1.5..4.4 Hz
+  UMiNLOS_fc3p5_fd1875     DS 48.466 ns (drawn 41.773) | ASA 25.49 deg (drawn 37.63) | ZSA 10.53 deg (drawn 5.26) | rays 380 | Doppler -294.2..842.3 Hz
+  UMiNLOS_fc3p5_fd1875_DS1000 DS 1000.000 ns (drawn 41.773) | ASA 25.49 deg (drawn 37.63) | ZSA 10.53 deg (drawn 5.26) | rays 380 | Doppler -294.2..842.3 Hz
+
+The DD quantisation l = round(tau/dtau), k = round(nu/dnu) is this study's rule.
+TR 38.901 defines no delay-Doppler grid.

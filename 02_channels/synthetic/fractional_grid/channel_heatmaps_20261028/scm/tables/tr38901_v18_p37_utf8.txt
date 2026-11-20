@@ -1,0 +1,60 @@
+3GPP TR 38.901 version 18.0.0 Release 18                 36                           ETSI TR 138 901 V18.0.0 (2024-05)
+
+are not to be used in cluster power generation.
+
+Step 6: Generate cluster powers Pn .
+
+Cluster powers are calculated assuming a single slope exponential power delay profile. Power assignment depends on
+the delay distribution defined in Table 7.5-6. With exponential delay distribution the cluster powers are determined by
+
+                                                  rτ − 1  10 −Ζn
+                                      Pn′ = exp − τ n          ⋅  1  0                               (7.5-5)
+                                                  rτ DS      
+
+where Zn ~ N (0, ζ 2 ) is the per cluster shadowing term in [dB]. Normalize the cluster powers so that the sum of all
+
+cluster powers is equal to one, i.e.,
+
+                                                 Pn = NPn′                                              (7.5-6)
+
+                                                     n=1 Pn′
+
+In the case of LOS condition an additional specular component is added to the first cluster. Power of the single LOS ray
+is:
+
+                                                 P1,LOS = KR                                            (7.5-7)
+                                                           KR +1
+
+and the cluster powers are not normalized as in equation (7.5-6) , but:
+
+                                      Pn = 1             NPn′ + δ(n −1)P1,LOS
+                                      KR + 1  Pn′
+                                                 n=1                                                    (7.5-8)
+
+where δ(.) is Dirac's delta function and KR is the Ricean K-factor as generated in Step 4 converted to linear scale. These
+power values are used only in equations (7.5-9) and (7.5-14), but not in equation (7.5-22).
+
+Assign the power of each ray within a cluster as Pn / M, where M is the number of rays per cluster.
+
+Remove clusters with less than -25 dB power compared to the maximum cluster power. The scaling factors need not be
+changed after cluster elimination.
+
+Step 7: Generate arrival angles and departure angles for both azimuth and elevation.
+
+The composite PAS in azimuth of all clusters is modelled as wrapped Gaussian. The AOAs are determined by applying
+the inverse Gaussian function (7.5-9) with input parameters Pn and RMS angle spread ASA
+
+                          φn′,AOA = 2(ASA /1.4) − ln(Pn max(Pn )) ,                                     (7.5-9)
+
+                                                     Cφ
+
+with Cφ defined as
+
+                    CφNLOS ⋅ (1.1035 − 0.028K − 0.002K 2 + 0.0001K 3 ) , for LOS
+Cφ =  NLOS                                                                                          ,  (7.5-10)
+                    Cφ                                                              , for NLOS
+
+where CφNLOS is defined as a scaling factor related to the total number of clusters and is given in Table 7.5-2:
+
+                                                         ETSI
+

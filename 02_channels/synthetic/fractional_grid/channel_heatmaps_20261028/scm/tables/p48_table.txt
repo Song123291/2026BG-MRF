@@ -1,0 +1,98 @@
+3GPP TR 38.901 version 18.0.0 Release 18                                47                 ETSI TR 138 901 V18.0.0 (2024-05)
+
+fc is carrier frequency in GHz; d2D is BS-UT distance in km.
+
+NOTE 1: DS = rms delay spread, ASD = rms azimuth spread of departure angles, ASA = rms azimuth spread of arrival
+
+            angles, ZSD = rms zenith spread of departure angles, ZSA = rms zenith spread of arrival angles, SF = shadow
+
+            fading, and K = Ricean K-factor.
+
+NOTE 2: The sign of the shadow fading is defined so that positive SF means more received power at UT than predicted
+
+            by the path loss model.
+
+NOTE 3: The following notation for mean (lgX=mean{log10(X) }) and standard deviation (lgX=std{log10(X) }) is used for
+
+            logarithmized parameters X.
+
+NOTE 4: V = hall volume in m3, S = total surface area of hall in m2 (walls+floor+ceiling)
+
+NOTE 5: When the simulation scenario is small it is recommended to consider methods to improve the statistical
+
+            confidence, such as using multiple random seeds in simulations.
+
+                                Table     7.5-7:  ZSD and ZOD offset           parameters for UMa
+
+             Scenarios                                         LOS                                        NLOS
+
+ZOD spread (ZSD)              lgZSD               max[-0.5, -2.1(d2D/1000)                 max[-0.5, -2.1(d2D/1000)
+
+lgZSD=log10(ZSD/1°)                               -0.01 (hUT - 1.5)+0.75]                                 -0.01(hUT - 1.5)+0.9]
+
+                              lgZSD                            0.40                                       0.49
+
+       ZOD offset            µoffset,ZOD                       0                     e(fc)-10^{a(fc) log10(max(b(fc), d2D))
+
+                                                                                                          +c(fc) -0.07(hUT-1.5)}
+
+Note:        For NLOS ZOD offset:
+
+a(fc) = 0.208log10(fc)- 0.782;
+
+b(fc) = 25;
+
+c(fc) = -0.13log10(fc)+2.03;
+
+e(fc) = 7.66log10(fc)-5.96.
+
+                    Table 7.5-8: ZSD         and  ZOD offset parameters        for  UMi - Street Canyon
+
+             Scenarios                                            LOS                                     NLOS
+
+       ZOD spread (ZSD)         lgZSD             max[-0.21, -14.8(d2D/1000)               max[-0.5, -3.1(d2D/1000)
+
+lgZSD=log10(ZSD/1°)                               + 0.01|hUT-hBS| + 0.83]                  + 0.01 max(hUT-hBS,0) +0.2]
+
+                                lgZSD                             0.35                                    0.35
+
+            ZOD offset          µoffset,ZOD                          0               -10^{-1.5log10(max(10, d2D))+3.3}
+
+                                Table     7.5-9: ZSD and ZOD offset parameters for RMa
+
+             Scenarios                            LOS                          NLOS                             O2I
+
+ZOD spread (ZSD)             lgZSD        max[-1, -0.17(d2D/1000)              max[-1, -0.19(d2D/1000)    max[-1, -0.19(d2D/1000)
+
+lgZSD=log10(ZSD/1°)                          -0.01(hUT - 1.5) + 0.22]          -0.01(hUT - 1.5) + 0.28]   -0.01(hUT - 1.5) + 0.28]
+
+                             lgZSD                0.34                         0.30                             0.30
+
+       ZOD offset        µoffset,ZOD              0                            arctan((35 - 3.5)/d2D)     arctan((35 - 3.5)/d2D)
+
+                                                                               -arctan((35 - 1.5)/d2D)    -arctan((35 - 1.5)/d2D)
+
+                        Table 7.5-10:        ZSD  and ZOD offset parameters         for  Indoor-Office
+
+             Scenarios                                            LOS                                     NLOS
+
+       ZOD spread (ZSD)         lgZSD             -1.43 log10(1+ fc)+2.228                                1.08
+
+lgZSD=log10(ZSD/1°)             lgZSD             0.13 log10(1+fc)+0.30                                   0.36
+
+            ZOD offset          µoffset,ZOD                          0                                    0
+
+                                Table 7.5-11: ZSD and          ZOD offset      parameters  for InF
+
+                                Scenarios                               LOS                NLOS
+
+                    ZOD spread (ZSD)              lgZSD                 1.35               1.2
+
+                    lgZSD=log10(ZSD/1°)           lgZSD                 0.35               0.55
+
+                         ZOD offset               µoffset,ZOD               0                          0
+
+Notes  for  Tables  7.5-7, 7.5-8, 7.5-9, 7.5-10, 7.5-11:
+
+                                                                     ETSI
+

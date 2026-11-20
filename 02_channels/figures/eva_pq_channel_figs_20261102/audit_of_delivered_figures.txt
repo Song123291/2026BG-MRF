@@ -1,0 +1,40 @@
+=== S1  a single static path (no Doppler): where does its DD response land? ===
+  (the unit DD cell was injected at row 64, col 128)
+  delay  0 samples -> DD peak (row  64, col 128); row centroid   64.000; col centroid  128.000
+  delay  1 samples -> DD peak (row  64, col 128); row centroid   64.000; col centroid  128.000
+  delay  2 samples -> DD peak (row  64, col 128); row centroid   64.000; col centroid  128.000
+  delay  4 samples -> DD peak (row  64, col 128); row centroid   64.000; col centroid  128.000
+  delay  8 samples -> DD peak (row  64, col 128); row centroid   64.000; col centroid  128.000
+  delay 12 samples -> DD peak (row  64, col 128); row centroid   64.000; col centroid  128.000
+  delay 16 samples -> DD peak (row  64, col 128); row centroid   64.000; col centroid  128.000
+  delay 20 samples -> DD peak (row  64, col 128); row centroid   64.000; col centroid  128.000
+  delay 24 samples -> DD peak (row  64, col 128); row centroid   64.000; col centroid  128.000
+  => the row does NOT move with the delay: in this chain a delay enters the
+     DD grid as a PHASE RAMP along dim1, not as a row shift.  The row axis is
+     the within-symbol sample/subcarrier index, NOT a textbook delay axis.
+
+=== S2  a single path with a Doppler shift (no delay) ===
+  max Doppler -296.1 Hz -> DD peak (row  64, col 129); col centroid  128.337 (128-k =  131)
+  max Doppler -98.7 Hz -> DD peak (row  64, col 129); col centroid  128.337 (128-k =  129)
+  max Doppler 98.7 Hz -> DD peak (row  64, col 129); col centroid  128.337 (128-k =  127)
+  max Doppler 296.1 Hz -> DD peak (row  64, col 129); col centroid  128.337 (128-k =  125)
+  => the Doppler bin k maps to the DD column l = 128 - k (measured exactly).
+
+=== S3  the channel energy over the FULL frame DFT (20 DEV channels) ===
+  |k| <= 3 (Jakes support)    : 94.930 % of the FULL frame-DFT energy
+  |k| <= 8 (candidate window): 98.586 %
+  outside |k| <= 8            : 1.414 %   <- the model-closure residual
+  (the delivered channel_dd_structure figure used the candidate grid as the
+   denominator, so its "the |k|<=8 window keeps 100.00 
+=== S4  the received grid ===
+  |Y_clean| energy: band 124..132 = 78.466 %; cols 121..135 = 98.137 % (+-3 columns)
+  row profile std (dB): pilot only 0.000000, with the channel 1.830119
+  => the pilot alone gives a PERFECTLY FLAT row profile; the vertical
+     striping is produced by the CHANNEL.  (F7 corrected.)
+  the peak of |Y_clean| sits at (row 5, col 130) -> Doppler bin k = -2 (-197.4 Hz)
+
+=== S5  the DD templates ===
+  modulator only : 1 of 32768 cells above -60 dB; peak at (row 64, col 128) => the IDENTITY
+  with the EVA channel: rows 64..64, columns 119..137 (at -30 dB of the row/col peak)
+  => the physical channel is a COMPACT DD blob around (64, 128): the row axis
+     does not display the EVA delay spread (see S1).

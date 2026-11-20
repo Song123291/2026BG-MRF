@@ -1,0 +1,13 @@
+Source: <WORKTREE>\channel_rerun_20261026\run_seed_109874486\fresh_channel.mat
+Channel seed: 109874486
+Full channel: 64x128
+W1 window: k=-10..10, l=0..7, 21x8
+Full nonzero cells: 46
+Window nonzero cells: 46
+Window extraction: exact equality
+Outside-window power: 0
+Energy coverage: 1.0000000000000002
+Amplitude normalizer: 0.37261150216112526
+Common color and height limits: 0..1
+Surface: native sample grid, no resampling or smoothing
+Fresh channel generated in this run; generator calls=1; estimator calls=0.

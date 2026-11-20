@@ -1,0 +1,59 @@
+7.7.1           Clustered Delay Line (CDL) models
+
+The CDL models are defined for the full frequency range from 0.5 GHz to 100 GHz with a maximum bandwidth of 2
+
+GHz. CDL models can be implemented by e.g., coefficient generation Step 10 and Step 11 in Clause 7.5 or generating
+
+TDL model using spatial filter from Clause 7.7.4. Three CDL models, namely CDL-A, CDL-B and CDL-C are
+
+constructed to represent three different channel profiles for NLOS while CDL-D and CDL-E are constructed for LOS,
+
+the parameters of which can be found respectively in Table 7.7.1-1, Table 7.7.1-2 , Table 7.7.1-3, Table 7.7.1-4 and
+
+Table 7.7.1-5.
+
+Each CDL model can be scaled in delay so that the model achieves a desired RMS delay spread, according to the
+
+procedure described in Clause 7.7.3. Each CDL model can also be scaled in angles so that the model achieves desired
+
+angle spreads, according to the procedure described in Clause 7.7.5.1.
+
+For LOS channel models, the K-factor of CDL-D and CDL-E can be set to a desired value following the procedure
+
+described in Clause 7.7.6.
+
+For modelling effect of beamforming in a simplified way, a brick-wall window can be applied to a delay-scaled CDL
+
+model. The power shall be normalized after applying the window. A TDL model for simplified evaluations can be
+
+obtained from the CDL model, according to this method.
+
+The following step by step procedure should be used to generate channel coefficients using the CDL models.
+
+Step 1: Generate departure and arrival angles
+
+Generate arrival angles of azimuth using the following equation
+
+                                               n,m,AOA =n,AOA +cASAm,                                       (7.7-0a)
+
+Where n,AOA is the cluster AOA and cASA is the cluster-wise rms azimuth spread of arrival angles (cluster ASA) in
+
+Tables 7.7.1.1 - 7.7.1.5 below, and m denotes the ray offset angles within a cluster given by Table 7.5-3. If angular
+
+scaling according to Clause 7.7.5.1 is used, this is applied to the ray angles n,m,AOA, The generation of AOD (n,m,AOD
+
+), ZSA (n,m,ZOA), and ZSD (n,m,ZOD) follows a procedure similar to AOA as described above.
+
+Step 2: Coupling of rays within a cluster for both azimuth and elevation
+
+Couple randomly AOD angles n,m,AODto AOA angles n,m,AOAwithin a cluster n. Couple randomly ZOD angles
+
+n,m,ZOD with ZOA angles n,m,ZOAusing the same procedure. Couple randomly AOD angles n,m,AODwith ZOD
+
+angles n,m,ZODwithin a cluster n.
+
+Step 3: Generate the cross polarization power ratios
+
+Generate the cross polarization power ratios (XPR)      for  each ray m   of  each  cluster  n  as
+
+                                                        n,m  =10X /10 ,                                     (7.7-0b)

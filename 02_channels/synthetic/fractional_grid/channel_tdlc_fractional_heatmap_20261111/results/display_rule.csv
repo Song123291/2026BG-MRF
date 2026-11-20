@@ -1,0 +1,8 @@
+quantity,value,note
+P_ref,0.09867183862,the peak of |Y|^2 over the full 64x128 grid; shared by F1 and F2
+display_floor_dB,-60,cells below the floor are drawn at the floor colour
+exact_zero_cells,0,drawn transparent (the axes background shows through)
+exact_zero_doppler_rows,0,rows whose energy is exactly 0
+exact_zero_delay_columns,0,columns whose energy is exactly 0
+nonzero_cells_below_floor,6806,non-zero but below the display floor; distinct from the exact zeros
+cells_at_or_above_floor,1386,drawn with the full colour map

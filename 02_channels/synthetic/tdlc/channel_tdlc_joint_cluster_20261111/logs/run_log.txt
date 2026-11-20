@@ -1,0 +1,14 @@
+channel_tdlc_joint_cluster_20261111
+started: 11-Nov-2026 16:43:41
+
+the model: the joint delay-Doppler extension model of the TDL-C PDP (every ray carries its own intra-cluster delay, arrival direction and power; the continuous angular spectrum and the intra-cluster delay spread are RESEARCH ASSUMPTIONS; this is NOT a complete NTN model)
+
+THE PHYSICAL FEASIBILITY CHECK
+  MAIN            : the delay spread 0.001589 of the delay cell, resolvable 0, the occupied columns 13
+  ALT             : the delay spread 0.780745 of the delay cell, resolvable 1, the occupied columns 87
+  MAIN_UMA_NLOS   : the delay spread 0.002113 of the delay cell, resolvable 0, the occupied columns 13
+THE MAIN AND THE ALTERNATIVE CONFIGURATION
+  MAIN: 64 rows, 13 columns, 351 cells, the interior empty columns 5
+  ALT : 67 rows, 87 columns, 1401 cells, the bandwidth 943396226.415094 MHz, the frame 0.004445962 s
+  the baseline closes to 1.000000000000001 ; the previous round 351 cells
+the check: PASS 23, FAIL 0, NOTE 13

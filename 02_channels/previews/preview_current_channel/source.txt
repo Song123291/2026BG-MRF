@@ -1,0 +1,7 @@
+Source: <WORKTREE>\项目迁移\experiments\BGMRF_BG_GEM_NATIVE_CRB_20261023\figures\DEV\channel_raw_seed001.mat
+Seed: 621000001
+Full: 64x128
+Window: k=-10..10, l=0..7
+Nonzero: 43
+Power outside window: -1.1102230246251565e-16
+No new generator or inference calls.

@@ -1,0 +1,32 @@
+item,value,source
+model_name,"the angle-aware integer DD extension model based on the TDL-C PDP (the continuous angular spectrum of every tap is a RESEARCH ASSUMPTION; this is NOT a complete NTN channel model)",this round
+identity,channel_tdlc_angle_aware_dd_20261111,this round
+M,128,task
+N,64,task
+df_hz,15000,task
+dtau_ns,520.833333333,1/(M*df)
+dnu_hz,234.375000,df/N
+ds_ns,1000,task (the wanted RMS delay spread)
+the_24_taps,"Table 7.7.2-3, read from the extracted table",ETSI TR 138 901 V18.0.0
+the_delay_scaling_factor_ns,1000.004178,equation (7.7-1): DS/RMS(tau_model) with RMS = 0.999995822
+fc_hz,2e+10,task
+v_kmh,400,task
+c_mps,2.99792e+08,the defined speed of light
+fd_hz,7412.535448848,fc*(v/3.6)/c, NEVER rounded to a cell
+fd_in_cells,31.626818,fd/dnu (it is NOT an integer)
+theta_v_deg,90,horizontal UT motion
+phi_v_deg,0,the velocity azimuth
+n_rays,20,clause 7.7.1
+seed_geometry,20261120,fixed in advance
+seed_realisation,20261121,fixed in advance
+n_theta_nodes,3201,the composite Simpson node count of the result
+n_theta_nodes_ref,1601,the reference node count of the convergence check
+the_raw_realisation_energy,0.900555977,the energy of the RAW realisation (NOT forced)
+the_unit_energy_realisation,"delivered alongside the raw one",the baseline convention: the realisation is divided by its own total energy
+the_occupied_delay_columns,13,"[0 1 2 3 4 5 8 9 11 12 13 14 17]"
+the_occupied_doppler_rows,64,every row of the signed layout carries power
+the_occupied_cells,351,the non-zero cells of the expected power map
+the_rms_ds_quantised_ns,1059.817394095,the RMS delay spread of the quantised PDP
+the_baseline,"channel_research_integer_20261026/integer_tdl_channel.m",the common Jakes construction wk*pl.' of the read-only folder
+the_baseline_lost_power_fraction,0.028514969,the band [31.5*dnu, 32.5*dnu) has no row in the 64 signed bins
+the_baseline_precondition,"fd < (N/2-0.5)*dnu = 7382.812500 Hz",the fd of this round is 7412.535448848 Hz: the baseline refuses it

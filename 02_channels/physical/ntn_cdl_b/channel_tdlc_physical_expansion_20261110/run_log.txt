@@ -1,0 +1,95 @@
+  case A_2GHz_v500_DS300      fc=2.0 GHz v= 500 km/h fd= 926.567 Hz DS= 300 ns  N= 64 M=128  rows   9
+  case A_2GHz_v500_DS1000     fc=2.0 GHz v= 500 km/h fd= 926.567 Hz DS=1000 ns  N= 64 M=128  rows   9
+  case A_2GHz_v1200_DS300     fc=2.0 GHz v=1200 km/h fd=2223.761 Hz DS= 300 ns  N= 64 M=128  rows  19
+  case A_2GHz_v1200_DS1000    fc=2.0 GHz v=1200 km/h fd=2223.761 Hz DS=1000 ns  N= 64 M=128  rows  19
+  case B_28GHz_v50_DS266      fc=28.0 GHz v=  50 km/h fd=1297.194 Hz DS= 266 ns  N= 64 M=128  rows  13
+  case B_28GHz_v50_DS841      fc=28.0 GHz v=  50 km/h fd=1297.194 Hz DS= 841 ns  N= 64 M=128  rows  13
+  case B_28GHz_v100_DS266     fc=28.0 GHz v= 100 km/h fd=2594.387 Hz DS= 266 ns  N= 64 M=128  rows  23
+  case B_28GHz_v100_DS841     fc=28.0 GHz v= 100 km/h fd=2594.387 Hz DS= 841 ns  N= 64 M=128  rows  23
+  case B_28GHz_v200_DS266     fc=28.0 GHz v= 200 km/h fd=5188.775 Hz DS= 266 ns  N= 64 M=128  rows  45
+  case B_28GHz_v200_DS841     fc=28.0 GHz v= 200 km/h fd=5188.775 Hz DS= 841 ns  N= 64 M=128  rows  45
+  case A_2GHz_v1200_DS300     fc=2.0 GHz v=1200 km/h fd=2223.761 Hz DS= 300 ns  N=128 M=128  rows  39
+  case A_2GHz_v1200_DS300     fc=2.0 GHz v=1200 km/h fd=2223.761 Hz DS= 300 ns  N=256 M=128  rows  77
+  case A_2GHz_v1200_DS300     fc=2.0 GHz v=1200 km/h fd=2223.761 Hz DS= 300 ns  N=128 M=256  rows  39
+  case A_2GHz_v1200_DS1000    fc=2.0 GHz v=1200 km/h fd=2223.761 Hz DS=1000 ns  N=128 M=128  rows  39
+  case A_2GHz_v1200_DS1000    fc=2.0 GHz v=1200 km/h fd=2223.761 Hz DS=1000 ns  N=256 M=128  rows  77
+  case A_2GHz_v1200_DS1000    fc=2.0 GHz v=1200 km/h fd=2223.761 Hz DS=1000 ns  N=128 M=256  rows  39
+  case B_28GHz_v200_DS266     fc=28.0 GHz v= 200 km/h fd=5188.775 Hz DS= 266 ns  N=128 M=128  rows  89
+  case B_28GHz_v200_DS266     fc=28.0 GHz v= 200 km/h fd=5188.775 Hz DS= 266 ns  N=256 M=128  rows 179
+  case B_28GHz_v200_DS266     fc=28.0 GHz v= 200 km/h fd=5188.775 Hz DS= 266 ns  N=128 M=256  rows  89
+  case B_28GHz_v200_DS841     fc=28.0 GHz v= 200 km/h fd=5188.775 Hz DS= 841 ns  N=128 M=128  rows  89
+  case B_28GHz_v200_DS841     fc=28.0 GHz v= 200 km/h fd=5188.775 Hz DS= 841 ns  N=256 M=128  rows 179
+  case B_28GHz_v200_DS841     fc=28.0 GHz v= 200 km/h fd=5188.775 Hz DS= 841 ns  N=128 M=256  rows  89
+[警告: 向量化内容可能需要很长时间才能创建，或者可能包含意外结果。将 'ContentType' 设置为 'image' 以提高性能。<a href="matlab:warning('off',
+'MATLAB:print:ContentTypeImageSuggested')">点击此处</a>以不再显示此消息。] 
+=== VERIFICATION (independent re-read from disk) ===
+dir: <WORKTREE>\channel_tdlc_physical_expansion_20261110
+date: 2026-11-10 23:19:34
+
+1  fd = fc*(v_kmh/3.6)/c for every case : max deviation = 0.000e+00  PASS
+2  the TDL-C delays scaled by equation (7.7-1) and quantised : max deviation = 0.000e+00 (delays), 0.000e+00 (cells)  PASS
+     A_2GHz_v500_DS300      RMS DS before the quantisation 299.999 ns, after 345.857 ns
+     A_2GHz_v1200_DS300     RMS DS before the quantisation 299.999 ns, after 345.857 ns
+3  the recomputed angular rms spreads match the target of the 20 standard rays : azimuth 1.776e-15, zenith 1.776e-15  PASS
+     the azimuth density normalises to [1.000000000, 1.000000000] and the zenith density to [1.000000000, 1.000000000]  PASS
+     the mean offsets of the recomputed densities: azimuth 3.553e-15 deg, zenith 7.984e-04 deg
+4  every tap spectrum sums to one over the Doppler bins (it is a probability) : max deviation = 7.772e-15  PASS
+   the column power of the continuous model equals the original quantised PDP : max dev = 4.219e-15  PASS
+   the column power of the 20-ray reference equals the same PDP : max dev = 6.661e-16  PASS
+5  the integration converges when it is refined (16,24 -> 32,48) : max deviation = 3.740e-15  PASS
+   the refined closure is [1.000000000000, 1.000000000000]
+6  the Monte Carlo check, tap  1 of A_2GHz_v500_DS300 : the largest per-bin z score over the occupied bins = 0.00  PASS
+6  the Monte Carlo check, tap 13 of A_2GHz_v500_DS300 : the largest per-bin z score over the occupied bins = 0.00  PASS
+6  the Monte Carlo check, tap 20 of A_2GHz_v500_DS300 : the largest per-bin z score over the occupied bins = 0.00  PASS
+   the per-bin yardstick is the binomial sampling error sqrt(p(1-p)/M) with M = 400000, not a uniform 1/sqrt(M)
+7  the matrix sizes, the native/centred row order and the ray indices : PASS
+
+=== STRUCTURE OF EVERY CASE (the continuous model) ===
+case                      N    M    fd/Hz  rows   row%   cols emptyR  emptyC    kmin    kmax
+A_2GHz_v500_DS300        64  128   926.57     9  14.1%      6      0       0      -4       4
+A_2GHz_v500_DS1000       64  128   926.57     9  14.1%     13      0       5      -4       4
+A_2GHz_v1200_DS300       64  128  2223.76    19  29.7%      6      0       0      -9       9
+A_2GHz_v1200_DS1000      64  128  2223.76    19  29.7%     13      0       5      -9       9
+B_28GHz_v50_DS266        64  128  1297.19    13  20.3%      5      0       0      -6       6
+B_28GHz_v50_DS841        64  128  1297.19    13  20.3%      9      0       6      -6       6
+B_28GHz_v100_DS266       64  128  2594.39    23  35.9%      5      0       0     -11      11
+B_28GHz_v100_DS841       64  128  2594.39    23  35.9%      9      0       6     -11      11
+B_28GHz_v200_DS266       64  128  5188.77    45  70.3%      5      0       0     -22      22
+B_28GHz_v200_DS841       64  128  5188.77    45  70.3%      9      0       6     -22      22
+A_2GHz_v1200_DS300      128  128  2223.76    39  30.5%      6      0       0     -19      19
+A_2GHz_v1200_DS300      256  128  2223.76    77  30.1%      6      0       0     -38      38
+A_2GHz_v1200_DS300      128  256  2223.76    39  30.5%      9      0       2     -19      19
+A_2GHz_v1200_DS1000     128  128  2223.76    39  30.5%     13      0       5     -19      19
+A_2GHz_v1200_DS1000     256  128  2223.76    77  30.1%     13      0       5     -38      38
+A_2GHz_v1200_DS1000     128  256  2223.76    39  30.5%     16      0      18     -19      19
+B_28GHz_v200_DS266      128  128  5188.77    89  69.5%      5      0       0     -44      44
+B_28GHz_v200_DS266      256  128  5188.77   179  69.9%      5      0       0     -89      89
+B_28GHz_v200_DS266      128  256  5188.77    89  69.5%      9      0       1     -44      44
+B_28GHz_v200_DS841      128  128  5188.77    89  69.5%      9      0       6     -44      44
+B_28GHz_v200_DS841      256  128  5188.77   179  69.9%      9      0       6     -89      89
+B_28GHz_v200_DS841      128  256  5188.77    89  69.5%     14      0      15     -44      44
+
+=== NOTES ===
+1. fd is DERIVED from fc and v for every case; it is never typed in, and
+   no case was chosen by the number of Doppler rows it produces.
+2. The 2 GHz compatibility group is NOT a standard NTN channel and NOT a
+   measured LEO channel; the satellite common Doppler is not part of the
+   path Doppler expansion here.  Its delay spreads are custom.
+3. The 28 GHz group uses the UMa NLOS normal/long-delay entries of
+   Table 7.7.3-2 (266 ns and 841 ns).  These are link-level parameter
+   combinations of a reference scenario: not a measured channel and not a
+   full spatial-consistency UMa simulation.
+4. The continuous model is a RESEARCH EXTENSION.  Its azimuth density is
+   a wrapped Gaussian and its zenith density a folded Laplacian, the two
+   PAS shapes clause 7.5 uses; its scales are fitted to the rms angular
+   minimum and maximum ray angle; no tail is truncated to reach a
+   wanted profile; the azimuth and the zenith are assumed independent,
+   which is how clause 7.5 generates them.
+5. The realised channel is NOT normalised per realisation, so its expected
+   total power is one and the matrix is the true covariance.  A
+   unit-energy version is stored under its own name for continuity.
+6. Zero estimator calls.  The historical directories are read-only.
+
+VERIFY_WRITTEN  <WORKTREE>\channel_tdlc_physical_expansion_20261110\checks.txt
+
+EXPANSION_RUN_OK  dir=<WORKTREE>\channel_tdlc_physical_expansion_20261110

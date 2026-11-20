@@ -1,0 +1,15 @@
+
+=== THE BUILD ===
+  fd = 7412.535448848 Hz = 31.626818 dnu (fc = 20.000 GHz, v = 400 km/h)
+  the occupied delay columns : 13  ([0 1 2 3 4 5 8 9 11 12 13 14 17])
+  the occupied Doppler rows  : 64
+  the occupied cells         : 351
+  the total expected power   : 1.000000000000000
+  the closure error (per tap): 8.327e-17
+  the 3201 vs the 1601 nodes : the L1 5.990838550e-06, the identical support: 1
+  the baseline: it drops 2.8515 % of the Jakes power (its own precondition fd < 7382.812 Hz is violated)
+  the main figure     : <WORKTREE>\channel_tdlc_angle_aware_dd_20261111\figures\channel_heatmap_angle_aware.png
+  the comparison      : <WORKTREE>\channel_tdlc_angle_aware_dd_20261111\figures\channel_heatmap_angle_aware_comparison.png
+[aad_verify] PASS 31  FAIL 0  NOTE 4  -> <WORKTREE>\channel_tdlc_angle_aware_dd_20261111\checks.txt
+
+=== DONE in 29.3 s: the check is PASS 31 / FAIL 0 ===

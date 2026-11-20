@@ -1,0 +1,13 @@
+Source: <WORKTREE>\项目迁移\experiments\BGMRF_BG_GEM_NATIVE_CRB_20261023\figures\DEV\channel_raw_seed001.mat
+Channel seed: 621000001
+Full channel: 64x128
+W1 window: k=-10..10, l=0..7, 21x8
+Full nonzero cells: 43
+Window nonzero cells: 43
+Window extraction: exact equality
+Outside-window power: 0
+Energy coverage: 1.0000000000000002
+Amplitude normalizer: 0.36682782615008891
+Common color and height limits: 0..1
+Surface: native sample grid, no resampling or smoothing
+Saved channel reused; no generation or estimation performed.

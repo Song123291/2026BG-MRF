@@ -1,0 +1,7 @@
+rays_per_cluster,max_rel_change_all_cells,mean_rel_change_all_cells,max_rel_change_main_cells,mean_rel_change_main_cells,occupied_cells,occupied_main_cells
+20,NaN,NaN,NaN,NaN,162,144
+40,1.061728e+02,2.372730e+00,2.427204e+01,1.167994e+00,191,172
+80,4.542552e+01,1.212289e+00,2.758723e+01,8.818276e-01,204,181
+160,1.588574e+01,7.261479e-01,1.162018e+01,5.942224e-01,207,181
+320,1.063350e+01,4.794689e-01,4.601583e+00,3.125001e-01,213,187
+640,4.102501e+00,2.416974e-01,1.909004e+00,1.907023e-01,215,187

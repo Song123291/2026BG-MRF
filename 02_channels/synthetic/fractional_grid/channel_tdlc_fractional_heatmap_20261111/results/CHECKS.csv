@@ -1,0 +1,21 @@
+id,name,value,tol,pass,detail
+C01,mod_demod_inverse,0,1e-12,1,identity channel: max |Y_id - X| over the 64x128 DD grid = 0.000e+00
+C02,frame_energy,1,1e-12,1,"sum|X|^2 = 1, sum|s|^2 = 1 (both must be 1)"
+C03,pilot_time_structure,64,64,1,"64 pulses, spacing 128 samples, first at serial index 65 (block-internal index 65); the CP content of the pilot-only frame is all zero"
+C04,zero_doppler_zero_delay_position,0,1e-06,1,"single tap at delay 0 and f_D = 0: peak cell (row 33, col 65), expected (row 33, col 65); energy outside the peak cell 0.000e+00"
+C05,toolbox_bulk_delay,7,7,1,"info.ChannelFilterDelay = 7 samples; path 1 has exactly one filter tap, at row 8, i.e. a delay of 7 samples (row r = delay r-1)"
+C06,bulk_delay_compensation,3.645833333,3.645833333,1,"toolbox path 1 filter (delay 7 samples), f_D = 0: peak cell (row 33, col 72), expected (row 33, col 72); tau_rel = +3.6458 us = 7 * dtau; energy outside the peak cell 0.000e+00"
+C07,integer_doppler_point_mass,0,1e-06,1,"f_D = 937.5 Hz = 4 * dnu: peak cell (row 37, col 72), expected row 37; 100.0000% of the energy in the peak row, energy outside the peak cell 0.000e+00"
+C08,fractional_doppler_leakage,36,3,1,f_D = 1054.69 Hz = 4.5 * dnu: peak row still 37; 36 Doppler rows carry more than 0.1% of the peak row; 40.54% of the energy in the peak row (an integer cell gave 100.00%)
+C09,fractional_delay_spread,12,8,1,"toolbox path 2 (delay 0.403 samples, 16-tap fractional filter): 12 delay columns carry more than 0.1% of the peak column; peak column 72"
+C10,full_grid_energy,1.08455325,NaN,1,"sum |Y|^2 over the full 64x128 grid = 1.084553; peak 0.098672 at (row 27, col 72) = (nu -1406.2 Hz, tau_rel +3.6458 us)"
+C11,window_840_coverage,0.9697541531,NaN,1,"840-cell receive window (rows 23..43, cols 72..111): 96.9754% of the response energy inside; outside by Doppler 2.5761e-02, by delay 6.7463e-03, by both 2.9574e-04"
+C12,local_window_coverage,0.9933626209,0.99,1,"local zoom window rows 21..43, cols 65..86: 99.3363% of the response energy inside, 0.6637% outside"
+C13,zero_rows_and_floor,1,1,1,"exact-zero cells 0 of 8192, exact-zero Doppler rows 0 of 64, exact-zero delay columns 0 of 128; non-zero cells below the -60 dB display floor: 6806; |Y|^2 == 0 agrees with Y == 0 on all 8192 cells"
+C14,boundary_transient,8.808318932e-33,1e-06,1,energy in the delay columns 1..24 (the frame-boundary transient region): 8.808e-33 of the total
+C15,path_delay_consistency,8.190782385,NaN,1,"energy-weighted delay centroid 8.1908 samples after the pilot cell; the physical path delays (bulk delay included) span 7.0000..23.6124 samples, the filter adds up to +/-7 samples"
+C16,per_path_doppler_continuous,620.89561,2250,1,per-path Doppler estimated from the path-gain autocorrelation phase slope: largest |nu| = 620.9 Hz (registered maximum 1875 Hz); 24 of 24 paths are NOT on an integer Doppler cell
+C17,single_source_response,1,1,1,"the local window (23 x 22 cells) is an exact slice of the same complex response: the local slice of |Y|^2 equals |Y(rows,cols)|^2 recomputed from the saved Y (max difference 0.000e+00)"
+C18,truncation_on_copy_only,6806,6806,1,"the true |Y|^2 is stored unchanged; the plotting copy clamps exactly the 6806 non-zero cells below the floor to -60 dB, the 0 exact-zero cells are transparent"
+C19,toolbox_single_path_spreads,29,2,1,a toolbox Custom single path at a continuous Doppler occupies 29 DD cells; 0.1494% of its energy lies outside its integer-grid cell
+C20,path_support_consistency,73,NaN,1,the strongest delay column is 73 (expected within 65..96 from the path delays and the filter support); the strongest Doppler row is 27 (nu = -1406.2 Hz)

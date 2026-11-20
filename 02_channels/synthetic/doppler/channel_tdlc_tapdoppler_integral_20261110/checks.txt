@@ -1,0 +1,109 @@
+=== VERIFICATION (independent re-read from disk) ===
+dir: <WORKTREE>\channel_tdlc_tapdoppler_integral_20261110
+date: 2026-11-10 18:38:30
+
+A1  CDL-C vs TDL-C, 24 items, normalised delay : max dev = 0.000e+00  PASS
+A2  CDL-C vs TDL-C, 24 items, power           : max dev = 0.000e+00  PASS
+
+B1  the angular distributions rebuild identically : edges 0.000e+00, weights 0.000e+00, AOA 0.000e+00, ZOA 0.000e+00  PASS
+B2  the azimuth cells of every tap carry the CLUSTER POWER : max |sum-P_n| = 4.163e-17  PASS
+B3  the angle handling was exercised: 15 azimuth wraps, 0 zenith reflections
+
+C1  fd= 1875 Hz : the tap spectra rebuild identically : max diff = 0.000e+00  PASS
+C2  fd= 1875 Hz : every tap spectrum closes to its cluster power : max |sum-P_n| = 5.551e-17  PASS
+C1  fd= 3750 Hz : the tap spectra rebuild identically : max diff = 0.000e+00  PASS
+C2  fd= 3750 Hz : every tap spectrum closes to its cluster power : max |sum-P_n| = 5.551e-17  PASS
+C1  fd= 5625 Hz : the tap spectra rebuild identically : max diff = 0.000e+00  PASS
+C2  fd= 5625 Hz : every tap spectrum closes to its cluster power : max |sum-P_n| = 8.327e-17  PASS
+
+D1  fd= 1875 Hz tap  1 : the Monte Carlo check of the interval integral : max |empirical-exact| = 0.00087 over the occupied bins (1 sigma = 0.00158)  PASS
+D1  fd= 1875 Hz tap  9 : the Monte Carlo check of the interval integral : max |empirical-exact| = 0.00083 over the occupied bins (1 sigma = 0.00158)  PASS
+D1  fd= 1875 Hz tap 20 : the Monte Carlo check of the interval integral : max |empirical-exact| = 0.00102 over the occupied bins (1 sigma = 0.00158)  PASS
+D1  fd= 3750 Hz tap  1 : the Monte Carlo check of the interval integral : max |empirical-exact| = 0.00094 over the occupied bins (1 sigma = 0.00158)  PASS
+D1  fd= 3750 Hz tap  9 : the Monte Carlo check of the interval integral : max |empirical-exact| = 0.00107 over the occupied bins (1 sigma = 0.00158)  PASS
+D1  fd= 3750 Hz tap 20 : the Monte Carlo check of the interval integral : max |empirical-exact| = 0.00043 over the occupied bins (1 sigma = 0.00158)  PASS
+D1  fd= 5625 Hz tap  1 : the Monte Carlo check of the interval integral : max |empirical-exact| = 0.00095 over the occupied bins (1 sigma = 0.00158)  PASS
+D1  fd= 5625 Hz tap  9 : the Monte Carlo check of the interval integral : max |empirical-exact| = 0.00047 over the occupied bins (1 sigma = 0.00158)  PASS
+D1  fd= 5625 Hz tap 20 : the Monte Carlo check of the interval integral : max |empirical-exact| = 0.00083 over the occupied bins (1 sigma = 0.00158)  PASS
+
+E1  fd= 1875 Hz : the delay-Doppler power rebuilds identically : max diff = 0.000e+00  PASS
+E2  fd= 1875 Hz : the realised channel rebuilds identically : max diff = 0.000e+00  PASS
+E1  fd= 3750 Hz : the delay-Doppler power rebuilds identically : max diff = 0.000e+00  PASS
+E2  fd= 3750 Hz : the realised channel rebuilds identically : max diff = 0.000e+00  PASS
+E1  fd= 5625 Hz : the delay-Doppler power rebuilds identically : max diff = 0.000e+00  PASS
+E2  fd= 5625 Hz : the realised channel rebuilds identically : max diff = 0.000e+00  PASS
+
+F1  fd= 1875 Hz : 17 Doppler rows occupied, k = -8..8 (of 64 possible)
+F2  fd= 1875 Hz : empty rows INSIDE the effective range : 0 (this is a fact of the model, not a gate)
+      there is NO empty Doppler row between the lowest and the highest used row
+F3  fd= 1875 Hz : 9 occupied delay columns, 6 DISTINCT (lower,upper) boundary pairs
+      the lower boundaries are [-8;-8;-4;3;3;3;4;3;2]
+      the upper boundaries are [4;8;6;8;8;8;8;8;8]
+F4  fd= 1875 Hz : the column integral power equals the ORIGINAL quantised PDP : max dev = 2.220e-16  PASS
+      the column powers are [0.414107 0.522187 0.022963 0.008148 0.013869 0.007797 0.008858 0.001178 0.000893 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+F1  fd= 3750 Hz : 33 Doppler rows occupied, k = -16..16 (of 64 possible)
+F2  fd= 3750 Hz : empty rows INSIDE the effective range : 0 (this is a fact of the model, not a gate)
+      there is NO empty Doppler row between the lowest and the highest used row
+F3  fd= 3750 Hz : 9 occupied delay columns, 8 DISTINCT (lower,upper) boundary pairs
+      the lower boundaries are [-15;-16;-7;5;7;6;7;6;4]
+      the upper boundaries are [7;16;11;16;16;16;16;15;15]
+F4  fd= 3750 Hz : the column integral power equals the ORIGINAL quantised PDP : max dev = 1.110e-16  PASS
+      the column powers are [0.414107 0.522187 0.022963 0.008148 0.013869 0.007797 0.008858 0.001178 0.000893 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+F1  fd= 5625 Hz : 49 Doppler rows occupied, k = -24..24 (of 64 possible)
+F2  fd= 5625 Hz : empty rows INSIDE the effective range : 0 (this is a fact of the model, not a gate)
+      there is NO empty Doppler row between the lowest and the highest used row
+F3  fd= 5625 Hz : 9 occupied delay columns, 9 DISTINCT (lower,upper) boundary pairs
+      the lower boundaries are [-23;-24;-11;8;10;9;11;8;5]
+      the upper boundaries are [11;24;17;24;24;23;23;23;23]
+F4  fd= 5625 Hz : the column integral power equals the ORIGINAL quantised PDP : max dev = 2.220e-16  PASS
+      the column powers are [0.414107 0.522187 0.022963 0.008148 0.013869 0.007797 0.008858 0.001178 0.000893 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+
+G1  the three maximum Doppler ranges and the physical condition they imply:
+      fd= 1875 Hz : at fc = 3.5 GHz the equivalent UT speed is 160.6 m/s (578.2 km/h); the angular geometry is unchanged
+      fd= 3750 Hz : at fc = 3.5 GHz the equivalent UT speed is 321.2 m/s (1156.3 km/h); the angular geometry is unchanged
+      fd= 5625 Hz : at fc = 3.5 GHz the equivalent UT speed is 481.8 m/s (1734.5 km/h); the angular geometry is unchanged
+G2  the physical condition is therefore NOT the same in the three ranges:
+      fd = fc*v/c is fixed by the carrier and the speed, so three different fd
+      values mean three different physical conditions.  At a fixed carrier the
+      speed has to grow in proportion to fd, or at a fixed speed the carrier has
+      to grow in proportion to fd.  The three runs therefore compare the
+      Doppler RESOLUTION AND SPAN, not three samplings of one scenario.
+      The angular geometry and the delay profile ARE identical in the three runs.
+
+H1  fd= 1875 Hz : no background fill (8117 zero cells, all exactly zero in the realisation) : PASS | every Doppler bin is an integer : PASS | the expected power sums to 1.000000000000000
+H1  fd= 3750 Hz : no background fill (8057 zero cells, all exactly zero in the realisation) : PASS | every Doppler bin is an integer : PASS | the expected power sums to 1.000000000000000
+H1  fd= 5625 Hz : no background fill (7991 zero cells, all exactly zero in the realisation) : PASS | every Doppler bin is an integer : PASS | the expected power sums to 1.000000000000000
+H2  no 1% diffuse component and no smoothing: every expected cell power is the
+    sum of the tap spectra that fall in it, and the tap spectra are integrals of
+    the angular power distributions (see E1 and D1).
+
+I1  fd= 1875 Hz : realised energy / expected energy = 1.000000 (a random draw, not the expectation)
+I1  fd= 3750 Hz : realised energy / expected energy = 1.000000 (a random draw, not the expectation)
+I1  fd= 5625 Hz : realised energy / expected energy = 1.000000 (a random draw, not the expectation)
+
+J1  fig1_expected_power_three_fd.png                  91451 bytes, 3251x1170 px  PASS
+J2  fig1_expected_power_three_fd.pdf               PASS
+J2  fig1_expected_power_three_fd.fig               PASS
+J1  fig2_realised_channel_three_fd.png                86248 bytes, 3216x1170 px  PASS
+J2  fig2_realised_channel_three_fd.pdf             PASS
+J2  fig2_realised_channel_three_fd.fig             PASS
+J1  fig3_column_boundaries_and_row_power.png         116590 bytes, 2638x1077 px  PASS
+J2  fig3_column_boundaries_and_row_power.pdf       PASS
+J2  fig3_column_boundaries_and_row_power.fig       PASS
+J3  the display path: CData is [64 128], xlim = [1 128], ylim = [1 64]  PASS
+
+=== NOTES ===
+1. The delay axis and the power delay profile are the ORIGINAL TDL-C ones
+   (Table 7.7.2-3, scaled by clause 7.7.3).  The Doppler axis is new: it is
+   the integral of each tap's angular power distribution over the integer
+   Doppler intervals, so a tap is never a point sample on the grid.
+2. The angular power distribution of a tap is built from the arrival angles
+   of the corresponding CDL-C cluster: a piecewise constant azimuth
+   density over the ray sectors and a uniform zenith density over the ray
+   zenith range.  It is a continuous distribution, not the 20 discrete rays.
+3. The three maximum Doppler ranges share one angular geometry and one
+   complex Gaussian field, so their differences are parameter differences.
+   They do NOT share one physical scenario (see G).
+4. The seeds (20261120 geometry, 20261121 channel) were fixed a priori.
+5. Zero estimator calls.  The historical generators and results are
+   read-only and were not modified.

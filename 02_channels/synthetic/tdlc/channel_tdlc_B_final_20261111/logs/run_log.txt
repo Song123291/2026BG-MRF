@@ -1,0 +1,15 @@
+channel_tdlc_B_final_20261111
+started: 11-Nov-2026 09:43:25
+
+the rays: 24 clusters x 20 rays = 480
+  the azimuth wraps: 15, the zenith reflections: 0
+  the per-cluster Doppler centre ranges from -1715.3 Hz to 1650.5 Hz
+the channel: 17 strictly non-zero rows (17 realised), 13 columns (13 realised)
+  the empty rows inside the support: 0 (expected) / 0 (realised)
+  the empty columns inside the support: 5 (expected) / 5 (realised)
+  the realised energy (NOT normalised): 1.058113
+  the RMS delay spread: 999.995822 ns -> 1059.817394 ns after the delay rounding
+the figure: <WORKTREE>\channel_tdlc_B_final_20261111\figures\channel_heatmap.png
+
+the tables were written
+

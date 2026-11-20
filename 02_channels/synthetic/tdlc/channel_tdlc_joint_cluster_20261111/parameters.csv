@@ -1,0 +1,37 @@
+item,value,source
+model_name,"the joint delay-Doppler extension model of the TDL-C PDP (every ray carries its own intra-cluster delay, arrival direction and power; the continuous angular spectrum and the intra-cluster delay spread are RESEARCH ASSUMPTIONS; this is NOT a complete NTN model)",this round
+identity,channel_tdlc_joint_cluster_20261111,this round
+the_main_grid,"M = 128, N = 64, df = 15000 Hz",the task
+the_main_delay_cell_ns,520.833333333,1/(M*df)
+the_main_Doppler_cell_hz,234.375000000,df/N
+the_main_bandwidth_hz,1920000.000,M*df
+the_main_frame_s,0.004266667,N/df
+the_alternative_grid,"M = 8192, N = 512, df = 115160.672170 Hz",the costed option (NOT a silent substitute)
+the_alternative_delay_cell_ns,1.060000000,1/(M*df)
+the_alternative_Doppler_cell_hz,224.923187832,df/N
+the_alternative_bandwidth_hz,943396226.415,M*df
+the_alternative_frame_s,0.004445962,N/df
+the_alternative_cost,"the delay cell x491.4, the bandwidth x491.4, the Doppler cell x0.96, the frame x1.042",this round
+fc_hz,2e+10,the task
+v_kmh,400,the task
+c_mps,2.99792e+08,the defined speed of light
+fd_hz,7412.535448848,fc*(v/3.6)/c (NEVER rounded to a cell)
+fd_in_cells,31.626817915,fd/dnu
+the_alias_free_Doppler_range_hz,7500.000,N*dnu/2
+the_frequency_margin_hz,87.464551152,the alias-free range minus fd
+the_Doppler_drift_per_m_of_range_hz,3514.090879,fd*v*T/R
+the_range_beyond_which_the_drift_fits_m,40.1773,the drift must stay inside the margin
+the_compensation_reference,"the common satellite Doppler is IDEALLY COMPENSED; the model carries the per-path Doppler from the terminal motion only",this round
+c_DS_ntn_ns,1.600000,"TR 38.811 V15.4.0 Table 6.7.2-1b (Ka band)"
+c_DS_uma_nlos_ns,2.127769,"TR 38.901 V18.0.0 Table 7.5-6 Part-2 (UMa NLOS), fc in GHz: max(0.25, 6.5622 - 3.4084*log10(fc)) ns" (the UMa NLOS scenario value, NOT an NTN value)
+the_scattering_region_size_m,959335865.6000,the path length extent c*2*c_DS of the intra-cluster spread
+the_profile_c_ASA_deg,15,the CDL-C/TDL-C profile (Table 7.7.1-3)
+the_profile_c_ZSA_deg,7,the CDL-C/TDL-C profile (Table 7.7.1-3)
+the_seed_geometry,20261120,fixed in advance
+the_seed_realisation,20261121,fixed in advance
+the_n_theta_nodes,3201,the composite Simpson node count of the result
+the_n_theta_nodes_ref,1601,the reference node count of the convergence check
+the_raw_realisation_energy,0.868094792,the MAIN realisation (NOT forced)
+the_unit_energy_realisation,"delivered alongside the raw one",the baseline convention
+the_actual_full_channel_RMS_DS_ns,1000.039430748,the continuous ray delays, the power weighted
+the_cluster_centroid_bias_max_ns,1.534915964,the largest |power weighted centroid - nominal centre|

@@ -1,0 +1,6 @@
+case_name,fd_hz,fd_over_dnu,peak_row,peak_col,peak_value,total_energy,rows_above_0p1pct,cols_above_0p1pct,energy_in_peak_row,description
+zero_delay,0,0,33,65,1,1,1,1,1,"single tap at delay 0, no Doppler: the coordinate reference"
+id_delay,0,0,33,72,1,1,1,1,1,"toolbox path 1 filter (one tap at the 7-sample bulk delay), no Doppler"
+frac_delay,0,0,33,72,0.5689116658,0.9317908108,1,12,1,"toolbox path 2 filter (16-tap fractional delay 7.403 samples), no Doppler"
+dop_int,937.5,4,37,72,1,1,1,1,1,"toolbox path 1 filter, integer Doppler cell f_D = 4*dnu"
+dop_frac,1054.6875,4.5,37,72,0.4053661246,1,36,1,0.4053661246,"toolbox path 1 filter, fractional Doppler cell f_D = 4.5*dnu"

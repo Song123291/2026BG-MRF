@@ -1,0 +1,20 @@
+﻿id,name,class,path,files,bytes,status,entry_point,source_path_before_reorg,manifest_sha256,notes,updated
+CHN-0001,channel_tdlc_angle_aware_dd_20261111,channel,02_channels/synthetic/tdlc/channel_tdlc_angle_aware_dd_20261111,33,1807021,ACTIVE,README.md,channel_tdlc_angle_aware_dd_20261111,,,2026-11-20 17:25
+CHN-0002,channel_tdlc_B_final_20261111,channel,02_channels/synthetic/tdlc/channel_tdlc_B_final_20261111,29,673256,ACTIVE,README.md,channel_tdlc_B_final_20261111,,,2026-11-20 17:25
+CHN-0003,channel_tdlc_B_physical_20261111,channel,02_channels/synthetic/tdlc/channel_tdlc_B_physical_20261111,35,2157397,ACTIVE,README.md,channel_tdlc_B_physical_20261111,,,2026-11-20 17:25
+CHN-0004,channel_tdlc_Bplus_cluster_20261111,channel,02_channels/synthetic/tdlc/channel_tdlc_Bplus_cluster_20261111,25,5182759,ACTIVE,README.md,channel_tdlc_Bplus_cluster_20261111,,,2026-11-20 17:25
+CHN-0005,channel_tdlc_joint_cluster_20261111,channel,02_channels/synthetic/tdlc/channel_tdlc_joint_cluster_20261111,35,13500095,ACTIVE,README.md,channel_tdlc_joint_cluster_20261111,,,2026-11-20 17:25
+CHN-0006,channel_tdlc_ray_integer_delivery_20261111,channel,02_channels/synthetic/tdlc/channel_tdlc_ray_integer_delivery_20261111,6,408487,ACTIVE,export_integer_response.m,channel_tdlc_ray_integer_delivery_20261111,,,2026-11-20 17:25
+CHN-0007,channel_rerun_20261026,channel,02_channels/synthetic/integer_grid/channel_rerun_20261026,16,1992368,ACTIVE,run_seed_109874486,channel_rerun_20261026,,,2026-11-20 17:25
+CHN-0008,channel_research_integer_20261026,channel,02_channels/synthetic/integer_grid/channel_research_integer_20261026,13,325807,ACTIVE,AGENT_BGMRF_TDLC_性能验证指令.md,channel_research_integer_20261026,,,2026-11-20 17:25
+CHN-0009,channel_heatmaps_20261028,channel,02_channels/synthetic/fractional_grid/channel_heatmaps_20261028,64,3698327,ACTIVE,README.md,channel_heatmaps_20261028,,,2026-11-20 17:25
+CHN-0010,channel_tdlc_fractional_heatmap_20261111,channel,02_channels/synthetic/fractional_grid/channel_tdlc_fractional_heatmap_20261111,41,2333476,ACTIVE,data,channel_tdlc_fractional_heatmap_20261111,,,2026-11-20 17:25
+CHN-0011,channel_tdlc_ray_fractional_quick_20261111,channel,02_channels/synthetic/fractional_grid/channel_tdlc_ray_fractional_quick_20261111,35,2035791,ACTIVE,data,channel_tdlc_ray_fractional_quick_20261111,,,2026-11-20 17:25
+CHN-0012,channel_tdlc_pertap_doppler_20261110,channel,02_channels/synthetic/doppler/channel_tdlc_pertap_doppler_20261110,21,1064130,ACTIVE,README.md,channel_tdlc_pertap_doppler_20261110,,,2026-11-20 17:25
+CHN-0013,channel_tdlc_ray_doppler_20261110,channel,02_channels/synthetic/doppler/channel_tdlc_ray_doppler_20261110,42,1849389,ACTIVE,README.md,channel_tdlc_ray_doppler_20261110,,,2026-11-20 17:25
+CHN-0014,channel_tdlc_tapdoppler_integral_20261110,channel,02_channels/synthetic/doppler/channel_tdlc_tapdoppler_integral_20261110,32,1649331,ACTIVE,README.md,channel_tdlc_tapdoppler_integral_20261110,,,2026-11-20 17:25
+CHN-0015,channel_tdlc_physical_expansion_20261110,channel,02_channels/physical/ntn_cdl_b/channel_tdlc_physical_expansion_20261110,53,5348234,ACTIVE,README.md,channel_tdlc_physical_expansion_20261110,,,2026-11-20 17:25
+CHN-0016,eva_pq_channel_figs_20261102,channel,02_channels/figures/eva_pq_channel_figs_20261102,15,3175459,ACTIVE,CHANNEL_FIG_AUDIT_ZH.md,eva_pq_channel_figs_20261102,,,2026-11-20 17:25
+CHN-0017,channel_summary,channel,02_channels/tools/channel_summary,5,7944,ACTIVE,__pycache__,_channel_summary_work,,,2026-11-20 17:25
+CHN-0018,preview_channel_surface_20261026,channel,02_channels/previews/preview_channel_surface_20261026,12,1923494,ACTIVE,channel_overview.png,preview_channel_surface_20261026,,,2026-11-20 17:25
+CHN-0019,preview_current_channel,channel,02_channels/previews/preview_current_channel,5,278169,ACTIVE,channel_3d.png,preview_current_channel,,,2026-11-20 17:25

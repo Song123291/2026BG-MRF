@@ -1,0 +1,23 @@
+{
+  "role": "integer-Doppler counterpart of the supplied image; not a replacement for other frozen experiments",
+  "source": "<WORKTREE>/channel_tdlc_ray_fractional_quick_20261111/data/tdlc_ray_fractional_dd_response.mat",
+  "N": 64,
+  "M": 128,
+  "fc_hz": 2.0E+10,
+  "v_UE_kmh": 500,
+  "df_hz": 30000,
+  "fs_hz": 3.84E+6,
+  "dtau_s": 2.6041666666666668E-7,
+  "dnu_hz": 468.75,
+  "ds_ns": 1000,
+  "cp_samples": 40,
+  "ray_count": 480,
+  "integer_doppler_min": -20,
+  "integer_doppler_max": 20,
+  "occupied_cells": 168,
+  "P_ref": 0.11039163643899229,
+  "total_response_energy": 0.8987029689890782,
+  "display_floor_dB": -50,
+  "waveform_max_error": 1.5505905141503431E-15,
+  "display_rule": "Exact zeros and nonzero power below -50 dB share the floor color; no interpolation"
+}
