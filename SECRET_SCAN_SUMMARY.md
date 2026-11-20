@@ -15,7 +15,8 @@
 | `api_key` / `password` / `secret` / `access_token` 赋值 | **0** | 通过 |
 | `Authorization: Bearer/Basic` 头 | **0** | 通过 |
 | 邮箱地址（PII） | **0** | 通过 |
-| **本机绝对路径** | **9** | 见 §3 —— 已判定为可接受，但**公开化前必须处理** |
+| SSH 身份写法（`git@github.com`） | 1 | 非 PII，是本仓库自己的远端地址 |
+| **本机绝对路径** | 11 | 见 §3 —— 已判定为可接受，但**公开化前必须处理** |
 
 **凭据类文件名复查**（`*.p12` `*.pem` `*.key` `*.crt` `*.cer` `*.pfx` `.env*`
 `*credential*` `*secret*` `*password*` `*token*`）：暂存区**零命中**
@@ -36,17 +37,20 @@ allowlist-first 的价值：新增的 `prefs/` 目录不需要额外规则也不
 > `SEED_TOKENS_*.txt` / `TOKENS_*.txt` **不是凭据**，是随机种子列表
 > （部分脚本的输入证据集）。它们按名称规则被默认拒绝，属保守判定。
 
-## 3. 9 处本机路径泄漏：逐条性质
+## 3. 11 处本机路径泄漏：逐条性质
 
 | 文件 | 路径形态 | 性质 | 处置 |
 |---|---|---|---|
 | `08_tools/finalize_junction.ps1` 等 5 个 | `C:\Users\<user>\Desktop\2026BG+MRF` | **功能性**：脚本据此重建 C 盘目录联接，改写即失效 | 保留 |
 | `00_research/layout/historical_contract_issues.csv` | `C:\Users\<user>\AppData\Local\Temp\cnr_verify\...` | **证据本身**：14 条历史临时证据缺失项的原始路径，改写即失真 | 保留 |
 | `07_documents/开题报告/插图建议_20261019/make_figures.py`、`MATLAB直接导出_20261104/verify_exports.py` | `C:\Users\<user>\.codex\tmp\...` | 本地 scratch 依赖路径 | 保留 |
+| `docs/LAYOUT.md`、`SECRET_SCAN_SUMMARY.md` | `C:\Users\...` | **本文档在描述这件事本身** | 保留 |
 
 **判定理由**：三者都不是凭据；前两类是功能路径与证据路径，
 按项目纪律"不改旧清单、不批量改源码路径"不得改写；
 仓库为 **Private**，泄漏的是仓库所有者自己的用户名。
+
+另 1 处 `git@github.com` 在 `AUTH_REQUIRED.md`，是本仓库自己的 SSH 远端写法，非 PII。
 
 ## 4. 硬性前置条件
 
