@@ -1,0 +1,8 @@
+Generated with MATLAB 23.2.0.2365128 (R2023b)
+Source: <WORKTREE>\项目迁移\experiments\BGMRF_TDLC_OTFS_INTEGER_CP_PAPER_CONFIRM_20261101\truth\TEST_c111.mat
+ci=111, channel seed=2026116911
+Heatmap FIG image CData: 64 x 128, exact source equality PASS
+3D FIG surface ZData: 64 x 128, exact source equality PASS
+3D FIG XData/YData: full delay/Doppler grid, exact equality PASS
+8192 coefficients displayed; 221 nonzeros; energy 0.9999999999999998
+No crop, no coefficient interpolation, no peak normalisation.

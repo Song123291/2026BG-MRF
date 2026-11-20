@@ -1,0 +1,13 @@
+两张图均由 MATLAB R2023b 生成，PNG 为 600 dpi。
+
+1. 编辑现有图：在 MATLAB 中打开相应的 .fig 文件。
+   也可使用 openfig('文件名.fig','visible') 显示窗口。
+2. 重新生成两张图：将本文件夹设为 MATLAB 当前文件夹，运行：
+   plot_two_figures
+3. plot_two_figures.m 与 plot_data.mat 放在同一文件夹即可运行，
+   不依赖原项目路径。脚本默认显示两张图，并导出 PNG 和 FIG。
+
+热力图标题已去掉“局部放大”，显示范围仍为原放大范围。
+六算法名称为 BG+MRF、BG、HB-VBI、E-SBL、PC-SBL、GMD-GAMP-SBL。
+三个子图对应 (a) P/Q=0.5、(b) P/Q=0.7、(c) P/Q=0.9。
+保存的两份 FIG 已重新打开验证，18 条曲线与原始数据逐点一致。

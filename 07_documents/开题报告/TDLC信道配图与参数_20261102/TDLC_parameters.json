@@ -1,0 +1,91 @@
+{
+  "channel": "TDL-C PDP + integer-grid Jakes approximation",
+  "truth_file": "<WORKTREE>\\项目迁移\\experiments\\BGMRF_TDLC_OTFS_INTEGER_CP_PAPER_CONFIRM_20261101\\truth\\TEST_c111.mat",
+  "ci": 111,
+  "seed": 2.026116911E+9,
+  "N_doppler": 64,
+  "M_delay": 128,
+  "subcarrier_spacing_Hz": 15000,
+  "sample_rate_Hz": 1.92E+6,
+  "carrier_Hz": 5.9E+9,
+  "max_doppler_Hz": 1875,
+  "speed_kmh": 342.98289686440677,
+  "delay_bin_us": 0.52083333333333337,
+  "doppler_bin_Hz": 234.375,
+  "ds_requested_ns": 1000,
+  "ds_quantized_ns": 1059.8173940952308,
+  "max_delay_original_ns": 8652.3000000000011,
+  "max_delay_quantized_ns": 8854.1666666666679,
+  "active_k": [
+    -8,
+    -7,
+    -6,
+    -5,
+    -4,
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "active_l": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    8,
+    9,
+    11,
+    12,
+    13,
+    14,
+    17
+  ],
+  "nonzero_count": 221,
+  "total_energy": 0.99999999999999978,
+  "Q": 840,
+  "P_grid": [
+    420,
+    588,
+    756
+  ],
+  "SNR_eq_dB": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50
+  ],
+  "known_noise_tau_rule": "tau = signal_energy/P * 10^(-SNR_eq_dB/10), signal_energy = norm(A*h)^2",
+  "L_obs": 1,
+  "T_budget": 30,
+  "channel_count": 70,
+  "matrix_count": 3,
+  "local_delay_bin_range": [
+    0,
+    20
+  ],
+  "local_doppler_bin_range": [
+    -10,
+    10
+  ],
+  "heatmap_dB_limits": [
+    -60,
+    -10
+  ]
+}

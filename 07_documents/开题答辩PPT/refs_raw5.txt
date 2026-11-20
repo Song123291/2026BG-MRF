@@ -1,0 +1,124 @@
+Q: Raviteja OTFS
+  T: Error Performance of Orthogonal Time Frequency Space (OTFS) Modulation
+  A: Biglieri, Raviteja, Hong
+  J: 2019 IEEE International Conference on Communications Workshops (ICC Workshops) | 2019 | v None | p 1-6
+  T: OTFS Performance on Static Multipath Channels
+  A: Raviteja, Viterbo, Hong
+  J: IEEE Wireless Communications Letters | 2019 | v 8 | p 745-748
+  T: Orthogonal Time Frequency Space (OTFS) Modulation Based Radar System
+  A: Raviteja, Phan, Hong, Viterbo
+  J: 2019 IEEE Radar Conference (RadarConf) | 2019 | v None | p 1-6
+  T: Effective Diversity of OTFS Modulation
+  A: Raviteja, Hong, Viterbo, Biglieri
+  J: IEEE Wireless Communications Letters | 2020 | v 9 | p 249-253
+  T: Embedded Pilot-Aided Channel Estimation for OTFS in Delay–Doppler Channels
+  A: Raviteja, Phan, Hong
+  J: IEEE Transactions on Vehicular Technology | 2019 | v 68 | p 4906-4917
+  T: शतपथब्राह्मणेकृ मिवैमशष्ट्यम्
+  A: Raviteja
+  J: CATURTHAṂ VIŚVA VEDA VIJÑĀNA SAMMELANAM | 2025 | v None | p None
+  T: Convolutional Sparse Coding Based Channel Estimation for OTFS-SCMA in Uplink
+  A: Thomas, Deka, Raviteja, Sharma
+  J: IEEE Transactions on Communications | 2022 | v 70 | p 5241-5257
+  T: Practical Pulse-Shaping Waveforms for Reduced-Cyclic-Prefix OTFS
+  A: Raviteja, Hong, Viterbo, Biglieri
+  J: IEEE Transactions on Vehicular Technology | 2019 | v 68 | p 957-961
+  T: Unveiling the Current Status of Tribal Education in Karnataka State, India
+  A: Devajana, Raviteja
+  J: ? | 2026 | v None | p None
+  T: Review of: "Employee Development and Turnover Intention: A Meta-Analytical Review"
+  A: Raviteja
+  J: ? | 2024 | v None | p None
+  T: Effect of Diabetic Nephropathy on Cardiovascular Autonomic Functions: Systematic Review Article
+  A: Raviteja
+  J: African Journal of Biomedical Research | 2024 | v None | p 9330-9334
+  T: OTFS Based Random Access Preamble Transmission for High Mobility Scenarios
+  A: Sinha, Mohammed, Raviteja, Hong, Viterbo
+  J: IEEE Transactions on Vehicular Technology | 2020 | v 69 | p 15078-15094
+  T: Low Complexity Precoding and Detection in Multi-User Massive MIMO OTFS Downlink
+  A: Pandey, Mohammed, Raviteja, Hong, Viterbo
+  J: IEEE Transactions on Vehicular Technology | 2021 | v 70 | p 4389-4405
+  T: Modeling long lifespans in eusocial insect populations
+  A: RaviTeja, Ramaswamy
+  J: ? | 2018 | v None | p None
+  T: Integration of Technology in Value Based and Personalized Patient Care
+  A: Raviteja
+  J: Integrating Artificial Intelligence in Pharmacy: Execution and Exploration | 2025 | v None | p 209-221
+  T: An Orthogonal Quad-Port Wearable MIMO Antenna for UWB Applications
+  A: Raviteja
+  J: Microstrip Antenna Design for Wireless Applications | 2021 | v None | p 307-318
+  T: AI-Powered Infrastructure Management in Cloud Computing: Automating Security Compliance and Performance Monitoring
+  A: Raviteja Guntupalli
+  J: Journal of Informatics Education and Research | 2024 | v 4 | p None
+  T: A STUDY ON EDUCATIONAL STATUS OF BUDAGA JANGAM COMMUNITY IN ANDHRA PRADESH AND TELANGANA
+  A: Raviteja
+  J: Towards Excellence | 2023 | v None | p 441-449
+  T: Framework for Hyperspectral Image Segmentation using Unsupervised Algorithm
+  A: Raviteja
+  J: Indian Journal of Science and Technology | 2016 | v 9 | p 1-5
+  T: Optimizing Cloud Infrastructure Performance Using AI: Intelligent Resource Allocation and Predictive Maintenance
+  A: Raviteja Guntupalli
+  J: Journal of Informatics Education and Research | 2023 | v 4 | p None
+
+Q: Raviteja channel estimation detection OTFS turbo equalization
+  T: Embedded Pilot-Aided Channel Estimation for OTFS in Delay–Doppler Channels
+  A: Raviteja, Phan, Hong
+  J: IEEE Transactions on Vehicular Technology | 2019 | v 68 | p 4906-4917
+  T: Convolutional Sparse Coding Based Channel Estimation for OTFS-SCMA in Uplink
+  A: Thomas, Deka, Raviteja, Sharma
+  J: IEEE Transactions on Communications | 2022 | v 70 | p 5241-5257
+  T: Error Performance of Orthogonal Time Frequency Space (OTFS) Modulation
+  A: Biglieri, Raviteja, Hong
+  J: 2019 IEEE International Conference on Communications Workshops (ICC Workshops) | 2019 | v None | p 1-6
+  T: OTFS Performance on Static Multipath Channels
+  A: Raviteja, Viterbo, Hong
+  J: IEEE Wireless Communications Letters | 2019 | v 8 | p 745-748
+  T: Orthogonal Time Frequency Space (OTFS) Modulation Based Radar System
+  A: Raviteja, Phan, Hong, Viterbo
+  J: 2019 IEEE Radar Conference (RadarConf) | 2019 | v None | p 1-6
+  T: Embedded Delay-Doppler Channel Estimation for Orthogonal Time Frequency Space Modulation
+  A: Raviteja, Phan, Hong, Viterbo
+  J: 2018 IEEE 88th Vehicular Technology Conference (VTC-Fall) | 2018 | v None | p 1-5
+  T: Effective Diversity of OTFS Modulation
+  A: Raviteja, Hong, Viterbo, Biglieri
+  J: IEEE Wireless Communications Letters | 2020 | v 9 | p 249-253
+  T: AI-Driven Threat Detection and Mitigation in Cloud Infrastructure: Enhancing Security through Machine Learning and Anomaly Detection
+  A: Raviteja Guntupalli
+  J: Journal of Informatics Education and Research | 2023 | v 3 | p None
+  T: Low Complexity Precoding and Detection in Multi-User Massive MIMO OTFS Downlink
+  A: Pandey, Mohammed, Raviteja, Hong, Viterbo
+  J: IEEE Transactions on Vehicular Technology | 2021 | v 70 | p 4389-4405
+  T: शतपथब्राह्मणेकृ मिवैमशष्ट्यम्
+  A: Raviteja
+  J: CATURTHAṂ VIŚVA VEDA VIJÑĀNA SAMMELANAM | 2025 | v None | p None
+  T: Practical Pulse-Shaping Waveforms for Reduced-Cyclic-Prefix OTFS
+  A: Raviteja, Hong, Viterbo, Biglieri
+  J: IEEE Transactions on Vehicular Technology | 2019 | v 68 | p 957-961
+  T: Unveiling the Current Status of Tribal Education in Karnataka State, India
+  A: Devajana, Raviteja
+  J: ? | 2026 | v None | p None
+  T: Brain Stroke Detection Using Image Processing and SVM Classification
+  A: Vivekanand, Raviteja, Anusha, Arya
+  J: ? | 2025 | v None | p None
+  T: An ML-Enabled Framework for Resilient Data Pipelines with Intelligent Anomaly Detection and Automated Recovery Mechanisms
+  A: Raviteja Narra
+  J: International Journal of Current Engineering and Technology | 2023 | v None | p 643-652
+  T: Detection and tracking of objects using thresholding technique
+  A: Raviteja, Sampath
+  J: 2017 International Conference On Smart Technologies For Smart Nation (SmartTechCon) | 2017 | v None | p 810-814
+  T: Intelligent cloud networking: Applying ai and reinforcement learning for dynamic traffic engineering, QoS optimization and threat detection in software-defined cloud architectures
+  A: Raviteja Guntupalli
+  J: World Journal of Advanced Research and Reviews | 2025 | v 26 | p 868-873
+  T: Review of: "Employee Development and Turnover Intention: A Meta-Analytical Review"
+  A: Raviteja
+  J: ? | 2024 | v None | p None
+  T: Effect of Diabetic Nephropathy on Cardiovascular Autonomic Functions: Systematic Review Article
+  A: Raviteja
+  J: African Journal of Biomedical Research | 2024 | v None | p 9330-9334
+  T: A Study of Development and Validation of a Method for Simultaneous Estimation of Cidofovir and Famciclovir Using RP-HPLC
+  A: Gunturu Raviteja, Kantipudi Rambabu
+  J: International Journal of Research in Pharmaceutical Sciences | 2020 | v 11 | p 7878-7884
+  T: Explainability-Guided Intrusion Detection for IoT Using Attention Based MLP and LIME-Driven Feature Reweighting
+  A: Uma, A.Sangeetha, Raviteja
+  J: 2026 IEEE 5th World Conference on Applied Intelligence and Computing (AIC) | 2026 | v None | p 1595-1600
+

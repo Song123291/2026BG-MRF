@@ -1,0 +1,11 @@
+MATLAB 23.2.0.2365128 (R2023b)
+Channel exactly regenerated from original seed: PASS
+64x128 truth: 221 nonzero coefficients; energy 0.99999999999999978
+13 active delay bins; 17 active Doppler bins; no NaN/Inf in H
+Local zero delay bins: 6 7 10 15 16 18 19 20
+Channel power/support equals original model support: PASS
+Zero cells use opaque grey RGB; no interpolation or synthetic coefficients
+28 HB/PC points: each averages 70 linear NMSEs, matching aggregate CSV: PASS
+MRF cases: 12 CONVERGED, 22 LIMIT_CYCLE, 2 SLOW
+6 FIG files reopened and all image/curve arrays compared exactly: PASS
+No fitting, no statistical recalculation, no changes to channel or estimators

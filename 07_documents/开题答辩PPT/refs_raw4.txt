@@ -1,0 +1,44 @@
+Q: Unitary Approximate Message Passing for Sparse Bayesian Learning
+  T: Unitary Approximate Message Passing for Sparse Bayesian Learning
+  A: Luo M, Guo Q, Jin M, Eldar Y, Huang D, Meng X
+  J: IEEE Transactions on Signal Processing | 2021 | v 69 | p 6023-6039 | doi 10.1109/tsp.2021.3114985
+  T: Sparse Bayesian Learning Based on Approximate Message Passing with Unitary Transformation
+  A: Luo M, Guo Q, Huang D, Xi J
+  J: 2019 IEEE VTS Asia Pacific Wireless Communications Symposium (APWCS) | 2019 | v None | p 1-5 | doi 10.1109/vts-apwcs.2019.8851644
+  T: Sparse Bayesian learning using approximate message passing
+  A: Al-Shoukairi M, Rao B
+  J: 2014 48th Asilomar Conference on Signals, Systems and Computers | 2014 | v None | p 1957-1961 | doi 10.1109/acssc.2014.7094812
+
+Q: Efficient Channel Equalization and Symbol Detection for MIMO OTFS Systems
+  T: Efficient Channel Equalization and Symbol Detection for MIMO OTFS Systems
+  A: Qu H, Liu G, Imran M, Wen S, Zhang L
+  J: IEEE Transactions on Wireless Communications | 2022 | v 21 | p 6672-6686 | doi 10.1109/twc.2022.3151821
+  T: Channel Equalization and Symbol Detection
+  A: 
+  J: Algorithms for Communications Systems and Their Applications | 2002 | v None | p 619-751 | doi 10.1002/0470855509.ch8
+  T: Joint Detection and Channel Estimation for MIMO-OTFS Systems
+  A: Shi C, Zhao L, Cui Y, Chu Y, Guo W, Wang W
+  J: IEEE Transactions on Vehicular Technology | 2024 | v 73 | p 11568-11579 | doi 10.1109/tvt.2024.3379507
+
+Q: Iterative Detection and Decoding for OTFS Raviteja
+  T: Joint Iterative Detection and Decoding for Coded SCMA-OTFS System
+  A: Liu T, Zhu M, Wang T, Bai B
+  J: 2026 IEEE/CIC International Conference on Communications in China (ICCC) | 2026 | v None | p 1187-1192 | doi 10.1109/iccc70295.2026.11680319
+  T: Channel Estimation and Iterative Decoding for Underwater Acoustic OTFS Communication Systems
+  A: Liu L, Ma C, Duan Y, Liu X, Qing X
+  J: Journal of Marine Science and Engineering | 2024 | v 12 | p 1559 | doi 10.3390/jmse12091559
+  T: Iterative Equalization-Decoding Algorithm with Coded OTFS for LEO Satellite Communications
+  A: Bai S, Jiao J, Zhang Y, Zhang K, Wang Y, Zhang Q
+  J: 2025 IEEE/CIC International Conference on Communications in China (ICCC) | 2025 | v None | p 1-6 | doi 10.1109/iccc65529.2025.11149322
+
+Q: OTFS symbol detection message passing Rao Raviteja embedded pilot
+  T: Message Passing Neural Network-Enhanced Optical OTFS Iterative Symbol Detection
+  A: Liao Y, Wang R, Pei J, Song J, Dong Y
+  J: 2024 Asia Communications and Photonics Conference (ACP) and International Conference on Information Photonics and Optical Communications (IPOC) | 2024 | v None | p 1-6 | doi 10.1109/acp/ipoc63121.2024.10809622
+  T: Hybrid Message Passing Detection for OTFS Modulation
+  A: Li X, Yuan W, Li Z
+  J: 2023 IEEE Wireless Communications and Networking Conference (WCNC) | 2023 | v None | p 1-5 | doi 10.1109/wcnc55385.2023.10118784
+  T: Hybrid GMM-GS Message Passing Detection for OTFS Modulation
+  A: Fan W, Ding Y, Wang Y
+  J: 2024 IEEE Wireless Communications and Networking Conference (WCNC) | 2024 | v None | p 01-06 | doi 10.1109/wcnc57260.2024.10571209
+

@@ -1,0 +1,349 @@
+===== SLIDE 1 =====
+  [Text 22] 河南工业大学
+  [Text 23] HENAN UNIVERSITY OF TECHNOLOGY
+  [Text 25] 明德  求是  拓新  笃行
+  [Text 27] 面向 LEO 卫星通信的分数多普勒与时变延迟感知 | OTFS 稀疏贝叶斯信道估计
+  [Text 30] 专业学位研究生学位论文开题报告
+  [Text 32] 汇报人：
+  [Text 33] 宋虹旻
+  [Text 35] 学院：
+  [Text 36] 信息科学与工程学院
+  [Text 38] 学号：
+  [Text 39] 2025930334
+  [Text 41] 指导教师：
+  [Text 42] 杨静 副教授 / 汪玉军 副高级工程师
+  [Text 44] 日期：
+  [Text 45] 2026 年 11 月
+  [Text 49] HENAN UNIVERSITY OF TECHNOLOGY
+  [Text 50] 明德 · 求是 · 拓新 · 笃行
+  [TextBox 55] 专业学位类别：工程硕士　　专业领域名称：通信工程
+  NOTES: 各位老师好。我是信息科学与工程学院 2025 级工程硕士研究生宋虹旻，导师是杨静副教授与汪玉军副高级工程师。我汇报的题目是《面向 LEO 卫星通信的分数多普勒与时变延迟感知 OTFS 稀疏贝叶斯信道估计》。
+
+===== SLIDE 2 =====
+  [Text 22] 河南工业大学
+  [Text 23] HENAN UNIVERSITY OF TECHNOLOGY
+  [Text 25] 明德  求是  拓新  笃行
+  [Text 27] 目录  CONTENTS
+  [Text 33] HENAN UNIVERSITY OF TECHNOLOGY
+  [Text 34] 明德 · 求是 · 拓新 · 笃行
+  [Text 35] 02
+  [Text 37] 01
+  [Text 40] ▤
+  [Text 41] 研究背景
+  [Text 42] BACKGROUND
+  [Text 44] 02
+  [Text 47] ⚙
+  [Text 48] 研究方法
+  [Text 49] METHODOLOGY
+  [Text 51] 03
+  [Text 54] ▥
+  [Text 55] 前期基础
+  [Text 56] PRELIMINARY
+  [Text 58] 04
+  [Text 61] ✓
+  [Text 62] 计划展望
+  [Text 63] SCHEDULE
+  [Text 65] 05
+  [Text 68] ★
+  [Text 69] 致谢
+  [Text 70] THANKS
+  NOTES: 汇报分四部分：研究背景与问题提出、研究内容与技术路线、前期研究基础与计划安排、结论与展望。
+
+===== SLIDE 3 =====
+  [Text 22] 河南工业大学
+  [Text 23] HENAN UNIVERSITY OF TECHNOLOGY
+  [Text 25] 明德  求是  拓新  笃行
+  [Text 30] 01
+  [Text 31] 研究背景与问题提出
+  [Text 34] Research Background
+  NOTES: 先汇报研究背景与拟解决的关键问题。
+
+===== SLIDE 4 =====
+  [Text 22] 河南工业大学
+  [Text 23] HENAN UNIVERSITY OF TECHNOLOGY
+  [Text 25] 明德  求是  拓新  笃行
+  [Text 27] 研究背景与选题意义
+  [Text 30] LEO-OTFS · Fractional Doppler · Time-varying Delay
+  [Text 34] HENAN UNIVERSITY OF TECHNOLOGY
+  [Text 35] 明德 · 求是 · 拓新 · 笃行
+  [Text 36] 04
+  [Text 38] 01
+  [Text 39] 研究背景
+  [Text 40] 天地一体化网络快速发展，LEO 卫星高速运动导致较大多普勒频移与传播时延变化，星地链路信道呈现明显时变特征。
+  [Text 43] 02
+  [Text 44] 现有方法局限
+  [Text 45] LS 估计噪声敏感，LMMSE 依赖先验统计；固定网格压缩感知在分数多普勒下产生能量扩散与稀疏表示失配。
+  [Text 48] 03
+  [Text 49] 研究切入点
+  [Text 50] 稀疏贝叶斯学习以 BG 先验描述活动状态、MRF 刻画支撑相关性，可结合卫星运动学约束与 MP 软信息辅助动态估计。
+  [Text 53] 04
+  [Text 54] 研究价值
+  [Text 55] 为高动态星地链路的 OTFS 接收机设计提供方法与评价依据，服务于天地一体化网络的可靠接入。
+  [Text 58] 时延–多普勒域稀疏支撑与分数多普勒能量泄漏示意
+  [Text 59] 物理路径的支撑相关性 ≠ 分数多普勒造成的能量扩散，二者需分别建模
+  [TextBox 63] 整数栅格：稀疏路径支撑
+  [TextBox 83] 多普勒索引
+  [TextBox 84] 时延
+  [TextBox 85] 物理路径支撑集中于少数网格
+  [TextBox 86] 分数多普勒：能量泄漏
+  [TextBox 107] 多普勒索引
+  [TextBox 108] 时延
+  [TextBox 109] ε=0.3 使能量扩散至相邻多普勒格
+  NOTES: LEO 卫星相对地面终端运动速度高，多普勒频移大、传播时延随时间变化。OTFS 在时延–多普勒域稀疏，为这类链路提供了新的估计思路。LS / LMMSE / 压缩感知在分数多普勒下会出现能量泄漏与稀疏表示失配，这正是本课题的切入点。右图示意
+
+===== SLIDE 5 =====
+  [Text 22] 河南工业大学
+  [Text 23] HENAN UNIVERSITY OF TECHNOLOGY
+  [Text 25] 明德  求是  拓新  笃行
+  [Text 27] 国内外研究现状与研究动机
+  [Text 30] Research landscape and motivation
+  [Text 34] HENAN UNIVERSITY OF TECHNOLOGY
+  [Text 35] 明德 · 求是 · 拓新 · 笃行
+  [Text 36] 05
+  [Text 39] 01
+  [Text 40] 现状一：OTFS 分数参数建模
+  [Text 42] Raviteja 等用嵌入式导频估计 OTFS 信道；Wei 等以离网 SBL 联合估计网格位置与连续偏移。
+  [Text 45] 02
+  [Text 46] 现状二：结构化稀疏先验
+  [Text 48] Tipping 奠定 SBL 框架；Zhang 等以二维 MRF 描述相邻活动相关性；Ding 等结合聚簇与离网推断。
+  [Text 51] 03
+  [Text 52] 现状三：LEO 动态传播与联合估计检测
+  [Text 54] Wang 等分析多普勒斜视效应并提出 DSE 感知离网 SBL；Huang 等用叠加导频 MP 联合估计检测。
+  [Text 57] 04
+  [Text 58] 现有不足与研究切入点
+  [Text 60] 分数多普勒泄漏与物理路径聚簇并不一致，结构先验作用位置存疑；不可靠软信息直接反馈易致错误传播。
+  [Text 61] 本课题沿上述三条线索展开，聚焦两处缺口：结构先验与分数泄漏的区分，以及可靠软信息的数据辅助。
+  NOTES: 已有研究可归为三条线：OTFS 分数参数建模、结构化稀疏先验、LEO 动态传播与联合估计检测。但分数多普勒泄漏与物理路径的聚簇特征并不一致，结构先验的作用位置仍需澄清；检测软信息不可靠时直接用于更新也容易造成错误传播。
+
+===== SLIDE 6 =====
+  [Text 22] 河南工业大学
+  [Text 23] HENAN UNIVERSITY OF TECHNOLOGY
+  [Text 25] 明德  求是  拓新  笃行
+  [Text 27] 拟解决的关键科学问题与研究目标
+  [Text 30] Key scientific problems and objectives
+  [Text 34] HENAN UNIVERSITY OF TECHNOLOGY
+  [Text 35] 明德 · 求是 · 拓新 · 笃行
+  [Text 36] 06
+  [Text 39] 01
+  [Text 40] 问题一：结构先验的适用性
+  [Text 42] 分数多普勒使有效响应能量扩散，与物理路径聚簇特征不一致，直接利用邻接相关性会造成支撑估计偏差。
+  [Text 45] 02
+  [Text 46] 问题二：动态估计与可靠数据辅助
+  [Text 48] 时变传播时延使固定参数信道模型失配，有限导频增加动态参数估计难度，检测软信息不确定易引起错误反馈。
+  [Text 51] 03
+  [Text 52] 研究目标：预期成果
+  [Text 54] 建成统一 UAMP/BP 框架下的 BG-MRF 离网估计与动态参数估计方法，并以 NMSE、BER 与复杂度统一评价。
+  [Text 57] 04
+  [Text 58] 研究思路：主要方案
+  [Text 60] 观测建模 → 整数基准与分数字典 → 结构先验消融 → 运动约束与软信息 → 统一仿真与独立消融。
+  [Text 61] 两个科学问题分别对应两项研究内容；所有对比均在统一仿真条件、统一信道表示下独立消融。
+  NOTES: 据此凝练出两个关键科学问题：分数多普勒条件下结构先验的适用性；时变传播时延条件下动态参数估计与可靠数据辅助。研究目标与思路见下方两张卡片。
+
+===== SLIDE 7 =====
+  [Text 22] 河南工业大学
+  [Text 23] HENAN UNIVERSITY OF TECHNOLOGY
+  [Text 25] 明德  求是  拓新  笃行
+  [Text 30] 02
+  [Text 31] 研究内容与技术路线
+  [Text 34] Research Methodology
+  NOTES: 第二部分汇报研究内容与技术路线。
+
+===== SLIDE 8 =====
+  [Text 22] 河南工业大学
+  [Text 23] HENAN UNIVERSITY OF TECHNOLOGY
+  [Text 25] 明德  求是  拓新  笃行
+  [Text 27] 总体技术路线
+  [Text 30] Overall technical roadmap
+  [Text 34] HENAN UNIVERSITY OF TECHNOLOGY
+  [Text 35] 明德 · 求是 · 拓新 · 笃行
+  [Text 36] 08
+  [Text 45] 技术路线要点
+  [Text 47] 1
+  [Text 48] 模型与基准：建立 LEO-OTFS 时延–多普勒观测模型，核验 168 维整数栅格基准
+  [Text 50] 2
+  [Text 51] 结构先验：在统一 UAMP/BP 框架下对比独立 BG、各向同性与各向异性 MRF
+  [Text 53] 3
+  [Text 54] 离网处理：参数化泄漏字典与有界偏移更新，量化网格失配的影响
+  [Text 56] 4
+  [Text 57] 统一评价：NMSE、参数误差、BER 与运行时间，支撑独立消融实验
+  [TextBox 61] 图 1  拟采取的关键技术路线
+  NOTES: 总体按“模型与基准 → 结构先验 → 离网处理 → 统一评价”四步推进，所有对比在统一信道表示和统一仿真条件下进行，保证结论可复现。
+
+===== SLIDE 9 =====
+  [Text 22] 河南工业大学
+  [Text 23] HENAN UNIVERSITY OF TECHNOLOGY
+  [Text 25] 明德  求是  拓新  笃行
+  [Text 27] 研究内容一：分数多普勒感知的结构化 BG-MRF 估计
+  [Text 30] Content I · Off-grid structured BG-MRF sparse Bayesian estimation
+  [Text 34] HENAN UNIVERSITY OF TECHNOLOGY
+  [Text 35] 明德 · 求是 · 拓新 · 笃行
+  [Text 36] 09
+  [Text 45] 方法要点
+  [Text 47] 1
+  [Text 48] 观测模型：预补偿后残余多普勒表示为整数网格位置与分数偏移的组合
+  [Text 50] 2
+  [Text 51] 结构先验：BG 活动状态 + 各向异性 Ising-MRF，位置偏置 α(i) 刻画非平稳稀疏率
+  [Text 53] 3
+  [Text 54] 推断流程：UAMP 处理线性观测，BP 传递支撑先验，偏移更新回写分数字典
+  [Text 56] 4
+  [Text 57] 检验方式：与独立 BG、各向同性 MRF 及聚簇离网方法对比，并做先验作用范围消融
+  [TextBox 61] 图 2  分数多普勒感知的 BG-MRF 信道估计拟采用的迭代流程
+  NOTES: 研究内容一对应第一个科学问题：把 BG 活动状态与各向异性 Ising-MRF 结构先验放入统一的 UAMP/BP 推断框架，配合参数化泄漏字典与有界偏移更新，量化分数多普勒失配对估计精度的影响。
+
+===== SLIDE 10 =====
+  [Text 22] 河南工业大学
+  [Text 23] HENAN UNIVERSITY OF TECHNOLOGY
+  [Text 25] 明德  求是  拓新  笃行
+  [Text 27] 研究内容二：运动约束与 MP 软信息辅助的信道估计
+  [Text 30] Content II · Kinematic constraints and MP-aided dynamic channel estimation
+  [Text 34] HENAN UNIVERSITY OF TECHNOLOGY
+  [Text 35] 明德 · 求是 · 拓新 · 笃行
+  [Text 36] 10
+  [Text 45] 方法要点
+  [Text 47] 1
+  [Text 48] 动态前向模型：帧内一阶近似建立时变传播时延与几何多普勒之间的关系
+  [Text 50] 2
+  [Text 51] 运动学约束：以时延变化率与残余频偏的关联构造有界约束或软约束
+  [Text 53] 3
+  [Text 54] 软信息辅助：MP 软均值、软方差与可靠性参与信道更新，并做反馈可靠性控制
+  [Text 56] 4
+  [Text 57] 可辨识性：先验证仅导频估计的有效性与参数可辨识边界，再引入数据辅助
+  [TextBox 61] 图 3  运动约束与 MP 可靠软信息辅助动态信道估计的拟研究框架
+  NOTES: 研究内容二对应第二个科学问题：先按星地运动学建立帧内时变时延模型并分析参数可辨识性，再把 MP 软均值、软方差与可靠性引入信道更新，并用反馈控制抑制错误传播。
+
+===== SLIDE 11 =====
+  [Text 22] 河南工业大学
+  [Text 23] HENAN UNIVERSITY OF TECHNOLOGY
+  [Text 25] 明德  求是  拓新  笃行
+  [Text 30] 03
+  [Text 31] 前期研究基础与计划安排
+  [Text 34] Preliminary Basis & Schedule
+  NOTES: 第三部分汇报前期研究基础与计划安排。
+
+===== SLIDE 12 =====
+  [Text 22] 河南工业大学
+  [Text 23] HENAN UNIVERSITY OF TECHNOLOGY
+  [Text 25] 明德  求是  拓新  笃行
+  [Text 27] 前期研究基础与实验条件
+  [Text 30] Preliminary work and experimental platform
+  [Text 34] HENAN UNIVERSITY OF TECHNOLOGY
+  [Text 35] 明德 · 求是 · 拓新 · 笃行
+  [Text 36] 12
+  [Text 39] 01
+  [Text 40] 统一推断框架
+  [Text 41] 已实现 OTFS 观测模型构建、UAMP、BG 后验推断与 Ising-MRF 置信传播
+  [Text 45] 02
+  [Text 46] 整数栅格基准
+  [Text 47] 21×8 共 168 维候选信道模型，采用 64 次重复快拍平均与逐信道统计
+  [Text 51] 03
+  [Text 52] 分数多普勒字典
+  [Text 53] 512×168 非对角观测字典，Dirichlet 核分数建模、字典导数与有界偏移更新
+  [Text 57] 04
+  [Text 58] 先验与对比算法
+  [Text 59] 独立 BG、各向同性 / 各向异性 MRF 及 8 个时延位置偏置参数配置
+  [Text 62] 已具备 MATLAB 仿真环境、信道观测模型与逐信道性能统计，可开展不同信噪比、稀疏结构与参数配置下的对照实验。
+  NOTES: 前期已完成三块工作：统一推断框架、21×8 共 168 维整数栅格基准模型、512×168 分数多普勒观测字典，并实现了独立 BG、各向同性与各向异性 MRF 及 8 个时延位置偏置参数的对照配置。需要说明的是，各向异性先验与偏移更新的优势
+
+===== SLIDE 13 =====
+  [Text 22] 河南工业大学
+  [Text 23] HENAN UNIVERSITY OF TECHNOLOGY
+  [Text 25] 明德  求是  拓新  笃行
+  [Text 27] 研究进度与时间安排
+  [Text 30] Research schedule and milestones
+  [Text 34] HENAN UNIVERSITY OF TECHNOLOGY
+  [Text 35] 明德 · 求是 · 拓新 · 笃行
+  [Text 36] 13
+  ROW: <generator object <genexpr> at 0x000001FD7B2347C0>
+  ROW: <generator object <genexpr> at 0x000001FD7B2347C0>
+  ROW: <generator object <genexpr> at 0x000001FD7B2347C0>
+  ROW: <generator object <genexpr> at 0x000001FD7B2347C0>
+  ROW: <generator object <genexpr> at 0x000001FD7B2347C0>
+  ROW: <generator object <genexpr> at 0x000001FD7B2347C0>
+  [Text 43] 关键节点
+  [Text 45] 2026.04　方案与模型核验 | 2026.09　基准与字典联调 | 2027.07　仿真与消融完成 | 2028.01　学位论文初稿 | 2028.05　定稿并参加答辩
+  NOTES: 进度按五个阶段安排：2026 年 4 月完成模型与方案核验，2027 年 7 月完成全部仿真与消融实验，2028 年 1 月完成论文初稿，2028 年 5 月定稿答辩。
+
+===== SLIDE 14 =====
+  [Text 22] 河南工业大学
+  [Text 23] HENAN UNIVERSITY OF TECHNOLOGY
+  [Text 25] 明德  求是  拓新  笃行
+  [Text 27] 预期成果、研究特色与研究经费
+  [Text 30] Expected outcomes, features and budget
+  [Text 34] HENAN UNIVERSITY OF TECHNOLOGY
+  [Text 35] 明德 · 求是 · 拓新 · 笃行
+  [Text 36] 14
+  [Text 39] 01
+  [Text 40] 预期成果
+  [Text 42] 硕士学位论文 1 篇；投稿学术期刊或会议论文若干；形成可复现的 MATLAB 仿真平台与数据集。
+  [Text 45] 02
+  [Text 46] 研究特色与创新
+  [Text 48] 分数多普勒条件下的非平稳各向异性结构先验适配；运动约束与 MP 可靠软信息辅助的动态估计。
+  [Text 51] 03
+  [Text 52] 研究条件与经费
+  [Text 54] 课题经费 2.5 万元（研发费用）；已具备 MATLAB 环境、信道模型与 BG-MRF 推断算法。
+  [Text 56] 经费预算
+  [Text 58] 总预算 2.5 万元：设备费 0.7 万元，出版 / 文献 / 信息传播 / 知识产权事务费 1.8 万元；间接费用、生产建设支出与其他支出均为 0。
+  NOTES: 预期成果为硕士学位论文一篇、投稿论文若干，并形成可复现的 MATLAB 仿真平台。课题经费 2.5 万元，主要用于设备购置与出版、文献、信息传播及知识产权事务费。
+
+===== SLIDE 15 =====
+  [Text 22] 河南工业大学
+  [Text 23] HENAN UNIVERSITY OF TECHNOLOGY
+  [Text 25] 明德  求是  拓新  笃行
+  [Text 30] 04
+  [Text 31] 结论与展望
+  [Text 34] Conclusions & Future Work
+  NOTES: 第四部分为结论与展望。
+
+===== SLIDE 16 =====
+  [Text 22] 河南工业大学
+  [Text 23] HENAN UNIVERSITY OF TECHNOLOGY
+  [Text 25] 明德  求是  拓新  笃行
+  [Text 27] 研究结论与未来展望
+  [Text 30] Conclusions · Future work
+  [Text 34] HENAN UNIVERSITY OF TECHNOLOGY
+  [Text 35] 明德 · 求是 · 拓新 · 笃行
+  [Text 36] 16
+  [Text 38] 主要结论
+  [Text 40] 研究内容一
+  [Text 41] 分数多普勒感知的结构化 BG-MRF 稀疏贝叶斯信道估计方法。
+  [Text 43] 研究内容二
+  [Text 44] 运动约束与 MP 软信息辅助的时变传播时延信道估计方法。
+  [Text 46] 预期价值
+  [Text 47] 为 LEO-OTFS 接收机设计提供方法与评价依据。
+  [Text 49] 未来工作
+  [Text 51] 1
+  [Text 52] 阶段一
+  [Text 53] 建立星地运动几何模型，核验动态观测字典及其导数
+  [Text 56] 2
+  [Text 57] 阶段二
+  [Text 58] 开展非平稳各向异性先验的适用性与消融实验
+  [Text 61] 3
+  [Text 62] 阶段三
+  [Text 63] 研究 MP 可靠软信息辅助更新的误差传播机理
+  NOTES: 总结两项研究内容与后续三阶段工作。后续将在统一的仿真条件下分别评价运动约束与软信息反馈的实际贡献。
+
+===== SLIDE 17 =====
+  [Text 22] 河南工业大学
+  [Text 23] HENAN UNIVERSITY OF TECHNOLOGY
+  [Text 25] 明德  求是  拓新  笃行
+  [Text 27] 参考文献与致谢
+  [Text 30] References and acknowledgements
+  [Text 34] HENAN UNIVERSITY OF TECHNOLOGY
+  [Text 35] 明德 · 求是 · 拓新 · 笃行
+  [Text 36] 17
+  [Text 37] 参考文献
+  [Text 43] 致谢：感谢导师杨静、汪玉军老师及课题组在建模、算法与实验方面的指导与支持。
+  [TextBox 46] [1] 3GPP. Study on Non-Terrestrial Networks (NTN): TR 38.811, Rel-17. | [2] Hadani D, Kschischang B. Orthogonal Time Frequency Space Modulation[C]//IEEE Commun. Soc., 2017. | [3] Raviteja P, Phan V H, Hong Y J. Embedded Pilot-Aided Channel Estimation for OTFS in Delay-Doppler Channels[J]. IEEE Trans. Veh. Technol., 2019, 68(6): 4906-4917. | [4] Wei X, Yuan Y, Li Y, Ng T D. Off-Grid Channel Estimation With Sparse Bayesian Learning for OTFS Systems[J]. IEEE Trans. Wireless Commun., 2022, 21(12): 7407-7426. | [5] Zhang 等. 2D Structured Turbo Compressed Sensing for Channel Estimation in OTFS Systems[C]//IEEE ICCS, 2018: 45-49. | [6] Ding 等. Turbo-VBI Based Off-Grid Channel Estimation for OTFS Systems with 2D-Clustered Sparsity[C]//IEEE MILCOM, 2023: 629-634. | [7] Cao 等. Non-Uniform Block Sparsity Bayesian Channel Estimation for LEO Satellite OTFS Systems With Fractional Doppler Shifts[J]. IEEE Trans. Veh. Technol., 2026.
+  [TextBox 47] [8] Tipping M E. Sparse Bayesian Learning and the Relevance Vector Machine[J]. J. Mach. Learn. Res., 2001, 2: 211-254. | [9] Luo M, et al. Unitary Approximate Message Passing for Sparse Bayesian Learning[J]. IEEE Trans. Signal Process., 2021, 69: 6023-6039. | [10] Wang 等. On the Doppler Squint Effect in OTFS Systems Over Doubly-Dispersive Channels: Modeling and Evaluation[J]. IEEE Trans. Wireless Commun., 2023, 22(12): 8781-8796. | [11] Wang 等. Sparse Bayesian Learning Based Off-Grid Estimation of OTFS Channels with Doppler Squint[J]. Tsinghua Sci. Technol., 2024, 29(6): 1821-1828. | [12] Wang 等. Joint Bayesian Channel Estimation and Data Detection for OTFS Systems in LEO Satellite Communications[J]. IEEE Trans. Commun., 2022, 70(6): 4386-4399. | [13] Huang 等. Message Passing-Based Joint Channel Estimation and Signal Detection for OTFS With Superimposed Pilots[J]. IEEE Trans. Veh. Technol., 2024, 73(8): 11531-11542. | [14] Ouchikh Y, et al. Alternative threshold-based channel estimation and message-passing-based symbol detection in MIMO-OTFS systems using superimposed pilots[J]. Phys. Commun., 2023, 59: 102091.
+  [TextBox 48] 说明：以上为开题报告正文实际引用的文献；开题报告书末尾的参考文献表需按本清单核对补全。
+  NOTES: 以上是开题报告正文实际引用的文献。需说明的是，开题报告书末尾的参考文献表与正文引用不对应，需要按本清单核对补全。
+
+===== SLIDE 18 =====
+  [Text 22] 河南工业大学
+  [Text 23] HENAN UNIVERSITY OF TECHNOLOGY
+  [Text 25] 明德  求是  拓新  笃行
+  [Text 27] 谢谢聆听
+  [Text 30] Thanks for Your Attention
+  [Text 34] HENAN UNIVERSITY OF TECHNOLOGY
+  NOTES: 我的汇报到此结束，恳请各位老师批评指正。
+

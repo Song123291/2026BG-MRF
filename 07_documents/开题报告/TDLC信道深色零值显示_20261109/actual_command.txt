@@ -1,0 +1,7 @@
+Set-Location -LiteralPath '<WORKTREE>\开题报告\TDLC信道深色零值显示_20261109'
+& '<MATLAB>\bin\matlab.exe' -batch "restoredefaultpath; addpath(pwd); render_channel_dark_zero;"
+MATLAB_EXIT_CODE=1
+
+Retry after correcting the coordinate-verification representation:
+& '<MATLAB>\bin\matlab.exe' -batch "restoredefaultpath; addpath(pwd); render_channel_dark_zero;"
+MATLAB_EXIT_CODE=0

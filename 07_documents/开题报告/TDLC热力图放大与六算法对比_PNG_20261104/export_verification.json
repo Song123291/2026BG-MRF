@@ -1,0 +1,53 @@
+{
+  "generated_by": "MATLAB R2023b exportgraphics",
+  "resolution_dpi": 600,
+  "truth_file": "<WORKTREE>\\项目迁移\\experiments\\BGMRF_TDLC_OTFS_INTEGER_CP_PAPER_CONFIRM_20261101\\truth\\TEST_c111.mat",
+  "truth_sha256": "8496ecb8c15f9e25bb78f433d24f47c9db2fa023ad3ac418b357c6f6a3a1d3c0",
+  "curve_source_fig": "<WORKTREE>\\项目迁移\\experiments\\BGMRF_TDLC_OTFS_EQSNR_DUALMRF_REPAIR_20261103\\plot_revision_no_btsgm_20261104\\figures\\six_algorithms_matrix1_0_30.fig",
+  "curve_sha256": "0b78cdfb3fffbc3ac56edf32de997764e508e2cdb681774bf287017c1ac4f122",
+  "channel_ci": 111,
+  "heatmap_delay_l": [
+    0,
+    20
+  ],
+  "heatmap_doppler_k": [
+    -10,
+    10
+  ],
+  "heatmap_retains_all_221_nonzero_cells": true,
+  "power_units": "absolute channel coefficient power; per-realisation total energy=1; no peak renormalisation",
+  "heatmap_zero_cells": "light grey",
+  "heatmap_color_limits_dB": [
+    -60,
+    -10
+  ],
+  "matrix_id": 1,
+  "channels_averaged": 70,
+  "outer_iteration_budget": 30,
+  "BG_MRF_version": "ANISO_BETA_LEARN_V3 + v-EM",
+  "algorithm_labels": [
+    "BG+MRF",
+    "BG",
+    "HB-VBI",
+    "E-SBL",
+    "PC-SBL",
+    "GMD-GAMP-SBL"
+  ],
+  "P": [
+    420,
+    588,
+    756
+  ],
+  "Q": 840,
+  "SNR_dB": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30
+  ],
+  "max_curve_change_dB": 0,
+  "original_inputs_unchanged": true
+}

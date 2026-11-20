@@ -1,0 +1,42 @@
+function render_doppler_grid()
+% Convert the original full-grid figure's vertical coordinates to signed bins.
+out = fileparts(mfilename('fullpath'));
+source = fullfile(fileparts(out),'TDLC信道深色零值显示_20261109');
+S = load(fullfile(source,'channel_plot_source.mat'),'meta');
+dnu = S.meta.delta_nu_hz;
+f = openfig(fullfile(source,'02_TDLC_channel_full.fig'),'new','invisible');
+im = findall(f,'Type','image','Tag','truth_rgb');
+assert(numel(im)==1 && isequal(size(im.CData),[64 128 3]));
+ax = im.Parent;
+originalRGB = im.CData;
+originalX = im.XData;
+originalLimits = ax.YLim;
+originalY = im.YData;
+im.YData = originalY/dnu;
+ax.YLim = originalLimits/dnu;
+ax.YTick = -30:10:30;
+ax.YTickLabelMode = 'auto';
+ylabel(ax,'多普勒网格 k');
+assert(max(abs(im.YData([1 end])-[-32 31]))<1e-12);
+assert(max(abs(ax.YLim-[-32.5 31.5]))<1e-12);
+assert(isequal(im.CData,originalRGB) && isequal(im.XData,originalX));
+name = '02_TDLC_channel_full_doppler_grid';
+savefig(f,fullfile(out,[name '.fig']));
+exportgraphics(f,fullfile(out,[name '.png']),'Resolution',300);
+exportgraphics(f,fullfile(out,[name '_preview.png']),'Resolution',130);
+close(f);
+q = openfig(fullfile(out,[name '.fig']),'new','invisible');
+qi = findall(q,'Type','image','Tag','truth_rgb');
+assert(isequal(qi.CData,originalRGB) && isequal(qi.XData,originalX));
+assert(isequal(qi.YData,originalY/dnu));
+assert(max(abs(qi.YData([1 end])-[-32 31]))<1e-12);
+assert(strcmp(qi.Parent.YLabel.String,'多普勒网格 k'));
+close(q);
+fid = fopen(fullfile(out,'verification.txt'),'w','n','UTF-8');
+assert(fid>=0);
+fprintf(fid,'PASS: vertical coordinates converted by k = nu / delta_nu.\n');
+fprintf(fid,'delta_nu = %.17g Hz; bin centers = -32..31.\n',dnu);
+fprintf(fid,'PASS: reopened FIG preserves original RGB data and delay coordinates exactly.\n');
+fclose(fid);
+fprintf('DOPPLER_GRID_PASS: %s\n',fullfile(out,[name '.png']));
+end

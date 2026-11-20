@@ -1,0 +1,3 @@
+28/28 official FIG points match independently computed 70-channel linear means.
+Raw results, aggregate table, figure CSV, and FIG arrays agree within 1e-11 dB.
+Negative control: old first-channel plotting would fail 28/28 points.

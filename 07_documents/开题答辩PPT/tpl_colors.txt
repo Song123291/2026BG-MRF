@@ -1,0 +1,745 @@
+--- SLIDE 5 ---
+== Shape 28 ==
+<p:sp xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <p:nvSpPr>
+    <p:cNvPr id="31" name="Shape 28"/>
+    <p:cNvSpPr/>
+    <p:nvPr/>
+  </p:nvSpPr>
+  <p:spPr>
+    <a:xfrm>
+      <a:off x="603504" y="1737360"/>
+      <a:ext cx="438912" cy="59436"/>
+    </a:xfrm>
+    <a:prstGeom prst="rect">
+      <a:avLst/>
+    </a:prstGeom>
+    <a:solidFill>
+      <a:srgbClr val="D4A34A"/>
+    </a:solidFill>
+    <a:ln w="12700">
+      <a:solidFill>
+        <a:srgbClr val="D4A34A">
+          <a:alpha val="0"/>
+        </a:srgbClr>
+      </a:solidFill>
+      <a:prstDash val="solid"/>
+    </a:ln>
+  </p:spPr>
+</p:sp>
+
+== Shape 37 ==
+<p:sp xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <p:nvSpPr>
+    <p:cNvPr id="40" name="Shape 37"/>
+    <p:cNvSpPr/>
+    <p:nvPr/>
+  </p:nvSpPr>
+  <p:spPr>
+    <a:xfrm>
+      <a:off x="722376" y="2368296"/>
+      <a:ext cx="411480" cy="411480"/>
+    </a:xfrm>
+    <a:prstGeom prst="ellipse">
+      <a:avLst/>
+    </a:prstGeom>
+    <a:solidFill>
+      <a:srgbClr val="125A9E"/>
+    </a:solidFill>
+    <a:ln w="12700">
+      <a:solidFill>
+        <a:srgbClr val="125A9E"/>
+      </a:solidFill>
+      <a:prstDash val="solid"/>
+    </a:ln>
+  </p:spPr>
+</p:sp>
+
+== Shape 57 ==
+<p:sp xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <p:nvSpPr>
+    <p:cNvPr id="60" name="Shape 57"/>
+    <p:cNvSpPr/>
+    <p:nvPr/>
+  </p:nvSpPr>
+  <p:spPr>
+    <a:xfrm>
+      <a:off x="6519672" y="2267712"/>
+      <a:ext cx="4992624" cy="3401568"/>
+    </a:xfrm>
+    <a:prstGeom prst="roundRect">
+      <a:avLst>
+        <a:gd name="adj" fmla="val 4032"/>
+      </a:avLst>
+    </a:prstGeom>
+    <a:solidFill>
+      <a:srgbClr val="F6FAFE"/>
+    </a:solidFill>
+    <a:ln w="12700">
+      <a:solidFill>
+        <a:srgbClr val="B4D5ED"/>
+      </a:solidFill>
+      <a:prstDash val="solid"/>
+    </a:ln>
+  </p:spPr>
+</p:sp>
+
+--- SLIDE 6 ---
+== Shape 37 ==
+<p:sp xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <p:nvSpPr>
+    <p:cNvPr id="40" name="Shape 37"/>
+    <p:cNvSpPr/>
+    <p:nvPr/>
+  </p:nvSpPr>
+  <p:spPr>
+    <a:xfrm>
+      <a:off x="640080" y="2404872"/>
+      <a:ext cx="5349240" cy="1243584"/>
+    </a:xfrm>
+    <a:prstGeom prst="roundRect">
+      <a:avLst>
+        <a:gd name="adj" fmla="val 10294"/>
+      </a:avLst>
+    </a:prstGeom>
+    <a:solidFill>
+      <a:srgbClr val="FFFFFF"/>
+    </a:solidFill>
+    <a:ln w="12700">
+      <a:solidFill>
+        <a:srgbClr val="CEDFEB"/>
+      </a:solidFill>
+      <a:prstDash val="solid"/>
+    </a:ln>
+  </p:spPr>
+</p:sp>
+
+== Shape 38 ==
+<p:sp xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <p:nvSpPr>
+    <p:cNvPr id="41" name="Shape 38"/>
+    <p:cNvSpPr/>
+    <p:nvPr/>
+  </p:nvSpPr>
+  <p:spPr>
+    <a:xfrm>
+      <a:off x="868680" y="2642616"/>
+      <a:ext cx="530352" cy="530352"/>
+    </a:xfrm>
+    <a:prstGeom prst="ellipse">
+      <a:avLst/>
+    </a:prstGeom>
+    <a:solidFill>
+      <a:srgbClr val="125A9E"/>
+    </a:solidFill>
+    <a:ln w="12700">
+      <a:solidFill>
+        <a:srgbClr val="125A9E"/>
+      </a:solidFill>
+      <a:prstDash val="solid"/>
+    </a:ln>
+  </p:spPr>
+</p:sp>
+
+--- SLIDE 9 ---
+== Shape 39 ==
+<p:sp xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <p:nvSpPr>
+    <p:cNvPr id="42" name="Shape 39"/>
+    <p:cNvSpPr/>
+    <p:nvPr/>
+  </p:nvSpPr>
+  <p:spPr>
+    <a:xfrm>
+      <a:off x="905256" y="3035808"/>
+      <a:ext cx="457200" cy="50292"/>
+    </a:xfrm>
+    <a:prstGeom prst="rect">
+      <a:avLst/>
+    </a:prstGeom>
+    <a:solidFill>
+      <a:srgbClr val="D4A34A"/>
+    </a:solidFill>
+    <a:ln w="12700">
+      <a:solidFill>
+        <a:srgbClr val="D4A34A">
+          <a:alpha val="0"/>
+        </a:srgbClr>
+      </a:solidFill>
+      <a:prstDash val="solid"/>
+    </a:ln>
+  </p:spPr>
+</p:sp>
+
+== Shape 41 ==
+<p:sp xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <p:nvSpPr>
+    <p:cNvPr id="44" name="Shape 41"/>
+    <p:cNvSpPr/>
+    <p:nvPr/>
+  </p:nvSpPr>
+  <p:spPr>
+    <a:xfrm>
+      <a:off x="905256" y="3803904"/>
+      <a:ext cx="6181344" cy="1069848"/>
+    </a:xfrm>
+    <a:prstGeom prst="roundRect">
+      <a:avLst>
+        <a:gd name="adj" fmla="val 6838"/>
+      </a:avLst>
+    </a:prstGeom>
+    <a:solidFill>
+      <a:srgbClr val="F0F7FD"/>
+    </a:solidFill>
+    <a:ln w="10160">
+      <a:solidFill>
+        <a:srgbClr val="C8DFF0"/>
+      </a:solidFill>
+      <a:prstDash val="solid"/>
+    </a:ln>
+  </p:spPr>
+</p:sp>
+
+== Shape 44 ==
+<p:sp xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <p:nvSpPr>
+    <p:cNvPr id="47" name="Shape 44"/>
+    <p:cNvSpPr/>
+    <p:nvPr/>
+  </p:nvSpPr>
+  <p:spPr>
+    <a:xfrm>
+      <a:off x="7616952" y="2295144"/>
+      <a:ext cx="3968496" cy="3584448"/>
+    </a:xfrm>
+    <a:prstGeom prst="roundRect">
+      <a:avLst>
+        <a:gd name="adj" fmla="val 3061"/>
+      </a:avLst>
+    </a:prstGeom>
+    <a:solidFill>
+      <a:srgbClr val="F7FBFE"/>
+    </a:solidFill>
+    <a:ln w="10795">
+      <a:solidFill>
+        <a:srgbClr val="C5DCEC"/>
+      </a:solidFill>
+      <a:prstDash val="solid"/>
+    </a:ln>
+  </p:spPr>
+</p:sp>
+
+== Shape 46 ==
+<p:sp xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <p:nvSpPr>
+    <p:cNvPr id="49" name="Shape 46"/>
+    <p:cNvSpPr/>
+    <p:nvPr/>
+  </p:nvSpPr>
+  <p:spPr>
+    <a:xfrm>
+      <a:off x="7909560" y="3227832"/>
+      <a:ext cx="310896" cy="310896"/>
+    </a:xfrm>
+    <a:prstGeom prst="ellipse">
+      <a:avLst/>
+    </a:prstGeom>
+    <a:solidFill>
+      <a:srgbClr val="125A9E"/>
+    </a:solidFill>
+    <a:ln w="12700">
+      <a:solidFill>
+        <a:srgbClr val="125A9E"/>
+      </a:solidFill>
+      <a:prstDash val="solid"/>
+    </a:ln>
+  </p:spPr>
+</p:sp>
+
+--- SLIDE 15 ---
+== Shape 37 ==
+<p:sp xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <p:nvSpPr>
+    <p:cNvPr id="40" name="Shape 37"/>
+    <p:cNvSpPr/>
+    <p:nvPr/>
+  </p:nvSpPr>
+  <p:spPr>
+    <a:xfrm>
+      <a:off x="658368" y="2331720"/>
+      <a:ext cx="3621024" cy="2011680"/>
+    </a:xfrm>
+    <a:prstGeom prst="roundRect">
+      <a:avLst>
+        <a:gd name="adj" fmla="val 6364"/>
+      </a:avLst>
+    </a:prstGeom>
+    <a:solidFill>
+      <a:srgbClr val="FFFFFF"/>
+    </a:solidFill>
+    <a:ln w="12700">
+      <a:solidFill>
+        <a:srgbClr val="CEDFEB"/>
+      </a:solidFill>
+      <a:prstDash val="solid"/>
+    </a:ln>
+  </p:spPr>
+</p:sp>
+
+== Shape 38 ==
+<p:sp xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <p:nvSpPr>
+    <p:cNvPr id="41" name="Shape 38"/>
+    <p:cNvSpPr/>
+    <p:nvPr/>
+  </p:nvSpPr>
+  <p:spPr>
+    <a:xfrm>
+      <a:off x="886968" y="2569464"/>
+      <a:ext cx="530352" cy="530352"/>
+    </a:xfrm>
+    <a:prstGeom prst="ellipse">
+      <a:avLst/>
+    </a:prstGeom>
+    <a:solidFill>
+      <a:srgbClr val="125A9E"/>
+    </a:solidFill>
+    <a:ln w="12700">
+      <a:solidFill>
+        <a:srgbClr val="125A9E"/>
+      </a:solidFill>
+      <a:prstDash val="solid"/>
+    </a:ln>
+  </p:spPr>
+</p:sp>
+
+== Shape 55 ==
+<p:sp xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <p:nvSpPr>
+    <p:cNvPr id="58" name="Shape 55"/>
+    <p:cNvSpPr/>
+    <p:nvPr/>
+  </p:nvSpPr>
+  <p:spPr>
+    <a:xfrm>
+      <a:off x="658368" y="4608576"/>
+      <a:ext cx="11384280" cy="1115568"/>
+    </a:xfrm>
+    <a:prstGeom prst="roundRect">
+      <a:avLst>
+        <a:gd name="adj" fmla="val 9836"/>
+      </a:avLst>
+    </a:prstGeom>
+    <a:solidFill>
+      <a:srgbClr val="EDF6FD"/>
+    </a:solidFill>
+    <a:ln w="10160">
+      <a:solidFill>
+        <a:srgbClr val="C9DFEF"/>
+      </a:solidFill>
+      <a:prstDash val="solid"/>
+    </a:ln>
+  </p:spPr>
+</p:sp>
+
+--- SLIDE 3 ---
+== Shape 36 ==
+<p:sp xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <p:nvSpPr>
+    <p:cNvPr id="39" name="Shape 36"/>
+    <p:cNvSpPr/>
+    <p:nvPr/>
+  </p:nvSpPr>
+  <p:spPr>
+    <a:xfrm>
+      <a:off x="566928" y="2404872"/>
+      <a:ext cx="2148840" cy="3255264"/>
+    </a:xfrm>
+    <a:prstGeom prst="roundRect">
+      <a:avLst>
+        <a:gd name="adj" fmla="val 5106"/>
+      </a:avLst>
+    </a:prstGeom>
+    <a:solidFill>
+      <a:srgbClr val="F7FBFF"/>
+    </a:solidFill>
+    <a:ln w="10795">
+      <a:solidFill>
+        <a:srgbClr val="C8DEEF"/>
+      </a:solidFill>
+      <a:prstDash val="solid"/>
+    </a:ln>
+  </p:spPr>
+</p:sp>
+
+== Shape 38 ==
+<p:sp xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <p:nvSpPr>
+    <p:cNvPr id="41" name="Shape 38"/>
+    <p:cNvSpPr/>
+    <p:nvPr/>
+  </p:nvSpPr>
+  <p:spPr>
+    <a:xfrm>
+      <a:off x="768096" y="3547872"/>
+      <a:ext cx="393192" cy="54864"/>
+    </a:xfrm>
+    <a:prstGeom prst="rect">
+      <a:avLst/>
+    </a:prstGeom>
+    <a:solidFill>
+      <a:srgbClr val="D4A34A"/>
+    </a:solidFill>
+    <a:ln w="12700">
+      <a:solidFill>
+        <a:srgbClr val="D4A34A">
+          <a:alpha val="0"/>
+        </a:srgbClr>
+      </a:solidFill>
+      <a:prstDash val="solid"/>
+    </a:ln>
+  </p:spPr>
+</p:sp>
+
+== Shape 39 ==
+<p:sp xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <p:nvSpPr>
+    <p:cNvPr id="42" name="Shape 39"/>
+    <p:cNvSpPr/>
+    <p:nvPr/>
+  </p:nvSpPr>
+  <p:spPr>
+    <a:xfrm>
+      <a:off x="768096" y="3831336"/>
+      <a:ext cx="594360" cy="594360"/>
+    </a:xfrm>
+    <a:prstGeom prst="ellipse">
+      <a:avLst/>
+    </a:prstGeom>
+    <a:solidFill>
+      <a:srgbClr val="07356F"/>
+    </a:solidFill>
+    <a:ln w="12700">
+      <a:solidFill>
+        <a:srgbClr val="07356F"/>
+      </a:solidFill>
+      <a:prstDash val="solid"/>
+    </a:ln>
+  </p:spPr>
+</p:sp>
+
+--- SLIDE 8 ---
+== Shape 37 ==
+<p:sp xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <p:nvSpPr>
+    <p:cNvPr id="40" name="Shape 37"/>
+    <p:cNvSpPr/>
+    <p:nvPr/>
+  </p:nvSpPr>
+  <p:spPr>
+    <a:xfrm>
+      <a:off x="521208" y="2468880"/>
+      <a:ext cx="2340864" cy="2029968"/>
+    </a:xfrm>
+    <a:prstGeom prst="roundRect">
+      <a:avLst>
+        <a:gd name="adj" fmla="val 7207"/>
+      </a:avLst>
+    </a:prstGeom>
+    <a:solidFill>
+      <a:srgbClr val="F2F8FE"/>
+    </a:solidFill>
+    <a:ln w="12700">
+      <a:solidFill>
+        <a:srgbClr val="BBD7EC"/>
+      </a:solidFill>
+      <a:prstDash val="solid"/>
+    </a:ln>
+  </p:spPr>
+</p:sp>
+
+== Shape 38 ==
+<p:sp xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <p:nvSpPr>
+    <p:cNvPr id="41" name="Shape 38"/>
+    <p:cNvSpPr/>
+    <p:nvPr/>
+  </p:nvSpPr>
+  <p:spPr>
+    <a:xfrm>
+      <a:off x="1316736" y="2660904"/>
+      <a:ext cx="713232" cy="713232"/>
+    </a:xfrm>
+    <a:prstGeom prst="ellipse">
+      <a:avLst/>
+    </a:prstGeom>
+    <a:solidFill>
+      <a:srgbClr val="125A9E"/>
+    </a:solidFill>
+    <a:ln w="12700">
+      <a:solidFill>
+        <a:srgbClr val="125A9E"/>
+      </a:solidFill>
+      <a:prstDash val="solid"/>
+    </a:ln>
+  </p:spPr>
+</p:sp>
+
+== Shape 42 ==
+<p:sp xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <p:nvSpPr>
+    <p:cNvPr id="45" name="Shape 42"/>
+    <p:cNvSpPr/>
+    <p:nvPr/>
+  </p:nvSpPr>
+  <p:spPr>
+    <a:xfrm>
+      <a:off x="2971800" y="3218688"/>
+      <a:ext cx="411480" cy="374904"/>
+    </a:xfrm>
+    <a:prstGeom prst="chevron">
+      <a:avLst/>
+    </a:prstGeom>
+    <a:solidFill>
+      <a:srgbClr val="D4A34A"/>
+    </a:solidFill>
+    <a:ln w="12700">
+      <a:solidFill>
+        <a:srgbClr val="D4A34A"/>
+      </a:solidFill>
+      <a:prstDash val="solid"/>
+    </a:ln>
+  </p:spPr>
+</p:sp>
+
+== Shape 60 ==
+<p:sp xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <p:nvSpPr>
+    <p:cNvPr id="63" name="Shape 60"/>
+    <p:cNvSpPr/>
+    <p:nvPr/>
+  </p:nvSpPr>
+  <p:spPr>
+    <a:xfrm>
+      <a:off x="694944" y="4992624"/>
+      <a:ext cx="10780776" cy="749808"/>
+    </a:xfrm>
+    <a:prstGeom prst="roundRect">
+      <a:avLst>
+        <a:gd name="adj" fmla="val 10976"/>
+      </a:avLst>
+    </a:prstGeom>
+    <a:solidFill>
+      <a:srgbClr val="EDF6FD"/>
+    </a:solidFill>
+    <a:ln w="10160">
+      <a:solidFill>
+        <a:srgbClr val="D1E4F2"/>
+      </a:solidFill>
+      <a:prstDash val="solid"/>
+    </a:ln>
+  </p:spPr>
+</p:sp>
+
+--- SLIDE 11 ---
+== Shape 37 ==
+<p:sp xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <p:nvSpPr>
+    <p:cNvPr id="41" name="Shape 37"/>
+    <p:cNvSpPr/>
+    <p:nvPr/>
+  </p:nvSpPr>
+  <p:spPr>
+    <a:xfrm>
+      <a:off x="658368" y="2414016"/>
+      <a:ext cx="7818120" cy="512064"/>
+    </a:xfrm>
+    <a:prstGeom prst="rect">
+      <a:avLst/>
+    </a:prstGeom>
+    <a:solidFill>
+      <a:srgbClr val="07356F"/>
+    </a:solidFill>
+    <a:ln w="12700">
+      <a:solidFill>
+        <a:srgbClr val="07356F">
+          <a:alpha val="0"/>
+        </a:srgbClr>
+      </a:solidFill>
+      <a:prstDash val="solid"/>
+    </a:ln>
+  </p:spPr>
+</p:sp>
+
+== Shape 42 ==
+<p:sp xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <p:nvSpPr>
+    <p:cNvPr id="46" name="Shape 42"/>
+    <p:cNvSpPr/>
+    <p:nvPr/>
+  </p:nvSpPr>
+  <p:spPr>
+    <a:xfrm>
+      <a:off x="8814816" y="2404872"/>
+      <a:ext cx="2688336" cy="3355848"/>
+    </a:xfrm>
+    <a:prstGeom prst="roundRect">
+      <a:avLst>
+        <a:gd name="adj" fmla="val 4082"/>
+      </a:avLst>
+    </a:prstGeom>
+    <a:solidFill>
+      <a:srgbClr val="EDF6FD"/>
+    </a:solidFill>
+    <a:ln w="11430">
+      <a:solidFill>
+        <a:srgbClr val="C8E0F0"/>
+      </a:solidFill>
+      <a:prstDash val="solid"/>
+    </a:ln>
+  </p:spPr>
+</p:sp>
+
+--- SLIDE 17 ---
+== Shape 37 ==
+<p:sp xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <p:nvSpPr>
+    <p:cNvPr id="40" name="Shape 37"/>
+    <p:cNvSpPr/>
+    <p:nvPr/>
+  </p:nvSpPr>
+  <p:spPr>
+    <a:xfrm>
+      <a:off x="667512" y="2331720"/>
+      <a:ext cx="5532120" cy="3337560"/>
+    </a:xfrm>
+    <a:prstGeom prst="roundRect">
+      <a:avLst>
+        <a:gd name="adj" fmla="val 3288"/>
+      </a:avLst>
+    </a:prstGeom>
+    <a:solidFill>
+      <a:srgbClr val="FFFFFF"/>
+    </a:solidFill>
+    <a:ln w="10160">
+      <a:solidFill>
+        <a:srgbClr val="C9DFED"/>
+      </a:solidFill>
+      <a:prstDash val="solid"/>
+    </a:ln>
+  </p:spPr>
+</p:sp>
+
+== Shape 39 ==
+<p:sp xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <p:nvSpPr>
+    <p:cNvPr id="42" name="Shape 39"/>
+    <p:cNvSpPr/>
+    <p:nvPr/>
+  </p:nvSpPr>
+  <p:spPr>
+    <a:xfrm>
+      <a:off x="996696" y="3282696"/>
+      <a:ext cx="173736" cy="173736"/>
+    </a:xfrm>
+    <a:prstGeom prst="ellipse">
+      <a:avLst/>
+    </a:prstGeom>
+    <a:solidFill>
+      <a:srgbClr val="D4A34A"/>
+    </a:solidFill>
+    <a:ln w="12700">
+      <a:solidFill>
+        <a:srgbClr val="D4A34A"/>
+      </a:solidFill>
+      <a:prstDash val="solid"/>
+    </a:ln>
+  </p:spPr>
+</p:sp>
+
+== Shape 48 ==
+<p:sp xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <p:nvSpPr>
+    <p:cNvPr id="51" name="Shape 48"/>
+    <p:cNvSpPr/>
+    <p:nvPr/>
+  </p:nvSpPr>
+  <p:spPr>
+    <a:xfrm>
+      <a:off x="6446520" y="2331720"/>
+      <a:ext cx="5074920" cy="3337560"/>
+    </a:xfrm>
+    <a:prstGeom prst="roundRect">
+      <a:avLst>
+        <a:gd name="adj" fmla="val 3288"/>
+      </a:avLst>
+    </a:prstGeom>
+    <a:solidFill>
+      <a:srgbClr val="F6FAFE"/>
+    </a:solidFill>
+    <a:ln w="10160">
+      <a:solidFill>
+        <a:srgbClr val="C9DFED"/>
+      </a:solidFill>
+      <a:prstDash val="solid"/>
+    </a:ln>
+  </p:spPr>
+</p:sp>
+
+== Shape 50 ==
+<p:sp xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <p:nvSpPr>
+    <p:cNvPr id="53" name="Shape 50"/>
+    <p:cNvSpPr/>
+    <p:nvPr/>
+  </p:nvSpPr>
+  <p:spPr>
+    <a:xfrm>
+      <a:off x="6766560" y="3255264"/>
+      <a:ext cx="411480" cy="411480"/>
+    </a:xfrm>
+    <a:prstGeom prst="ellipse">
+      <a:avLst/>
+    </a:prstGeom>
+    <a:solidFill>
+      <a:srgbClr val="125A9E"/>
+    </a:solidFill>
+    <a:ln w="12700">
+      <a:solidFill>
+        <a:srgbClr val="125A9E"/>
+      </a:solidFill>
+      <a:prstDash val="solid"/>
+    </a:ln>
+  </p:spPr>
+</p:sp>
+
+--- SLIDE 18 ---
+== Shape 42 ==
+<p:sp xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <p:nvSpPr>
+    <p:cNvPr id="45" name="Shape 42"/>
+    <p:cNvSpPr/>
+    <p:nvPr/>
+  </p:nvSpPr>
+  <p:spPr>
+    <a:xfrm>
+      <a:off x="850392" y="5093208"/>
+      <a:ext cx="10396728" cy="50292"/>
+    </a:xfrm>
+    <a:prstGeom prst="rect">
+      <a:avLst/>
+    </a:prstGeom>
+    <a:solidFill>
+      <a:srgbClr val="D4A34A"/>
+    </a:solidFill>
+    <a:ln w="12700">
+      <a:solidFill>
+        <a:srgbClr val="D4A34A">
+          <a:alpha val="0"/>
+        </a:srgbClr>
+      </a:solidFill>
+      <a:prstDash val="solid"/>
+    </a:ln>
+  </p:spPr>
+</p:sp>
+

@@ -1,0 +1,15 @@
+﻿id,name,class,path,files,bytes,status,entry_point,source_path_before_reorg,manifest_sha256,notes,updated
+REF-0001,3gpp_tr38811_38901,reference,06_references/standards/3gpp_tr38811_38901,20,33948677,REFERENCE_ONLY,38811-f40.docx,项目迁移/experiments/BGMRF_LEO_NTN_OTFS_20261109/standard,,,2026-11-20 17:25
+REF-0002,walter2020,reference,06_references/papers/walter2020.pdf,1,12470994,REFERENCE_ONLY,walter2020.pdf,_scratch_ext_audit/walter2020.pdf,,,2026-11-20 17:25
+REF-0003,1.Turbo-VBI_Based_Off-Grid_Channel_Estimation_for_OTFS_Syste,reference,06_references/papers/extracted_text/1.Turbo-VBI_Based_Off-Grid_Channel_Estimation_for_OTFS_Syste.txt,1,58545,REFERENCE_ONLY,1.Turbo-VBI_Based_Off-Grid_Channel_Estimation_for_OTFS_Syste.txt,tmp_pdfread,,,2026-11-20 17:25
+REF-0004,2.Non-Uniform_Block_Sparsity_Bayesian_Channel_Estimation_for,reference,06_references/papers/extracted_text/2.Non-Uniform_Block_Sparsity_Bayesian_Channel_Estimation_for.txt,1,57144,REFERENCE_ONLY,2.Non-Uniform_Block_Sparsity_Bayesian_Channel_Estimation_for.txt,tmp_pdfread,,,2026-11-20 17:25
+REF-0005,3.Massive MIMO-OTFS-Based Random Access for Cooperative LEO ,reference,06_references/papers/extracted_text/3.Massive MIMO-OTFS-Based Random Access for Cooperative LEO .txt,1,206516,REFERENCE_ONLY,3.Massive MIMO-OTFS-Based Random Access for Cooperative LEO .txt,tmp_pdfread,,,2026-11-20 17:25
+REF-0006,4.Statistical_Delay-Doppler-Prior_SD2P_Enhanced_SC-VBI_Frame,reference,06_references/papers/extracted_text/4.Statistical_Delay-Doppler-Prior_SD2P_Enhanced_SC-VBI_Frame.txt,1,117885,REFERENCE_ONLY,4.Statistical_Delay-Doppler-Prior_SD2P_Enhanced_SC-VBI_Frame.txt,tmp_pdfread,,,2026-11-20 17:25
+REF-0007,5.Channel computation based on multi-scale attention residua,reference,06_references/papers/extracted_text/5.Channel computation based on multi-scale attention residua.txt,1,67915,REFERENCE_ONLY,5.Channel computation based on multi-scale attention residua.txt,tmp_pdfread,,,2026-11-20 17:25
+REF-0008,p11,reference,06_references/papers/extracted_text/p11.txt,1,3604,REFERENCE_ONLY,p11.txt,tmp_pdfread,,,2026-11-20 17:25
+REF-0009,p3,reference,06_references/papers/extracted_text/p3.txt,1,4774,REFERENCE_ONLY,p3.txt,tmp_pdfread,,,2026-11-20 17:25
+REF-0010,p3tab,reference,06_references/papers/extracted_text/p3tab.txt,1,7394,REFERENCE_ONLY,p3tab.txt,tmp_pdfread,,,2026-11-20 17:25
+REF-0011,walter2020,reference,06_references/papers/extracted_text/walter2020.txt,1,171145,REFERENCE_ONLY,walter2020.txt,_scratch_ext_audit/walter2020.txt,,,2026-11-20 17:25
+REF-0012,38811-f40,reference,06_references/standards/3gpp_tr38811_38901/38811-f40.pdf,1,5583374,REFERENCE_ONLY,38811-f40.pdf,项目迁移/experiments/BGMRF_LEO_NTN_OTFS_20261109/standard,,,2026-11-20 17:25
+REF-0013,38901-e00,reference,06_references/standards/3gpp_tr38811_38901/38901-e00.pdf,1,2401109,REFERENCE_ONLY,38901-e00.pdf,项目迁移/experiments/BGMRF_LEO_NTN_OTFS_20261109/standard,,,2026-11-20 17:25
+REF-0014,38901-e30,reference,06_references/standards/3gpp_tr38811_38901/38901-e30.pdf,1,2422790,REFERENCE_ONLY,38901-e30.pdf,项目迁移/experiments/BGMRF_LEO_NTN_OTFS_20261109/standard,,,2026-11-20 17:25

@@ -1,0 +1,9 @@
+Grid: 25 lags x 17 Doppler bins
+Direct FFT / truth reshape: PASS (<1e-12)
+Average matches audited pl_db: 1.421e-14 dB
+Finite complex channel: 1
+Heatmap and 3D use the same single-channel power: YES
+No interpolation of the numerical grid; surface faces only are shaded.
+Pilot imaginary max: 3.674e-16; real levels: [-1 1]
+Channel seed: 261029001
+Frame ms: 10.1333333333; Doppler bin Hz: 98.6842105263

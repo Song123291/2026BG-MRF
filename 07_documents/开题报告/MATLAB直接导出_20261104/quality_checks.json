@@ -1,0 +1,373 @@
+{
+  "png_count": 14,
+  "pdf_count": 15,
+  "eps_count": 14,
+  "combined_pdf_pages": 14,
+  "all_png_dpi_at_least_599": true,
+  "checks": [
+    {
+      "page": 1,
+      "name": "TDLC_完整信道热力图",
+      "png_dpi": [
+        599.9988,
+        599.9988
+      ],
+      "png_size": [
+        3879,
+        2692
+      ],
+      "pdf_pages": 1,
+      "pdf_size_points": [
+        465.0,
+        324.0
+      ],
+      "pdf_text_ok": true,
+      "pdf_image_objects": 3,
+      "eps_header_and_box_ok": true,
+      "rendered_pdf_size": [
+        775,
+        540
+      ],
+      "poppler_messages": "Syntax Error: No display font for 'Symbol'\nSyntax Error: No display font for 'ArialNarrow'\nSyntax Error: No display font for 'ArialNarrow,Bold'\nSyntax Error: No display font for 'ArialNarrow,Italic'\nSyntax Error: No display font for 'ArialNarrow,BoldItalic'\nSyntax Error: No display font for 'ArialNarrow-Bold'\nSyntax Error: No display font for 'ArialNarrow-Italic'\nSyntax Error: No display font for 'ArialNarrow-BoldItalic'\nSyntax Error: No display font for 'HelveticaNarrow'\nSyntax Error: No display font for 'HelveticaNarrow,Bold'\nSyntax Error: No display font for 'HelveticaNarrow,Italic'\nSyntax Error: No display font for 'HelveticaNarrow,BoldItalic'\nSyntax Error: No display font for 'HelveticaNarrow-Bold'\nSyntax Error: No display font for 'HelveticaNarrow-Italic'\nSyntax Error: No display font for 'HelveticaNarrow-BoldItalic'\nSyntax Error: No display font for 'BookAntiqua'\nSyntax Error: No display font for 'BookAntiqua,Bold'\nSyntax Error: No display font for 'BookAntiqua,Italic'\nSyntax Error: No display font for 'BookAntiqua,BoldItalic'\nSyntax Error: No display font for 'BookAntiqua-Bold'\nSyntax Error: No display font for 'BookAntiqua-Italic'\nSyntax Error: No display font for 'BookAntiqua-BoldItalic'\nSyntax Error: No display font for 'ArialUnicode'",
+      "data_unchanged": true
+    },
+    {
+      "page": 2,
+      "name": "TDLC_完整信道三维图",
+      "png_dpi": [
+        599.9988,
+        599.9988
+      ],
+      "png_size": [
+        4148,
+        2722
+      ],
+      "pdf_pages": 1,
+      "pdf_size_points": [
+        566.0,
+        425.0
+      ],
+      "pdf_text_ok": true,
+      "pdf_image_objects": 42,
+      "eps_header_and_box_ok": true,
+      "rendered_pdf_size": [
+        944,
+        709
+      ],
+      "poppler_messages": "",
+      "data_unchanged": true
+    },
+    {
+      "page": 3,
+      "name": "TDLC_NMSE_SNR_0_30dB_P420",
+      "png_dpi": [
+        599.9988,
+        599.9988
+      ],
+      "png_size": [
+        3968,
+        2896
+      ],
+      "pdf_pages": 1,
+      "pdf_size_points": [
+        475.0,
+        347.0
+      ],
+      "pdf_text_ok": true,
+      "pdf_image_objects": 0,
+      "eps_header_and_box_ok": true,
+      "rendered_pdf_size": [
+        792,
+        579
+      ],
+      "poppler_messages": "",
+      "data_unchanged": true
+    },
+    {
+      "page": 4,
+      "name": "TDLC_NMSE_SNR_0_30dB_P588",
+      "png_dpi": [
+        599.9988,
+        599.9988
+      ],
+      "png_size": [
+        3968,
+        2896
+      ],
+      "pdf_pages": 1,
+      "pdf_size_points": [
+        475.0,
+        347.0
+      ],
+      "pdf_text_ok": true,
+      "pdf_image_objects": 0,
+      "eps_header_and_box_ok": true,
+      "rendered_pdf_size": [
+        792,
+        579
+      ],
+      "poppler_messages": "",
+      "data_unchanged": true
+    },
+    {
+      "page": 5,
+      "name": "TDLC_NMSE_SNR_0_30dB_P756",
+      "png_dpi": [
+        599.9988,
+        599.9988
+      ],
+      "png_size": [
+        3968,
+        2896
+      ],
+      "pdf_pages": 1,
+      "pdf_size_points": [
+        475.0,
+        347.0
+      ],
+      "pdf_text_ok": true,
+      "pdf_image_objects": 0,
+      "eps_header_and_box_ok": true,
+      "rendered_pdf_size": [
+        792,
+        579
+      ],
+      "poppler_messages": "",
+      "data_unchanged": true
+    },
+    {
+      "page": 6,
+      "name": "TDLC_NMSE_SNR_0_30dB_matrix1_allP",
+      "png_dpi": [
+        599.9988,
+        599.9988
+      ],
+      "png_size": [
+        6855,
+        3448
+      ],
+      "pdf_pages": 1,
+      "pdf_size_points": [
+        821.0,
+        411.0
+      ],
+      "pdf_text_ok": true,
+      "pdf_image_objects": 0,
+      "eps_header_and_box_ok": true,
+      "rendered_pdf_size": [
+        1369,
+        685
+      ],
+      "poppler_messages": "",
+      "data_unchanged": true
+    },
+    {
+      "page": 7,
+      "name": "TDLC_NMSE_SNR_0_30dB_matrix2_allP",
+      "png_dpi": [
+        599.9988,
+        599.9988
+      ],
+      "png_size": [
+        6855,
+        3448
+      ],
+      "pdf_pages": 1,
+      "pdf_size_points": [
+        821.0,
+        411.0
+      ],
+      "pdf_text_ok": true,
+      "pdf_image_objects": 0,
+      "eps_header_and_box_ok": true,
+      "rendered_pdf_size": [
+        1369,
+        685
+      ],
+      "poppler_messages": "",
+      "data_unchanged": true
+    },
+    {
+      "page": 8,
+      "name": "TDLC_NMSE_SNR_0_30dB_matrix3_allP",
+      "png_dpi": [
+        599.9988,
+        599.9988
+      ],
+      "png_size": [
+        6855,
+        3448
+      ],
+      "pdf_pages": 1,
+      "pdf_size_points": [
+        821.0,
+        411.0
+      ],
+      "pdf_text_ok": true,
+      "pdf_image_objects": 0,
+      "eps_header_and_box_ok": true,
+      "rendered_pdf_size": [
+        1369,
+        685
+      ],
+      "poppler_messages": "",
+      "data_unchanged": true
+    },
+    {
+      "page": 9,
+      "name": "TDLC_NMSE_SNR_0_50dB_P420",
+      "png_dpi": [
+        599.9988,
+        599.9988
+      ],
+      "png_size": [
+        3968,
+        2896
+      ],
+      "pdf_pages": 1,
+      "pdf_size_points": [
+        475.0,
+        347.0
+      ],
+      "pdf_text_ok": true,
+      "pdf_image_objects": 0,
+      "eps_header_and_box_ok": true,
+      "rendered_pdf_size": [
+        792,
+        579
+      ],
+      "poppler_messages": "",
+      "data_unchanged": true
+    },
+    {
+      "page": 10,
+      "name": "TDLC_NMSE_SNR_0_50dB_P588",
+      "png_dpi": [
+        599.9988,
+        599.9988
+      ],
+      "png_size": [
+        3968,
+        2896
+      ],
+      "pdf_pages": 1,
+      "pdf_size_points": [
+        475.0,
+        347.0
+      ],
+      "pdf_text_ok": true,
+      "pdf_image_objects": 0,
+      "eps_header_and_box_ok": true,
+      "rendered_pdf_size": [
+        792,
+        579
+      ],
+      "poppler_messages": "",
+      "data_unchanged": true
+    },
+    {
+      "page": 11,
+      "name": "TDLC_NMSE_SNR_0_50dB_P756",
+      "png_dpi": [
+        599.9988,
+        599.9988
+      ],
+      "png_size": [
+        3968,
+        2896
+      ],
+      "pdf_pages": 1,
+      "pdf_size_points": [
+        475.0,
+        347.0
+      ],
+      "pdf_text_ok": true,
+      "pdf_image_objects": 0,
+      "eps_header_and_box_ok": true,
+      "rendered_pdf_size": [
+        792,
+        579
+      ],
+      "poppler_messages": "",
+      "data_unchanged": true
+    },
+    {
+      "page": 12,
+      "name": "TDLC_NMSE_SNR_0_50dB_matrix1_allP",
+      "png_dpi": [
+        599.9988,
+        599.9988
+      ],
+      "png_size": [
+        6855,
+        3448
+      ],
+      "pdf_pages": 1,
+      "pdf_size_points": [
+        821.0,
+        411.0
+      ],
+      "pdf_text_ok": true,
+      "pdf_image_objects": 0,
+      "eps_header_and_box_ok": true,
+      "rendered_pdf_size": [
+        1369,
+        685
+      ],
+      "poppler_messages": "",
+      "data_unchanged": true
+    },
+    {
+      "page": 13,
+      "name": "TDLC_NMSE_SNR_0_50dB_matrix2_allP",
+      "png_dpi": [
+        599.9988,
+        599.9988
+      ],
+      "png_size": [
+        6855,
+        3448
+      ],
+      "pdf_pages": 1,
+      "pdf_size_points": [
+        821.0,
+        411.0
+      ],
+      "pdf_text_ok": true,
+      "pdf_image_objects": 0,
+      "eps_header_and_box_ok": true,
+      "rendered_pdf_size": [
+        1369,
+        685
+      ],
+      "poppler_messages": "",
+      "data_unchanged": true
+    },
+    {
+      "page": 14,
+      "name": "TDLC_NMSE_SNR_0_50dB_matrix3_allP",
+      "png_dpi": [
+        599.9988,
+        599.9988
+      ],
+      "png_size": [
+        6855,
+        3448
+      ],
+      "pdf_pages": 1,
+      "pdf_size_points": [
+        821.0,
+        411.0
+      ],
+      "pdf_text_ok": true,
+      "pdf_image_objects": 0,
+      "eps_header_and_box_ok": true,
+      "rendered_pdf_size": [
+        1369,
+        685
+      ],
+      "poppler_messages": "",
+      "data_unchanged": true
+    }
+  ]
+}

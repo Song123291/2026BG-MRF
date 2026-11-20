@@ -1,0 +1,86 @@
+diff --git "a/<WORKTREE>\\\345\274\200\351\242\230\346\212\245\345\221\212\\\346\234\254\350\275\256\344\273\277\347\234\237\345\233\276\344\270\216\344\277\241\351\201\223\351\233\266\345\200\274\346\240\270\346\237\245_20261106\\backup\\sr_figures_before.m" "b/<WORKTREE>\\\351\241\271\347\233\256\350\277\201\347\247\273\\experiments\\BGMRF_TDLC_OTFS_EQSNR_STABILITY_HBPC_CRB_REPAIR_V2_20261106\\src\\sr_figures.m"
+index d535d8b..cce03e3 100644
+--- "a/<WORKTREE>\\\345\274\200\351\242\230\346\212\245\345\221\212\\\346\234\254\350\275\256\344\273\277\347\234\237\345\233\276\344\270\216\344\277\241\351\201\223\351\233\266\345\200\274\346\240\270\346\237\245_20261106\\backup\\sr_figures_before.m"
++++ "b/<WORKTREE>\\\351\241\271\347\233\256\350\277\201\347\247\273\\experiments\\BGMRF_TDLC_OTFS_EQSNR_STABILITY_HBPC_CRB_REPAIR_V2_20261106\\src\\sr_figures.m"
+@@ -485,8 +485,16 @@ for i=1:numel(arms)
+         sel=find(strcmp(V.the_arm,arm) & strcmp(V.the_candidate,cand) & ...
+             sr_num(V.SNR_eq_dB)==snrs(k));
+         if isempty(sel), continue; end
+-        v=sr_num(V.the_nmse(sel(1)));
+-        if ~isfinite(v), continue; end
++        % One curve point is the LINEAR mean of all 70 paired channels.
++        % Taking sel(1) silently plotted ci=111 while claiming 490 cases.
++        ci=sr_num(V.ci(sel));
++        vv=sr_num(V.the_nmse(sel));
++        assert(numel(sel)==70 && isequal(sort(ci(:)),(111:180)'), ...
++            'SR:FIGURE','HB/PC point must contain exactly ci=111:180');
++        assert(all(sr_num(V.the_failed(sel))==0) && all(isfinite(vv)) && all(vv>=0), ...
++            'SR:FIGURE','Invalid HB/PC channels cannot be silently dropped');
++        v=mean(vv);
++        assert(v>0,'SR:FIGURE','The linear mean must be positive');
+         x(end+1)=snrs(k); y(end+1)=10*log10(v); %#ok<AGROW>
+         src{end+1}={arms{i},snrs(k),v,10*log10(v)}; %#ok<AGROW>
+     end
+@@ -501,7 +509,7 @@ for i=1:numel(xs)
+ end
+ spec.legend_labels{1}=lb;
+ spec.axis_labels{1,1}='the equivalent-observation SNR (dB)';
+-spec.axis_labels{1,2}='the NMSE (dB) (the 0 dB line is the no-estimation reference, NMSE = 1)';
++spec.axis_labels{1,2}='NMSE (dB)';
+ spec.n_axes=1;
+ spec.source=src;
+ F.build=@(fig) build_local(fig,xs,ys,lb,spec);
+@@ -509,7 +517,7 @@ end
+ 
+ % =========================================================================
+ function build_local(fig,xs,ys,lb,spec)
+-ax=axes(fig);
++ax=axes(fig,'Position',[0.09 0.24 0.86 0.64]);
+ cols={[0.45 0.45 0.45],[0.60 0.20 0.75],[0.85 0.33 0.10],[0.00 0.60 0.20]};
+ hh=[];
+ for i=1:numel(xs)
+@@ -521,15 +529,17 @@ end
+ yline(ax,0,'k-','LineWidth',1.1);
+ hold(ax,'off');
+ xlabel(ax,'the equivalent-observation SNR (dB)','Interpreter','none');
+-ylabel(ax,'the NMSE (dB) (the 0 dB line is the no-estimation reference, NMSE = 1)');
+-title(ax,'the dedicated HB/PC local figure (the 490 exposed cases)','Interpreter','none');
++ylabel(ax,'NMSE (dB)');
++title(ax,{'HB/PC local comparison: m1 / P588 / 30 rounds', ...
++    '70 exposed channels per SNR; linear mean, then dB'},'Interpreter','none');
+ % THE EXPLICIT WORDING: THE PC CANDIDATE IS A PRIOR CONSTANT CHANGE
+ % (b FROM 0.01 TO 1e-4) AND IT DEGRADES AT 0 dB. THE HB CANDIDATE IS A
+ % GIG MOMENT REVISION.
+ note_pc=sr_pc_note(xs,ys,lb);
+ if ~isempty(note_pc)
+-    text(ax,0.02,0.02,note_pc,'Units','normalized','FontSize',8, ...
+-        'VerticalAlignment','bottom','Interpreter','none');
++    annotation(fig,'textbox',[0.09 0.005 0.86 0.12], ...
++        'String',note_pc,'FontSize',9,'EdgeColor','none', ...
++        'VerticalAlignment','middle','Interpreter','none');
+ end
+ legend(ax,hh,lb,'Interpreter','none');
+ grid(ax,'on');
+@@ -553,16 +563,13 @@ if ic>0 && in>0 && numel(xs{ic})>0 && numel(xs{in})>0
+     deg=ys{ic}(k0)-ys{in}(k1);
+ end
+ if ~isfinite(deg)
+-    t=['the HB candidate 1 corrects the SWAPPED PREFACTORS of the two GIG moments ' ...
+-        '(the 2x parameterisation of the source stays OPEN); the PC candidate 1 ' ...
+-        'changes the PRIOR CONSTANT b from 0.01 to 1e-4 (it is NOT a repair of a ' ...
+-        'proved operator defect)'];
++    t={'HB: GIG prefactors corrected; source parameterisation remains OPEN.', ...
++       'PC: prior constant b changes from 0.01 to 1e-4.', ...
++       'The 0 dB horizontal line is the NMSE=1 reference.'};
+ else
+-    t=sprintf(['the HB candidate 1 corrects the SWAPPED PREFACTORS of the two GIG moments ' ...
+-        '(the 2x parameterisation of the source stays OPEN); the PC ' ...
+-        'candidate 1 changes the PRIOR CONSTANT b from 0.01 to 1e-4 (it is NOT a ' ...
+-        'repair of a proved operator defect) and at the lowest SNR it DEGRADES by ' ...
+-        '%.3f dB'],deg);
++    t={'HB: GIG prefactors corrected; source parameterisation remains OPEN.', ...
++       sprintf('PC: prior constant b changes from 0.01 to 1e-4; lowest-SNR degradation %.3f dB.',deg), ...
++       'The 0 dB horizontal line is the NMSE=1 reference.'};
+ end
+ end
+ 

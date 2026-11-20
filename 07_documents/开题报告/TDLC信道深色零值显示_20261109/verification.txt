@@ -1,0 +1,10 @@
+MATLAB 23.2.0.2365128 (R2023b)
+Source: <WORKTREE>\开题报告\本轮仿真图与信道零值核查_20261106\data\channel_source.mat
+Shape 64x128; nonzero 221; exact zero 7971; total power 0.99999999999999978
+Nonzero dB range [-56.459263430597304, -10.752693965919871]; display limits [-60,-10]
+All power <= -60 dB (including zeros) uses cmap(1,:) = [0.2422 0.15040000000000001 0.6603]
+Original power_db retains -Inf at exact zeros; only display_db is clipped PASS
+01_TDLC_channel_local: size 21x21; zero 220; nonzero 221; nonzero RGB unchanged; floor RGB equals colorbar minimum PASS
+02_TDLC_channel_full: size 64x128; zero 7971; nonzero 221; nonzero RGB unchanged; floor RGB equals colorbar minimum PASS
+Both FIGs reopened: RGB, opacity, physical coordinates and limits PASS
+No channel generation, renormalisation, coefficient deletion or fitting

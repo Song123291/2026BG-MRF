@@ -1,0 +1,144 @@
+==========================================================================================
+Q: OTFS orthogonal time frequency space modulation Hadani
+  T: OTFS Signal Model
+  A: Das, Prasad
+  J: Orthogonal Time Frequency Space Modulation | 2022 | v None | p 89-102
+  T: Circulant Pulse Shaped OTFS
+  A: Das, Prasad
+  J: Orthogonal Time Frequency Space Modulation | 2022 | v None | p 129-138
+  T: Orthogonal Time Frequency Space Modulation
+  A: Prasad, Das
+  J: ? | 2022 | v None | p None
+  T: Receivers Structures for OTFS
+  A: Das, Prasad
+  J: Orthogonal Time Frequency Space Modulation | 2022 | v None | p 103-127
+==========================================================================================
+Q: off-grid sparse Bayesian learning OTFS channel estimation
+  T: A New Off-grid Channel Estimation Method with Sparse Bayesian Learning for OTFS Systems
+  A: Wei, Yuan, Lit, Yuant, Kwan Ngt
+  J: 2021 IEEE Global Communications Conference (GLOBECOM) | 2021 | v None | p 01-07
+  T: Off-Grid Channel Estimation With Sparse Bayesian Learning for OTFS Systems
+  A: Wei, Yuan, Li, Yuan, Ng
+  J: IEEE Transactions on Wireless Communications | 2022 | v 21 | p 7407-7426
+  T: Sparse Bayesian Learning Based Off-Grid Estimation of OTFS Channels with Doppler Squint
+  A: Wang, Shi, Wang
+  J: Tsinghua Science and Technology | 2024 | v 29 | p 1821-1828
+  T: Two-Stage Delay-Doppler Estimation for OTFS Systems via Off-Grid Sparse Bayesian Learning
+  A: Zhu, Liu, He, Huang, Tian
+  J: 2026 International Conference on Microwave and Millimeter Wave Technology (ICMMT) | 2026 | v None | p 1-3
+==========================================================================================
+Q: sparse Bayesian learning and the relevance vector machine Tipping
+  T: Sparse Bayesian Adversarial Learning Using Relevance Vector Machine Ensembles
+  A: Zhou, Kantarcioglu, Thuraisingham
+  J: 2012 IEEE 12th International Conference on Data Mining | 2012 | v None | p 1206-1211
+  T: The Bayesian backfitting relevance vector machine
+  A: D'Souza, Vijayakumar, Schaal
+  J: Twenty-first international conference on Machine learning  - ICML '04 | 2004 | v None | p 31
+  T: Topics in imbalanced data classification : AdaBoost and Bayesian relevance vector machine
+  A: Wang
+  J: ? | None | v None | p None
+  T: Sparse Bayesian Magnetic Inversion Based on Fast Relevance Vector Machine
+  A: Chen, Ji, Zhuang, Wang
+  J: IEEE Sensors Journal | 2026 | v 26 | p 30974-30983
+==========================================================================================
+Q: two-dimensional structured turbo compressed sensing OTFS channel estimation Markov random field
+  T: 2D Structured Turbo Compressed Sensing for Channel Estimation in OTFS Systems
+  A: Zhang, Wang, Yuan, Chen
+  J: 2018 IEEE International Conference on Communication Systems (ICCS) | 2018 | v None | p 45-49
+  T: Structured Turbo Compressed Sensing for Massive MIMO Channel Estimation Using a Markov Prior
+  A: Chen, Liu, Yuan
+  J: IEEE Transactions on Vehicular Technology | 2018 | v 67 | p 4635-4639
+  T: Massive MIMO-OFDM Channel Estimation via Structured Turbo Compressed Sensing
+  A: Chen, Yuan
+  J: 2018 IEEE International Conference on Communications (ICC) | 2018 | v None | p 1-6
+  T: Compressed Sensing Channel Estimation for OTFS Modulation in Non-Integer Delay-Doppler Domain
+  A: Gomez-Cuba
+  J: 2021 IEEE Global Communications Conference (GLOBECOM) | 2021 | v None | p 1-6
+==========================================================================================
+Q: clustered sparse OTFS off-grid turbo variational Bayesian inference
+  T: Turbo-VBI Based Off-Grid Channel Estimation for OTFS Systems with 2D-Clustered Sparsity
+  A: Ding, Lei, Zhao, Zhao
+  J: MILCOM 2023 - 2023 IEEE Military Communications Conference (MILCOM) | 2023 | v None | p 629-634
+  T: Non-Circular Signals to Nested Array Via Sparse Bayesian Inference for Off-Grid Doa Estimation
+  A: Zhao, Dong, Gui
+  J: ? | 2022 | v None | p None
+  T: Sparse Bayesian Learning Based Off-Grid Estimation of OTFS Channels with Doppler Squint
+  A: Wang, Shi, Wang
+  J: Tsinghua Science and Technology | 2024 | v 29 | p 1821-1828
+  T: An Off-Grid DOA Estimation Method via Fast Variational Sparse Bayesian Learning
+  A: Tong, Chen, Deng, Hu
+  J: Electronics | 2025 | v 14 | p 2781
+==========================================================================================
+Q: UAMP sparse Bayesian learning channel estimation universal approximate message passing
+  T: Fast Space-Power-Prior Block Sparse Bayesian Learning via Generalized Approximate Message Passing
+  A: liu, Huang
+  J: ? | 2026 | v None | p None
+  T: Sparse Bayesian learning using approximate message passing
+  A: Al-Shoukairi, Rao
+  J: 2014 48th Asilomar Conference on Signals, Systems and Computers | 2014 | v None | p 1957-1961
+  T: Generalized Swept Approximate Message Passing based Kalman Filtering for Dynamic Sparse Bayesian Learning
+  A: Kurisummoottil Thomas, Slock
+  J: 2020 28th European Signal Processing Conference (EUSIPCO) | 2021 | v None | p 2065-2069
+  T: Network Expectations in HANK: Variational Message Passing as Approximate Bayesian Learning
+  A: Shiono
+  J: ? | 2026 | v None | p None
+==========================================================================================
+Q: OTFS Doppler squint effect channel model
+  T: Low-Overhead Pilot Pattern and MUSIC-Based Channel Estimation for OTFS Systems with Doppler Squint Effect
+  A: Li, Wang, Wang
+  J: 2024 IEEE/CIC International Conference on Communications in China (ICCC Workshops) | 2024 | v None | p 581-586
+  T: Fractional Delay and Doppler Estimation for OTFS Systems with Doppler Squint Effect
+  A: Zhang, Cao, Qian, He, Song
+  J: 2025 IEEE Wireless Communications and Networking Conference (WCNC) | 2025 | v None | p 1-6
+  T: Precoding Design for OTFS-MIMO System with Beam Squint Effect
+  A: Hao, Shen, Bu, An
+  J: ? | 2025 | v None | p None
+  T: Delay©\Doppler Channel Estimation
+  A: 
+  J: OTFS Modulation ©\ Theory and Applications | 2024 | v None | p 207-232
+==========================================================================================
+Q: DSE-aware off-grid sparse Bayesian learning OTFS channel estimation Doppler squint
+  T: Sparse Bayesian Learning Based Off-Grid Estimation of OTFS Channels with Doppler Squint
+  A: Wang, Shi, Wang
+  J: Tsinghua Science and Technology | 2024 | v 29 | p 1821-1828
+  T: Two-Stage Delay-Doppler Estimation for OTFS Systems via Off-Grid Sparse Bayesian Learning
+  A: Zhu, Liu, He, Huang, Tian
+  J: 2026 International Conference on Microwave and Millimeter Wave Technology (ICMMT) | 2026 | v None | p 1-3
+  T: A New Off-grid Channel Estimation Method with Sparse Bayesian Learning for OTFS Systems
+  A: Wei, Yuan, Lit, Yuant, Kwan Ngt
+  J: 2021 IEEE Global Communications Conference (GLOBECOM) | 2021 | v None | p 01-07
+  T: Off-Grid Channel Estimation With Sparse Bayesian Learning for OTFS Systems
+  A: Wei, Yuan, Li, Yuan, Ng
+  J: IEEE Transactions on Wireless Communications | 2022 | v 21 | p 7407-7426
+==========================================================================================
+Q: Bayesian joint channel estimation data detection LEO-OTFS
+  T: Joint Bayesian Channel Estimation and Data Detection for OTFS Systems in LEO Satellite Communications
+  A: Wang, Shen, Xing, An, Hanzo
+  J: IEEE Transactions on Communications | 2022 | v 70 | p 4386-4399
+  T: Joint Channel and Residual-Doppler Estimation for OTFS in LEO Satellite Networks with Bounded Ephemeris Error
+  A: Almamori
+  J: ? | 2026 | v None | p None
+  T: Joint Active User Detection and Channel Estimation for Grant-Free NOMA-OTFS in LEO Constellation Internet-of-Things
+  A: Zhou, Gao
+  J: 2021 IEEE/CIC International Conference on Communications in China (ICCC) | 2021 | v None | p 735-740
+  T: Bayesian statistical methods for joint user activity detection, channel estimation, and data decoding in dynamic wireless networks
+  A: Sagheer
+  J: ? | None | v None | p None
+==========================================================================================
+Q: superimposed pilot message passing joint channel estimation detection OTFS
+  T: Message Passing-Based Joint Channel Estimation and Signal Detection for OTFS With Superimposed Pilots
+  A: Huang, Guo, Zhang, Zakharov
+  J: IEEE Transactions on Vehicular Technology | 2024 | v 73 | p 11531-11542
+  T: Alternative threshold-based channel estimation and message-passing-based symbol detection in MIMO-OTFS systems using superimposed pilots
+  A:   ERR Traceback (most recent call last):
+  File "<WORKTREE>\_ppt_work\wbatch.py", line 29, in <module>
+    print('  T:',t); print('  A:',a); print('  J:',c,'|',y,'| v',it.get('volume'),'| p',it.get('page'))
+                     ^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'gbk' codec can't encode character '\xef' in position 10: illegal multibyte sequence
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<WORKTREE>\_ppt_work\wbatch.py", line 31, in <module>
+    print('  ERR', repr(e))
+UnicodeEncodeError: 'gbk' codec can't encode character '\xef' in position 37: illegal multibyte sequence

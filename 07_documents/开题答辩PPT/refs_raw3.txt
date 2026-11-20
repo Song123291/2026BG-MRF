@@ -1,0 +1,237 @@
+==========================================================================================
+Q[Luo]: Luo approximate message passing sparse Bayesian learning channel estimation
+  T: Fast Space-Power-Prior Block Sparse Bayesian Learning via Generalized Approximate Message Passing
+  A: liu, Huang
+  J: ? | 2026 | v None | p None
+  T: Sparse Bayesian Learning Based on Approximate Message Passing with Unitary Transformation
+  A: Luo, Guo, Huang, Xi
+  J: 2019 IEEE VTS Asia Pacific Wireless Communications Symposium (APWCS) | 2019 | v None | p 1-5
+  T: Sparse Bayesian learning using approximate message passing
+  A: Al-Shoukairi, Rao
+  J: 2014 48th Asilomar Conference on Signals, Systems and Computers | 2014 | v None | p 1957-1961
+  T: Generalized Swept Approximate Message Passing based Kalman Filtering for Dynamic Sparse Bayesian Learning
+  A: Kurisummoottil Thomas, Slock
+  J: 2020 28th European Signal Processing Conference (EUSIPCO) | 2021 | v None | p 2065-2069
+  T: Unitary Approximate Message Passing for Sparse Bayesian Learning
+  A: Luo, Guo, Jin, Eldar, Huang
+  J: IEEE Transactions on Signal Processing | 2021 | v 69 | p 6023-6039
+  T: Network Expectations in HANK: Variational Message Passing as Approximate Bayesian Learning
+  A: Shiono
+  J: ? | 2026 | v None | p None
+  T: Computationally efficient sparse Bayesian learning via generalized approximate message passing
+  A: Zou, Li, Fang, Li
+  J: 2016 IEEE International Conference on Ubiquitous Wireless Broadband (ICUWB) | 2016 | v None | p 1-4
+  T: Sparse Estimation Based on a New Random Regularized Matching Pursuit Generalized Approximate Message Passing Algorithm
+  A: Luo, Gui, Cong, Wan
+  J: Entropy | 2016 | v 18 | p 207
+  ---
+  T: Sparse Bayesian Learning Based on Approximate Message Passing with Unitary Transformation
+  A: Luo, Guo, Huang, Xi
+  J: 2019 IEEE VTS Asia Pacific Wireless Communications Symposium (APWCS) | 2019 | v None | p 1-5
+  T: Unitary Approximate Message Passing for Sparse Bayesian Learning
+  A: Luo, Guo, Jin, Eldar, Huang
+  J: IEEE Transactions on Signal Processing | 2021 | v 69 | p 6023-6039
+  T: Sparse Estimation Based on a New Random Regularized Matching Pursuit Generalized Approximate Message Passing Algorithm
+  A: Luo, Gui, Cong, Wan
+  J: Entropy | 2016 | v 18 | p 207
+  T: Complex approximate message passing equivalent source method for sparse acoustic source reconstruction
+  A: Luo, Yu, Li, Wang, Yu
+  J: Mechanical Systems and Signal Processing | 2024 | v 217 | p 111476
+  T: An AFDM off-grid Channel Estimation Based on Sparse Bayesian Learning
+  A: Yang, Luo, Wu, Song, Lin
+  J: 2024 IEEE 24th International Conference on Communication Technology (ICCT) | 2024 | v None | p 1565-1569
+  T: A dynamic states reduction message passing algorithm for sparse code multiple access
+  A: Zhou, Luo, Li, Wang
+  J: 2016 Wireless Telecommunications Symposium (WTS) | 2016 | v None | p None
+  T: Data-Aided Channel Estimation and Sensing With Sparse Bayesian Learning for AFDM-ISAC System
+  A: Luo, Guan, Ge, Jiang, Meng
+  J: IEEE Transactions on Communications | 2026 | v 74 | p 12485-12500
+  T: A Two-Stage Method to Test the Robustness of the Generalized Approximate Message Passing Algorithm
+  A: You, Luo, Wan
+  J: Algorithms | 2016 | v 9 | p 79
+  ---
+==========================================================================================
+Q[Raviteja]: Raviteja iterative message passing detection decoding OTFS
+  T: Message-Passing Algorithm
+  A: Fan
+  J: Constrained Coding and Soft Iterative Decoding | 2001 | v None | p 23-96
+  T: A Message Passing-Assisted Iterative Noise Cancellation Method for Clipped OTFS-BFDM Systems
+  A: Wu, Bie, Wen
+  J: Sensors | 2022 | v 22 | p 3937
+  T: Message Passing Neural Network-Enhanced Optical OTFS Iterative Symbol Detection
+  A: Liao, Wang, Pei, Song, Dong
+  J: 2024 Asia Communications and Photonics Conference (ACP) and International Conference on Information Photonics and Optical Communications (IPOC) | 2024 | v None | p 1-6
+  T: Hybrid Message Passing Detection for OTFS Modulation
+  A: Li, Yuan, Li
+  J: 2023 IEEE Wireless Communications and Networking Conference (WCNC) | 2023 | v None | p 1-5
+  T: Detection/decoding based on message passing on graphical models
+  A: 
+  J: Large MIMO Systems | 2014 | v None | p 123-168
+  T: Hybrid GMM-GS Message Passing Detection for OTFS Modulation
+  A: Fan, Ding, Wang
+  J: 2024 IEEE Wireless Communications and Networking Conference (WCNC) | 2024 | v None | p 01-06
+  T: Vector Approximate Message Passing Based Iterative Receiver for OTFS System
+  A: Wu, Zhang, Ma, Li, Yuan
+  J: 2021 IEEE/CIC International Conference on Communications in China (ICCC Workshops) | 2021 | v None | p 422-426
+  T: Efficient Message-Passing Detection for Multi-Satellite Systems Using OTFS Modulation
+  A: Conti, Piemontese, Foggi, Colavolpe, Vannucci
+  J: 2025 IEEE Aerospace Conference | 2025 | v None | p 1-11
+  ---
+  T: Error Performance of Orthogonal Time Frequency Space (OTFS) Modulation
+  A: Biglieri, Raviteja, Hong
+  J: 2019 IEEE International Conference on Communications Workshops (ICC Workshops) | 2019 | v None | p 1-6
+  T: OTFS Performance on Static Multipath Channels
+  A: Raviteja, Viterbo, Hong
+  J: IEEE Wireless Communications Letters | 2019 | v 8 | p 745-748
+  T: Low Complexity Precoding and Detection in Multi-User Massive MIMO OTFS Downlink
+  A: Pandey, Mohammed, Raviteja, Hong, Viterbo
+  J: IEEE Transactions on Vehicular Technology | 2021 | v 70 | p 4389-4405
+  T: Orthogonal Time Frequency Space (OTFS) Modulation Based Radar System
+  A: Raviteja, Phan, Hong, Viterbo
+  J: 2019 IEEE Radar Conference (RadarConf) | 2019 | v None | p 1-6
+  T: AI-Driven Threat Detection and Mitigation in Cloud Infrastructure: Enhancing Security through Machine Learning and Anomaly Detection
+  A: Guntupalli
+  J: ? | 2025 | v None | p None
+  T: Effective Diversity of OTFS Modulation
+  A: Raviteja, Hong, Viterbo, Biglieri
+  J: IEEE Wireless Communications Letters | 2020 | v 9 | p 249-253
+  T: Embedded Pilot-Aided Channel Estimation for OTFS in Delay–Doppler Channels
+  A: Raviteja, Phan, Hong
+  J: IEEE Transactions on Vehicular Technology | 2019 | v 68 | p 4906-4917
+  T: AI-Driven Threat Detection and Mitigation in Cloud Infrastructure: Enhancing Security through Machine Learning and Anomaly Detection
+  A: Raviteja Guntupalli
+  J: Journal of Informatics Education and Research | 2023 | v 3 | p None
+  ---
+==========================================================================================
+Q[Raviteja2]: Raviteja OTFS symbol detection turbo equalization
+  T: Efficient Turbo Frequency Domain Equalization Based on Symbol-Wise Detection
+  A: Li, Ruan, Chang, Yang
+  J: 2008 IEEE International Conference on Communications | 2008 | v None | p 543-547
+  T: Turbo space-time equalization of TCM with receiver diversity .I. Symbol-by-symbol detection
+  A: Koca, Levy
+  J: Conference Record of the Thirty-Fourth Asilomar Conference on Signals, Systems and Computers (Cat. No.00CH37154) | None | v 1 | p 552-556
+  T: Enhanced Turbo Equalization for OTFS with LSMR Aided Initial Signal Detection
+  A: Wei, Liu, Sun, Wu
+  J: 2026 13th International Conference on Machine Intelligence Theory and Applications (MiTA) | 2026 | v None | p 551-558
+  T: Space-time turbo equalization and symbol detection in frequency selective MIMO channels
+  A: Abe, Matsumoto
+  J: IEEE 54th Vehicular Technology Conference. VTC Fall 2001. Proceedings (Cat. No.01CH37211) | None | v 2 | p 1230-1234
+  T: The turbo principle applied to equalization and detection
+  A: 
+  J: Codes and Turbo Codes | 2010 | v None | p 359-412
+  T: Efficient Channel Equalization and Symbol Detection for MIMO OTFS Systems
+  A: Qu, Liu, Imran, Wen, Zhang
+  J: IEEE Transactions on Wireless Communications | 2022 | v 21 | p 6672-6686
+  T: Doubly-Iterative Sparsified MMSE Turbo Equalization for OTFS Modulation
+  A: Li, Yu
+  J: IEEE Transactions on Communications | 2023 | v 71 | p 1336-1351
+  T: Delay-Doppler domain decision feedback turbo equalization for OTFS modulation
+  A: Zhang, Zhang, He, Zhou, Jing
+  J: Physical Communication | 2022 | v 52 | p 101699
+  ---
+  T: Error Performance of Orthogonal Time Frequency Space (OTFS) Modulation
+  A: Biglieri, Raviteja, Hong
+  J: 2019 IEEE International Conference on Communications Workshops (ICC Workshops) | 2019 | v None | p 1-6
+  T: OTFS Performance on Static Multipath Channels
+  A: Raviteja, Viterbo, Hong
+  J: IEEE Wireless Communications Letters | 2019 | v 8 | p 745-748
+  T: Low Complexity Precoding and Detection in Multi-User Massive MIMO OTFS Downlink
+  A: Pandey, Mohammed, Raviteja, Hong, Viterbo
+  J: IEEE Transactions on Vehicular Technology | 2021 | v 70 | p 4389-4405
+  T: Orthogonal Time Frequency Space (OTFS) Modulation Based Radar System
+  A: Raviteja, Phan, Hong, Viterbo
+  J: 2019 IEEE Radar Conference (RadarConf) | 2019 | v None | p 1-6
+  T: AI-Driven Threat Detection and Mitigation in Cloud Infrastructure: Enhancing Security through Machine Learning and Anomaly Detection
+  A: Guntupalli
+  J: ? | 2025 | v None | p None
+  T: Effective Diversity of OTFS Modulation
+  A: Raviteja, Hong, Viterbo, Biglieri
+  J: IEEE Wireless Communications Letters | 2020 | v 9 | p 249-253
+  T: Embedded Pilot-Aided Channel Estimation for OTFS in Delay–Doppler Channels
+  A: Raviteja, Phan, Hong
+  J: IEEE Transactions on Vehicular Technology | 2019 | v 68 | p 4906-4917
+  T: AI-Driven Threat Detection and Mitigation in Cloud Infrastructure: Enhancing Security through Machine Learning and Anomaly Detection
+  A: Raviteja Guntupalli
+  J: Journal of Informatics Education and Research | 2023 | v 3 | p None
+  ---
+==========================================================================================
+Q[uampsbl]: channel estimation OTFS UAMP-SBL universal approximate message passing sparse Bayesian
+  T: Bilinear Vector Approximate Message Passing-Based Off-Grid Channel Estimation for OTFS Systems
+  A: Shi, Fang, Sha
+  J: 2024 IEEE 100th Vehicular Technology Conference (VTC2024-Fall) | 2024 | v None | p 1-6
+  T: Fast Space-Power-Prior Block Sparse Bayesian Learning via Generalized Approximate Message Passing
+  A: liu, Huang
+  J: ? | 2026 | v None | p None
+  T: Channel Estimation for OTFS Underwater Acoustic Communications via Vector Approximate Message Passing
+  A: Li, Zhang, Liu, Tao, He
+  J: 2024 OES China Ocean Acoustics (COA) | 2024 | v None | p 1-5
+  T: Low-Complexity OTFS Channel Estimation via Approximate Orthogonality-Aware Block Sparse Bayesian Learning
+  A: Jiang, Liang, Yuan
+  J: IEEE Wireless Communications Letters | 2026 | v 15 | p 5180-5183
+  T: Estimation of Channel for Millimeter-Wave Hybrid Massive MIMO Multimedia Systems using Sparse Bayesian Learning (SBL)
+  A: Qamar
+  J: ? | 2022 | v None | p None
+  T: Sparse Bayesian learning using approximate message passing
+  A: Al-Shoukairi, Rao
+  J: 2014 48th Asilomar Conference on Signals, Systems and Computers | 2014 | v None | p 1957-1961
+  T: Approximate Message Passing for Downlink Sparse Channel Estimation in FDD Massive MIMO
+  A: Dandanov, Tonchev, Poulkov, Koleva
+  J: 2019 42nd International Conference on Telecommunications and Signal Processing (TSP) | 2019 | v None | p 487-491
+  T: Generalized approximate message-passing decoder for universal sparse superposition codes
+  A: Biyik, Barbier, Dia
+  J: 2017 IEEE International Symposium on Information Theory (ISIT) | 2017 | v None | p 1593-1597
+  ---
+  ---
+==========================================================================================
+Q[Tipping]: Tipping sparse Bayesian learning relevance vector machine Journal of Machine Learning Research 2001
+  T: Sparse Bayesian Adversarial Learning Using Relevance Vector Machine Ensembles
+  A: Zhou, Kantarcioglu, Thuraisingham
+  J: 2012 IEEE 12th International Conference on Data Mining | 2012 | v None | p 1206-1211
+  T: The Bayesian backfitting relevance vector machine
+  A: D'Souza, Vijayakumar, Schaal
+  J: Twenty-first international conference on Machine learning  - ICML '04 | 2004 | v None | p 31
+  T: Sparse Bayesian Learning, Probabilistic Machine Learning, Nonlinear Time Delay Systems
+  A: Chowdhury, Chakraborty
+  J: ? | 2025 | v None | p None
+  T: A Learning Generalization Bound with an Application to Sparse-Representation Classifiers
+  A: Gat
+  J: Machine Learning | 2001 | v 42 | p 233-239
+  T: Efficient sparse Bayesian machine learning in nonlinear aeroelasticity using wind tunnel data
+  A: Clarabut
+  J: ? | None | v None | p None
+  T: Bayesian Inference: An Introduction to Principles and Practice in Machine Learning
+  A: Tipping
+  J: Lecture Notes in Computer Science | 2004 | v None | p 41-62
+  T: Topics in imbalanced data classification : AdaBoost and Bayesian relevance vector machine
+  A: Wang
+  J: ? | None | v None | p None
+  T: Machine learning
+  A: 
+  J: Bayesian Reasoning and Machine Learning | 2012 | v None | p 303-304
+  ---
+  T: Bayesian Inference: An Introduction to Principles and Practice in Machine Learning
+  A: Tipping
+  J: Lecture Notes in Computer Science | 2004 | v None | p 41-62
+  T: Analysis of Sparse Bayesian Learning
+  A: Faul, Tipping
+  J: Advances in Neural Information Processing Systems 14 | 2002 | v None | p 383-390
+  T: MACHINE LEARNING FOR CLASSIFYING THE UNDERWATER ENVIRONMENT FROM TRANSMISSION LOSS DATA
+  A: DONNELLY, TIPPING, COWIE, BLONDEL
+  J: International Conference on Underwater Acoustics 2024 | 2024 | v None | p None
+  T: A hierarchical latent variable model for data visualization
+  A: Bishop, Tipping
+  J: IEEE Transactions on Pattern Analysis and Machine Intelligence | 1998 | v 20 | p 281-293
+  T: Bayesian automatic relevance determination algorithms for classifying gene
+expression data
+  A: Li, Campbell, Tipping
+  J: Bioinformatics | 2002 | v 18 | p 1332-1339
+  T: K-12 School Leaders’ Application of Professional Learning Communities (PLCs) During a Pandemic
+  A: Tipping, Dennis
+  J: International Journal for Leadership in Learning | 2022 | v 22 | p 364-395
+  T: Learning to talk
+  A: Gurton, Tipping
+  J: Bringing Talk to Life: Thinking Through Dialogue in The Classroom | 2024 | v None | p 11-18
+  T: Considering Participatory Illustration for LGBTQ+ Inclusion in Climate Discussions: Transformative Learning Theory and Identity
+  A: Tipping
+  J: Video Journal of Education and Pedagogy | 2026 | v None | p 1-23
+  ---

@@ -1,0 +1,364 @@
+===== SLIDE 1 (BLANK_WHITE) =====
+  PICTURE ( Image 0       ( 0.58, 0.19)  0.70x 0.70  <IMG image/png>
+  AUTO_SHAP Text 22       ( 1.40, 0.20)  3.30x 0.39  河南工业大学
+  AUTO_SHAP Text 23       ( 1.42, 0.62)  3.60x 0.19  HENAN UNIVERSITY OF TECHNOLOGY
+  AUTO_SHAP Text 25       (10.83, 0.47)  2.00x 0.30  明德  求是  拓新  笃行
+  PICTURE ( Image 1       (10.18, 1.25)  2.95x 2.95  <IMG image/png>
+  AUTO_SHAP Text 27       ( 0.81, 1.67)  9.40x 0.96  汇报题目
+  AUTO_SHAP Text 30       ( 0.83, 2.96) 10.00x 0.47  副标题 / 项目名称
+  AUTO_SHAP Text 32       ( 1.19, 3.69)  1.28x 0.33  汇报人：
+  AUTO_SHAP Text 33       ( 2.29, 3.69)  2.22x 0.33  请输入姓名
+  AUTO_SHAP Text 35       ( 1.19, 4.15)  1.28x 0.33  学院：
+  AUTO_SHAP Text 36       ( 2.29, 4.15)  2.22x 0.33  请输入学院名称
+  AUTO_SHAP Text 38       ( 4.67, 3.69)  1.28x 0.33  学号：
+  AUTO_SHAP Text 39       ( 5.77, 3.69)  2.22x 0.33  请输入学号
+  AUTO_SHAP Text 41       ( 4.67, 4.15)  1.28x 0.33  指导教师：
+  AUTO_SHAP Text 42       ( 5.77, 4.15)  2.22x 0.33  请输入导师姓名
+  AUTO_SHAP Text 44       ( 8.45, 3.69)  1.28x 0.33  日期：
+  AUTO_SHAP Text 45       ( 9.55, 3.69)  2.22x 0.33  20XX 年 XX 月
+  PICTURE ( Image 2       ( 0.00, 4.78) 13.33x 2.40  <IMG image/png>
+  AUTO_SHAP Text 49       ( 0.56, 7.19)  5.00x 0.18  HENAN UNIVERSITY OF TECHNOLOGY
+  AUTO_SHAP Text 50       ( 9.55, 7.17)  3.10x 0.20  明德 · 求是 · 拓新 · 笃行
+
+===== SLIDE 2 (BLANK_WHITE) =====
+  PICTURE ( Image 0       ( 0.58, 0.19)  0.70x 0.70  <IMG image/png>
+  AUTO_SHAP Text 22       ( 1.40, 0.20)  3.30x 0.39  河南工业大学
+  AUTO_SHAP Text 23       ( 1.42, 0.62)  3.60x 0.19  HENAN UNIVERSITY OF TECHNOLOGY
+  AUTO_SHAP Text 25       (10.83, 0.47)  2.00x 0.30  明德  求是  拓新  笃行
+  PICTURE ( Image 1       ( 7.43, 1.38)  5.65x 4.95  <IMG image/png>
+  AUTO_SHAP Text 29       ( 0.85, 1.70)  5.20x 0.38  河南工业大学
+  AUTO_SHAP Text 30       ( 0.82, 2.44)  6.50x 1.25  论文答辩 / 学术汇报
+  AUTO_SHAP Text 32       ( 0.83, 4.02)  6.10x 0.54  论文题目（在此修改）
+  AUTO_SHAP Text 33       ( 0.84, 5.10)  6.30x 0.34  汇报人：请输入姓名     导师：请输入姓名
+  AUTO_SHAP Text 34       ( 0.85, 5.61)  5.70x 0.37  XX 学院 · 20XX 年 XX 月
+  AUTO_SHAP Text 38       ( 0.60, 7.21)  4.50x 0.18  HENAN UNIVERSITY OF TECHNOLOGY
+  AUTO_SHAP Text 39       ( 9.30, 7.20)  2.95x 0.20  明德 · 求是 · 拓新 · 笃行
+  AUTO_SHAP Text 40       (12.45, 7.19)  0.35x 0.20  02
+
+===== SLIDE 3 (BLANK_WHITE) =====
+  PICTURE ( Image 0       ( 0.58, 0.19)  0.70x 0.70  <IMG image/png>
+  AUTO_SHAP Text 22       ( 1.40, 0.20)  3.30x 0.39  河南工业大学
+  AUTO_SHAP Text 23       ( 1.42, 0.62)  3.60x 0.19  HENAN UNIVERSITY OF TECHNOLOGY
+  AUTO_SHAP Text 25       (10.83, 0.47)  2.00x 0.30  明德  求是  拓新  笃行
+  AUTO_SHAP Text 27       ( 0.66, 1.28) 11.50x 0.53  目录  CONTENTS
+  AUTO_SHAP Text 33       ( 0.60, 7.21)  4.50x 0.18  HENAN UNIVERSITY OF TECHNOLOGY
+  AUTO_SHAP Text 34       ( 9.30, 7.20)  2.95x 0.20  明德 · 求是 · 拓新 · 笃行
+  AUTO_SHAP Text 35       (12.45, 7.19)  0.35x 0.20  03
+  AUTO_SHAP Text 37       ( 0.82, 2.91)  1.70x 0.75  01
+  AUTO_SHAP Text 40       ( 0.91, 4.37)  0.52x 0.25  ▤
+  AUTO_SHAP Text 41       ( 0.82, 5.14)  1.98x 0.38  研究背景
+  AUTO_SHAP Text 42       ( 0.77, 5.63)  2.08x 0.26  BACKGROUND
+  AUTO_SHAP Text 44       ( 3.35, 2.91)  1.70x 0.75  02
+  AUTO_SHAP Text 47       ( 3.44, 4.37)  0.52x 0.25  ⚙
+  AUTO_SHAP Text 48       ( 3.35, 5.14)  1.98x 0.38  研究方法
+  AUTO_SHAP Text 49       ( 3.30, 5.63)  2.08x 0.26  METHODOLOGY
+  AUTO_SHAP Text 51       ( 5.88, 2.91)  1.70x 0.75  03
+  AUTO_SHAP Text 54       ( 5.97, 4.37)  0.52x 0.25  ▥
+  AUTO_SHAP Text 55       ( 5.88, 5.14)  1.98x 0.38  实验结果
+  AUTO_SHAP Text 56       ( 5.83, 5.63)  2.08x 0.26  RESULTS
+  AUTO_SHAP Text 58       ( 8.41, 2.91)  1.70x 0.75  04
+  AUTO_SHAP Text 61       ( 8.50, 4.37)  0.52x 0.25  ✓
+  AUTO_SHAP Text 62       ( 8.41, 5.14)  1.98x 0.38  结论与展望
+  AUTO_SHAP Text 63       ( 8.36, 5.63)  2.08x 0.26  CONCLUSIONS
+  AUTO_SHAP Text 65       (10.94, 2.91)  1.70x 0.75  05
+  AUTO_SHAP Text 68       (11.03, 4.37)  0.52x 0.25  ★
+  AUTO_SHAP Text 69       (10.94, 5.14)  1.98x 0.38  致谢
+  AUTO_SHAP Text 70       (10.89, 5.63)  2.08x 0.26  THANKS
+
+===== SLIDE 4 (BLANK_WHITE) =====
+  PICTURE ( Image 0       ( 0.58, 0.19)  0.70x 0.70  <IMG image/png>
+  AUTO_SHAP Text 22       ( 1.40, 0.20)  3.30x 0.39  河南工业大学
+  AUTO_SHAP Text 23       ( 1.42, 0.62)  3.60x 0.19  HENAN UNIVERSITY OF TECHNOLOGY
+  AUTO_SHAP Text 25       (10.83, 0.47)  2.00x 0.30  明德  求是  拓新  笃行
+  PICTURE ( Image 1       (10.05, 1.40)  2.80x 2.80  <IMG image/png>
+  PICTURE ( Image 2       ( 0.00, 4.78) 13.33x 2.40  <IMG image/png>
+  AUTO_SHAP Text 30       ( 0.75, 1.77)  2.80x 2.20  01
+  AUTO_SHAP Text 31       ( 3.90, 2.12)  7.20x 0.91  研究背景
+  AUTO_SHAP Text 34       ( 3.93, 3.47)  7.10x 0.44  Research Background
+
+===== SLIDE 5 (BLANK_WHITE) =====
+  PICTURE ( Image 0       ( 0.58, 0.19)  0.70x 0.70  <IMG image/png>
+  AUTO_SHAP Text 22       ( 1.40, 0.20)  3.30x 0.39  河南工业大学
+  AUTO_SHAP Text 23       ( 1.42, 0.62)  3.60x 0.19  HENAN UNIVERSITY OF TECHNOLOGY
+  AUTO_SHAP Text 25       (10.83, 0.47)  2.00x 0.30  明德  求是  拓新  笃行
+  AUTO_SHAP Text 27       ( 0.66, 1.28) 11.50x 0.53  研究背景与问题定义
+  AUTO_SHAP Text 30       ( 0.67, 2.01) 10.80x 0.30  Context · Motivation · Challenge
+  AUTO_SHAP Text 34       ( 0.60, 7.21)  4.50x 0.18  HENAN UNIVERSITY OF TECHNOLOGY
+  AUTO_SHAP Text 35       ( 9.30, 7.20)  2.95x 0.20  明德 · 求是 · 拓新 · 笃行
+  AUTO_SHAP Text 36       (12.45, 7.19)  0.35x 0.20  05
+  AUTO_SHAP Text 38       ( 0.83, 2.69)  0.37x 0.18  01
+  AUTO_SHAP Text 39       ( 1.49, 2.52)  4.85x 0.31  研究背景
+  AUTO_SHAP Text 40       ( 1.49, 2.90)  4.85x 0.42  介绍研究领域的发展趋势、研究对象及实际应用需求。
+  AUTO_SHAP Text 43       ( 0.83, 3.73)  0.37x 0.18  02
+  AUTO_SHAP Text 44       ( 1.49, 3.56)  4.85x 0.31  现有问题
+  AUTO_SHAP Text 45       ( 1.49, 3.94)  4.85x 0.42  简述传统方法的不足、局限性和待解决难点。
+  AUTO_SHAP Text 48       ( 0.83, 4.77)  0.37x 0.18  03
+  AUTO_SHAP Text 49       ( 1.49, 4.60)  4.85x 0.31  研究价值
+  AUTO_SHAP Text 50       ( 1.49, 4.98)  4.85x 0.42  说明课题的理论意义、工程意义或实际应用价值。
+  AUTO_SHAP Text 53       ( 0.83, 5.81)  0.37x 0.18  04
+  AUTO_SHAP Text 54       ( 1.49, 5.64)  4.85x 0.31  核心目标
+  AUTO_SHAP Text 55       ( 1.49, 6.02)  4.85x 0.42  提炼本研究拟解决的关键科学问题。
+  PICTURE ( Image 1       ( 7.25, 2.60)  5.22x 2.45  <IMG image/png>
+  AUTO_SHAP Text 58       ( 7.42, 5.17)  4.95x 0.33  河南工业大学 · 校园建筑
+  AUTO_SHAP Text 59       ( 7.42, 5.60)  4.95x 0.36  图片可替换为研究背景示意图 / 系统模型 / 实际应用场景
+
+===== SLIDE 6 (BLANK_WHITE) =====
+  PICTURE ( Image 0       ( 0.58, 0.19)  0.70x 0.70  <IMG image/png>
+  AUTO_SHAP Text 22       ( 1.40, 0.20)  3.30x 0.39  河南工业大学
+  AUTO_SHAP Text 23       ( 1.42, 0.62)  3.60x 0.19  HENAN UNIVERSITY OF TECHNOLOGY
+  AUTO_SHAP Text 25       (10.83, 0.47)  2.00x 0.30  明德  求是  拓新  笃行
+  AUTO_SHAP Text 27       ( 0.66, 1.28) 11.50x 0.53  研究动机与核心问题
+  AUTO_SHAP Text 30       ( 0.67, 2.01) 10.80x 0.30  Problem statement and research objectives
+  AUTO_SHAP Text 34       ( 0.60, 7.21)  4.50x 0.18  HENAN UNIVERSITY OF TECHNOLOGY
+  AUTO_SHAP Text 35       ( 9.30, 7.20)  2.95x 0.20  明德 · 求是 · 拓新 · 笃行
+  AUTO_SHAP Text 36       (12.45, 7.19)  0.35x 0.20  06
+  AUTO_SHAP Text 39       ( 0.96, 3.08)  0.56x 0.18  01
+  AUTO_SHAP Text 40       ( 1.70, 2.85)  4.60x 0.40  问题一：研究现状
+  AUTO_SHAP Text 42       ( 1.70, 3.56)  4.53x 0.21  用简要文字说明当前研究现状及待改进之处。
+  AUTO_SHAP Text 45       ( 7.07, 3.08)  0.56x 0.18  02
+  AUTO_SHAP Text 46       ( 7.81, 2.85)  4.60x 0.40  问题二：核心挑战
+  AUTO_SHAP Text 48       ( 7.81, 3.56)  4.53x 0.21  说明制约性能、复杂度或系统可实现性的关键因素。
+  AUTO_SHAP Text 51       ( 0.96, 4.69)  0.56x 0.18  03
+  AUTO_SHAP Text 52       ( 1.70, 4.46)  4.60x 0.40  研究目标：预期成果
+  AUTO_SHAP Text 54       ( 1.70, 5.17)  4.53x 0.21  明确性能指标、可验证创新点和预期达到的目标。
+  AUTO_SHAP Text 57       ( 7.07, 4.69)  0.56x 0.18  04
+  AUTO_SHAP Text 58       ( 7.81, 4.46)  4.60x 0.40  研究思路：主要方案
+  AUTO_SHAP Text 60       ( 7.81, 5.17)  4.53x 0.21  概述解决思路，并为后续方法章节建立逻辑关系。
+  AUTO_SHAP Text 61       ( 0.75, 6.42) 10.00x 0.30  提示：所有卡片标题、编号和描述均可编辑
+
+===== SLIDE 7 (BLANK_WHITE) =====
+  PICTURE ( Image 0       ( 0.58, 0.19)  0.70x 0.70  <IMG image/png>
+  AUTO_SHAP Text 22       ( 1.40, 0.20)  3.30x 0.39  河南工业大学
+  AUTO_SHAP Text 23       ( 1.42, 0.62)  3.60x 0.19  HENAN UNIVERSITY OF TECHNOLOGY
+  AUTO_SHAP Text 25       (10.83, 0.47)  2.00x 0.30  明德  求是  拓新  笃行
+  PICTURE ( Image 1       (10.05, 1.40)  2.80x 2.80  <IMG image/png>
+  PICTURE ( Image 2       ( 0.00, 4.78) 13.33x 2.40  <IMG image/png>
+  AUTO_SHAP Text 30       ( 0.75, 1.77)  2.80x 2.20  02
+  AUTO_SHAP Text 31       ( 3.90, 2.12)  7.20x 0.91  研究方法
+  AUTO_SHAP Text 34       ( 3.93, 3.47)  7.10x 0.44  Research Methodology
+
+===== SLIDE 8 (BLANK_WHITE) =====
+  PICTURE ( Image 0       ( 0.58, 0.19)  0.70x 0.70  <IMG image/png>
+  AUTO_SHAP Text 22       ( 1.40, 0.20)  3.30x 0.39  河南工业大学
+  AUTO_SHAP Text 23       ( 1.42, 0.62)  3.60x 0.19  HENAN UNIVERSITY OF TECHNOLOGY
+  AUTO_SHAP Text 25       (10.83, 0.47)  2.00x 0.30  明德  求是  拓新  笃行
+  AUTO_SHAP Text 27       ( 0.66, 1.28) 11.50x 0.53  技术路线与方法框架
+  AUTO_SHAP Text 30       ( 0.67, 2.01) 10.80x 0.30  Editable research workflow
+  AUTO_SHAP Text 34       ( 0.60, 7.21)  4.50x 0.18  HENAN UNIVERSITY OF TECHNOLOGY
+  AUTO_SHAP Text 35       ( 9.30, 7.20)  2.95x 0.20  明德 · 求是 · 拓新 · 笃行
+  AUTO_SHAP Text 36       (12.45, 7.19)  0.35x 0.20  08
+  AUTO_SHAP Text 39       ( 1.53, 3.18)  0.60x 0.22  01
+  AUTO_SHAP Text 40       ( 0.73, 3.90)  2.25x 0.40  输入数据
+  AUTO_SHAP Text 41       ( 0.72, 4.41)  2.23x 0.27  观测 / 先验
+  AUTO_SHAP Text 45       ( 4.75, 3.18)  0.60x 0.22  02
+  AUTO_SHAP Text 46       ( 3.95, 3.90)  2.25x 0.40  预处理
+  AUTO_SHAP Text 47       ( 3.94, 4.41)  2.23x 0.27  变换 / 归一化
+  AUTO_SHAP Text 51       ( 7.97, 3.18)  0.60x 0.22  03
+  AUTO_SHAP Text 52       ( 7.17, 3.90)  2.25x 0.40  核心算法
+  AUTO_SHAP Text 53       ( 7.16, 4.41)  2.23x 0.27  推断 / 优化
+  AUTO_SHAP Text 57       (11.19, 3.18)  0.60x 0.22  04
+  AUTO_SHAP Text 58       (10.39, 3.90)  2.25x 0.40  输出结果
+  AUTO_SHAP Text 59       (10.38, 4.41)  2.23x 0.27  估计 / 检测
+  AUTO_SHAP Text 61       ( 1.02, 5.69) 11.24x 0.31  核心说明：可拖动模块、更换步骤、增删箭头，直接在页面中搭建实际技术路线。
+
+===== SLIDE 9 (BLANK_WHITE) =====
+  PICTURE ( Image 0       ( 0.58, 0.19)  0.70x 0.70  <IMG image/png>
+  AUTO_SHAP Text 22       ( 1.40, 0.20)  3.30x 0.39  河南工业大学
+  AUTO_SHAP Text 23       ( 1.42, 0.62)  3.60x 0.19  HENAN UNIVERSITY OF TECHNOLOGY
+  AUTO_SHAP Text 25       (10.83, 0.47)  2.00x 0.30  明德  求是  拓新  笃行
+  AUTO_SHAP Text 27       ( 0.66, 1.28) 11.50x 0.53  核心方法与数学模型
+  AUTO_SHAP Text 30       ( 0.67, 2.01) 10.80x 0.30  Mathematical model · Algorithm
+  AUTO_SHAP Text 34       ( 0.60, 7.21)  4.50x 0.18  HENAN UNIVERSITY OF TECHNOLOGY
+  AUTO_SHAP Text 35       ( 9.30, 7.20)  2.95x 0.20  明德 · 求是 · 拓新 · 笃行
+  AUTO_SHAP Text 36       (12.45, 7.19)  0.35x 0.20  09
+  AUTO_SHAP Text 38       ( 0.99, 2.79)  4.40x 0.42  问题建模
+  AUTO_SHAP Text 40       ( 0.99, 3.54)  6.79x 0.40  在此阐述数学模型、关键假设与符号定义。
+  AUTO_SHAP Text 42       ( 1.35, 4.49)  5.95x 0.49  y = Ax + n
+  AUTO_SHAP Text 43       ( 0.99, 5.61)  6.65x 0.40  公式为可编辑文本；复杂公式可使用 PowerPoint「插入 → 公式」替换。
+  AUTO_SHAP Text 45       ( 8.68, 2.79)  3.50x 0.41  符号说明
+  AUTO_SHAP Text 47       ( 8.73, 3.61)  0.17x 0.13  y
+  AUTO_SHAP Text 48       ( 9.19, 3.47)  2.65x 0.43  观测向量
+  AUTO_SHAP Text 50       ( 8.73, 4.24)  0.17x 0.13  A
+  AUTO_SHAP Text 51       ( 9.19, 4.10)  2.65x 0.43  系统矩阵
+  AUTO_SHAP Text 53       ( 8.73, 4.87)  0.17x 0.13  x
+  AUTO_SHAP Text 54       ( 9.19, 4.73)  2.65x 0.43  待估计参数
+  AUTO_SHAP Text 56       ( 8.73, 5.50)  0.17x 0.13  n
+  AUTO_SHAP Text 57       ( 9.19, 5.36)  2.65x 0.43  观测噪声
+
+===== SLIDE 10 (BLANK_WHITE) =====
+  PICTURE ( Image 0       ( 0.58, 0.19)  0.70x 0.70  <IMG image/png>
+  AUTO_SHAP Text 22       ( 1.40, 0.20)  3.30x 0.39  河南工业大学
+  AUTO_SHAP Text 23       ( 1.42, 0.62)  3.60x 0.19  HENAN UNIVERSITY OF TECHNOLOGY
+  AUTO_SHAP Text 25       (10.83, 0.47)  2.00x 0.30  明德  求是  拓新  笃行
+  AUTO_SHAP Text 27       ( 0.66, 1.28) 11.50x 0.53  算法流程与实现步骤
+  AUTO_SHAP Text 30       ( 0.67, 2.01) 10.80x 0.30  Editable algorithm procedure
+  AUTO_SHAP Text 34       ( 0.60, 7.21)  4.50x 0.18  HENAN UNIVERSITY OF TECHNOLOGY
+  AUTO_SHAP Text 35       ( 9.30, 7.20)  2.95x 0.20  明德 · 求是 · 拓新 · 笃行
+  AUTO_SHAP Text 36       (12.45, 7.19)  0.35x 0.20  10
+  AUTO_SHAP Text 39       ( 1.27, 2.56)  0.35x 0.16  01
+  AUTO_SHAP Text 40       ( 1.93, 2.48)  2.05x 0.34  初始化
+  AUTO_SHAP Text 41       ( 4.05, 2.48)  5.95x 0.32  输入数据、参数初始化
+  AUTO_SHAP Text 45       ( 1.27, 3.52)  0.35x 0.16  02
+  AUTO_SHAP Text 46       ( 1.93, 3.43)  2.05x 0.34  迭代更新
+  AUTO_SHAP Text 47       ( 4.05, 3.43)  5.95x 0.32  按照算法更新关键变量
+  AUTO_SHAP Text 51       ( 1.27, 4.46)  0.35x 0.16  03
+  AUTO_SHAP Text 52       ( 1.93, 4.38)  2.05x 0.34  收敛判定
+  AUTO_SHAP Text 53       ( 4.05, 4.38)  5.95x 0.32  判断是否满足停止准则
+  AUTO_SHAP Text 57       ( 1.27, 5.42)  0.35x 0.16  04
+  AUTO_SHAP Text 58       ( 1.93, 5.33)  2.05x 0.34  输出结果
+  AUTO_SHAP Text 59       ( 4.05, 5.33)  5.95x 0.32  输出最终估计与相关指标
+  AUTO_SHAP Text 61       (11.33, 3.40)  0.90x 1.02  可编辑 | 流程图
+  AUTO_SHAP Text 62       ( 1.05, 6.42) 11.00x 0.32  需要增加步骤时，复制现有模块即可。
+
+===== SLIDE 11 (BLANK_WHITE) =====
+  PICTURE ( Image 0       ( 0.58, 0.19)  0.70x 0.70  <IMG image/png>
+  AUTO_SHAP Text 22       ( 1.40, 0.20)  3.30x 0.39  河南工业大学
+  AUTO_SHAP Text 23       ( 1.42, 0.62)  3.60x 0.19  HENAN UNIVERSITY OF TECHNOLOGY
+  AUTO_SHAP Text 25       (10.83, 0.47)  2.00x 0.30  明德  求是  拓新  笃行
+  AUTO_SHAP Text 27       ( 0.66, 1.28) 11.50x 0.53  实验配置与参数设置
+  AUTO_SHAP Text 30       ( 0.67, 2.01) 10.80x 0.30  Experimental setup · Parameters
+  AUTO_SHAP Text 34       ( 0.60, 7.21)  4.50x 0.18  HENAN UNIVERSITY OF TECHNOLOGY
+  AUTO_SHAP Text 35       ( 9.30, 7.20)  2.95x 0.20  明德 · 求是 · 拓新 · 笃行
+  AUTO_SHAP Text 36       (12.45, 7.19)  0.35x 0.20  11
+  TABLE (19 Table 0       ( 0.72, 2.64)  8.55x 3.65  
+  AUTO_SHAP Text 38       ( 0.92, 2.79)  1.50x 0.24  参数
+  AUTO_SHAP Text 39       ( 3.05, 2.79)  0.75x 0.24  符号
+  AUTO_SHAP Text 40       ( 4.05, 2.79)  1.75x 0.24  设置 / 取值
+  AUTO_SHAP Text 41       ( 6.50, 2.79)  1.20x 0.24  说明
+  AUTO_SHAP Text 43       ( 9.99, 2.94)  2.25x 0.44  实验说明
+  AUTO_SHAP Text 45       ( 9.98, 3.79)  2.26x 2.03  说明实验平台、环境、评价指标、重复实验次数等。 |  | 表格行列、文字与样式均可在 PowerPoint 中编辑。
+
+===== SLIDE 12 (BLANK_WHITE) =====
+  PICTURE ( Image 0       ( 0.58, 0.19)  0.70x 0.70  <IMG image/png>
+  AUTO_SHAP Text 22       ( 1.40, 0.20)  3.30x 0.39  河南工业大学
+  AUTO_SHAP Text 23       ( 1.42, 0.62)  3.60x 0.19  HENAN UNIVERSITY OF TECHNOLOGY
+  AUTO_SHAP Text 25       (10.83, 0.47)  2.00x 0.30  明德  求是  拓新  笃行
+  PICTURE ( Image 1       (10.05, 1.40)  2.80x 2.80  <IMG image/png>
+  PICTURE ( Image 2       ( 0.00, 4.78) 13.33x 2.40  <IMG image/png>
+  AUTO_SHAP Text 30       ( 0.75, 1.77)  2.80x 2.20  03
+  AUTO_SHAP Text 31       ( 3.90, 2.12)  7.20x 0.91  实验结果
+  AUTO_SHAP Text 34       ( 3.93, 3.47)  7.10x 0.44  Experimental Results
+
+===== SLIDE 13 (BLANK_WHITE) =====
+  PICTURE ( Image 0       ( 0.58, 0.19)  0.70x 0.70  <IMG image/png>
+  AUTO_SHAP Text 22       ( 1.40, 0.20)  3.30x 0.39  河南工业大学
+  AUTO_SHAP Text 23       ( 1.42, 0.62)  3.60x 0.19  HENAN UNIVERSITY OF TECHNOLOGY
+  AUTO_SHAP Text 25       (10.83, 0.47)  2.00x 0.30  明德  求是  拓新  笃行
+  AUTO_SHAP Text 27       ( 0.66, 1.28) 11.50x 0.53  实验结果：性能趋势
+  AUTO_SHAP Text 30       ( 0.67, 2.01) 10.80x 0.30  Editable line chart · Example data
+  AUTO_SHAP Text 34       ( 0.60, 7.21)  4.50x 0.18  HENAN UNIVERSITY OF TECHNOLOGY
+  AUTO_SHAP Text 35       ( 9.30, 7.20)  2.95x 0.20  明德 · 求是 · 拓新 · 笃行
+  AUTO_SHAP Text 36       (12.45, 7.19)  0.35x 0.20  13
+  CHART (3) Chart 0       ( 0.98, 2.89)  8.03x 3.25  
+  AUTO_SHAP Text 39       ( 9.89, 2.90)  2.46x 0.37  分析要点
+  AUTO_SHAP Text 41       (10.19, 3.52)  2.12x 0.36  替换为真实实验数据
+  AUTO_SHAP Text 43       (10.19, 4.01)  2.12x 0.36  标注主要变化趋势
+  AUTO_SHAP Text 45       (10.19, 4.50)  2.12x 0.36  突出不同方法的差异
+  AUTO_SHAP Text 47       (10.19, 4.99)  2.12x 0.36  简述结果意义
+  AUTO_SHAP Text 48       ( 0.77, 6.64)  9.70x 0.25  数据仅作占位演示；双击图表可编辑数据。
+
+===== SLIDE 14 (BLANK_WHITE) =====
+  PICTURE ( Image 0       ( 0.58, 0.19)  0.70x 0.70  <IMG image/png>
+  AUTO_SHAP Text 22       ( 1.40, 0.20)  3.30x 0.39  河南工业大学
+  AUTO_SHAP Text 23       ( 1.42, 0.62)  3.60x 0.19  HENAN UNIVERSITY OF TECHNOLOGY
+  AUTO_SHAP Text 25       (10.83, 0.47)  2.00x 0.30  明德  求是  拓新  笃行
+  AUTO_SHAP Text 27       ( 0.66, 1.28) 11.50x 0.53  实验结果：对比分析
+  AUTO_SHAP Text 30       ( 0.67, 2.01) 10.80x 0.30  Editable column chart and numerical table
+  AUTO_SHAP Text 34       ( 0.60, 7.21)  4.50x 0.18  HENAN UNIVERSITY OF TECHNOLOGY
+  AUTO_SHAP Text 35       ( 9.30, 7.20)  2.95x 0.20  明德 · 求是 · 拓新 · 笃行
+  AUTO_SHAP Text 36       (12.45, 7.19)  0.35x 0.20  14
+  AUTO_SHAP Text 38       ( 0.99, 2.77)  4.40x 0.34  关键指标对比
+  CHART (3) Chart 0       ( 0.96, 3.19)  5.50x 2.92  
+  AUTO_SHAP Text 40       ( 7.35, 2.77)  4.50x 0.34  指标统计表
+  TABLE (19 Table 0       ( 7.37, 3.32)  4.89x 2.18  
+  AUTO_SHAP Text 41       ( 7.35, 5.77)  4.90x 0.27  表中示例值仅用于展示版式，请替换。
+
+===== SLIDE 15 (BLANK_WHITE) =====
+  PICTURE ( Image 0       ( 0.58, 0.19)  0.70x 0.70  <IMG image/png>
+  AUTO_SHAP Text 22       ( 1.40, 0.20)  3.30x 0.39  河南工业大学
+  AUTO_SHAP Text 23       ( 1.42, 0.62)  3.60x 0.19  HENAN UNIVERSITY OF TECHNOLOGY
+  AUTO_SHAP Text 25       (10.83, 0.47)  2.00x 0.30  明德  求是  拓新  笃行
+  AUTO_SHAP Text 27       ( 0.66, 1.28) 11.50x 0.53  实验结果与分析结论
+  AUTO_SHAP Text 30       ( 0.67, 2.01) 10.80x 0.30  Summary of the key experimental findings
+  AUTO_SHAP Text 34       ( 0.60, 7.21)  4.50x 0.18  HENAN UNIVERSITY OF TECHNOLOGY
+  AUTO_SHAP Text 35       ( 9.30, 7.20)  2.95x 0.20  明德 · 求是 · 拓新 · 笃行
+  AUTO_SHAP Text 36       (12.45, 7.19)  0.35x 0.20  15
+  AUTO_SHAP Text 39       ( 0.98, 3.00)  0.56x 0.18  01
+  AUTO_SHAP Text 40       ( 1.72, 2.77)  2.71x 0.40  性能趋势
+  AUTO_SHAP Text 42       ( 1.72, 3.48)  2.64x 1.05  在此填写整体实验表现及主要趋势。
+  AUTO_SHAP Text 45       ( 5.21, 3.00)  0.56x 0.18  02
+  AUTO_SHAP Text 46       ( 5.95, 2.77)  2.71x 0.40  对比优势
+  AUTO_SHAP Text 48       ( 5.95, 3.48)  2.64x 1.05  对照基准算法或已有方案，说明差异。
+  AUTO_SHAP Text 51       ( 9.44, 3.00)  0.56x 0.18  03
+  AUTO_SHAP Text 52       (10.18, 2.77)  2.71x 0.40  原因分析
+  AUTO_SHAP Text 54       (10.18, 3.48)  2.64x 1.05  结合方法机理，解释性能变化原因。
+  AUTO_SHAP Text 56       ( 1.04, 5.31)  2.45x 0.36  本页一句话结论
+  AUTO_SHAP Text 58       ( 3.87, 5.29)  8.83x 0.65  在这里写下最重要的实验发现和结论，以便评委快速理解研究价值。
+
+===== SLIDE 16 (BLANK_WHITE) =====
+  PICTURE ( Image 0       ( 0.58, 0.19)  0.70x 0.70  <IMG image/png>
+  AUTO_SHAP Text 22       ( 1.40, 0.20)  3.30x 0.39  河南工业大学
+  AUTO_SHAP Text 23       ( 1.42, 0.62)  3.60x 0.19  HENAN UNIVERSITY OF TECHNOLOGY
+  AUTO_SHAP Text 25       (10.83, 0.47)  2.00x 0.30  明德  求是  拓新  笃行
+  PICTURE ( Image 1       (10.05, 1.40)  2.80x 2.80  <IMG image/png>
+  PICTURE ( Image 2       ( 0.00, 4.78) 13.33x 2.40  <IMG image/png>
+  AUTO_SHAP Text 30       ( 0.75, 1.77)  2.80x 2.20  04
+  AUTO_SHAP Text 31       ( 3.90, 2.12)  7.20x 0.91  结论与展望
+  AUTO_SHAP Text 34       ( 3.93, 3.47)  7.10x 0.44  Conclusions & Future Work
+
+===== SLIDE 17 (BLANK_WHITE) =====
+  PICTURE ( Image 0       ( 0.58, 0.19)  0.70x 0.70  <IMG image/png>
+  AUTO_SHAP Text 22       ( 1.40, 0.20)  3.30x 0.39  河南工业大学
+  AUTO_SHAP Text 23       ( 1.42, 0.62)  3.60x 0.19  HENAN UNIVERSITY OF TECHNOLOGY
+  AUTO_SHAP Text 25       (10.83, 0.47)  2.00x 0.30  明德  求是  拓新  笃行
+  AUTO_SHAP Text 27       ( 0.66, 1.28) 11.50x 0.53  研究结论与未来展望
+  AUTO_SHAP Text 30       ( 0.67, 2.01) 10.80x 0.30  Conclusions · Future work
+  AUTO_SHAP Text 34       ( 0.60, 7.21)  4.50x 0.18  HENAN UNIVERSITY OF TECHNOLOGY
+  AUTO_SHAP Text 35       ( 9.30, 7.20)  2.95x 0.20  明德 · 求是 · 拓新 · 笃行
+  AUTO_SHAP Text 36       (12.45, 7.19)  0.35x 0.20  17
+  AUTO_SHAP Text 38       ( 1.07, 2.84)  5.30x 0.40  主要结论
+  AUTO_SHAP Text 40       ( 1.42, 3.49)  4.91x 0.33  结论一
+  AUTO_SHAP Text 41       ( 1.42, 3.82)  4.95x 0.28  简明概括所提方法或系统实现的核心目标。
+  AUTO_SHAP Text 43       ( 1.42, 4.25)  4.91x 0.33  结论二
+  AUTO_SHAP Text 44       ( 1.42, 4.58)  4.95x 0.28  概述实验验证的关键性能表现。
+  AUTO_SHAP Text 46       ( 1.42, 5.01)  4.91x 0.33  结论三
+  AUTO_SHAP Text 47       ( 1.42, 5.34)  4.95x 0.28  总结可推广的研究贡献及应用价值。
+  AUTO_SHAP Text 49       ( 7.40, 2.84)  4.90x 0.40  未来工作
+  AUTO_SHAP Text 51       ( 7.55, 3.69)  0.15x 0.16  1
+  AUTO_SHAP Text 52       ( 8.02, 3.51)  1.42x 0.29  阶段一
+  AUTO_SHAP Text 53       ( 8.02, 3.82)  4.11x 0.32  进一步优化算法与系统参数
+  AUTO_SHAP Text 56       ( 7.55, 4.44)  0.15x 0.16  2
+  AUTO_SHAP Text 57       ( 8.02, 4.26)  1.42x 0.29  阶段二
+  AUTO_SHAP Text 58       ( 8.02, 4.57)  4.11x 0.32  拓展不同场景或数据条件
+  AUTO_SHAP Text 61       ( 7.55, 5.19)  0.15x 0.16  3
+  AUTO_SHAP Text 62       ( 8.02, 5.01)  1.42x 0.29  阶段三
+  AUTO_SHAP Text 63       ( 8.02, 5.32)  4.11x 0.32  开展更充分的验证与应用
+
+===== SLIDE 18 (BLANK_WHITE) =====
+  PICTURE ( Image 0       ( 0.58, 0.19)  0.70x 0.70  <IMG image/png>
+  AUTO_SHAP Text 22       ( 1.40, 0.20)  3.30x 0.39  河南工业大学
+  AUTO_SHAP Text 23       ( 1.42, 0.62)  3.60x 0.19  HENAN UNIVERSITY OF TECHNOLOGY
+  AUTO_SHAP Text 25       (10.83, 0.47)  2.00x 0.30  明德  求是  拓新  笃行
+  AUTO_SHAP Text 27       ( 0.66, 1.28) 11.50x 0.53  参考文献 / 致谢
+  AUTO_SHAP Text 30       ( 0.67, 2.01) 10.80x 0.30  References and acknowledgements
+  AUTO_SHAP Text 34       ( 0.60, 7.21)  4.50x 0.18  HENAN UNIVERSITY OF TECHNOLOGY
+  AUTO_SHAP Text 35       ( 9.30, 7.20)  2.95x 0.20  明德 · 求是 · 拓新 · 笃行
+  AUTO_SHAP Text 36       (12.45, 7.19)  0.35x 0.20  18
+  AUTO_SHAP Text 37       ( 0.91, 2.58)  5.35x 0.43  参考文献
+  AUTO_SHAP Text 38       ( 0.93, 3.12) 11.40x 0.39  [1] 作者. 论文题目[J]. 期刊名称, 年份, 卷(期): 页码.
+  AUTO_SHAP Text 39       ( 0.93, 3.67) 11.40x 0.39  [2] 作者. 论文题目[C]//会议名称. 年份: 页码.
+  AUTO_SHAP Text 40       ( 0.93, 4.22) 11.40x 0.39  [3] Author. Paper title[J]. Journal Name, Year, Volume(Issue
+  AUTO_SHAP Text 41       ( 0.93, 4.77) 11.40x 0.39  [4] 可按 IEEE / GB/T 7714 格式替换为真实文献。
+  AUTO_SHAP Text 43       ( 0.93, 5.78) 11.30x 0.43  致谢：感谢导师、团队成员及相关项目支持。
+
+===== SLIDE 19 (BLANK_WHITE) =====
+  PICTURE ( Image 0       ( 0.58, 0.19)  0.70x 0.70  <IMG image/png>
+  AUTO_SHAP Text 22       ( 1.40, 0.20)  3.30x 0.39  河南工业大学
+  AUTO_SHAP Text 23       ( 1.42, 0.62)  3.60x 0.19  HENAN UNIVERSITY OF TECHNOLOGY
+  AUTO_SHAP Text 25       (10.83, 0.47)  2.00x 0.30  明德  求是  拓新  笃行
+  PICTURE ( Image 1       (10.19, 1.10)  2.90x 2.90  <IMG image/png>
+  AUTO_SHAP Text 27       ( 0.84, 2.00)  9.65x 0.98  谢谢聆听
+  AUTO_SHAP Text 30       ( 0.88, 3.45)  9.80x 0.56  Thanks for Your Attention
+  PICTURE ( Image 2       ( 0.00, 4.78) 13.33x 2.40  <IMG image/png>
+  AUTO_SHAP Text 34       ( 0.56, 7.21)  6.00x 0.18  HENAN UNIVERSITY OF TECHNOLOGY
+

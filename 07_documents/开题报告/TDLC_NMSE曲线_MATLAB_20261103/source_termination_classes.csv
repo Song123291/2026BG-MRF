@@ -1,0 +1,38 @@
+arm,class,count,note
+UAMP_BG_EMV,MAXITER,6930,stop reason
+UAMP_BG_EMV,numeric_failure,0,a raised error or a non-finite estimate
+UAMP_BG_EMV,finite_severe_NMSE_gt_10,0,a finite but very large error
+UAMP_BG_EMV,budget_exhausted,6930,the outer budget of 30 was used up
+UAMP_BG_EMV,tolerance_stop,0,the arm stopped on its own tolerance
+UAMP_BG_EMV,bp_not_converged,0,the inner BP did not report convergence
+UAMP_MRF_EMV,MAXITER,6930,stop reason
+UAMP_MRF_EMV,numeric_failure,0,a raised error or a non-finite estimate
+UAMP_MRF_EMV,finite_severe_NMSE_gt_10,0,a finite but very large error
+UAMP_MRF_EMV,budget_exhausted,6930,the outer budget of 30 was used up
+UAMP_MRF_EMV,tolerance_stop,0,the arm stopped on its own tolerance
+UAMP_MRF_EMV,bp_not_converged,0,the inner BP did not report convergence
+GMD_GAMP_SBL,maxiter,3603,stop reason
+GMD_GAMP_SBL,tol,3327,stop reason
+GMD_GAMP_SBL,numeric_failure,0,a raised error or a non-finite estimate
+GMD_GAMP_SBL,finite_severe_NMSE_gt_10,0,a finite but very large error
+GMD_GAMP_SBL,budget_exhausted,3603,the outer budget of 30 was used up
+GMD_GAMP_SBL,tolerance_stop,3327,the arm stopped on its own tolerance
+GMD_GAMP_SBL,bp_not_converged,NaN,not applicable: this arm has no inner BP
+UAMP_PCPRIOR,fixed-budget-end,6930,stop reason
+UAMP_PCPRIOR,numeric_failure,0,a raised error or a non-finite estimate
+UAMP_PCPRIOR,finite_severe_NMSE_gt_10,0,a finite but very large error
+UAMP_PCPRIOR,budget_exhausted,6930,the outer budget of 30 was used up
+UAMP_PCPRIOR,tolerance_stop,0,the arm stopped on its own tolerance
+UAMP_PCPRIOR,bp_not_converged,NaN,not applicable: this arm has no inner BP
+UAMP_HBPRIOR,fixed-budget-end,6930,stop reason
+UAMP_HBPRIOR,numeric_failure,0,a raised error or a non-finite estimate
+UAMP_HBPRIOR,finite_severe_NMSE_gt_10,2310,a finite but very large error
+UAMP_HBPRIOR,budget_exhausted,6930,the outer budget of 30 was used up
+UAMP_HBPRIOR,tolerance_stop,0,the arm stopped on its own tolerance
+UAMP_HBPRIOR,bp_not_converged,NaN,not applicable: this arm has no inner BP
+UAMP_NIGPRIOR,fixed-budget-end,6930,stop reason
+UAMP_NIGPRIOR,numeric_failure,0,a raised error or a non-finite estimate
+UAMP_NIGPRIOR,finite_severe_NMSE_gt_10,0,a finite but very large error
+UAMP_NIGPRIOR,budget_exhausted,6930,the outer budget of 30 was used up
+UAMP_NIGPRIOR,tolerance_stop,0,the arm stopped on its own tolerance
+UAMP_NIGPRIOR,bp_not_converged,NaN,not applicable: this arm has no inner BP

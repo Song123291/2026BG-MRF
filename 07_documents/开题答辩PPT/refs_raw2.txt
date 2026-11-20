@@ -1,0 +1,120 @@
+==========================================================================================
+Q[Luo]: Luo UAMP OTFS sparse Bayesian learning channel estimation
+  T: 3D Pattern-Coupled Sparse Bayesian Learning for MIMO-OTFS Channel Estimation
+  A: Dai, Chen, Ai
+  J: ICC 2026 - IEEE International Conference on Communications | 2026 | v None | p 1-6
+  T: Joint multi-domain channel estimation based on sparse Bayesian learning for OTFS system
+  A: Liao, Li
+  J: China Communications | 2023 | v 20 | p 14-23
+  T: A Sparse Bayesian OTFS Channel Estimation Method Based on Gibbs Sampling
+  A: Zhang, Luo, Xie, Liu
+  J: 2025 5th International Conference on Electronic Information Engineering and Computer Science (EIECS) | 2025 | v None | p 448-452
+  T: BEM Based Channel Estimation via Sparse Bayesian Learning for OTFS over Fast Time-Varying Channel
+  A: Zhang, Chen, Feng, Zhou, Yu
+  J: 2024 IEEE 99th Vehicular Technology Conference (VTC2024-Spring) | 2024 | v None | p 01-05
+  T: An OTFS Channel Estimation Scheme Based on Efficient Sparse Bayesian Learning
+  A: Shu, He, Shi, Chen
+  J: 2022 IEEE/CIC International Conference on Communications in China (ICCC) | 2022 | v None | p 150-155
+  T: Channel Estimation for Massive MIMO-OTFS Systems via Sparse Bayesian Learning with 2-D Local Beta Process
+  A: Zhang, Ji, Qiu
+  J: 2022 IEEE Wireless Communications and Networking Conference (WCNC) | 2022 | v None | p 1383-1388
+==========================================================================================
+Q[UAMP]: unified approximate message passing sparse Bayesian learning channel estimation OTFS
+  T: Fast Space-Power-Prior Block Sparse Bayesian Learning via Generalized Approximate Message Passing
+  A: liu, Huang
+  J: ? | 2026 | v None | p None
+  T: Bilinear Vector Approximate Message Passing-Based Off-Grid Channel Estimation for OTFS Systems
+  A: Shi, Fang, Sha
+  J: 2024 IEEE 100th Vehicular Technology Conference (VTC2024-Fall) | 2024 | v None | p 1-6
+  T: Low-Complexity OTFS Channel Estimation via Approximate Orthogonality-Aware Block Sparse Bayesian Learning
+  A: Jiang, Liang, Yuan
+  J: IEEE Wireless Communications Letters | 2026 | v 15 | p 5180-5183
+  T: Sparse Bayesian learning using approximate message passing
+  A: Al-Shoukairi, Rao
+  J: 2014 48th Asilomar Conference on Signals, Systems and Computers | 2014 | v None | p 1957-1961
+  T: Generalized Swept Approximate Message Passing based Kalman Filtering for Dynamic Sparse Bayesian Learning
+  A: Kurisummoottil Thomas, Slock
+  J: 2020 28th European Signal Processing Conference (EUSIPCO) | 2021 | v None | p 2065-2069
+  T: Channel Estimation for OTFS Underwater Acoustic Communications via Vector Approximate Message Passing
+  A: Li, Zhang, Liu, Tao, He
+  J: 2024 OES China Ocean Acoustics (COA) | 2024 | v None | p 1-5
+==========================================================================================
+Q[block]: non-uniform block sparse Bayesian learning OTFS channel estimation
+  T: Low-Complexity OTFS Channel Estimation via Approximate Orthogonality-Aware Block Sparse Bayesian Learning
+  A: Jiang, Liang, Yuan
+  J: IEEE Wireless Communications Letters | 2026 | v 15 | p 5180-5183
+  T: Block Sparse Bayesian Learning-Based Channel Estimation for MIMO-OTFS Systems
+  A: Zhao, Yang, Liu, Guo
+  J: IEEE Communications Letters | 2022 | v 26 | p 892-896
+  T: 3D Pattern-Coupled Sparse Bayesian Learning for MIMO-OTFS Channel Estimation
+  A: Dai, Chen, Ai
+  J: ICC 2026 - IEEE International Conference on Communications | 2026 | v None | p 1-6
+  T: Joint multi-domain channel estimation based on sparse Bayesian learning for OTFS system
+  A: Liao, Li
+  J: China Communications | 2023 | v 20 | p 14-23
+  T: Non-Uniform Block Sparsity Bayesian Channel Estimation for LEO Satellite OTFS Systems With Fractional Doppler Shifts
+  A: Cao, Chen, Yang, Pan, Cang
+  J: IEEE Transactions on Vehicular Technology | 2026 | v None | p 1-6
+  T: BEM Based Channel Estimation via Sparse Bayesian Learning for OTFS over Fast Time-Varying Channel
+  A: Zhang, Chen, Feng, Zhou, Yu
+  J: 2024 IEEE 99th Vehicular Technology Conference (VTC2024-Spring) | 2024 | v None | p 01-05
+==========================================================================================
+Q[squint]: OTFS Doppler squint effect modeling analysis wideband time-varying
+  T: On the Doppler Squint Effect in OTFS Systems Over Doubly-Dispersive Channels: Modeling and Evaluation
+  A: Wang, Shi, Wang, Song
+  J: IEEE Transactions on Wireless Communications | 2023 | v 22 | p 8781-8796
+  T: Fractional Delay and Doppler Estimation for OTFS Systems with Doppler Squint Effect
+  A: Zhang, Cao, Qian, He, Song
+  J: 2025 IEEE Wireless Communications and Networking Conference (WCNC) | 2025 | v None | p 1-6
+  T: Low-Overhead Pilot Pattern and MUSIC-Based Channel Estimation for OTFS Systems with Doppler Squint Effect
+  A: Li, Wang, Wang
+  J: 2024 IEEE/CIC International Conference on Communications in China (ICCC Workshops) | 2024 | v None | p 581-586
+  T: Outage Analysis of Otfs System Over Time-Varying and Block Time-Varyingrician Fading Channels
+  A: SUBRAMANIYAM, Vangara
+  J: ? | 2025 | v None | p None
+  T: Precoding Design for OTFS-MIMO System with Beam Squint Effect
+  A: Hao, Shen, Bu, An
+  J: ? | 2025 | v None | p None
+  T: Frequency-Varying Doppler Shift Effect on Wideband Orthogonal Time-Frequency Space Systems
+  A: Lee, Kim, Joung, Choi
+  J: 2023 International Conference on Electronics, Information, and Communication (ICEIC) | 2023 | v None | p 1-4
+==========================================================================================
+Q[Raviteja MP]: iterative message passing symbol detection OTFS Raviteja
+  T: Message Passing Neural Network-Enhanced Optical OTFS Iterative Symbol Detection
+  A: Liao, Wang, Pei, Song, Dong
+  J: 2024 Asia Communications and Photonics Conference (ACP) and International Conference on Information Photonics and Optical Communications (IPOC) | 2024 | v None | p 1-6
+  T: Alternative threshold-based channel estimation and message-passing-based symbol detection in MIMO-OTFS systems using superimposed pilots
+  A: Ouchikh, Aïssa-El-Bey, Chonavel, Djeddou
+  J: Physical Communication | 2023 | v 59 | p 102091
+  T: A Message Passing-Assisted Iterative Noise Cancellation Method for Clipped OTFS-BFDM Systems
+  A: Wu, Bie, Wen
+  J: Sensors | 2022 | v 22 | p 3937
+  T: Hybrid Message Passing Detection for OTFS Modulation
+  A: Li, Yuan, Li
+  J: 2023 IEEE Wireless Communications and Networking Conference (WCNC) | 2023 | v None | p 1-5
+  T: Hybrid GMM-GS Message Passing Detection for OTFS Modulation
+  A: Fan, Ding, Wang
+  J: 2024 IEEE Wireless Communications and Networking Conference (WCNC) | 2024 | v None | p 01-06
+  T: Vector Approximate Message Passing Based Iterative Receiver for OTFS System
+  A: Wu, Zhang, Ma, Li, Yuan
+  J: 2021 IEEE/CIC International Conference on Communications in China (ICCC Workshops) | 2021 | v None | p 422-426
+==========================================================================================
+Q[nonuniform]: nonuniform block sparse prior Bayesian channel estimation OTFS delay Doppler
+  T: Fractional Delay-Doppler Channel Estimation for OTFS Systems Based on Segmentation Technique and Sparse Bayesian Learning
+  A: Li, Liang, Zhou, Fan
+  J: IEEE Communications Letters | 2025 | v 29 | p 1067-1071
+  T: Block-Sparse Channel Estimation in Multi-Frame RIS-OTFS Systems with Fractional Doppler
+  A: Sheikh, Budhiraja
+  J: 2024 IEEE Globecom Workshops (GC Wkshps) | 2024 | v None | p 1-6
+  T: Delay‐Doppler Channel Estimation
+  A: 
+  J: OTFS Modulation ‐ Theory and Applications | 2024 | v None | p 207-232
+  T: Fractional Delay-Doppler Channel Estimation in OTFS with Sparse Superimposed Pilots using RNNs
+  A: Rao Mattu, Chockalingam
+  J: 2023 IEEE 97th Vehicular Technology Conference (VTC2023-Spring) | 2023 | v None | p 1-6
+  T: Waveform Design for Sparse Delay-Doppler Channel Estimation
+  A: Benzine
+  J: ? | None | v None | p None
+  T: Coupled Prior-Based Sparse Bayesian Channel Estimation for Superimposed Pilot OTFS Systems
+  A: Sheikh, Rajoriya, Singh, Budhiraja
+  J: GLOBECOM 2023 - 2023 IEEE Global Communications Conference | 2023 | v None | p 4044-4049

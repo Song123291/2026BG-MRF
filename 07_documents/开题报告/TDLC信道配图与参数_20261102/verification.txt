@@ -1,0 +1,8 @@
+Source: <WORKTREE>\项目迁移\experiments\BGMRF_TDLC_OTFS_INTEGER_CP_PAPER_CONFIRM_20261101\truth\TEST_c111.mat
+ci: 111; seed: 2026116911
+Full grid: 64 x 128; exact nonzeros: 221
+Total energy: 0.9999999999999998
+Candidate-vector / full-grid mapping: PASS (exact equality)
+Local view retains all nonzero cells: 1
+Zero cells masked in heatmaps; no coefficient smoothing or regeneration.
+Heatmap and 3D use the same saved channel and absolute power.

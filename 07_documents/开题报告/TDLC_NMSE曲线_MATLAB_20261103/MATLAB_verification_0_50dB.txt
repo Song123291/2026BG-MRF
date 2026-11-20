@@ -1,0 +1,10 @@
+MATLAB: 23.2.0.2365128 (R2023b)
+Source: <WORKTREE>\项目迁移\experiments\BGMRF_TDLC_OTFS_EQSNR_PQ_KNOWNNOISE_L1_20261102\results\summary_by_matrix.csv
+Original round: known noise, 70 channels, 3 matrices, L_obs=1, Tmax=30.
+Individual fits available and recomputed: 1
+Maximum recomputed mean discrepancy: 0.000e+00 dB
+NMSE = 10log10(mean(linear NMSE across 70 channels)).
+SNR_eq range: 0:5:50 dB
+Six algorithms; source points: 594; new solver fits: 0.
+Saved FIG XData/YData exactly equal the source for all 792 plotted points.
+Marker face and edge colors match curve colors. No smoothing or clipping.
