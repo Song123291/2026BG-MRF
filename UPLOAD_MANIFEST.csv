@@ -1,4 +1,6 @@
 ﻿staged_path,bytes,sha256,source_path,staged_at
+.gitattributes,817,6bae6cb54d2c9c95f05f28309f804b67211ec3a4738525f33326a769f935c4dc,(authored in staging),2026-11-20 21:17:02
+.gitignore,1391,4e9ea4a3e7d9917be31760f833a464d08950793adbbfe89ecd99e6f3f314ca09,(authored in staging),2026-11-20 21:17:02
 00_research/ALGORITHM_BASELINE.md,28351,48a04a2a58fafdb53f66f2d6f3472c1c007858871dd31c1215a75f8be3cf3d89,00_research/ALGORITHM_BASELINE.md,2026-11-20 21:13:09
 00_research/CHANGELOG.md,32644,35c1285f17afb8bc47bbef36811cb1f2e14721df36d3c5796bcaab0034b3e162,00_research/CHANGELOG.md,2026-11-20 21:13:09
 00_research/EXPERIMENT_REGISTRY.md,6895,c2d0cf49fb95dc4bf4fc6a2437185ce6df0bc1f5588ac3b2b87f3bdc9964cf80,00_research/EXPERIMENT_REGISTRY.md,2026-11-20 21:13:09
@@ -1834,6 +1836,11 @@
 08_tools/scan_c.ps1,1773,edc3f5872accc092d78e414c8432be665a390132dea7803e07d296b361a71aa7,08_tools/scan_c.ps1,2026-11-20 21:13:09
 08_tools/verify_audit_manifest.ps1,1648,6b1ab5a7bee027480e55d62e89cf1b8c38f6e73900d9d876a0f94696375ebcba,08_tools/verify_audit_manifest.ps1,2026-11-20 21:13:09
 08_tools/verify_migration_sha.ps1,2223,764939d6508ffc1f224d9fa177368ccd7a8c042c69a8306d14a833ee72e05b7c,08_tools/verify_migration_sha.ps1,2026-11-20 21:13:09
+README.md,3824,6831c80a2f25047e4b6a257644b3e1287823526ba75ffd1b017e203f8aae8001,(authored in staging),2026-11-20 21:17:02
+SECRET_SCAN_SUMMARY.md,3461,94692c4848b13251890ea0c4e962cabe3adc9a9ce57f4409cb95b7579f63d2a5,(authored in staging),2026-11-20 21:17:02
+UPLOAD_MANIFEST.csv,472228,,(authored in staging),2026-11-20 21:17:02
+UPLOAD_POLICY.md,6620,3a81ae0f8a3dcd5e1601d08c167b72f190af3e37776a7c17cb04b623ed638dbe,(authored in staging),2026-11-20 21:17:02
+docs/LAYOUT.md,10775,1cd69a4ae4bb766d39ef615617cfb06a5a25179c646ba1423a8c89d297bc0c22,(authored in staging),2026-11-20 21:17:02
 tools/project-layout/SKILL.md,11417,d3150af7a0f694fcac9338eb6d5ac4aa4876b538bbc30d41b8e977a63dfeb7f8,.claude/skills/project-layout/SKILL.md,2026-11-20 21:13:09
 tools/project-layout/index_status.csv,468,952e763161bff06dac3cc4d0c4238697a87fe4a5dc4f64bbd3324d9e33f872ce,.claude/skills/project-layout/index_status.csv,2026-11-20 21:13:09
 tools/project-layout/layout_map.csv,8234,a18fa858f616dbcdaf8656cf5dd3cbb34220ff4f2362259b2bbf933a8be5b257,.claude/skills/project-layout/layout_map.csv,2026-11-20 21:13:09
