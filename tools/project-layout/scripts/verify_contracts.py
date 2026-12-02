@@ -171,12 +171,52 @@ def looks_like_header(fields) -> bool:
     return any(norm_header(f) in known for f in fields)
 
 
+def load_alias_map(root: Path):
+    """Load old-absolute-path -> new-real-path aliases.
+
+    Directory reorganisations may move files away from paths frozen in old
+    manifests.  We never fake those paths with junctions; instead the verifier
+    resolves them through a checked-in alias table.  The manifests themselves
+    stay untouched.
+    """
+    aliases = {}
+    ap = root / "00_research" / "layout" / "contract_path_alias_map.csv"
+    if not ap.exists():
+        return aliases
+    try:
+        with ap.open("r", encoding="utf-8-sig", newline="") as fh:
+            for row in csv.DictReader(fh):
+                old = (row.get("old_path") or "").strip()
+                new = (row.get("new_path") or "").strip()
+                if old and new:
+                    aliases[old.replace("/", "\\")] = new
+    except OSError:
+        pass
+    return aliases
+
+
+def resolve_alias(raw: str, aliases: dict):
+    norm = raw.replace("/", "\\")
+    if norm in aliases:
+        return aliases[norm]
+    # longest-prefix alias for moved directories
+    best = None
+    for old, new in aliases.items():
+        if norm.startswith(old.rstrip("\\") + "\\"):
+            if best is None or len(old) > len(best[0]):
+                best = (old, new)
+    if best:
+        return best[1] + norm[len(best[0]):]
+    return raw
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--root", required=True)
     ap.add_argument("--csv", default=None)
     args = ap.parse_args()
     root = Path(args.root).resolve()
+    aliases = load_alias_map(root)
 
     total = ok = failed = notafile = 0
     rows = []
@@ -202,12 +242,13 @@ def main() -> int:
             raw, how = pick_path(fields, cols, root)
             if raw is None:
                 continue
+            resolved_raw = resolve_alias(raw, aliases)
             total += 1
-            p = Path(raw)
+            p = Path(resolved_raw)
             if not p.is_absolute():
                 p = root / raw
             if not p.exists():
-                alt = Path(raw.replace("\\", "/"))
+                alt = Path(resolved_raw.replace("\\", "/"))
                 if not alt.exists():
                     failed += 1
                     rows.append([str(mf.relative_to(root)), raw, want, "MISSING", "", how])

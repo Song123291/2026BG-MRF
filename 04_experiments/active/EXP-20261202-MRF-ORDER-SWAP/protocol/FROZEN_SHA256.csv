@@ -1,0 +1,5 @@
+identity_group,affects_per_case_results,rule
+EST,yes,"a change invalidates the per-case results and the whole verdict: the observations, the score and the estimate must be rebuilt and re-run"
+OBS,yes,a change invalidates the per-case results (the inputs changed) but not the verdict itself
+ORCH,no,a change invalidates the verdict (the grid that was run changed) but not the per-case results
+STAT,no,a change invalidates the verdict (the verdict was produced by this code) but not the per-case results

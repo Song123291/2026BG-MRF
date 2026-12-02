@@ -1,0 +1,33 @@
+item,value,source
+round_id,EXP-20261202-MRF-ORDER-SWAP,本轮
+question,"MRF arm update schedule (stage 7/8 order, M-step step grid) sensitivity",TIV-013
+arm,"modified_mrf (mcl_arm) — FROZEN upstream, COPIED into src/; the round's ONLY change is the stage-order switch in mcl_step.m",本轮
+arm_source,MRF_CLOSED_LOOP_REPAIR_20261111/src (byte-identical to 01_algorithms/bgmrf_package/modified_mrf),tools/identity.py + the three-way SHA check
+variants,V0_scan1d_default; V1_swap78; V2_grid_coarse; V3_grid_fine; V4_registered,card.md Sec.7a (the matrix corrected before the formal run)
+observations,"the FROZEN delivered chain (PERF matrices + EQSNR observations + CONFIRM truths), loaded once per case and persisted atomically; every variant reads the persisted file",MRF_CLOSED_LOOP_REPAIR_20261111 (the same bytes, via v3_load_case)
+observation_sha,java SHA-256 over the full-precision rendering of (y, tau),tud_sha_num.m (the delivered helper's recipe)
+scoring,"fa_nmse.m (the DELIVERED scorer, copied verbatim): the full 64x128 grid NMSE, at the fixed round 30 and at the arm's own stop",MRF_CLOSED_LOOP_REPAIR_20261111/src/fa_nmse.m
+T_outer,30,the delivered MRF round's budget (mcl_grid_launch.m: 'T',30)
+P,588,the delivered MRF round's P (mcl_config.m: C.P = 588)
+channels,111; 145; 180,the delivered MRF round's diagnostic channels (mcl_config.m: C.ci_diag)
+snrs,0; 15; 30,the delivered MRF round's diagnostic SNRs (mcl_config.m: C.snr_diag) plus the worst SNR
+bp_maxit,30 (posterior) / 120 (prior),tud_config.m: C.bp_maxit = 30; fa_config.m: C.learn_spec.prior_bp_maxit = 120
+maxNumCompThreads,6,BLAS thread hash: the bit-exact NTN assembly requires 6
+grid_coarse,"0.05 0.025 0.0125 0.00625 0.003125 (the registered halving ladder)",card.md Sec.7a
+grid_fine,logspace(-4, log10(0.05), 47),card.md Sec.7a
+linemode_base,registered (the delivered BASE arm's fixed-step mode),mcl_grid_launch.m: MS_REG
+linemode_grid,scan1d (the delivered MSTEP_FIX arm's 1-D maximisation mode),mcl_grid_launch.m: MS_FIX = C.mstep_opts
+gate_G1,"the baseline variants reproduce the DELIVERED round's registered nmse_fixed30 (rel <= 1e-12): V0 vs the MSTEP_FIX row, V4 vs the BASE row",card.md Sec.7a (corrected: the fingerprint alone cannot prove the refactoring is faithful)
+gate_G2,"the observation SHA is identical across the variants of a case, by construction (one persisted file)",card.md Sec.3
+gate_G3,nfail == 0 required for all_pass,ledger-budget
+gate_G4,"every row carries the convergence flag AND the branch that actually ran (the liveness probe)",card.md Sec.4
+gate_G5,"the budget is counted in CALLS and in WALL CLOCK separately; an overrun stops the stage; no auto-rerun",card.md Sec.4
+budget_calls,5 variants x 3 channels x 3 snrs = 45,本轮
+budget_wallclock,4 x 3600 s,本轮
+H1,"abs(nmse(V1)-nmse(V0)) >= 0.05 dB — REFUTED A PRIORI by the structural argument (the two blocks are independent), so V1 is a ZERO-DIFFERENCE control",预登记（card.md Sec.7）+ Sec.7a
+H2,abs(nmse(V2)-nmse(V0)) >= 0.05 dB (the reference is V0_scan1d_default: the grid exists only in the scan1d mode),预登记（card.md Sec.7）+ Sec.7a
+H3,observation SHA equal across variants,预登记（card.md Sec.7）
+H4,nfail == 0,预登记（card.md Sec.7）
+expC_frame_drift_cells,2.61686028723 (eta_delay_cells; envelope drift) R8 PASS,EXP-20261125-NTN-DELAY-DRIFT/results/per_case.csv
+expC_rx_motion_cells,2.37e-05 (frame-internal RX motion only),EXP-20261120-NTN-SIX-ARM
+expC_interburst_cells,9.6e-04 (0.5 ns/burst over a 520.83 ns cell),LIT-E-010 (IEEE ICC 2008) + 1/(M*df)

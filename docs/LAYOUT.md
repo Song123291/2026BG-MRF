@@ -1,4 +1,4 @@
-# 项目目录地图（LAYOUT）
+﻿﻿﻿﻿﻿﻿# 项目目录地图（LAYOUT）
 
 > 生成日期：2026-11-20　|　治理规则见 [`.claude/skills/project-layout/SKILL.md`](.claude/skills/project-layout/SKILL.md)
 > 本文件是**给人看的入口**；机器可读索引在各目录的 `*_index.csv`，台账在 [`00_research/layout/`](00_research/layout/)。
@@ -68,6 +68,59 @@
 | `.claude/`、`.agents/` | Skill 与工装配置 |
 | `_channel_summary_tools/` | 内含 site-packages 的 Python 环境 |
 | `_c3750conv` | 指向 `项目迁移/experiments` 的既有联接 |
+
+## 4b. 2026-11-30 真实移动与共享文献库
+
+用户明确要求“真正的文件整理与移动，不能只建立软连接/指向连接”。本轮执行：
+
+- 根目录真实散落目录 `_channel_summary_tools/`、`_lit_scratch_20261126/`、
+  `_lit_tools_20261126/` 已**真实移动**到 `99_quarantine/` 对应同名目录；
+  原根目录名保留为 Junction，仅作历史绝对路径兼容，不再承载实体文件。
+- E 盘 `<PRIOR_ROOT>_literature/` 的 53 个既有文件已**真实复制**到
+  `SHARED_LITERATURE/`，逐文件 SHA256 见
+  `SHARED_LITERATURE/MOVE_LEDGER_E_TO_D_20261130.csv`。
+- 新增/历史散落 PDF 已按统一编号真实入库到 `SHARED_LITERATURE/01_论文原文/`；
+  同 SHA256 的重复副本已删除，见 `DEDUP_LOG_20261130.csv`。
+- 两项目共享库总规划：`SHARED_LITERATURE/SHARED_LITERATURE/文献总规划_启发冲突融合.md`；
+  索引：`SHARED_LITERATURE/LITERATURE_INDEX.csv`。
+- 空目录不直接删除：已登记到 `00_research/layout/empty_directory_register_20261130.csv`，
+  实验骨架/规划占位/缓存全部标 KEEP，避免破坏轮次目录结构或历史契约。
+
+
+### 2026-11-30 共享库整理后的契约复验补记
+
+本轮真实移动与共享库建立后复验 17,839 条历史契约：PASS 17,738、FAIL 101
+（HASH_MISMATCH 87 + MISSING 14），与上一轮 103 条历史 FAIL 相比未新增真实失败。
+期间曾因 C 盘 Desktop/2026BG+MRF 兼容 Junction 误指向 D 盘根而短暂出现
+285 条 MISSING；已把该 Junction 重新指向 D 盘项目迁移目录，复验恢复。
+结果文件：00_research/layout/contracts_after_shared_library_20261130.csv。
+
+
+### 2026-11-30 Junction 全量实体化
+
+用户明确要求“所有文件夹一定要是真实的，而不是软链接”。本轮把 D 盘项目内 49 个目录 Junction
+全部替换为真实目录副本（先复制到临时目录，再删除 Junction，再重命名），台账见
+`00_research/layout/junction_materialization_ledger_20261130.csv`。
+核验：D 盘项目内 Junction 数量 = 0。
+
+冻结契约复验：17,910 条，PASS 17,809、FAIL 101（仍为历史 HASH_MISMATCH 87 + MISSING 14），
+未新增真实失败。结果见 `00_research/layout/contracts_after_junction_materialization_20261130.csv`。
+
+例外：C 盘 Desktop 上的历史入口仍是 Junction，指向 D 盘项目迁移目录，
+实体 81.8 GB / 319,362 文件，而 C 盘仅剩 73 GB，不能安全实体化；已登记为空间不足待决项。
+
+
+### 2026-11-30 根目录二级真实归位
+
+用户要求“把这些文件夹同类型继续整理下一级文件夹，文献库文件夹要在本项目根级，必须真实移动，不要快捷方式/软链接”。本轮已执行：
+
+- 共享文献库真实移动：`SHARED_LITERATURE/` → `SHARED_LITERATURE/`（项目根级）。
+- 根目录按类型/原实体目标真实合并到编号树：运行缓存/临时目录入 `99_quarantine/`，信道与实验目录入 `02_channels/`、`04_experiments/`，PPT/报告入 `07_documents/`，历史脚本入 `08_tools/`，标准/文献入 `06_references/`，重复实验副本入 `90_archive/`。
+- 三个残余根目录 `_channel_summary_tools/`、`_ns_seed_scratch/`、`STCS2D_REPRO_20261111/` 已真实移动到隔离/归档目录，不保留链接。
+- 全树 Junction 数量 = 0；未创建快捷方式或符号链接。
+- 台账：`00_research/layout/root_tier2_move_ledger_20261130.csv`、`root_residual_move_ledger_20261130.csv`、`contract_path_alias_map.csv`。
+- 历史冻结清单未改。真实移动后旧绝对路径通过 `contract_path_alias_map.csv` 由复验器解析到新真实路径。最终复验 17,839 条：PASS 17,738，FAIL 101（仍为历史 87 HASH_MISMATCH + 14 MISSING，无新增）。
+- 最终契约结果：`00_research/layout/contracts_after_root_tier2_final_20261130.csv`。
 
 ## 5. 整理前后的完整性对账
 

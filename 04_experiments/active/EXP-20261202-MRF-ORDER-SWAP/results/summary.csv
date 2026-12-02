@@ -1,0 +1,9 @@
+item,value,source
+the_identity,EXP-20261202-MRF-ORDER-SWAP,p0_config.m
+the_n_variants,5,p0_config.m
+the_n_cases,9,pre-registered in card.md Sec.2
+the_n_rows,45,the per-case table
+the_nfail,0,the per-case table
+the_n_calls,45,the run loop
+the_wall_s,609.962906,the run loop
+the_stop_reason,"the grid finished",the run loop
