@@ -1,0 +1,2 @@
+file,bytes,bytes_sha256,ref_count,proposed_action,reason
+run_all.m,10039,0cb2ab641507d7e6c85220a2ed02482525f27067b72921fabf350277db53c5e7,17,MOVED_TO_tools,2026-11-30 E user authorised; projectRoot inference fixed to fileparts(fileparts(mfilename(fullpath))); 5 current docs updated; historical ledgers untouched

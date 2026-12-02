@@ -63,8 +63,9 @@ for ic = 1:numel(case_list)
         S.max_quant_delay_samples,S.max_quant_doppler_bins,S.dd_phase_error_rad), 'PASS'});
     % ---- D2 (d): the physical-chain residual --------------------------
     rr = NaN;
-    for ir = 1:numel(rows)
-        if strcmp(rows{ir}{c_id_col},cid), rr = str2double(rows{ir}{res_col}); break; end
+    for ir = 1:size(rows,1)
+        row = rows(ir,:);
+        if strcmp(char(row{c_id_col}),cid), rr = str2double(char(row{res_col})); break; end
     end
     R = local_row(R,{'D2d','the physical-chain residual is registered',cid, ...
         sprintf('obs_residual_rel=%.6f (the NTN round''s deployable-vs-physical residual)',rr), ...

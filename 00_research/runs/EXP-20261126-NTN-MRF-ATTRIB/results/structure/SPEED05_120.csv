@@ -1,0 +1,2 @@
+the_case_id,the_n_paths,the_n_occupied,the_Q,the_P,the_n_edges,the_adjacent_occupied_pairs,the_expected_adjacent_pairs_random,the_energy_coverage
+SPEED05_120,80,3,340,238,643,1,0.050060553633217993,1.0000000000000002

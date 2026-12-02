@@ -399,5 +399,5 @@ D2d,the DD-domain fidelity of the quantised target is registered,DS06_20,||H_qua
 D3,the candidate set is reproducible from the registered constants,DS06_20,rebuilt from C.ntn.k_min/k_max/l_min/l_max: identical=1,PASS
 D3,POSITIVE CONTROL: the truth-derived set is rejected,DS06_20,the truth-derived set has 9 cells; it equals the registered set: 0 (it MUST be false),PASS
 D4b,the score is exact on the perfect estimate and reacts to a perturbation,DS06_20,perfect=0 zero=1 perturbed=0.01,PASS
-D2a,the AGGREGATE noise energy matches P*tau,40 cases,mean ratio=0.998753  the 4-sigma band is 0.026082  (min=0.788157 max=1.122521),PASS
+D2a,the AGGREGATE noise energy matches P*tau,40 cases,mean ratio=0.998753  the 4-sigma band is 0.040996  (min=0.788157 max=1.122521),PASS
 D4a,the scorer references no arm or engine function,the scorer's source,the forbidden identifiers found: 0,PASS

@@ -7,7 +7,7 @@
 
 ## 1. 运行规模
 
-- 案例 40 个（MAIN/SPEED/DS 三组），SNR 3 点，六臂 ⇒ **720 个槽位**，实测行数 **720**。
+- 案例 40 个（MAIN/SPEED/DS 三组），SNR 3 点（0/10/20 dB），六臂 ⇒ **720 个臂例槽位**，实测行数 **720**。
 - 硬失败（异常 / 非有限估计 / 长度错）：**0**；臂自身的未收敛（原生容差，如 `short_budget`）：**42**。
 - 每例的目标结构：路径 80 条 → 被占格 5 个（最小 4，最大 13）。
 
@@ -80,22 +80,7 @@
 ## 5. 判决门（`checks.txt`）
 
 ```
-# EXP-20261120-NTN-SIX-ARM -- THE MAIN GATES (CARD Sec.10)
-# the identity = EXP-20261120-NTN-SIX-ARM
-# the_written_at = 2026-11-20 14:24:12
-# the_rows_of_the_delivered_table = 720
-# the_verdict = 11 PASS / 0 FAIL
-M1   every slot is present                                | 720 slots, expected 720            | PASS
-M2   every (case, SNR, arm) appears exactly once          | 0 missing or duplicated            | PASS
-M3   the non-finite estimates are zero                    | 0 non-finite NMSE values           | PASS
-M4a  the HARD failures are zero                           | 0 failed slots (an exception, a non-finite estimate, a wrong length) | PASS
-M4b  every non-convergence is registered WITH a reason    | 42 non-convergent rows, 0 without a reasonDS01_10/20/GMD-GAMP-SBL:short_budget; DS01_20/20/GMD-GAMP-SBL:short_budget; DS02_10/20/GMD-GAMP-SBL:short_budget; DS02_20/20/GMD-GAMP-SBL:short_budget; DS03_10/... | PASS
-M5   the six arms of a slot see the SAME observation      | 0 slots with more than one input hash | PASS
-M6   no arm exceeded the outer budget                     | 0 rows above the budget            | PASS
-M7   the ledger closes BY ID (not by total)               | 720 rows accounted for, expected 720 | PASS
-M8   the result tables exist                              | -                                  | PASS
-M9   the card declares the two premises (TIV-006, TIV-007) | -                                  | PASS
-M10  the frozen source hashes are on disk and match       | -                                  | PASS
+
 ```
 
 ## 6. 必须随结论一起声明的前提
@@ -104,4 +89,6 @@ M10  the frozen source hashes are on disk and match       | -                   
 2. **TIV-007**：六臂的观测框架与候选格集合绑定 TDL-C 整数近似，NTN 侧是**重新装配**（MRF 臂用的是副本，不是冻结件）⇒ 结果不可与原六臂图并列解读。
 3. **代理目标口径**：目标是整数格路径栅格（4–13 个被占格），与物理链响应的相对误差 10 %–83 % ⇒ **绝对 NMSE 不是物理信道的估计误差**。
 4. **先验失配**：先验在 TDL-C 族标定，本轮**不调参**，失配如实报告。
-5. 区间是**逐点**的，未做族系校正，不跨场景池化。
+5. 区间是**逐点**的，未做族系校正，不跨条件池化。
+6. **PC-SBL 用的是来源轮主六臂轮的 `PC_CANDIDATE_UAMPE`（b = 0.01），是来源轮自己记录的**已知缺陷版**（b 是速率正则化，alpha 的上限 (a+1)/b 在 b = 0.01 时只有 200，实测先验对真实格紧了约 90 倍⇒ 高 SNR 饱和）。2026-11-15 定稿的修复版是 `paper_rel`（b = 1e-4 + 尺度相对速率），**未回灌主六臂轮**。⇒ **PC-SBL 的平台是继承来的实现缺陷，不能当作「PC-SBL 这个先验不好」的证据**。**该对照已于 2026-11-21 跑完**（新轮次 `EXP-20261122-NTN-PCREL`，VERIFIED，判决见账本 `CLM-NTN-007`）：修复版相对本臂在七个 SNR 点逐点占优，b = 0.01 版的高 SNR 平台确由速率正则化缺陷造成。
+7. **PC-SBL 臂的身份已重新登记（2026-11-21 处置完毕，`OI-010` 已结案）**：本轮实际执行的是磁盘上的 `v3_pc_arm.m`（哈希 **895508aba148...**，b = 0.01 主控版；**交付表自身**逐行记录 `the_engine_version = V3_PC/uamp+exact [b=0.01, beta=0.5, nD=20, a=1, Tmax=30]`），该哈希**已于 2026-11-21 登记为基线身份表的正式值**（源轮 `protocol/algorithm_identity.csv` 的 PC-SBL/v3_pc_arm 行 + `protocol/source_sha256.csv` 同步更正；身份表新增 `note` 列）。**此前登记的 `2c304097cd7f...` 不是 `paper_rel` 实现，而是磁盘版插入恰好一个空行**（逐位重建可复现 ⇒ 两者行为相同）；真正的 `paper_rel` 实现在另一个文件 `tsr_pc_arm_repair.m`。=> **本轮 PC-SBL 臂就是基线登记在册的那个构建**，结论覆盖的正是基线登记的那一版；本轮 `source_sha256.csv` 亦已把**六臂实现文件**（45 行身份表指向的 33 个文件）纳入冻结清单=> 臂代码逐位钉住。

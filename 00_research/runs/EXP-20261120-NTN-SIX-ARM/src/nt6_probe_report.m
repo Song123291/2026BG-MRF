@@ -5,9 +5,9 @@ R = struct();
 [shdr, srows] = nt6_read_csv(fullfile(C.res_dir,'summary_by_snr.csv'));
 R.size_srows = size(srows);
 R.class_srows = class(srows);
-R.class_row1 = class(srows{1});
-R.class_field8 = class(srows{1}{8});
-R.value_field8 = srows{1}{8};
+R.class_row1 = class(srows(1,1));
+R.class_field8 = class(srows(1,8));
+R.value_field8 = char(srows(1,8));
 % THE HASH: THE MATLAB IMPLEMENTATION AGAINST THE FROZEN CSV
 [hh, rr] = nt6_read_csv(fullfile(C.root,'source_sha256.csv'));
 pc = find(strcmp(hh,'path'),1); sc = find(strcmp(hh,'sha256'),1);

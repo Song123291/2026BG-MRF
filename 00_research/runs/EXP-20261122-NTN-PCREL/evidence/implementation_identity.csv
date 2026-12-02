@@ -1,0 +1,2 @@
+the_check,the_detail,the_verdict
+the paper_rel implementation of this round,tsr_pc_arm_repair.m SHA256 44da4a593ae4d0bec6f12de33471f8fe3f9422dcc0379a744c9958c62c0490ad ; tsr_pc_mstep_repair.m SHA256 78bbb325ed091c953f2c43a8c4715a36e0d42c9aa7429c9262e3588de7c125e6 (both bit-identical to the 2026-11-15 repair in the source round),PASS

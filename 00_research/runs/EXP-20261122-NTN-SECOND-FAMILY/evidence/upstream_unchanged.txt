@@ -1,0 +1,14 @@
+the upstream rounds' OWN frozen manifests, re-verified against the files on disk
+(2026-11-21, after this round's whole run):
+
+00_research/runs/EXP-20261112-NTN-SCENARIO        8 files, 0 mismatching
+00_research/runs/EXP-20261120-NTN-SIX-ARM        75 files, 0 mismatching
+00_research/runs/EXP-20261120-NTN-SIX-ARM-CURVE   75 files, 0 mismatching
+00_research/runs/EXP-20261121-NTN-FAIRNESS-AUDIT   28 files, 0 mismatching
+00_research/runs/EXP-20261122-NTN-PCREL         370 files, 0 mismatching
+00_research/runs/EXP-20261122-NTN-PCVARIANTS    651 files, 0 mismatching
+00_research/runs/EXP-20261122-NTN-CFORESID      502 files, 0 mismatching
+
+TOTAL MISMATCHING FILES IN THE UPSTREAM ROUNDS: 0
+
+=> the upstream rounds were NOT modified by this round (each one's own freeze record still holds on disk).

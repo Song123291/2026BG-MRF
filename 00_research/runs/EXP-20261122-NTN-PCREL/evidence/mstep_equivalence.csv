@@ -1,0 +1,2 @@
+the_check,the_detail,the_verdict
+v3_pc_mstep (the identity-registered build) vs tsr_pc_mstep_repair (the paper_rel build),"they differ ONLY in the beta == 0 branch (a missing nsw assignment), which is never taken at beta = 0.5; the returned alpha vectors are equal",PASS

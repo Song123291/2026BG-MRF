@@ -1,0 +1,9 @@
+check_id,description,value,tolerance,unit,rule,verdict
+B1,the CP covers the read window: the earliest read index is not negative,38,0,samples,ge,PASS
+B2,the CP criterion with the in-frame delay change holds,28.1845814494,64,samples,le,PASS
+B2b,the CP criterion holds for the DS sensitivity points too,45.3138692337,64,samples,le,PASS
+B3,the end truncation does not change the output away from the end of the frame,0,1e-10,rel,le,PASS
+B3b,the number of output samples affected by the end truncation,24,512,samples,le,PASS
+B4a,the drift is visible after the guard,0.325239560956,1e-06,rel,gt,PASS
+B4b,the guard does not inflate the error,0.993054657228,1,ratio,le,PASS
+B4c,the boundary share of the error does not dominate,0.00694534277224,0.5,share,lt,PASS

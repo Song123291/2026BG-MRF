@@ -1,0 +1,34 @@
+﻿decision,decision_class,reason,files,bytes
+DENY,denied_dir,冻结生产件 current_program_r2 与 176 个历史轮次，约 76 GB,318891,81740653139
+DENY,not_allowlisted,顶层不在允许清单内,4362,211721754
+DENY,denied_dir,Python 虚拟环境（含绝对路径与第三方包）,3114,100170445
+DENY,denied_ext,扩展名 .pyc：编译缓存,2295,58704143
+DENY,denied_dir,待确认删除区,698,44041028
+ALLOW,研究档案（唯一事实源）,位于允许清单目录 00_research,493,3753234
+ALLOW,未登记轮次,位于允许清单目录 04_experiments,417,8252100
+ALLOW,信道模型族,位于允许清单目录 02_channels,394,14079313
+ALLOW,项目文档,位于允许清单目录 07_documents,366,78997597
+DENY,scratch_dir,目录名含 '_work'，属工作/缓存区,352,153697563
+DENY,denied_ext,扩展名 .mat：MATLAB 数据（默认全量排除，另行评估 LFS 或外部存储）,274,59485951
+DENY,denied_ext,扩展名 .log：运行日志,254,524741
+DENY,denied_ext,扩展名 .fig：MATLAB 图形私有格式（二进制、不可复现）,199,16470705
+DENY,third_party,PDF 默认不外发（版权未确认）,158,17053149
+ALLOW,对外结果,位于允许清单目录 05_results,155,15591754
+ALLOW,算法包与版本,位于允许清单目录 01_algorithms,77,592606
+DENY,denied_dir,本地 Agent 配置与个人 Skill（project-layout 另作精选复制）,66,467475
+DENY,denied_dir,Agent 工具配置,37,311734
+DENY,third_party,第三方文献/标准原文，无再分发授权,17,23003502
+DENY,denied_ext,扩展名 .zip：打包副本（与展开内容重复）,14,35142508
+DENY,third_party,第三方文献抽取文本，不可再分发,10,13165916
+ALLOW,项目运维脚本,位于允许清单目录 08_tools,7,17359
+ALLOW,文献与标准（仅自撰笔记与引用信息）,位于允许清单目录 06_references,7,49078
+DENY,scratch_dir,目录名含 'debug'，属工作/缓存区,5,6162
+DENY,credential_name,文件名含疑似凭据片段 'token'（按默认拒绝处理）,2,14154
+DENY,denied_dir,被取代的版本归档区,2,203196
+LFS_CANDIDATE,size,10.0 MB，超过 5 MB 普通 Git 上限，需 LFS 或外部存储决策,1,10002542
+DENY,denied_dir,数据主体目录，内容为空且属原始数据范畴,1,2404
+LFS_CANDIDATE,size,5.7 MB，超过 5 MB 普通 Git 上限，需 LFS 或外部存储决策,1,5746648
+LFS_CANDIDATE,size,5.5 MB，超过 5 MB 普通 Git 上限，需 LFS 或外部存储决策,1,5504965
+LFS_CANDIDATE,size,8.3 MB，超过 5 MB 普通 Git 上限，需 LFS 或外部存储决策,1,8280005
+LFS_CANDIDATE,size,12.1 MB，超过 5 MB 普通 Git 上限，需 LFS 或外部存储决策,1,12050169
+LFS_CANDIDATE,size,65.3 MB，超过 5 MB 普通 Git 上限，需 LFS 或外部存储决策,1,65287491

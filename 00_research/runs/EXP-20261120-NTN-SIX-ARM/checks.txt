@@ -1,6 +1,6 @@
 # EXP-20261120-NTN-SIX-ARM -- THE MAIN GATES (CARD Sec.10)
 # the identity = EXP-20261120-NTN-SIX-ARM
-# the_written_at = 2026-11-20 14:24:12
+# the_written_at = 2026-11-23 12:12:54
 # the_rows_of_the_delivered_table = 720
 # the_verdict = 11 PASS / 0 FAIL
 M1   every slot is present                                | 720 slots, expected 720            | PASS

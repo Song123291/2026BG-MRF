@@ -1,0 +1,37 @@
+the_upstream_file,the_line,the_side,the_text
+mcl_step.m,300,UPSTREAM,if ~bp.converged
+mcl_step.m,301,UPSTREAM,    switch cfg.policy
+mcl_step.m,302,UPSTREAM,        case 'skip_all'
+mcl_step.m,303,UPSTREAM,            learn_now = [false false false];
+mcl_step.m,304,UPSTREAM,        case 'freeze_coupling'
+mcl_step.m,305,UPSTREAM,            learn_now = [true false false];
+mcl_step.m,306,UPSTREAM,        case 'continue_all'
+mcl_step.m,307,UPSTREAM,            learn_now = [true true true];
+mcl_step.m,308,UPSTREAM,    end
+mcl_step.m,300,THIS ROUND,% ==== THE ATTRIBUTION ROUND's ADDITION (EXP-20261126-NTN-MRF-ATTRIB) ======
+mcl_step.m,301,THIS ROUND,"% TWO NEW POLICIES, AND **NOTHING ELSE** IS CHANGED:"
+mcl_step.m,302,THIS ROUND,%   'freeze_coupling_always' -> learn_now = [true false false]: eta IS LEARNED
+mcl_step.m,303,THIS ROUND,"%       AND THE COUPLING (beta_nu, beta_delay) IS FROZEN **FOR EVER**, also"
+mcl_step.m,304,THIS ROUND,%       when the posterior BP CONVERGES. THE UPSTREAM `freeze_coupling`
+mcl_step.m,305,THIS ROUND,"%       POLICY ONLY ACTS WHEN THE BP DOES **NOT** CONVERGE, SO IT CANNOT"
+mcl_step.m,306,THIS ROUND,"%       SERVE AS A ""COUPLING OFF"" SWITCH."
+mcl_step.m,307,THIS ROUND,%   'learn_nothing_always'   -> learn_now = [false false false]: NOTHING IS
+mcl_step.m,308,THIS ROUND,"%       LEARNED, NOT EVEN WHEN THE BP CONVERGES."
+mcl_step.m,309,THIS ROUND,% THE THREE UPSTREAM POLICIES KEEP THEIR EXACT SEMANTICS: THE `otherwise`
+mcl_step.m,310,THIS ROUND,% BRANCH BELOW IS THE UPSTREAM `if ~bp.converged; switch ...; end` VERBATIM.
+mcl_step.m,311,THIS ROUND,switch cfg.policy
+mcl_step.m,312,THIS ROUND,    case 'freeze_coupling_always'
+mcl_step.m,313,THIS ROUND,        learn_now = [true false false];
+mcl_step.m,314,THIS ROUND,    case 'learn_nothing_always'
+mcl_step.m,315,THIS ROUND,        learn_now = [false false false];
+mcl_step.m,316,THIS ROUND,    otherwise
+mcl_step.m,317,THIS ROUND,        if ~bp.converged
+mcl_step.m,318,THIS ROUND,            switch cfg.policy
+mcl_step.m,319,THIS ROUND,                case 'skip_all'
+mcl_step.m,320,THIS ROUND,                    learn_now = [false false false];
+mcl_step.m,321,THIS ROUND,                case 'freeze_coupling'
+mcl_step.m,322,THIS ROUND,                    learn_now = [true false false];
+mcl_step.m,323,THIS ROUND,                case 'continue_all'
+mcl_step.m,324,THIS ROUND,                    learn_now = [true true true];
+mcl_step.m,325,THIS ROUND,            end
+mcl_step.m,326,THIS ROUND,        end

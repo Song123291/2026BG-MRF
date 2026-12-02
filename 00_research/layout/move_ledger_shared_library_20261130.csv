@@ -1,0 +1,4 @@
+﻿timestamp,old_path,new_path,status,reason,old_link_kept
+2026-11-30 19:59:27,_channel_summary_tools,99_quarantine\_channel_summary_tools,SCRATCH,真移动到隔离区，旧路径保留兼容Junction,yes
+2026-11-30 19:59:27,_lit_scratch_20261126,99_quarantine\_lit_scratch_20261126,SCRATCH,真移动到隔离区，旧路径保留兼容Junction,yes
+2026-11-30 19:59:28,_lit_tools_20261126,99_quarantine\_lit_tools_20261126,SCRATCH,真移动到隔离区，旧路径保留兼容Junction,yes

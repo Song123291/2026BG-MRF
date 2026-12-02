@@ -1,0 +1,6 @@
+suite,n_rows,n_fail,wall_s,identity,note
+dd_test_faults,6,0,1.5001544,6,
+dd_test_analytic,11,0,1.8961616,11,
+dd_test_properties,10,0,0.6264808,10,
+dd_test_boundaries,8,0,8.3477048,8,
+dd_test_compensation,4,0,0.3814739,4,

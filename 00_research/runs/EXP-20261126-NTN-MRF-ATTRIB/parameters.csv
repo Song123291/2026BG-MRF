@@ -1,0 +1,56 @@
+item,value,unit,identity_class,source
+experiment_id,EXP-20261126-NTN-MRF-ATTRIB,-,PRES,this round
+algorithm_version,ALG-SIXARM-REPAIRED-v1.0,-,PRES,00_research/ALGORITHM_BASELINE.md
+n_arms,7,count,EST,this round: the seven arms of the card Sec.4
+arm_BG,UAMP_BG_EMV,-,EST,项目迁移/experiments/BGMRF_TDLC_UAMP_BP_EM_DIAG_20261029/src/tud_config.m:34
+arm_BG_matched,UAMP_BG_MATCHED_EMV,-,EST,项目迁移/experiments/BGMRF_TDLC_UAMP_BP_EM_DIAG_20261029/src/tud_config.m:35
+arm_MRF_tud,UAMP_MRF_EMV,-,EST,项目迁移/experiments/BGMRF_TDLC_UAMP_BP_EM_DIAG_20261029/src/tud_config.m:34
+arm_MCL_fixed_nocpl,MCL_NOCPL_FIXED,-,EST,this round (the local mcl_step copy, policy learn_nothing_always)
+arm_MCL_learn_nocpl,MCL_NOCPL_LEARN,-,EST,this round (the local mcl_step copy, policy freeze_coupling_always)
+arm_BG_plus_MRF,MCL_CLOSED_LOOP_V1,-,EST,00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/src/nt6_mcl_arm.m
+arm_MCL_permuted,MCL_CLOSED_LOOP_V1_PERM,-,EST,this round (the production arm on the permuted observation)
+eta_init,0.4,-,PRES,项目迁移/experiments/BGMRF_TDLC_OTFS_EQSNR_FULLADAPT_SNR_P_20261104/src/fa_config.m:137
+eta_box,"[-3, 3]",-,PRES,项目迁移/experiments/BGMRF_TDLC_OTFS_EQSNR_FULLADAPT_SNR_P_20261104/src/fa_config.m:138
+beta_init,0.3,-,PRES,项目迁移/experiments/BGMRF_TDLC_OTFS_EQSNR_FULLADAPT_SNR_P_20261104/src/fa_config.m:139
+beta_box,"[0, 0.6]",-,PRES,项目迁移/experiments/BGMRF_TDLC_OTFS_EQSNR_FULLADAPT_SNR_P_20261104/src/fa_config.m:140
+v_init,0.0236921,-,PRES,项目迁移/experiments/BGMRF_TDLC_OTFS_EQSNR_FULLADAPT_SNR_P_20261104/src/fa_config.m:141
+tud_eta,0.4,-,PRES,项目迁移/experiments/BGMRF_TDLC_UAMP_BP_EM_DIAG_20261029/src/tud_config.m:18
+tud_beta_nu,0.3,-,PRES,项目迁移/experiments/BGMRF_TDLC_UAMP_BP_EM_DIAG_20261029/src/tud_config.m:18
+tud_beta_tau,0.3,-,PRES,项目迁移/experiments/BGMRF_TDLC_UAMP_BP_EM_DIAG_20261029/src/tud_config.m:18
+bp_maxit,30,sweeps,PRES,项目迁移/experiments/BGMRF_TDLC_UAMP_BP_EM_DIAG_20261029/src/tud_config.m:16
+bp_tol,1e-6,-,PRES,项目迁移/experiments/BGMRF_TDLC_UAMP_BP_EM_DIAG_20261029/src/tud_config.m:17
+bp_damping,0.1,-,PRES,项目迁移/experiments/BGMRF_TDLC_UAMP_BP_EM_DIAG_20261029/src/tud_config.m:16
+outer_tol,0,-,PRES,项目迁移/experiments/BGMRF_TDLC_UAMP_BP_EM_DIAG_20261029/src/tud_config.m:15
+T_budget,30,rounds,EST,this round (the family-2 round's budget: 00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/src/sf_config.m:199)
+mrf_h_damp,0.30,-,EST,00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/src/sf_config.m:160
+mrf_g_damp,0.30,-,EST,00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/src/sf_config.m:160
+mrf_v_damp,0.30,-,EST,00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/src/sf_config.m:161
+mrf_rho_damp,0,-,EST,00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/src/sf_config.m:160
+mrf_vh_mode,damped,-,EST,00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/src/sf_config.m:161
+ntn_N,128,-,PRES,00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/src/sf_config.m:85
+ntn_M,1024,-,PRES,00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/src/sf_config.m:85
+ntn_df_Hz,15000,Hz,PRES,00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/src/sf_config.m:85
+ntn_fc_Hz,2e9,Hz,PRES,00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/src/sf_config.m:90
+ntn_v_ue_kmh,500,km/h,PRES,TR 38.811 Sec.5.2 envelope: 00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/src/sf_config.m:92
+ntn_k_min,-8,-,PRES,derived from the registered constants: 00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/src/sf_config.m:114
+ntn_k_max,8,-,PRES,derived from the registered constants: 00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/src/sf_config.m:115
+ntn_ds_log_mean,-7.75,-,PRES,TR 38.811 Table 6.7.2-4a (p71): 00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/src/sf_config.m:110
+ntn_ds_log_std,0.84,-,PRES,TR 38.811 Table 6.7.2-4a (p71): 00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/src/sf_config.m:111
+ntn_profile_max_norm_delay,5.7392,-,PRES,TR 38.811 Table 6.9.1-2 (p89): 00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/src/sf_config.m:113
+ntn_p_ratio,0.7,-,PRES,00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/src/sf_config.m:118
+Q,340,cells,EST,derived (K=17 x Lg=20): 00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/src/sf_config.m:119
+P,238,measurements,EST,derived (round(0.7*Q)): 00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/src/sf_config.m:120
+n_doppler_edges,320,edges,EST,derived from the grid: 00_research/runs/EXP-20261120-NTN-SIX-ARM/src/nt6_grid.m:44
+n_delay_edges,323,edges,EST,derived from the grid: 00_research/runs/EXP-20261120-NTN-SIX-ARM/src/nt6_grid.m:45
+snr_grid,"0:5:30",dB,EST,00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/src/sf_config.m:93
+n_channels,40,count,EST,this round (16 MAIN + 12 SPEED + 12 DS)
+bootstrap_B,9999,replicates,STAT,00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/src/sf_config.m:201
+bootstrap_seed,612027301,-,STAT,this round (fresh prefix)
+permutation_seed,612027201,-,STAT,this round (fresh prefix)
+seed_noise_base,612027001,-,STAT,this round (fresh prefix)
+seed_matrix,612027101,-,STAT,this round (fresh prefix)
+seed_channel_main_base,612026001,-,STAT,this round (fresh prefix); protocol/SEEDS.csv
+seed_channel_short_base,612028001,-,STAT,this round (fresh prefix); protocol/SEEDS.csv
+seed_channel_noise_base,612029001,-,STAT,this round (fresh prefix); protocol/SEEDS.csv
+identity_manifest,protocol/FROZEN_SHA256.csv,-,PRES,this round (freeze_config.py; run it TWICE)
+max_num_comp_threads,6,-,PRES,BLAS thread count is part of the observation hash: see bgmrf-blas-thread-hash

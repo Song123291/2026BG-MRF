@@ -1,0 +1,24 @@
+registry_entry,kind,range_start,range_end,count,source,intends_this_round,note
+PHYS_FEAS_CHANNEL,consumed,425012001,425013600,1600,experiments/CHANNEL_PHYS_FEASIBILITY_20261013/pf_driver.m:26,no,physical-feasibility channel seeds
+PHYS_FEAS_BUDGET,consumed,425022001,425026000,4000,UPD report seed table,no,physical-feasibility budget batch
+CLUSTER_NEXT_ROUND,consumed,322012001,322012001,1,experiments/CHANNEL_CLUSTER_20261012/NEXT_ROUND_PLAN_AND_INSTRUCTIONS_ZH.md:66-70,no,cluster planning
+CLUSTER_NEXT_ROUND,consumed,322019001,322019001,1,experiments/CHANNEL_CLUSTER_20261012/NEXT_ROUND_PLAN_AND_INSTRUCTIONS_ZH.md:66-70,no,cluster planning
+CLUSTER_NEXT_ROUND,consumed,322029001,322029001,1,experiments/CHANNEL_CLUSTER_20261012/NEXT_ROUND_PLAN_AND_INSTRUCTIONS_ZH.md:66-70,no,cluster planning
+GUARD_CHANNEL,consumed,993001,993300,300,current_program_r2/guards/r2_replay_guard.m:11,no,replay guard blacklist
+GUARD_DISABLED,consumed,1022001,1022300,300,current_program_r2/guards/r2_replay_guard.m:16,no,disabled-segment blacklist
+GUARD_NOISE,consumed,4290000000,4290000000,1,current_program_r2/guards/r2_replay_guard.m,no,replay guard noise base
+GUARD_BOOTSTRAP,consumed,982001,982001,1,guard bootstrap,no,guard bootstrap
+RESERVED_DEV_CHANNEL,reserved,345012001,345012060,60,project seed registry (reserved, unconsumed),no,reserved for an OTFS dev channel
+RESERVED_SMOKE_CHANNEL,reserved,345019001,345019002,2,project seed registry (reserved, unconsumed),no,reserved for a smoke channel
+RESERVED_BOOTSTRAP,reserved,345029001,345029001,1,project seed registry (reserved, unconsumed),no,reserved bootstrap
+RESERVED_DEV_NOISE,reserved,4140120000,4140120000,1,project seed registry (reserved, unconsumed),no,reserved dev noise base
+RESERVED_SMOKE_NOISE,reserved,4140190000,4140190000,1,project seed registry (reserved, unconsumed),no,reserved smoke noise base
+FAMILY2_MAIN,consumed,612022001,612022016,16,EXP-20261122-NTN-SECOND-FAMILY/channel_gen/protocol/SEEDS.csv,no,the SECOND channel family's 16 main conditions (consumed there; NOT reused here)
+FAMILY2_SHORT,consumed,612023001,612023512,512,EXP-20261122-NTN-SECOND-FAMILY/channel_gen/protocol/SEEDS.csv,no,the SECOND channel family's 512 short records (consumed there; NOT reused here)
+FAMILY2_NOISE,consumed,612024001,612024004,4,EXP-20261122-NTN-SECOND-FAMILY/channel_gen/protocol/SEEDS.csv,no,the SECOND channel family's noise bases (consumed there; NOT reused here)
+FAMILY2_ESTIMATOR,consumed,612624001,612624101,101,EXP-20261122-NTN-SECOND-FAMILY/src/sf_config.m:95-96,no,the SECOND family's estimator-side noise and operator seeds (consumed there; NOT reused here)
+FAMILY1_ESTIMATOR,consumed,612614001,612614101,101,EXP-20261120-NTN-SIX-ARM-CURVE,no,the FAMILY-1 curve round's estimator-side seeds (consumed there; NOT reused here)
+ATTRIB_MAIN,this_round,612026001,612026016,16,this round: the 16 main physical conditions (seeds 1-6 are reused by the SPEED and DS sensitivity cases),yes,fresh prefix; the derived per-case noise stream is main_base+500000+ic
+ATTRIB_MAIN_NOISE_STREAM,this_round,612526001,612526064,64,this round: the derived per-case noise stream (ns_run_cases.m:157),yes,fresh prefix; 64 covers the 40 delivered cases plus the margin
+ATTRIB_SHORT,this_round,612028001,612028512,512,this round: the 512 short records for the PDP and power statistics,yes,fresh prefix
+ATTRIB_NOISE,this_round,612029001,612029004,4,this round: the noise bases of the generator's diagnostic,yes,fresh prefix

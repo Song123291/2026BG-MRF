@@ -1,0 +1,1 @@
+141| - **H3（`OI-013`，三档速率）**：`beta = 0` 相对 `beta = 0.5` 的配对增益（**约定：增益 = NMSE_dB(`no-coupling`) − NMSE_dB(`coupled`)，正 = 耦合是净正贡献**（与 `results/gains_paired_by_snr.csv` 的表内表达式一致：`the_arm_a` = 耦合臂，`the_arm_b` = 去耦合臂））在**三档速率**上**都为正**且逐点区间不跨零

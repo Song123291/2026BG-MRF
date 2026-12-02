@@ -1,0 +1,29 @@
+the_gate_id,the_what,the_value,the_reference,the_verdict,the_verdict_family1_and_family2,the_note
+C01,,0,0 (tolerance 1e-09),PASS,PASS / PASS,the check passes for the second family
+C03,,84,84 (tolerance 0),PASS,PASS / PASS,the check passes for the second family
+C05,,3.5400660181039711e-10,[0;12.891526;13.177847;102.06518],RECONCILED,PASS / FAIL,"the family-1 hard-coded reference (0, 33.1363, 33.8723, 262.3479 ns) is the family-1 scaling; the family-2 reference is the tabulated normalised delays scaled by DS/rms = 1.77838688021595e-08 s, and the delivered delays match it to 3.54e-10 ns"
+C07,,12.0479679605,10.7151930524 (tolerance 3),PASS,PASS / PASS,the check passes for the second family
+C09,,2048,2048 (tolerance 0),PASS,PASS / PASS,the check passes for the second family
+C11,,0,0 (tolerance 1e-09),PASS,PASS / PASS,the check passes for the second family
+C13,,555.266151258,555.940158664 (tolerance 1e-09),PASS,PASS / PASS,the check passes for the second family
+C13_500,,926.566931106,926.566931106 (tolerance 1e-06),PASS,PASS / PASS,the check passes for the second family
+C15,,1,1 (tolerance 0),PASS,PASS / PASS,the check passes for the second family
+C17,,0,0 (tolerance 0),PASS,PASS / PASS,the check passes for the second family
+A_P1,,4.09238161414e-13,0 (tolerance 1e-10),PASS,PASS / PASS,the check passes for the second family
+A_P2,,4,4 (tolerance 0),PASS,PASS / PASS,the check passes for the second family
+A_P3,,1,1 (tolerance 0),PASS,PASS / PASS,the check passes for the second family
+A_P6,,0,0 or 1 (tolerance 0),PASS,PASS / PASS,the check passes for the second family
+A_P8,,0,0 (tolerance 1e-12),PASS,PASS / PASS,the check passes for the second family
+A_P9b,,41,41.474033,RECONCILED,PASS / FAIL,the family-1 hard-coded reference (-6) is the signed cell of 2*f_sat/Delta_nu = 681.4740 cells at 50 deg; at 30 deg f_sat = 39930.119129 Hz and the signed cell is 41.4740
+A_P9d,,-43,-43.262983,RECONCILED,PASS / FAIL,the family-1 hard-coded reference (-3) is the signed cell of f_sat/Delta_nu = 340.7370 cells at 50 deg; at 30 deg it is -43.2630
+A_P9f,,79860.2908294,79860.2383 (tolerance 0.1),PASS,PASS / PASS,the check passes for the second family
+C20,,0.0020655776061,0 (tolerance 0.01),PASS,PASS / PASS,the check passes for the second family
+C21,,6.55128729749e-11,0 (tolerance 1e-06),PASS,PASS / PASS,the check passes for the second family
+C22b,,0.0928529999192,0.01 (tolerance 0),PASS,PASS / PASS,the check passes for the second family
+C24,,39930.1567234,39930.1191289 (tolerance 1),PASS,PASS / PASS,the check passes for the second family
+C26,,208,1310.72 (tolerance 0),PASS,PASS / PASS,the check passes for the second family
+C28,,318,1310.72 (tolerance 0),PASS,PASS / PASS,the check passes for the second family
+C29,,1,1 (tolerance 0),PASS,PASS / PASS,the check passes for the second family
+C31,,36,36 (tolerance 0),PASS,PASS / PASS,the check passes for the second family
+C33,,0.0287660022444,0 (tolerance 0.1),PASS,PASS / PASS,the check passes for the second family
+C35,,12,12 (tolerance 0),PASS,PASS / PASS,the check passes for the second family

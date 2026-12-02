@@ -1,0 +1,367 @@
+the_case_id,the_field,the_class,the_n_elements_upstream,the_n_elements_mine,the_n_differing_subfields,the_verdict
+DS01_10,case_info,struct,9,9,0,BITWISE_EQUAL (9 sub-fields)
+DS01_10,paths,struct,12,12,0,BITWISE_EQUAL (12 sub-fields)
+DS01_10,scaled,struct,37,37,0,BITWISE_EQUAL (37 sub-fields)
+DS01_10,model_rays,struct,19,19,0,BITWISE_EQUAL (19 sub-fields)
+DS01_10,h_dd_coherent,double,131072,131072,0,BITWISE_EQUAL
+DS01_10,h_dd_incoherent,double,131072,131072,0,BITWISE_EQUAL
+DS01_10,Y_delay_pilot,double,131072,131072,0,BITWISE_EQUAL
+DS01_10,Y_doppler_pilot,double,131072,131072,0,BITWISE_EQUAL
+DS01_10,identity,char,64,64,0,BITWISE_EQUAL
+DS01_20,case_info,struct,9,9,0,BITWISE_EQUAL (9 sub-fields)
+DS01_20,paths,struct,12,12,0,BITWISE_EQUAL (12 sub-fields)
+DS01_20,scaled,struct,37,37,0,BITWISE_EQUAL (37 sub-fields)
+DS01_20,model_rays,struct,19,19,0,BITWISE_EQUAL (19 sub-fields)
+DS01_20,h_dd_coherent,double,131072,131072,0,BITWISE_EQUAL
+DS01_20,h_dd_incoherent,double,131072,131072,0,BITWISE_EQUAL
+DS01_20,Y_delay_pilot,double,131072,131072,0,BITWISE_EQUAL
+DS01_20,Y_doppler_pilot,double,131072,131072,0,BITWISE_EQUAL
+DS01_20,identity,char,64,64,0,BITWISE_EQUAL
+DS02_10,case_info,struct,9,9,0,BITWISE_EQUAL (9 sub-fields)
+DS02_10,paths,struct,12,12,0,BITWISE_EQUAL (12 sub-fields)
+DS02_10,scaled,struct,37,37,0,BITWISE_EQUAL (37 sub-fields)
+DS02_10,model_rays,struct,19,19,0,BITWISE_EQUAL (19 sub-fields)
+DS02_10,h_dd_coherent,double,131072,131072,0,BITWISE_EQUAL
+DS02_10,h_dd_incoherent,double,131072,131072,0,BITWISE_EQUAL
+DS02_10,Y_delay_pilot,double,131072,131072,0,BITWISE_EQUAL
+DS02_10,Y_doppler_pilot,double,131072,131072,0,BITWISE_EQUAL
+DS02_10,identity,char,64,64,0,BITWISE_EQUAL
+DS02_20,case_info,struct,9,9,0,BITWISE_EQUAL (9 sub-fields)
+DS02_20,paths,struct,12,12,0,BITWISE_EQUAL (12 sub-fields)
+DS02_20,scaled,struct,37,37,0,BITWISE_EQUAL (37 sub-fields)
+DS02_20,model_rays,struct,19,19,0,BITWISE_EQUAL (19 sub-fields)
+DS02_20,h_dd_coherent,double,131072,131072,0,BITWISE_EQUAL
+DS02_20,h_dd_incoherent,double,131072,131072,0,BITWISE_EQUAL
+DS02_20,Y_delay_pilot,double,131072,131072,0,BITWISE_EQUAL
+DS02_20,Y_doppler_pilot,double,131072,131072,0,BITWISE_EQUAL
+DS02_20,identity,char,64,64,0,BITWISE_EQUAL
+DS03_10,case_info,struct,9,9,0,BITWISE_EQUAL (9 sub-fields)
+DS03_10,paths,struct,12,12,0,BITWISE_EQUAL (12 sub-fields)
+DS03_10,scaled,struct,37,37,0,BITWISE_EQUAL (37 sub-fields)
+DS03_10,model_rays,struct,19,19,0,BITWISE_EQUAL (19 sub-fields)
+DS03_10,h_dd_coherent,double,131072,131072,0,BITWISE_EQUAL
+DS03_10,h_dd_incoherent,double,131072,131072,0,BITWISE_EQUAL
+DS03_10,Y_delay_pilot,double,131072,131072,0,BITWISE_EQUAL
+DS03_10,Y_doppler_pilot,double,131072,131072,0,BITWISE_EQUAL
+DS03_10,identity,char,64,64,0,BITWISE_EQUAL
+DS03_20,case_info,struct,9,9,0,BITWISE_EQUAL (9 sub-fields)
+DS03_20,paths,struct,12,12,0,BITWISE_EQUAL (12 sub-fields)
+DS03_20,scaled,struct,37,37,0,BITWISE_EQUAL (37 sub-fields)
+DS03_20,model_rays,struct,19,19,0,BITWISE_EQUAL (19 sub-fields)
+DS03_20,h_dd_coherent,double,131072,131072,0,BITWISE_EQUAL
+DS03_20,h_dd_incoherent,double,131072,131072,0,BITWISE_EQUAL
+DS03_20,Y_delay_pilot,double,131072,131072,0,BITWISE_EQUAL
+DS03_20,Y_doppler_pilot,double,131072,131072,0,BITWISE_EQUAL
+DS03_20,identity,char,64,64,0,BITWISE_EQUAL
+DS04_10,case_info,struct,9,9,0,BITWISE_EQUAL (9 sub-fields)
+DS04_10,paths,struct,12,12,0,BITWISE_EQUAL (12 sub-fields)
+DS04_10,scaled,struct,37,37,0,BITWISE_EQUAL (37 sub-fields)
+DS04_10,model_rays,struct,19,19,0,BITWISE_EQUAL (19 sub-fields)
+DS04_10,h_dd_coherent,double,131072,131072,0,BITWISE_EQUAL
+DS04_10,h_dd_incoherent,double,131072,131072,0,BITWISE_EQUAL
+DS04_10,Y_delay_pilot,double,131072,131072,0,BITWISE_EQUAL
+DS04_10,Y_doppler_pilot,double,131072,131072,0,BITWISE_EQUAL
+DS04_10,identity,char,64,64,0,BITWISE_EQUAL
+DS04_20,case_info,struct,9,9,0,BITWISE_EQUAL (9 sub-fields)
+DS04_20,paths,struct,12,12,0,BITWISE_EQUAL (12 sub-fields)
+DS04_20,scaled,struct,37,37,0,BITWISE_EQUAL (37 sub-fields)
+DS04_20,model_rays,struct,19,19,0,BITWISE_EQUAL (19 sub-fields)
+DS04_20,h_dd_coherent,double,131072,131072,0,BITWISE_EQUAL
+DS04_20,h_dd_incoherent,double,131072,131072,0,BITWISE_EQUAL
+DS04_20,Y_delay_pilot,double,131072,131072,0,BITWISE_EQUAL
+DS04_20,Y_doppler_pilot,double,131072,131072,0,BITWISE_EQUAL
+DS04_20,identity,char,64,64,0,BITWISE_EQUAL
+DS05_10,case_info,struct,9,9,0,BITWISE_EQUAL (9 sub-fields)
+DS05_10,paths,struct,12,12,0,BITWISE_EQUAL (12 sub-fields)
+DS05_10,scaled,struct,37,37,0,BITWISE_EQUAL (37 sub-fields)
+DS05_10,model_rays,struct,19,19,0,BITWISE_EQUAL (19 sub-fields)
+DS05_10,h_dd_coherent,double,131072,131072,0,BITWISE_EQUAL
+DS05_10,h_dd_incoherent,double,131072,131072,0,BITWISE_EQUAL
+DS05_10,Y_delay_pilot,double,131072,131072,0,BITWISE_EQUAL
+DS05_10,Y_doppler_pilot,double,131072,131072,0,BITWISE_EQUAL
+DS05_10,identity,char,64,64,0,BITWISE_EQUAL
+DS05_20,case_info,struct,9,9,0,BITWISE_EQUAL (9 sub-fields)
+DS05_20,paths,struct,12,12,0,BITWISE_EQUAL (12 sub-fields)
+DS05_20,scaled,struct,37,37,0,BITWISE_EQUAL (37 sub-fields)
+DS05_20,model_rays,struct,19,19,0,BITWISE_EQUAL (19 sub-fields)
+DS05_20,h_dd_coherent,double,131072,131072,0,BITWISE_EQUAL
+DS05_20,h_dd_incoherent,double,131072,131072,0,BITWISE_EQUAL
+DS05_20,Y_delay_pilot,double,131072,131072,0,BITWISE_EQUAL
+DS05_20,Y_doppler_pilot,double,131072,131072,0,BITWISE_EQUAL
+DS05_20,identity,char,64,64,0,BITWISE_EQUAL
+DS06_10,case_info,struct,9,9,0,BITWISE_EQUAL (9 sub-fields)
+DS06_10,paths,struct,12,12,0,BITWISE_EQUAL (12 sub-fields)
+DS06_10,scaled,struct,37,37,0,BITWISE_EQUAL (37 sub-fields)
+DS06_10,model_rays,struct,19,19,0,BITWISE_EQUAL (19 sub-fields)
+DS06_10,h_dd_coherent,double,131072,131072,0,BITWISE_EQUAL
+DS06_10,h_dd_incoherent,double,131072,131072,0,BITWISE_EQUAL
+DS06_10,Y_delay_pilot,double,131072,131072,0,BITWISE_EQUAL
+DS06_10,Y_doppler_pilot,double,131072,131072,0,BITWISE_EQUAL
+DS06_10,identity,char,64,64,0,BITWISE_EQUAL
+DS06_20,case_info,struct,9,9,0,BITWISE_EQUAL (9 sub-fields)
+DS06_20,paths,struct,12,12,0,BITWISE_EQUAL (12 sub-fields)
+DS06_20,scaled,struct,37,37,0,BITWISE_EQUAL (37 sub-fields)
+DS06_20,model_rays,struct,19,19,0,BITWISE_EQUAL (19 sub-fields)
+DS06_20,h_dd_coherent,double,131072,131072,0,BITWISE_EQUAL
+DS06_20,h_dd_incoherent,double,131072,131072,0,BITWISE_EQUAL
+DS06_20,Y_delay_pilot,double,131072,131072,0,BITWISE_EQUAL
+DS06_20,Y_doppler_pilot,double,131072,131072,0,BITWISE_EQUAL
+DS06_20,identity,char,64,64,0,BITWISE_EQUAL
+MAIN01,case_info,struct,9,9,0,BITWISE_EQUAL (9 sub-fields)
+MAIN01,paths,struct,12,12,0,BITWISE_EQUAL (12 sub-fields)
+MAIN01,scaled,struct,37,37,0,BITWISE_EQUAL (37 sub-fields)
+MAIN01,model_rays,struct,19,19,0,BITWISE_EQUAL (19 sub-fields)
+MAIN01,h_dd_coherent,double,131072,131072,0,BITWISE_EQUAL
+MAIN01,h_dd_incoherent,double,131072,131072,0,BITWISE_EQUAL
+MAIN01,Y_delay_pilot,double,131072,131072,0,BITWISE_EQUAL
+MAIN01,Y_doppler_pilot,double,131072,131072,0,BITWISE_EQUAL
+MAIN01,identity,char,64,64,0,BITWISE_EQUAL
+MAIN01,X_qpsk,double,131072,131072,0,BITWISE_EQUAL
+MAIN01,tx_qpsk,double,131136,131136,0,BITWISE_EQUAL
+MAIN01,rx_qpsk,double,131136,131136,0,BITWISE_EQUAL
+MAIN01,obs_deploy,double,131072,131072,0,BITWISE_EQUAL
+MAIN01,obs_phys,double,131072,131072,0,BITWISE_EQUAL
+MAIN01,note,char,69,69,0,BITWISE_EQUAL
+MAIN02,case_info,struct,9,9,0,BITWISE_EQUAL (9 sub-fields)
+MAIN02,paths,struct,12,12,0,BITWISE_EQUAL (12 sub-fields)
+MAIN02,scaled,struct,37,37,0,BITWISE_EQUAL (37 sub-fields)
+MAIN02,model_rays,struct,19,19,0,BITWISE_EQUAL (19 sub-fields)
+MAIN02,h_dd_coherent,double,131072,131072,0,BITWISE_EQUAL
+MAIN02,h_dd_incoherent,double,131072,131072,0,BITWISE_EQUAL
+MAIN02,Y_delay_pilot,double,131072,131072,0,BITWISE_EQUAL
+MAIN02,Y_doppler_pilot,double,131072,131072,0,BITWISE_EQUAL
+MAIN02,identity,char,64,64,0,BITWISE_EQUAL
+MAIN03,case_info,struct,9,9,0,BITWISE_EQUAL (9 sub-fields)
+MAIN03,paths,struct,12,12,0,BITWISE_EQUAL (12 sub-fields)
+MAIN03,scaled,struct,37,37,0,BITWISE_EQUAL (37 sub-fields)
+MAIN03,model_rays,struct,19,19,0,BITWISE_EQUAL (19 sub-fields)
+MAIN03,h_dd_coherent,double,131072,131072,0,BITWISE_EQUAL
+MAIN03,h_dd_incoherent,double,131072,131072,0,BITWISE_EQUAL
+MAIN03,Y_delay_pilot,double,131072,131072,0,BITWISE_EQUAL
+MAIN03,Y_doppler_pilot,double,131072,131072,0,BITWISE_EQUAL
+MAIN03,identity,char,64,64,0,BITWISE_EQUAL
+MAIN04,case_info,struct,9,9,0,BITWISE_EQUAL (9 sub-fields)
+MAIN04,paths,struct,12,12,0,BITWISE_EQUAL (12 sub-fields)
+MAIN04,scaled,struct,37,37,0,BITWISE_EQUAL (37 sub-fields)
+MAIN04,model_rays,struct,19,19,0,BITWISE_EQUAL (19 sub-fields)
+MAIN04,h_dd_coherent,double,131072,131072,0,BITWISE_EQUAL
+MAIN04,h_dd_incoherent,double,131072,131072,0,BITWISE_EQUAL
+MAIN04,Y_delay_pilot,double,131072,131072,0,BITWISE_EQUAL
+MAIN04,Y_doppler_pilot,double,131072,131072,0,BITWISE_EQUAL
+MAIN04,identity,char,64,64,0,BITWISE_EQUAL
+MAIN05,case_info,struct,9,9,0,BITWISE_EQUAL (9 sub-fields)
+MAIN05,paths,struct,12,12,0,BITWISE_EQUAL (12 sub-fields)
+MAIN05,scaled,struct,37,37,0,BITWISE_EQUAL (37 sub-fields)
+MAIN05,model_rays,struct,19,19,0,BITWISE_EQUAL (19 sub-fields)
+MAIN05,h_dd_coherent,double,131072,131072,0,BITWISE_EQUAL
+MAIN05,h_dd_incoherent,double,131072,131072,0,BITWISE_EQUAL
+MAIN05,Y_delay_pilot,double,131072,131072,0,BITWISE_EQUAL
+MAIN05,Y_doppler_pilot,double,131072,131072,0,BITWISE_EQUAL
+MAIN05,identity,char,64,64,0,BITWISE_EQUAL
+MAIN06,case_info,struct,9,9,0,BITWISE_EQUAL (9 sub-fields)
+MAIN06,paths,struct,12,12,0,BITWISE_EQUAL (12 sub-fields)
+MAIN06,scaled,struct,37,37,0,BITWISE_EQUAL (37 sub-fields)
+MAIN06,model_rays,struct,19,19,0,BITWISE_EQUAL (19 sub-fields)
+MAIN06,h_dd_coherent,double,131072,131072,0,BITWISE_EQUAL
+MAIN06,h_dd_incoherent,double,131072,131072,0,BITWISE_EQUAL
+MAIN06,Y_delay_pilot,double,131072,131072,0,BITWISE_EQUAL
+MAIN06,Y_doppler_pilot,double,131072,131072,0,BITWISE_EQUAL
+MAIN06,identity,char,64,64,0,BITWISE_EQUAL
+MAIN07,case_info,struct,9,9,0,BITWISE_EQUAL (9 sub-fields)
+MAIN07,paths,struct,12,12,0,BITWISE_EQUAL (12 sub-fields)
+MAIN07,scaled,struct,37,37,0,BITWISE_EQUAL (37 sub-fields)
+MAIN07,model_rays,struct,19,19,0,BITWISE_EQUAL (19 sub-fields)
+MAIN07,h_dd_coherent,double,131072,131072,0,BITWISE_EQUAL
+MAIN07,h_dd_incoherent,double,131072,131072,0,BITWISE_EQUAL
+MAIN07,Y_delay_pilot,double,131072,131072,0,BITWISE_EQUAL
+MAIN07,Y_doppler_pilot,double,131072,131072,0,BITWISE_EQUAL
+MAIN07,identity,char,64,64,0,BITWISE_EQUAL
+MAIN08,case_info,struct,9,9,0,BITWISE_EQUAL (9 sub-fields)
+MAIN08,paths,struct,12,12,0,BITWISE_EQUAL (12 sub-fields)
+MAIN08,scaled,struct,37,37,0,BITWISE_EQUAL (37 sub-fields)
+MAIN08,model_rays,struct,19,19,0,BITWISE_EQUAL (19 sub-fields)
+MAIN08,h_dd_coherent,double,131072,131072,0,BITWISE_EQUAL
+MAIN08,h_dd_incoherent,double,131072,131072,0,BITWISE_EQUAL
+MAIN08,Y_delay_pilot,double,131072,131072,0,BITWISE_EQUAL
+MAIN08,Y_doppler_pilot,double,131072,131072,0,BITWISE_EQUAL
+MAIN08,identity,char,64,64,0,BITWISE_EQUAL
+MAIN09,case_info,struct,9,9,0,BITWISE_EQUAL (9 sub-fields)
+MAIN09,paths,struct,12,12,0,BITWISE_EQUAL (12 sub-fields)
+MAIN09,scaled,struct,37,37,0,BITWISE_EQUAL (37 sub-fields)
+MAIN09,model_rays,struct,19,19,0,BITWISE_EQUAL (19 sub-fields)
+MAIN09,h_dd_coherent,double,131072,131072,0,BITWISE_EQUAL
+MAIN09,h_dd_incoherent,double,131072,131072,0,BITWISE_EQUAL
+MAIN09,Y_delay_pilot,double,131072,131072,0,BITWISE_EQUAL
+MAIN09,Y_doppler_pilot,double,131072,131072,0,BITWISE_EQUAL
+MAIN09,identity,char,64,64,0,BITWISE_EQUAL
+MAIN10,case_info,struct,9,9,0,BITWISE_EQUAL (9 sub-fields)
+MAIN10,paths,struct,12,12,0,BITWISE_EQUAL (12 sub-fields)
+MAIN10,scaled,struct,37,37,0,BITWISE_EQUAL (37 sub-fields)
+MAIN10,model_rays,struct,19,19,0,BITWISE_EQUAL (19 sub-fields)
+MAIN10,h_dd_coherent,double,131072,131072,0,BITWISE_EQUAL
+MAIN10,h_dd_incoherent,double,131072,131072,0,BITWISE_EQUAL
+MAIN10,Y_delay_pilot,double,131072,131072,0,BITWISE_EQUAL
+MAIN10,Y_doppler_pilot,double,131072,131072,0,BITWISE_EQUAL
+MAIN10,identity,char,64,64,0,BITWISE_EQUAL
+MAIN11,case_info,struct,9,9,0,BITWISE_EQUAL (9 sub-fields)
+MAIN11,paths,struct,12,12,0,BITWISE_EQUAL (12 sub-fields)
+MAIN11,scaled,struct,37,37,0,BITWISE_EQUAL (37 sub-fields)
+MAIN11,model_rays,struct,19,19,0,BITWISE_EQUAL (19 sub-fields)
+MAIN11,h_dd_coherent,double,131072,131072,0,BITWISE_EQUAL
+MAIN11,h_dd_incoherent,double,131072,131072,0,BITWISE_EQUAL
+MAIN11,Y_delay_pilot,double,131072,131072,0,BITWISE_EQUAL
+MAIN11,Y_doppler_pilot,double,131072,131072,0,BITWISE_EQUAL
+MAIN11,identity,char,64,64,0,BITWISE_EQUAL
+MAIN12,case_info,struct,9,9,0,BITWISE_EQUAL (9 sub-fields)
+MAIN12,paths,struct,12,12,0,BITWISE_EQUAL (12 sub-fields)
+MAIN12,scaled,struct,37,37,0,BITWISE_EQUAL (37 sub-fields)
+MAIN12,model_rays,struct,19,19,0,BITWISE_EQUAL (19 sub-fields)
+MAIN12,h_dd_coherent,double,131072,131072,0,BITWISE_EQUAL
+MAIN12,h_dd_incoherent,double,131072,131072,0,BITWISE_EQUAL
+MAIN12,Y_delay_pilot,double,131072,131072,0,BITWISE_EQUAL
+MAIN12,Y_doppler_pilot,double,131072,131072,0,BITWISE_EQUAL
+MAIN12,identity,char,64,64,0,BITWISE_EQUAL
+MAIN13,case_info,struct,9,9,0,BITWISE_EQUAL (9 sub-fields)
+MAIN13,paths,struct,12,12,0,BITWISE_EQUAL (12 sub-fields)
+MAIN13,scaled,struct,37,37,0,BITWISE_EQUAL (37 sub-fields)
+MAIN13,model_rays,struct,19,19,0,BITWISE_EQUAL (19 sub-fields)
+MAIN13,h_dd_coherent,double,131072,131072,0,BITWISE_EQUAL
+MAIN13,h_dd_incoherent,double,131072,131072,0,BITWISE_EQUAL
+MAIN13,Y_delay_pilot,double,131072,131072,0,BITWISE_EQUAL
+MAIN13,Y_doppler_pilot,double,131072,131072,0,BITWISE_EQUAL
+MAIN13,identity,char,64,64,0,BITWISE_EQUAL
+MAIN14,case_info,struct,9,9,0,BITWISE_EQUAL (9 sub-fields)
+MAIN14,paths,struct,12,12,0,BITWISE_EQUAL (12 sub-fields)
+MAIN14,scaled,struct,37,37,0,BITWISE_EQUAL (37 sub-fields)
+MAIN14,model_rays,struct,19,19,0,BITWISE_EQUAL (19 sub-fields)
+MAIN14,h_dd_coherent,double,131072,131072,0,BITWISE_EQUAL
+MAIN14,h_dd_incoherent,double,131072,131072,0,BITWISE_EQUAL
+MAIN14,Y_delay_pilot,double,131072,131072,0,BITWISE_EQUAL
+MAIN14,Y_doppler_pilot,double,131072,131072,0,BITWISE_EQUAL
+MAIN14,identity,char,64,64,0,BITWISE_EQUAL
+MAIN15,case_info,struct,9,9,0,BITWISE_EQUAL (9 sub-fields)
+MAIN15,paths,struct,12,12,0,BITWISE_EQUAL (12 sub-fields)
+MAIN15,scaled,struct,37,37,0,BITWISE_EQUAL (37 sub-fields)
+MAIN15,model_rays,struct,19,19,0,BITWISE_EQUAL (19 sub-fields)
+MAIN15,h_dd_coherent,double,131072,131072,0,BITWISE_EQUAL
+MAIN15,h_dd_incoherent,double,131072,131072,0,BITWISE_EQUAL
+MAIN15,Y_delay_pilot,double,131072,131072,0,BITWISE_EQUAL
+MAIN15,Y_doppler_pilot,double,131072,131072,0,BITWISE_EQUAL
+MAIN15,identity,char,64,64,0,BITWISE_EQUAL
+MAIN16,case_info,struct,9,9,0,BITWISE_EQUAL (9 sub-fields)
+MAIN16,paths,struct,12,12,0,BITWISE_EQUAL (12 sub-fields)
+MAIN16,scaled,struct,37,37,0,BITWISE_EQUAL (37 sub-fields)
+MAIN16,model_rays,struct,19,19,0,BITWISE_EQUAL (19 sub-fields)
+MAIN16,h_dd_coherent,double,131072,131072,0,BITWISE_EQUAL
+MAIN16,h_dd_incoherent,double,131072,131072,0,BITWISE_EQUAL
+MAIN16,Y_delay_pilot,double,131072,131072,0,BITWISE_EQUAL
+MAIN16,Y_doppler_pilot,double,131072,131072,0,BITWISE_EQUAL
+MAIN16,identity,char,64,64,0,BITWISE_EQUAL
+SPEED01_120,case_info,struct,9,9,0,BITWISE_EQUAL (9 sub-fields)
+SPEED01_120,paths,struct,12,12,0,BITWISE_EQUAL (12 sub-fields)
+SPEED01_120,scaled,struct,37,37,0,BITWISE_EQUAL (37 sub-fields)
+SPEED01_120,model_rays,struct,19,19,0,BITWISE_EQUAL (19 sub-fields)
+SPEED01_120,h_dd_coherent,double,131072,131072,0,BITWISE_EQUAL
+SPEED01_120,h_dd_incoherent,double,131072,131072,0,BITWISE_EQUAL
+SPEED01_120,Y_delay_pilot,double,131072,131072,0,BITWISE_EQUAL
+SPEED01_120,Y_doppler_pilot,double,131072,131072,0,BITWISE_EQUAL
+SPEED01_120,identity,char,64,64,0,BITWISE_EQUAL
+SPEED01_500,case_info,struct,9,9,0,BITWISE_EQUAL (9 sub-fields)
+SPEED01_500,paths,struct,12,12,0,BITWISE_EQUAL (12 sub-fields)
+SPEED01_500,scaled,struct,37,37,0,BITWISE_EQUAL (37 sub-fields)
+SPEED01_500,model_rays,struct,19,19,0,BITWISE_EQUAL (19 sub-fields)
+SPEED01_500,h_dd_coherent,double,131072,131072,0,BITWISE_EQUAL
+SPEED01_500,h_dd_incoherent,double,131072,131072,0,BITWISE_EQUAL
+SPEED01_500,Y_delay_pilot,double,131072,131072,0,BITWISE_EQUAL
+SPEED01_500,Y_doppler_pilot,double,131072,131072,0,BITWISE_EQUAL
+SPEED01_500,identity,char,64,64,0,BITWISE_EQUAL
+SPEED02_120,case_info,struct,9,9,0,BITWISE_EQUAL (9 sub-fields)
+SPEED02_120,paths,struct,12,12,0,BITWISE_EQUAL (12 sub-fields)
+SPEED02_120,scaled,struct,37,37,0,BITWISE_EQUAL (37 sub-fields)
+SPEED02_120,model_rays,struct,19,19,0,BITWISE_EQUAL (19 sub-fields)
+SPEED02_120,h_dd_coherent,double,131072,131072,0,BITWISE_EQUAL
+SPEED02_120,h_dd_incoherent,double,131072,131072,0,BITWISE_EQUAL
+SPEED02_120,Y_delay_pilot,double,131072,131072,0,BITWISE_EQUAL
+SPEED02_120,Y_doppler_pilot,double,131072,131072,0,BITWISE_EQUAL
+SPEED02_120,identity,char,64,64,0,BITWISE_EQUAL
+SPEED02_500,case_info,struct,9,9,0,BITWISE_EQUAL (9 sub-fields)
+SPEED02_500,paths,struct,12,12,0,BITWISE_EQUAL (12 sub-fields)
+SPEED02_500,scaled,struct,37,37,0,BITWISE_EQUAL (37 sub-fields)
+SPEED02_500,model_rays,struct,19,19,0,BITWISE_EQUAL (19 sub-fields)
+SPEED02_500,h_dd_coherent,double,131072,131072,0,BITWISE_EQUAL
+SPEED02_500,h_dd_incoherent,double,131072,131072,0,BITWISE_EQUAL
+SPEED02_500,Y_delay_pilot,double,131072,131072,0,BITWISE_EQUAL
+SPEED02_500,Y_doppler_pilot,double,131072,131072,0,BITWISE_EQUAL
+SPEED02_500,identity,char,64,64,0,BITWISE_EQUAL
+SPEED03_120,case_info,struct,9,9,0,BITWISE_EQUAL (9 sub-fields)
+SPEED03_120,paths,struct,12,12,0,BITWISE_EQUAL (12 sub-fields)
+SPEED03_120,scaled,struct,37,37,0,BITWISE_EQUAL (37 sub-fields)
+SPEED03_120,model_rays,struct,19,19,0,BITWISE_EQUAL (19 sub-fields)
+SPEED03_120,h_dd_coherent,double,131072,131072,0,BITWISE_EQUAL
+SPEED03_120,h_dd_incoherent,double,131072,131072,0,BITWISE_EQUAL
+SPEED03_120,Y_delay_pilot,double,131072,131072,0,BITWISE_EQUAL
+SPEED03_120,Y_doppler_pilot,double,131072,131072,0,BITWISE_EQUAL
+SPEED03_120,identity,char,64,64,0,BITWISE_EQUAL
+SPEED03_500,case_info,struct,9,9,0,BITWISE_EQUAL (9 sub-fields)
+SPEED03_500,paths,struct,12,12,0,BITWISE_EQUAL (12 sub-fields)
+SPEED03_500,scaled,struct,37,37,0,BITWISE_EQUAL (37 sub-fields)
+SPEED03_500,model_rays,struct,19,19,0,BITWISE_EQUAL (19 sub-fields)
+SPEED03_500,h_dd_coherent,double,131072,131072,0,BITWISE_EQUAL
+SPEED03_500,h_dd_incoherent,double,131072,131072,0,BITWISE_EQUAL
+SPEED03_500,Y_delay_pilot,double,131072,131072,0,BITWISE_EQUAL
+SPEED03_500,Y_doppler_pilot,double,131072,131072,0,BITWISE_EQUAL
+SPEED03_500,identity,char,64,64,0,BITWISE_EQUAL
+SPEED04_120,case_info,struct,9,9,0,BITWISE_EQUAL (9 sub-fields)
+SPEED04_120,paths,struct,12,12,0,BITWISE_EQUAL (12 sub-fields)
+SPEED04_120,scaled,struct,37,37,0,BITWISE_EQUAL (37 sub-fields)
+SPEED04_120,model_rays,struct,19,19,0,BITWISE_EQUAL (19 sub-fields)
+SPEED04_120,h_dd_coherent,double,131072,131072,0,BITWISE_EQUAL
+SPEED04_120,h_dd_incoherent,double,131072,131072,0,BITWISE_EQUAL
+SPEED04_120,Y_delay_pilot,double,131072,131072,0,BITWISE_EQUAL
+SPEED04_120,Y_doppler_pilot,double,131072,131072,0,BITWISE_EQUAL
+SPEED04_120,identity,char,64,64,0,BITWISE_EQUAL
+SPEED04_500,case_info,struct,9,9,0,BITWISE_EQUAL (9 sub-fields)
+SPEED04_500,paths,struct,12,12,0,BITWISE_EQUAL (12 sub-fields)
+SPEED04_500,scaled,struct,37,37,0,BITWISE_EQUAL (37 sub-fields)
+SPEED04_500,model_rays,struct,19,19,0,BITWISE_EQUAL (19 sub-fields)
+SPEED04_500,h_dd_coherent,double,131072,131072,0,BITWISE_EQUAL
+SPEED04_500,h_dd_incoherent,double,131072,131072,0,BITWISE_EQUAL
+SPEED04_500,Y_delay_pilot,double,131072,131072,0,BITWISE_EQUAL
+SPEED04_500,Y_doppler_pilot,double,131072,131072,0,BITWISE_EQUAL
+SPEED04_500,identity,char,64,64,0,BITWISE_EQUAL
+SPEED05_120,case_info,struct,9,9,0,BITWISE_EQUAL (9 sub-fields)
+SPEED05_120,paths,struct,12,12,0,BITWISE_EQUAL (12 sub-fields)
+SPEED05_120,scaled,struct,37,37,0,BITWISE_EQUAL (37 sub-fields)
+SPEED05_120,model_rays,struct,19,19,0,BITWISE_EQUAL (19 sub-fields)
+SPEED05_120,h_dd_coherent,double,131072,131072,0,BITWISE_EQUAL
+SPEED05_120,h_dd_incoherent,double,131072,131072,0,BITWISE_EQUAL
+SPEED05_120,Y_delay_pilot,double,131072,131072,0,BITWISE_EQUAL
+SPEED05_120,Y_doppler_pilot,double,131072,131072,0,BITWISE_EQUAL
+SPEED05_120,identity,char,64,64,0,BITWISE_EQUAL
+SPEED05_500,case_info,struct,9,9,0,BITWISE_EQUAL (9 sub-fields)
+SPEED05_500,paths,struct,12,12,0,BITWISE_EQUAL (12 sub-fields)
+SPEED05_500,scaled,struct,37,37,0,BITWISE_EQUAL (37 sub-fields)
+SPEED05_500,model_rays,struct,19,19,0,BITWISE_EQUAL (19 sub-fields)
+SPEED05_500,h_dd_coherent,double,131072,131072,0,BITWISE_EQUAL
+SPEED05_500,h_dd_incoherent,double,131072,131072,0,BITWISE_EQUAL
+SPEED05_500,Y_delay_pilot,double,131072,131072,0,BITWISE_EQUAL
+SPEED05_500,Y_doppler_pilot,double,131072,131072,0,BITWISE_EQUAL
+SPEED05_500,identity,char,64,64,0,BITWISE_EQUAL
+SPEED06_120,case_info,struct,9,9,0,BITWISE_EQUAL (9 sub-fields)
+SPEED06_120,paths,struct,12,12,0,BITWISE_EQUAL (12 sub-fields)
+SPEED06_120,scaled,struct,37,37,0,BITWISE_EQUAL (37 sub-fields)
+SPEED06_120,model_rays,struct,19,19,0,BITWISE_EQUAL (19 sub-fields)
+SPEED06_120,h_dd_coherent,double,131072,131072,0,BITWISE_EQUAL
+SPEED06_120,h_dd_incoherent,double,131072,131072,0,BITWISE_EQUAL
+SPEED06_120,Y_delay_pilot,double,131072,131072,0,BITWISE_EQUAL
+SPEED06_120,Y_doppler_pilot,double,131072,131072,0,BITWISE_EQUAL
+SPEED06_120,identity,char,64,64,0,BITWISE_EQUAL
+SPEED06_500,case_info,struct,9,9,0,BITWISE_EQUAL (9 sub-fields)
+SPEED06_500,paths,struct,12,12,0,BITWISE_EQUAL (12 sub-fields)
+SPEED06_500,scaled,struct,37,37,0,BITWISE_EQUAL (37 sub-fields)
+SPEED06_500,model_rays,struct,19,19,0,BITWISE_EQUAL (19 sub-fields)
+SPEED06_500,h_dd_coherent,double,131072,131072,0,BITWISE_EQUAL
+SPEED06_500,h_dd_incoherent,double,131072,131072,0,BITWISE_EQUAL
+SPEED06_500,Y_delay_pilot,double,131072,131072,0,BITWISE_EQUAL
+SPEED06_500,Y_doppler_pilot,double,131072,131072,0,BITWISE_EQUAL
+SPEED06_500,identity,char,64,64,0,BITWISE_EQUAL

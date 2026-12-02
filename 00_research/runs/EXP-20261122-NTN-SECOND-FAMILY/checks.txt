@@ -1,0 +1,147 @@
+G1     the generator copy reproduces the frozen round's case files bit for bit
+              value    : 366
+              reference: 0 (tolerance 0)
+              verdict  : PASS
+              evidence : results/fidelity_gate.csv
+G2     the second family: 40 channels, 0 failures, the generator's own suite reconciled
+              value    : 0
+              reference: 0 (tolerance 0)
+              verdict  : PASS
+              evidence : channel_gen/checks.txt + results/generator_checks_reconciliation.csv
+G3a    the scenario table is Table 6.7.2-4a (Urban NLOS at S band)
+              value    : Urban NLOS / S band
+              reference: Urban NLOS / S band (tolerance 0)
+              verdict  : PASS
+              evidence : channel_gen/protocol/CONFIG.json + docs/std_pages/38811-f40_p71.png
+G3b    the elevation column is 30 deg
+              value    : -7.75
+              reference: -7.75 (tolerance 0)
+              verdict  : PASS
+              evidence : channel_gen/protocol/CONFIG.json + docs/std_pages/38811-f40_p71.png
+G3c    the ASA and ZSA targets are 10^0.52 and 10^1.03
+              value    : 1.7782794100389198e-08
+              reference: 1.7782794100389228e-08 (tolerance 1.0000000000000001e-18)
+              verdict  : PASS
+              evidence : channel_gen/protocol/CONFIG.json
+G3d    the rasterised standard pages are delivered as evidence
+              value    : 16
+              reference: 0 (tolerance 0)
+              verdict  : PASS
+              evidence : docs/std_pages/
+G4a    Q is RE-COMPUTED from the registered constants
+              value    : 340
+              reference: 340 (tolerance 0)
+              verdict  : PASS
+              evidence : src/sf_config.m
+G4b    P = round(0.7 Q)
+              value    : 238
+              reference: 238 (tolerance 0)
+              verdict  : PASS
+              evidence : src/sf_config.m
+G4c    the candidate grid is NOT defined by the truth (the bounds are the registered constants)
+              value    : k in [-8 8], l in [0 19]
+              reference: registered (tolerance 0)
+              verdict  : PASS
+              evidence : src/sf_config.m
+G4d    the second family's grid size equals the first family's
+              value    : [340 238]
+              reference: [340 238] (tolerance 0)
+              verdict  : PASS
+              evidence : src/sf_config.m
+G5a    the delivered table has the expected number of rows
+              value    : 2520
+              reference: 2520 (tolerance 0)
+              verdict  : PASS
+              evidence : results/per_case_all.csv
+G5b    every (case, SNR, arm) appears EXACTLY once
+              value    : 2520
+              reference: 2520 (tolerance 0)
+              verdict  : PASS
+              evidence : results/per_case_all.csv
+G5c    the delivered 27-column schema is the upstream's
+              value    : 28
+              reference: 28 (tolerance 0)
+              verdict  : PASS
+              evidence : results/per_case_all.csv vs the family-1 curve round
+G5d    every arm has exactly |cases| x |SNR| rows
+              value    : 280
+              reference: 280 (tolerance 0)
+              verdict  : PASS
+              evidence : results/per_case_all.csv
+G6a    the nine arms of every slot see the SAME observation
+              value    : 280
+              reference: 280 (tolerance 0)
+              verdict  : PASS
+              evidence : results/per_case_all.csv
+G6b    the slots are DISTINCT (no observation is reused)
+              value    : 280
+              reference: 280 (tolerance 0)
+              verdict  : PASS
+              evidence : results/per_case_all.csv
+G9a    no hard failure
+              value    : 0
+              reference: 0 (tolerance 0)
+              verdict  : PASS
+              evidence : results/per_case_all.csv
+G9b    no non-finite NMSE
+              value    : 0
+              reference: 0 (tolerance 0)
+              verdict  : PASS
+              evidence : results/per_case_all.csv
+G9c    every unconverged row carries a reason
+              value    : 0
+              reference: 0 (tolerance 0)
+              verdict  : PASS
+              evidence : results/per_case_all.csv
+G9d    the number of unconverged rows is reported (not hidden)
+              value    : 0
+              reference: 0 (tolerance 0)
+              verdict  : PASS
+              evidence : results/per_case_all.csv
+G10    the common valid set is the full channel set at every SNR
+              value    : 40
+              reference: 40 (tolerance 0)
+              verdict  : PASS
+              evidence : results/summary_by_snr.csv
+G7     the beta=0 builds take the separable closed-form branch and are decoupled
+              value    : 0
+              reference: 0 (tolerance 0)
+              verdict  : PASS
+              evidence : results/diag_round/ + results/diag_slot/
+G8     the inline full-grid NMSE equals the independent scorer
+              value    : 0
+              reference: 0 (tolerance 9.9999999999999998e-13)
+              verdict  : PASS
+              evidence : results/per_case_all.csv
+G11    the frozen manifest is on disk, every hash matches, and the arm implementation files are in it
+              value    : 0
+              reference: 0 (tolerance 0)
+              verdict  : PASS
+              evidence : source_sha256.csv
+G12    the figures' source tables equal the delivered tables' numbers
+              value    : 0
+              reference: 0 (tolerance 0)
+              verdict  : PASS
+              evidence : data/ vs results/
+G13a   the card declares the premises and the two closed issues
+              value    : 0
+              reference: 0 (tolerance 0)
+              verdict  : PASS
+              evidence : card.md
+G13b   the seeds are disjoint from every registered consumed range
+              value    : 0
+              reference: 0 (tolerance 0)
+              verdict  : PASS
+              evidence : channel_gen/protocol/SEEDS.csv + protocol/SEED_REGISTRY_CHECK.csv
+G13c   NOT ONE of the first family's 40 channels is reused
+              value    : 0
+              reference: 0 (tolerance 0)
+              verdict  : PASS
+              evidence : data/cases/ vs the frozen round's data/cases/
+G14    the three `no-coupling` pairings are present at every SNR point
+              value    : 21
+              reference: 21 (tolerance 0)
+              verdict  : PASS
+              evidence : results/gains_paired_by_snr.csv
+
+SUMMARY: 29 gates, 29 PASS, 0 FAIL

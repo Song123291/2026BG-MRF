@@ -1,0 +1,9 @@
+the_group,the_check,the_case,the_detail,the_verdict
+FA1,the instrumented E-SBL reproduces the delivered NMSE,all slots,560 slots compared; the max |NMSE_audit - NMSE_delivered| = 8.327e-17,PASS
+FA2,the audit's PC run reproduces the delivered NMSE,all slots,the max |NMSE_audit - NMSE_delivered| = 2.220e-16 over 560 slots,PASS
+FA3,the input hash equals the delivered round's,all slots,"560/560 slots have the SAME input hash (=> the same A, y, tau)",PASS
+FA4a,the estimator sources reference no truth/support/path parameter,7 estimator sources scanned (the comment lines are stripped),the forbidden references found: 0 ,PASS
+FA4b,"the estimator call sites pass only {y, A, tau, cfg}",fa_run.m,"the two call sites pass (obs.y, obs.A, obs.tau, cfg): 1; no truth/support argument: 1",PASS
+FA5,the coverage is complete,all slots,560 slots (expected 560); the 5 trace rounds present on 2800 of 2800 slot-rounds,PASS
+FA6,the geometry of the support is measured for every case,geometry.csv,40 rows (expected 40),PASS
+FA7,the closed-form per-round score equals nt6_score,all slots,the max |closed form - nt6_score| = 2.220e-16 (PC) / 8.327e-17 (E-SBL),PASS

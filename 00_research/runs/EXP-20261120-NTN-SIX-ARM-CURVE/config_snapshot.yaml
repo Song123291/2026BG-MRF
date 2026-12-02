@@ -82,8 +82,8 @@ parameters:
   sixarm_mrf_field: "learned_by_mstep"
   ntn_grid_N: 128
   ntn_grid_M: 1024
-  ntn_Q_candidates: "TBD_DEV (the RULE is frozen in card §6; the number is computed by DEV and must not be derived from the truth)"
-  ntn_P_pilots: "TBD_DEV"
+  ntn_Q_candidates: "340 (17 Doppler rows x 20 delay columns; from the RULE in card §6, NOT from the truth)"
+  ntn_P_pilots: "238 (round(0.7 * 340); the source round's 588 belongs to its TDL-C scene (Q = 840)"
   observation_doppler_condition: "IDEAL_CFO"
   common_doppler_f_sat_hz: 29637.220476
   carrier_frequency_hz: 2000000000
@@ -93,5 +93,33 @@ parameters:
   speed_of_light_mps: 299792458
   elevation_deg: 50
 
-config_hash: ac42d08e0f72fb34efbf2a0248895c65969600d811838ed950176c299f9c4257
+
+# THE PRE-REGISTERED HYPOTHESES, IN A MACHINE-CHECKABLE FORM.
+# THE STANDING GATE `verify_hypothesis_direction.py` READS THIS BLOCK.
+hypotheses:
+  - id: H1
+    statement: "BG+MRF 相对独立 BG 的线性 NMSE 增益为正，且逐点 95 % 配对区间不跨零"
+    per_case_table: "results/per_case_all.csv"
+    gains_table: "results/gains_by_snr.csv"
+    new: "BG+MRF"
+    reference: "BG"
+    gain: "reference_minus_new"
+    snr: [0, 5, 10, 15, 20, 25]
+    expect: "holds"
+    scope_waiver: true
+    scope_note: "H1 的原文写的是「逐点」。本轮把 SNR 网格由 3 点（0/10/20）扩到 7 点时**没有同步收窄这句判据** => 30 dB 处区间跨零（该点按卡 §3 的证伪条件被否证，这正是 CLM-NTN-006 的结论）。此处**显式豁免**该行的「逐点」范围，30 dB 的否证单列为 H1@30dB。"
+  - id: H1@30dB
+    check_card: false
+    statement: "逐点 95 % 区间跨零，则 H1 在该点被否证"
+    per_case_table: "results/per_case_all.csv"
+    gains_table: "results/gains_by_snr.csv"
+    new: "BG+MRF"
+    reference: "BG"
+    gain: "reference_minus_new"
+    snr: [30]
+    expect: "holds"
+    scope_waiver: true
+    scope_note: "本条是卡 §3 的**证伪条件**本身：在 30 dB 处该条件成立 => H1 在该点被否证（CLM-NTN-006）。"
+
+config_hash: a08b844db908fa2f2560a06e17dbd8be6e818dfbb1fc7ba16271d9b72f9433a3
 

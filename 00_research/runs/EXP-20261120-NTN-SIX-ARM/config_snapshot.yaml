@@ -82,8 +82,8 @@ parameters:
   sixarm_mrf_field: "learned_by_mstep"
   ntn_grid_N: 128
   ntn_grid_M: 1024
-  ntn_Q_candidates: "TBD_DEV (the RULE is frozen in card §6; the number is computed by DEV and must not be derived from the truth)"
-  ntn_P_pilots: "TBD_DEV"
+  ntn_Q_candidates: "340 (17 Doppler rows x 20 delay columns; from the RULE in card §6, NOT from the truth)"
+  ntn_P_pilots: "238 (round(0.7 * 340); the source round's 588 belongs to its TDL-C scene (Q = 840)"
   observation_doppler_condition: "IDEAL_CFO"
   common_doppler_f_sat_hz: 29637.220476
   carrier_frequency_hz: 2000000000
@@ -93,4 +93,22 @@ parameters:
   speed_of_light_mps: 299792458
   elevation_deg: 50
 
-config_hash: d515b6c3e698511d68ef00f88f8158d69eac4588dbf2c9edf0fbaf53aca03db5
+
+# THE PRE-REGISTERED HYPOTHESES, IN A MACHINE-CHECKABLE FORM.
+# THE STANDING GATE `verify_hypothesis_direction.py` READS THIS BLOCK: IT
+# RECOMPUTES THE COMPARISON FROM results/per_case_all.csv (THE GROUND TRUTH),
+# CHECKS IT AGAINST THE DELIVERED GAINS TABLE, AND THEN CHECKS THE SENTENCE
+# AGAINST THE MEASUREMENT.  THE BLOCK LIVES IN THE FROZEN SNAPSHOT, SO A
+# HYPOTHESIS CANNOT BE EDITED AFTER THE FACT WITHOUT INVALIDATING THE ROUND.
+hypotheses:
+  - id: H1
+    statement: "BG+MRF 相对独立 BG 的线性 NMSE 增益为正，且逐点 95 % 配对区间不跨零"
+    per_case_table: "results/per_case_all.csv"
+    gains_table: "results/gains_by_snr.csv"
+    new: "BG+MRF"
+    reference: "BG"
+    gain: "reference_minus_new"
+    snr: all
+    expect: "holds"
+
+config_hash: e065da24fc0b75292dacdd61ad80924cb1fd2a2b71fa25f070b76d45fbeebd12

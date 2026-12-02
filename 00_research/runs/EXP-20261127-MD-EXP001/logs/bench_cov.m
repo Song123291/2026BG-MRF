@@ -1,0 +1,16 @@
+addpath('<WORKTREE>/00_research/runs/EXP-20261127-MD-EXP001/src');
+G = md_grid(4,4); S = md_states(G);
+Th = S.Theta01; Ths = single(Th);
+h = -2.2*ones(16,1); th = [h;0.8;1.2];
+lp = Th*th; P = exp(lp-max(lp)); P = P/sum(P);
+n = 40;
+t0=tic; for i=1:n, X = Th .* P; C1 = Th' * X; end, t1=toc(t0)/n;
+t0=tic; for i=1:n, X = Th .* P; C2 = X' * Th; end, t2=toc(t0)/n;
+t0=tic; for i=1:n, X = Ths .* single(P); C3 = double(Ths' * X); end, t3=toc(t0)/n;
+t0=tic; for i=1:n, X = Th .* P; end, t4=toc(t0)/n;
+t0=tic; for i=1:n, X = single(Th) .* single(P); C4 = double(single(Th)' * X); end, t5=toc(t0)/n;
+fprintf('Th''*X      : %.2f ms\n', t1*1000);
+fprintf('X''*Th      : %.2f ms\n', t2*1000);
+fprintf('single pre  : %.2f ms   (max rel diff %.2e)\n', t3*1000, max(abs(C1(:)-C3(:)))/max(abs(C1(:))));
+fprintf('bcast only  : %.2f ms\n', t4*1000);
+fprintf('single conv : %.2f ms   (max rel diff %.2e)\n', t5*1000, max(abs(C1(:)-C4(:)))/max(abs(C1(:))));

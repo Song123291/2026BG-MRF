@@ -1,0 +1,41 @@
+hypotheses:
+  - id: H3
+    label: "OFFGRID / SC_C"
+    statement: "在 OFFGRID 世界里，SC_C 下的配对增益 BG+MRF 相对 BG 为正（与 GRID 世界 SC_I 下全部一致）"
+    per_case_table: "results/per_case_offgrid_sc_c.csv"
+    gains_table: "results/gains_by_snr.csv"
+    new: "BG+MRF"
+    reference: "BG"
+    gain: "reference_minus_new"
+    snr: all
+    filters: {the_world_id: OFFGRID, the_scorer: SC_C}
+    expect: "holds"
+    scope_note: "H3 的原句是「符号与 GRID 世界 SC_I 下全部一致」；本条与下一条**合起来**表达它：两个世界各七个点的符号都全为正，故一致。H2（七臂名次一致）**已被本轮 G1 证伪**（7 个 SNR 点里 4 个有换位），名次的判定由本轮自己的门承担。"
+  - id: H3
+    label: "GRID / SC_I"
+    statement: "在 GRID 世界里，SC_I 下的配对增益 BG+MRF 相对 BG 为正（代理口径，即上游那一族）"
+    per_case_table: "results/per_case_grid_sc_i.csv"
+    gains_table: "results/gains_by_snr.csv"
+    new: "BG+MRF"
+    reference: "BG"
+    gain: "reference_minus_new"
+    snr: all
+    filters: {the_world_id: GRID, the_scorer: SC_I}
+    expect: "holds"
+    scope_note: "本条与上一条（OFFGRID/SC_C）**合起来**表达 H3（符号一致）。"
+
+  - id: H3.1
+    label: "OFFGRID / SC_C @ 20 dB (the interval reading, H3.1)"
+    statement: "在 OFFGRID 世界里，SC_C 下的配对增益 BG+MRF 相对 BG 的 95 % 区间在 20 dB 处跨零"
+    per_case_table: "results/per_case_offgrid_sc_c.csv"
+    gains_table: "results/gains_by_snr.csv"
+    new: "BG+MRF"
+    reference: "BG"
+    gain: "reference_minus_new"
+    snr: [20]
+    filters: {the_world_id: OFFGRID, the_scorer: SC_C}
+    expect: "holds"
+    check_card: false
+    scope_note: "H3.1 是**区间**的读数，与 H3 的**符号**读数**不是同一件事**（卡 §4 的 H3.1）；本条只断言 20 dB 处的区间跨零。"
+
+config_hash: 02a0cd25ec3f789a60efee8a6cdd734767a78431f9c77575d1428f9605459d08

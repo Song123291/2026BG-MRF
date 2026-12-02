@@ -1,0 +1,7 @@
+check_id,description,value,tolerance,verdict,expectation,detail
+TRUE_DRIFT_PRESENT,the TRUE output passes DRIFT_PRESENT,2.36442808575e-05,0.0001,PASS,PASS_EXPECTED,the envelope drift contributes exactly -f0*tau_dot to the output frequency
+TRUE_DRIFT_SIGN,the TRUE output passes DRIFT_SIGN,1,0,PASS,PASS_EXPECTED,the sign of the measured delay change agrees with the configured sign of tau_dot
+TRUE_NO_DOUBLE_DOPPLER,the TRUE output passes NO_DOUBLE_DOPPLER,4.6719247196e-10,1e-08,PASS,PASS_EXPECTED,the carrier phase comes from the same delay trajectory (no second Doppler)
+FAULT_NO_ENVELOPE,the fault FAULT_NO_ENVELOPE is caught by DRIFT_PRESENT,1,0.0001,FAIL,FAIL_EXPECTED,the envelope drift contributes exactly -f0*tau_dot to the output frequency
+FAULT_SIGN_FLIP,the fault FAULT_SIGN_FLIP is caught by DRIFT_SIGN,-1,0,FAIL,FAIL_EXPECTED,the sign of the measured delay change agrees with the configured sign of tau_dot
+FAULT_DOUBLE_DOPPLER,the fault FAULT_DOUBLE_DOPPLER is caught by NO_DOUBLE_DOPPLER,0.0102912493532,1e-08,FAIL,FAIL_EXPECTED,the carrier phase comes from the same delay trajectory (no second Doppler)

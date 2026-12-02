@@ -1,0 +1,2 @@
+the_check,the_detail,the_verdict
+the WITHDRAWN identity row 2c304097cd7f... (the one the identity table carried on 2026-11-15 and withdrew on 2026-11-16) is recovered bit-exactly,"it is the b = 0.01 MAIN-CONTROL file (895508aba148...) plus ONE BLANK LINE, so it is NOT a paper_rel implementation; the identity table now registers 895508aba148... (re-registered 2026-11-21) and records this hash in its note column",PASS

@@ -1,0 +1,15 @@
+probe_id,description,measured,reference,tolerance,verdict,evidence
+F1a,the delay cell of the DD response (positive control: production code),4,4,0,PASS,the fault fixture transposes the two delay-Doppler axes
+F1b,the Doppler cell of the DD response (positive control: production code),3,3,0,PASS,the fault fixture transposes the two delay-Doppler axes
+F1c,the swapped-axes fixture must be rejected on the delay axis,0,4,0,PASS,faultfixtures/fx_swap_axes.m
+F1d,the swapped-axes fixture must be rejected on the Doppler axis,0,3,0,PASS,faultfixtures/fx_swap_axes.m
+F2a,the per-ray Doppler (positive control: production code),-339.18428447,-339.18428447,1e-09,PASS,src/ns_doppler.m (eq. 7.5-25)
+F2b,the km/h-as-m/s fixture must be rejected,-1221.06342409,-339.18428447,1,PASS,faultfixtures/fx_kmh_as_mps.m
+F3a,the residual offset after the ideal compensation (positive control),0.00254330730647,0,0.01,PASS,results/per_case_checks.csv
+F3b,the wrong-sign compensation fixture must be rejected,59274.4851603,0,10000,PASS,faultfixtures/fx_cfo_wrong_sign.m
+F4a,the received energy of a single path (positive control),115726.071564,115726.071564,0,PASS,src/ns_propagate.m
+F4b,the dropped-path fixture must be rejected by the energy check,0,115726.071564,11572.6071564,PASS,faultfixtures/fx_drop_path.m
+F5a,the delay cell of the DD response (positive control),4,4,0,PASS,src/ns_otfs_demod.m
+F5b,the no-CP-removal fixture must be rejected,0,4,0,PASS,faultfixtures/fx_no_cp_removal.m
+F6a,the number of non-finite received samples (positive control),0,0,0,PASS,src/ns_propagate.m
+F6b,the NaN-injection fixture must be rejected,1,0,0,PASS,faultfixtures/fx_inject_nan.m

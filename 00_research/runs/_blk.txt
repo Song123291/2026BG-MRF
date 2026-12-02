@@ -1,0 +1,26 @@
+
+hypotheses:
+  - id: H1
+    statement: "在第二族上，BG+MRF 相对 BG 的配对增益在 0 dB 处为正且逐点 95 % 区间不跨零"
+    per_case_table: "results/per_case_all.csv"
+    gains_table: "results/gains_by_snr.csv"
+    new: "BG+MRF"
+    reference: "BG"
+    gain: "reference_minus_new"
+    snr: [0]
+    expect: "holds"
+    scope_note: "H1 只在 0 dB 处被声明（低 SNR 处的显著增益）；其余六个点由 H2（族间一致性）与曲线本身承载"
+  - id: H3
+    statement: "beta = 0 相对 beta = 0.5 的配对增益在三个速率版本上为正（约定：增益 = NMSE_dB(coupled) - NMSE_dB(no-coupling)，正 = 耦合是净正贡献）"
+    per_case_table: "results/per_case_all.csv"
+    gains_table: "results/gains_paired_by_snr.csv"
+    new_column: "the_arm_a"
+    reference_column: "the_arm_b"
+    new: "PC-SBL"
+    reference: "PC-SBL(no-coupling)"
+    gain: "new_minus_reference"
+    snr: [30]
+    filters: {the_channel_family: FAMILY2, the_pair_label: "coupling vs no-coupling (b=0.01 absolute)"}
+    expect: "holds"
+    scope_note: "本条按**速率**分三行（b = 0.01 绝对 / b = 1e-4 绝对 / b = 1e-4 尺度相对），本声明登记的是**与第一族可直接并排**的 b = 0.01 绝对那一行（第二族、30 dB）；另两行同表同约定，读数见 results/gains_paired_by_snr.csv"
+config_hash: 40220457a2e3d96ad06efecb8b111ce7feb1620c05f9db9d350a92483f728d34

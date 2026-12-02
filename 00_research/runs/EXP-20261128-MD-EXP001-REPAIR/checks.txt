@@ -1,0 +1,19 @@
+THE ACCEPTANCE SUMMARY OF EXP-20261128-MD-EXP001-REPAIR.
+THE VERDICT IS THE COMBINATION OF THREE FILES: the ORIGINAL criteria are judged in
+checks_original.txt, the explanatory evidence in checks_diagnostic.txt, and the direction
+verdicts in the direction block below.  all_pass IS FALSE WHENEVER AN ORIGINAL OR A RESOURCE GATE FAILS,
+OR WHEN ANY DELIVERED TABLE CONTAINS A FAILED ROW.
+
+CLASS          CHECKS     PASS     FAIL
+original           36       34        2
+resource            2        1        1
+direction           8        8        0
+diagnostic          3        3        0
+auxiliary          36       36        0
+
+TOTAL: 85 checks, 82 PASS, 3 FAIL
+FAILED ROWS IN THE DELIVERED TABLES: 0
+ALL_PASS: 0
+
+NOTE ON THE DIRECTION CHECKS: their verdict means "the measurement agrees with the
+pre-registered expect".  A "refuted" expect is a RESEARCH VERDICT, not a broken gate.

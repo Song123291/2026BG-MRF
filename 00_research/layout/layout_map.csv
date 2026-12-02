@@ -1,4 +1,4 @@
-from,to,status,category,note
+﻿from,to,status,category,note
 research,00_research,move,ACTIVE,研究档案唯一事实源；ralib 支持 00_research 与 research 双名
 BGMRF_ALGO_PACKAGE_20261113,01_algorithms/bgmrf_package,move,ACTIVE,当前主算法包工作副本（与 20261120.zip 逐字节一致）
 BGMRF_ALGO_PACKAGE_20261120.zip,01_algorithms/BGMRF_ALGO_PACKAGE_20261120.zip,move,ACTIVE,与工作副本 79/79 相同、清单 77/77 覆盖 0 违反
@@ -90,3 +90,6 @@ OTFS_PREFLIGHT_SCRATCH,99_quarantine/,move,SCRATCH,OTFS 预检草稿
 项目迁移/_TRASH_quarantine_20261010,99_quarantine/migration_trash_20261010,move,SCRATCH,迁移期隔离区
 _channel_summary_work,02_channels/tools/channel_summary,move,ACTIVE,通道摘要复现工具
 项目迁移/experiments/BGMRF_LEO_NTN_OTFS_20261109/standard,06_references/standards/3gpp_tr38811_38901,move,REFERENCE_ONLY,TR 38.811 f40 与 TR 38.901 e00/e30 原文、抽取文本与表格产物
+_channel_summary_tools,99_quarantine/_channel_summary_tools,MOVED,SCRATCH,根目录→99_quarantine；根路径保留兼容Junction
+_lit_scratch_20261126,99_quarantine/_lit_scratch_20261126,MOVED,SCRATCH,根目录→99_quarantine；根路径保留兼容Junction
+_lit_tools_20261126,99_quarantine/_lit_tools_20261126,MOVED,SCRATCH,根目录→99_quarantine；根路径保留兼容Junction

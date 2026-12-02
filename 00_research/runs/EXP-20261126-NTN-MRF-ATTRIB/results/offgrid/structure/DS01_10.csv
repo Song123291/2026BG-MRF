@@ -1,0 +1,2 @@
+the_case_id,the_n_paths,the_n_occupied_cont,the_Q,the_P,the_n_edges,the_adjacent_occupied_pairs,the_expected_adjacent_pairs_random,the_floor_cont,the_n_occupied_grid
+DS01_10,80,6,340,238,643,7,0.20024221453287197,0.4851138152787231,2

@@ -1,0 +1,16 @@
+claim_id,statement,the_checks_that_judge_it,the_delivered_evidence,the_measured_value,the_verdicts,evidence_grade
+C1,固定 Ising 外场时，耦合单调压低平均先验边际,E1-H2,results/e1_summary.csv,E1-H2=1,PASS,VERIFIED
+C2,固定 0/1 外场时，耦合单调抬高平均先验边际（与 C1 相反）,E1-H3,results/e1_summary.csv,E1-H3=1,PASS,VERIFIED
+C3,固定 Ising 外场时，τ 方向邻接协方差非单调（内部峰值）,E1-H4,results/e1_summary.csv,E1-H4=1,PASS,VERIFIED
+C4,生产 BP 与精确先验边际之差不随耦合单调增大,E1-H5,results/e1_bp.csv,"E1-H5=0  (the pre-registered expect for this hypothesis is 'refuted' and the measurement confirmed it, so the STATEMENT is false)",PASS,REFUTED
+C5,"自由边际参数化与 (h,beta) 参数化给出同一联合分布",E2-G2;E2-H3,results/e2_roundtrip.csv,E2-G2=1.931788e-14; E2-H3=9.781611e-02,PASS;PASS,VERIFIED
+C6,固定 pi 的模型族是自由边际族的严格子族（2 vs 18 自由参数）,E2-H3,results/e2_freepi.csv,E2-H3=9.781611e-02,PASS,VERIFIED
+C7,"约束耦合梯度与中心差分一致（每个 (q,kappa,方向,eps)）",E3-G1,results/e3_fd.csv,E3-G1=2.000000e+00,FAIL,REFUTED
+C8,边际恰为 pi_0 的 q 使修正项恒为零，而普通梯度不为零,E3-G3;E3-G3b;E3-G3c,results/e3_grad.csv,E3-G3=7.105672e-14; E3-G3b=5.901333e-14; E3-G3c=6.077734e-01,PASS;PASS;PASS,VERIFIED
+C9,q=p 时约束耦合梯度恒为零,E3-G4,results/e3_grad.csv,E3-G4=0.000000e+00,PASS,VERIFIED
+C10,精确 MLE 无偏，RMSE/SE 收敛到 1,E4-G5;E4-G5b;E4-G6,results/e4_summary.csv,E4-G5=0.000000e+00; E4-G5b=1.659488e-01; E4-G6=0.000000e+00,PASS;PASS;PASS,VERIFIED
+C11,打乱标签后 MLE 不能复现真参数,E4-G8;E4-G8b,results/e4_negctl.csv,E4-G8=4.960248e+01; E4-G8b=6.156638e+01,PASS;PASS,VERIFIED
+C12,"h -> E_p[t] 在固定 beta 下是 (0,1)^16 上的双射（全局证书）",E2-H4;E2-H1-MULTISTART;E2-H1-ROUNDTRIP;E2-H1-MARGINAL;E2-H1-POSDEF;E2-H1-DIR2,results/e2_bijection.csv,E2-H4=1; E2-H1-MULTISTART=1.865175e-13; E2-H1-ROUNDTRIP=1.847411e-13; E2-H1-MARGINAL=8.826273e-15; E2-H1-POSDEF=2.075501e-02; E2-H1-DIR2=5.279439e-02,PASS;PASS;PASS;PASS;PASS;PASS,VERIFIED
+C13,超出原 1e-5 容差的两条是二阶中心差分的 O(eps^2) 截断，不是重解失败,E3-H3;DIAG-E3-TRUNC-SLOPE;E3-M10-RESOLVE;E3-M10-NOTCONV,results/e3_fd.csv + results/e3_solves.csv,E3-H3=1; DIAG-E3-TRUNC-SLOPE=1.941014e+00; E3-M10-RESOLVE=9.551804e-13; E3-M10-NOTCONV=0.000000e+00,PASS;PASS;PASS;PASS,VERIFIED
+C14,E4-G1 的检查在非最优点上仍有鉴别力（能抓到漏掉因子 N 的打分）,E4-G1;E4-G1-NONOPT;E4-G1-NEGCTL,results/e4_gradient_check.csv + _nonoptimum.csv + _wrongN.csv,E4-G1=2.729093e-07; E4-G1-NONOPT=2.908574e-07; E4-G1-NEGCTL=5.000000e+00,PASS;PASS;PASS,VERIFIED
+C15,BP 先验边际与精确边际之差在生产图上被量化,V2-BP-GAP;V2-CONTROL;V2-COVERAGE,results/learned_parameter_prior.csv,V2-BP-GAP=4.577266e-04; V2-CONTROL=0.000000e+00; V2-COVERAGE=1.960000e+03,PASS;PASS;PASS,VERIFIED

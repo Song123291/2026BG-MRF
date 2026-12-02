@@ -1,0 +1,275 @@
+C01      Table 6.9.1-2 (NTN-CDL-B): every tabulated delay, power and angle
+              value    : 0
+              reference: 0 (tolerance 1e-09)
+              verdict  : PASS
+              evidence : src/ns_profile_cdl_b.m (TR 38.811 p89)
+C02      Table 6.9.1-2 per-cluster parameters (cASD, cASA, cZSD, cZSA, XPR)
+              value    : 0
+              reference: 0 (tolerance 1e-12)
+              verdict  : PASS
+              evidence : src/ns_profile_cdl_b.m (TR 38.811 p89)
+C03      the number of clusters and the number of rays per cluster
+              value    : 84
+              reference: 84 (tolerance 0)
+              verdict  : PASS
+              evidence : src/ns_profile_cdl_b.m, src/ns_cdl_rays.m
+C04      RMS delay spread recomputed from the delivered per-cluster delays and powers
+              value    : 4.57088189615e-08
+              reference: 4.57088189615e-08 (tolerance 4.57088189615e-20)
+              verdict  : PASS
+              evidence : results/channel_parameters.csv
+C05      the scaled cluster delays equal the reference delays (0, 33.1363, 33.8723, 262.3479 ns)
+              value    : 2.53354000037e-05
+              reference: 0 (tolerance 0.0005)
+              verdict  : PASS
+              evidence : results/channel_parameters.csv
+C06      the RMS azimuth spread of the realised rays (linear statistic, recomputed from the delivered ray angles)
+              value    : 29.1652183626
+              reference: 30.199517204 (tolerance 3)
+              verdict  : PASS
+              evidence : data/cases/MAIN01.mat (target: the scenario ASA 30.1995 deg, the Annex-A circular spread is used for the scaling)
+C07      the RMS zenith spread of the realised rays (linear statistic, recomputed from the delivered ray angles)
+              value    : 27.1469248327
+              reference: 27.5422870334 (tolerance 3)
+              verdict  : PASS
+              evidence : data/cases/MAIN01.mat (target: the scenario ZSA 27.5423 deg)
+C08      the per-cluster power mean deviation from the reference (512 short records)
+              value    : 0.0660439267171
+              reference: 0 (tolerance 1)
+              verdict  : PASS
+              evidence : results/pdp_statistics.csv
+C09      the number of short records (4 clusters x 512)
+              value    : 2048
+              reference: 2048 (tolerance 0)
+              verdict  : PASS
+              evidence : results/pdp_per_record.csv
+C10      the standard error of the per-cluster power statistics
+              value    : 0.00144341539261
+              reference: 0 (tolerance 1)
+              verdict  : PASS
+              evidence : results/pdp_statistics.csv (the tolerance is a flag: a non-zero value is expected)
+C11      the per-ray Doppler recomputed from the delivered arrival angles (eq. 7.5-25)
+              value    : 0
+              reference: 0 (tolerance 1e-09)
+              verdict  : PASS
+              evidence : data/cases/MAIN01.mat
+C12      the local Doppler bound at 300 km/h (fc*v/c)
+              value    : 555.940158664
+              reference: 555.940159 (tolerance 1e-06)
+              verdict  : PASS
+              evidence : derived from the carrier frequency and the speed
+C13      the per-ray Doppler lies inside the bound
+              value    : 518.746569331
+              reference: 555.940158664 (tolerance 1e-09)
+              verdict  : PASS
+              evidence : data/cases/MAIN01.mat
+C13_120  the local Doppler bound at 120 km/h
+              value    : 222.376063465
+              reference: 222.376063465 (tolerance 1e-06)
+              verdict  : PASS
+              evidence : derived from the carrier frequency and the speed
+C13_500  the local Doppler bound at 500 km/h
+              value    : 926.566931106
+              reference: 926.566931106 (tolerance 1e-06)
+              verdict  : PASS
+              evidence : derived from the carrier frequency and the speed
+C14      the independent reconstruction of the received waveform (all 40 cases)
+              value    : 8.7353741191e-16
+              reference: 0 (tolerance 1e-10)
+              verdict  : PASS
+              evidence : results/per_case_checks.csv
+C15      the fraction of cases that produced a finite delay-Doppler response
+              value    : 1
+              reference: 1 (tolerance 0)
+              verdict  : PASS
+              evidence : results/per_case_checks.csv
+C16      the number of physical condition cases delivered
+              value    : 40
+              reference: 40 (tolerance 0)
+              verdict  : PASS
+              evidence : results/per_case_checks.csv
+C17      every case carries a non-empty identifier and a group
+              value    : 0
+              reference: 0 (tolerance 0)
+              verdict  : PASS
+              evidence : results/per_case_checks.csv
+C18      the number of failed cases (a failure must appear in the table, not be dropped)
+              value    : 0
+              reference: 0 (tolerance 0)
+              verdict  : PASS
+              evidence : results/per_case_checks.csv
+A_P1     analytic anchor P1: max |Y - X|
+              value    : 4.09238161414e-13
+              reference: 0 (tolerance 1e-10)
+              verdict  : PASS
+              evidence : results/probe_results.csv
+A_P1b    analytic anchor P1b: energy outside the impulse
+              value    : 1.90054517362e-21
+              reference: 0 (tolerance 1e-18)
+              verdict  : PASS
+              evidence : results/probe_results.csv
+A_P2     analytic anchor P2: delay cell of the DD peak (delay pilot)
+              value    : 4
+              reference: 4 (tolerance 0)
+              verdict  : PASS
+              evidence : results/probe_results.csv
+A_P5     analytic anchor P5: delay cell of the DD peak (delay pilot)
+              value    : 1
+              reference: 0 or 1 (tolerance 0)
+              verdict  : PASS
+              evidence : results/probe_results.csv
+A_P3     analytic anchor P3: Doppler cell of the DD peak (Doppler pilot)
+              value    : 1
+              reference: 1 (tolerance 0)
+              verdict  : PASS
+              evidence : results/probe_results.csv
+A_P4     analytic anchor P4: Doppler cell of the DD peak (Doppler pilot)
+              value    : -1
+              reference: -1 (tolerance 0)
+              verdict  : PASS
+              evidence : results/probe_results.csv
+A_P6     analytic anchor P6: Doppler cell of the DD peak (Doppler pilot)
+              value    : 0
+              reference: 0 or 1 (tolerance 0)
+              verdict  : PASS
+              evidence : results/probe_results.csv
+A_P7     analytic anchor P7: relative change of the received waveform
+              value    : 0.293457124047
+              reference: 0 (tolerance 0)
+              verdict  : PASS
+              evidence : results/probe_results.csv
+A_P8     analytic anchor P8: relative difference
+              value    : 0
+              reference: 0 (tolerance 1e-12)
+              verdict  : PASS
+              evidence : results/probe_results.csv
+A_P9a    analytic anchor P9a: relative difference of the DD grids
+              value    : 1.41436240854
+              reference: 0 (tolerance 0)
+              verdict  : PASS
+              evidence : results/probe_results.csv
+A_P9b    analytic anchor P9b: shift in Doppler cells
+              value    : -6
+              reference: -6 (tolerance 0)
+              verdict  : PASS
+              evidence : results/probe_results.csv
+A_P9c    analytic anchor P9c: Doppler cell of the peak
+              value    : 0
+              reference: 0 (tolerance 0)
+              verdict  : PASS
+              evidence : results/probe_results.csv
+A_P9d    analytic anchor P9d: Doppler cell of the peak
+              value    : -3
+              reference: -3 (tolerance 0)
+              verdict  : PASS
+              evidence : results/probe_results.csv
+A_P9e    analytic anchor P9e: residual offset (Hz)
+              value    : -0.00264589628059
+              reference: 0 (tolerance 0.01)
+              verdict  : PASS
+              evidence : results/probe_results.csv
+A_P9f    analytic anchor P9f: residual offset (Hz)
+              value    : 59274.4799711
+              reference: 59274.441 (tolerance 0.1)
+              verdict  : PASS
+              evidence : results/probe_results.csv
+C19      the passband ripple of the fractional-delay filter (the flat region; the worst case over the fractional-delay grid)
+              value    : 0.00996780949126
+              reference: 0 (tolerance 0.02)
+              verdict  : PASS
+              evidence : src/ns_frac_delay.m (F = 49 taps, Kaiser beta = 8), recomputed by the checker
+C20      the phase error of the fractional-delay filter against the requested delay over the common band w <= 0.84*pi
+              value    : 0.0020655776061
+              reference: 0 (tolerance 0.01)
+              verdict  : PASS
+              evidence : src/ns_frac_delay.m, recomputed by the checker
+C20b     the fraction of the band that the fractional-delay filter covers within -1 dB
+              value    : 0.93994140625
+              reference: 1 (tolerance 0.07)
+              verdict  : PASS
+              evidence : src/ns_frac_delay.m (the Kaiser transition costs the outer 6 % of the band)
+C21      the realised delay residual of the delivered cases (the filter delay minus the requested delay)
+              value    : 6.70061643943e-11
+              reference: 0 (tolerance 1e-06)
+              verdict  : PASS
+              evidence : results/per_case_checks.csv
+C22      the length study: the worst phase error over the converged lengths on the common band
+              value    : 0.00394649651453
+              reference: 0 (tolerance 0.01)
+              verdict  : PASS
+              evidence : src/ns_frac_delay.m, recomputed by the checker (F = 17: 0.092853, F = 33: 0.000290523, F = 49: 0.00206558, F = 65: 0.00297019, F = 97: 0.0039465 rad)
+C22b     the positive control of the filter criteria: the shortest studied length is rejected by them
+              value    : 0.0928529999192
+              reference: 0.01 (tolerance 0)
+              verdict  : PASS
+              evidence : src/ns_frac_delay.m, recomputed by the checker (F = 17: the phase error and the amplitude error on the common band both exceed the criteria of the frozen length)
+C23      the ideal compensation leaves no residual offset (MAIN01)
+              value    : -0.0149841095837
+              reference: 0 (tolerance 0.05)
+              verdict  : PASS
+              evidence : results/per_case_checks.csv
+C24      the raw reception leaves the full common offset (MAIN01)
+              value    : 29637.2263244
+              reference: 29637.2204755 (tolerance 1)
+              verdict  : PASS
+              evidence : results/per_case_checks.csv
+C25      the cyclic prefix covers the channel length (the worst case over the 40 cases)
+              value    : 21.850689978
+              reference: 0 (tolerance 1e-09)
+              verdict  : PASS
+              evidence : results/per_case_checks.csv (a non-negative margin is required)
+C26      the number of delay-Doppler cells that carry 99 % of the energy (the worst case over the 40 cases)
+              value    : 390
+              reference: 1310.72 (tolerance 0)
+              verdict  : PASS
+              evidence : data/cases/*.mat (the response must not spread over more than 1 % of the grid)
+C27      the number of delay-Doppler cells that carry 99.9 % of the energy (the worst case over the 40 cases)
+              value    : 1165
+              reference: 1310.72 (tolerance 0)
+              verdict  : PASS
+              evidence : data/cases/*.mat
+C28      the number of delay-Doppler cells above 1 % of the peak (the worst case over the 40 cases)
+              value    : 619
+              reference: 1310.72 (tolerance 0)
+              verdict  : PASS
+              evidence : results/per_case_checks.csv
+C36      the fraction of the delay-Doppler energy outside the candidate rectangle (the worst case over the 40 cases)
+              value    : 0
+              reference: 0 (tolerance 0.01)
+              verdict  : PASS
+              evidence : data/cases/*.mat (the rectangle must carry at least 99 % of the energy)
+C29      the identity recorded in the results matches the recomputed identity
+              value    : 1
+              reference: 1 (tolerance 0)
+              verdict  : PASS
+              evidence : protocol/FROZEN_SHA256.csv (the identity is recomputed from the files on disk)
+C30      every case carries the same identity
+              value    : 1
+              reference: 1 (tolerance 0)
+              verdict  : PASS
+              evidence : results/per_case_checks.csv
+C31      every file of the frozen manifest matches the digest recomputed from the disk
+              value    : 36
+              reference: 36 (tolerance 0)
+              verdict  : PASS
+              evidence : protocol/FROZEN_SHA256.csv
+C32      no case reports a non-finite delay-Doppler value
+              value    : 0
+              reference: 0 (tolerance 0)
+              verdict  : PASS
+              evidence : results/per_case_checks.csv
+C33      the actual SNR of every noise realisation matches the registered target
+              value    : 0.0235176860285
+              reference: 0 (tolerance 0.1)
+              verdict  : PASS
+              evidence : results/noise_diagnostic.csv (the SNR is set from the registered average received power)
+C34      the complex noise splits its total variance equally between the real and the imaginary parts
+              value    : 0.008037788726
+              reference: 0 (tolerance 0.02)
+              verdict  : PASS
+              evidence : results/noise_diagnostic.csv
+C35      the noise diagnostic covers the three registered SNR points with four realisations each
+              value    : 12
+              reference: 12 (tolerance 0)
+              verdict  : PASS
+              evidence : results/noise_diagnostic.csv

@@ -1,0 +1,2 @@
+the_case_id,the_n_paths,the_n_occupied,the_Q,the_P,the_n_edges,the_adjacent_occupied_pairs,the_expected_adjacent_pairs_random,the_energy_coverage
+DS02_10,80,2,340,238,643,1,0.022249134948096883,1

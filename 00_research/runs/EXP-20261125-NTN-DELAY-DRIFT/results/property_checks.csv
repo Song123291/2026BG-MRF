@@ -1,0 +1,11 @@
+check_id,description,value,tolerance,unit,rule,verdict
+P1,zero drift: the dynamic model degenerates into the static model,2.68229153364e-16,1e-12,rel,le,PASS
+P2,integer initial delay: the output equals the closed form with the upstream kernel at eps = 0,1.62780363979e-12,1e-10,rel,le,PASS
+P3a,the delay trajectory is linear: the tone frequency is the same on both halves,2.94978387374e-10,1e-06,rel,le,PASS
+P3b,the tone frequency equals the analytic value f0-(f0+fc)*tau_dot,3.09881922822e-10,1e-08,rel,1,PASS
+P4,cross-block continuity: the two-frame propagation equals the frame propagations continued,1.60514777281e-14,1e-10,rel,le,PASS
+P5,the drift sign sweep: the two signs give opposite measured delay changes,-6128284.53828,0,sign,lt,PASS
+P5b,the magnitude of the measured delay change equals |f0*tau_dot|,2.36442808575e-05,0.0001,rel,le,PASS
+P6,scorer input sensitivity: correct / zero / perturbed predictions give three distinct answers,0.05,0,rel_err,compound,PASS
+P7,the refit carrier offset reaches the evaluated model (nu_extra_hz is applied),1.44455127316e-14,1e-12,rel,le,PASS
+P8,a short-observation propagation equals the slice of the long one (the input truncation is exact),0,1e-12,rel,le,PASS

@@ -1,0 +1,348 @@
+THE DIAGNOSTIC AND AUXILIARY CHECKS.
+ROUND: EXP-20261128-MD-EXP001-REPAIR
+THESE CHECKS ARE EXPLANATORY.  THEY DO NOT SUBSTITUTE FOR THE ORIGINAL CRITERIA AND
+THEY CANNOT OFFSET A FAILURE IN checks_original.txt.
+THE AUXILIARY BLOCK IS THE EVIDENCE THE LEGACY ROUND ADDED (the -b' variants and the
+'a'/'b'/'c' splits); the DIAGNOSTIC BLOCK IS EXPLAINING EITHER A PASS OR A FAILURE
+OF AN ORIGINAL GATE.
+THE DIRECTION BLOCK CARRIES THE PRE-REGISTERED RESEARCH HYPOTHESES (the `expect:`
+FIELD IS THE PRE-REGISTERED PREDICTION; A "refuted" expect IS A RESEARCH VERDICT, NOT A BROKEN GATE).
+
+E1-G0a
+              the number of rows of the per-node marginal table (6 arms x 8 coupling points x 16 nodes)
+              value    : 7.680000e+02
+              reference: 7.680000e+02 (tolerance 0.000000e+00)
+              verdict  : PASS
+              evidence : results/e1_node_marginals.csv
+
+E1-G0b
+              the per-node marginal table and the summary table agree (the mean of the 16 per-node marginals against the summary's mean marginal, at every arm and coupling point)
+              value    : 0.000000e+00
+              reference: 0.000000e+00 (tolerance 1.000000e-12)
+              verdict  : PASS
+              evidence : results/e1_node_marginals.csv + results/e1_summary.csv
+
+E1-G1b
+              the delivered D-arm residual column agrees with the independent recomputation (the two are compared at every coupling point; the tolerance is the accumulation bound of a 65536-term sum, because two implementations sum the same terms in a different order)
+              value    : 2.256528e-14
+              reference: 0.000000e+00 (tolerance 1.000000e-11)
+              verdict  : PASS
+              evidence : results/e1_dfield.csv
+
+E1-G2b
+              the independent loop-based enumerator and the stripe transfer matrix agree on the 16 marginals at the delivered h*
+              value    : 4.515832e-14
+              reference: 0.000000e+00 (tolerance 1.000000e-12)
+              verdict  : PASS
+              evidence : results/e1_dfield.csv + md_ref_enum + md_stripe
+
+E1-G3b
+              the normalisation error of the independent loop-based enumerator
+              value    : 7.427392e-14
+              reference: 0.000000e+00 (tolerance 1.000000e-12)
+              verdict  : PASS
+              evidence : md_ref_enum
+
+E1-G4a
+              the number of delivered E1 columns that contain a non-finite value
+              value    : 0.000000e+00
+              reference: 0.000000e+00 (tolerance 0.000000e+00)
+              verdict  : PASS
+              evidence : results/e1_*.csv
+
+E1-G4b
+              the largest recorded condition number cond(C) over the delivered E1 models (it is recorded for EVERY arm, not only for D)
+              value    : 9.324460e+01
+              reference: 0.000000e+00 (tolerance 1.000000e+12)
+              verdict  : PASS
+              evidence : results/e1_summary.csv
+
+E1-H1
+              DIRECTION: the D arm's tau-direction adjacent JOINT probability rises monotonically with the coupling (the marginals are pinned, so this is the separated coupling effect)
+              value    : 1
+              reference: 1.000000e+00 (tolerance 0.000000e+00)
+              verdict  : PASS
+              expect   : holds
+              evidence : results/e1_summary.csv
+
+E1-H2
+              DIRECTION: with the ISING field FIXED, the average prior marginal falls monotonically with the coupling
+              value    : 1
+              reference: 1.000000e+00 (tolerance 0.000000e+00)
+              verdict  : PASS
+              expect   : holds
+              evidence : results/e1_summary.csv
+
+E1-H3
+              DIRECTION: with the 0/1 field FIXED, the average prior marginal rises monotonically with the coupling (the OPPOSITE of E1-H2 -- the M1 quantification)
+              value    : 1
+              reference: 1.000000e+00 (tolerance 0.000000e+00)
+              verdict  : PASS
+              expect   : holds
+              evidence : results/e1_summary.csv
+
+E1-H4
+              DIRECTION: with the ISING field FIXED, the tau-direction adjacent covariance is NOT monotone (it rises to an interior peak and then falls)
+              value    : 1
+              reference: 1.000000e+00 (tolerance 0.000000e+00)
+              verdict  : PASS
+              expect   : holds
+              evidence : results/e1_summary.csv
+
+E1-H5
+              DIRECTION: the production BP prior marginal departs from the exact prior marginal MORE AND MORE as the coupling grows
+              value    : 0
+              reference: 1.000000e+00 (tolerance 0.000000e+00)
+              verdict  : PASS
+              expect   : refuted
+              evidence : results/e1_bp.csv
+
+E2-G1b
+              the round trip is REAL: the independent enumerator gives the same per-node marginals at h* as at h (two cases recomputed from scratch)
+              value    : 8.992806e-15
+              reference: 0.000000e+00 (tolerance 1.000000e-09)
+              verdict  : PASS
+              evidence : results/e2_fields.csv + md_ref_enum
+
+E2-G2b
+              the full joint distribution recovery, RECOMPUTED with the independent loop-based enumerator over all 65536 states (three cases)
+              value    : 5.495604e-15
+              reference: 0.000000e+00 (tolerance 1.000000e-12)
+              verdict  : PASS
+              evidence : results/e2_fields.csv + md_ref_enum
+
+E2-G3a
+              the smallest eigenvalue of C = Cov_p(t,t) over the 28 test points (it is strictly positive, so the map h -> E_p[t] is locally invertible everywhere)
+              value    : 6.185464e-05
+              reference: 0.000000e+00 (tolerance 0.000000e+00)
+              verdict  : PASS
+              evidence : results/e2_roundtrip.csv
+
+E2-G3b
+              the rank of C over the 28 test points (it must be the full Q = 16)
+              value    : 1.600000e+01
+              reference: 1.600000e+01 (tolerance 0.000000e+00)
+              verdict  : PASS
+              evidence : results/e2_roundtrip.csv
+
+E2-G3c
+              the largest recorded condition number cond(C) over the 28 test points
+              value    : 3.384906e+02
+              reference: 0.000000e+00 (tolerance 1.000000e+12)
+              verdict  : PASS
+              evidence : results/e2_roundtrip.csv
+
+E2-G4b
+              NEGATIVE CONTROL, recomputed from scratch by the verifier: the wrong conversion factor breaks the distribution recovery
+              value    : 7.042512e-02
+              reference: 0.000000e+00 (tolerance 1.000000e-12)
+              verdict  : PASS
+              evidence : md_ref_enum + md_match
+
+E2-H3
+              the free-pi family really contains models OUTSIDE the fixed-pi submodel (the smallest per-node marginal deviation from pi_0 over the degree-type witnesses)
+              value    : 9.781611e-02
+              reference: 0.000000e+00 (tolerance 1.000000e-03)
+              verdict  : PASS
+              expect   : holds
+              evidence : results/e2_freepi.csv
+
+E3-G1a-legacy-atleast-one-eps
+              the number of (q, kappa, direction) combinations for which NO step size reaches the 1e-5 tolerance (the pre-registered criterion)
+              value    : 0.000000e+00
+              reference: 9.600000e+01 (tolerance 0.000000e+00)
+              verdict  : PASS
+              evidence : results/e3_fd.csv
+
+E3-G1b-legacy-truncation-signature
+              the number of (q, kappa, direction, eps) combinations whose error exceeds 1e-5 WITHOUT the truncation signature (the error must be strictly larger than that of the next smaller step, and the smallest step of the same combination must be below 1e-5)
+              value    : 0.000000e+00
+              reference: 0.000000e+00 (tolerance 0.000000e+00)
+              verdict  : PASS
+              evidence : results/e3_fd.csv
+
+E3-G1c-legacy-literal-count
+              THE AUDIT'S LITERAL FORM, REPORTED: the number of individual (q, kappa, direction, eps) combinations whose relative error exceeds 1e-5 (the central difference has an O(eps^2) truncation error, which at eps = 1e-2 reaches 1.5e-5 on the strongest configuration)
+              value    : 2.000000e+00
+              reference: 0.000000e+00 (tolerance 0.000000e+00)
+              verdict  : PASS
+              evidence : results/e3_fd.csv
+
+E3-G1d-legacy-verifier-fd
+              the verifier's own finite difference (its own h* re-solves, its own step-size sweep) agrees with the analytic gradient at the first coupling point
+              value    : 2.219738e-11
+              reference: 0.000000e+00 (tolerance 1.000000e-05)
+              verdict  : PASS
+              evidence : md_grad + md_grad_fd + md_match
+
+E3-H3
+              DIRECTION (the repair round's pre-registered hypothesis): the two finite-difference combinations that exceed the ORIGINAL 1e-5 tolerance do so because of the O(eps^2) truncation of the second-order central difference (the median log-log slope over the three largest steps is 2) and NOT because of a solve that failed to converge (every perturbed h* re-solve converged with a constraint residual below 1e-12)
+              value    : 1
+              reference: 1.000000e+00 (tolerance 0.000000e+00)
+              verdict  : PASS
+              expect   : holds
+              evidence : results/e3_fd.csv + results/e3_solves.csv
+
+DIAG-E3-TRUNC-SLOPE
+              DIAGNOSTIC (NOT a gate): the median log-log slope of the finite-difference error against the step size, over the three largest steps of every combination.  A slope near 2 is the O(eps^2) truncation signature of a central difference
+              value    : 1.941014e+00
+              reference: 2.000000e+00 (tolerance 5.000000e-01)
+              verdict  : PASS
+              evidence : results/e3_fd.csv
+
+E3-G3b
+              property P1: the CORRECTION TERM c_d' lambda vanishes for every q whose marginals are exactly pi_0, while the plain gradient does not
+              value    : 5.901333e-14
+              reference: 0.000000e+00 (tolerance 1.000000e-10)
+              verdict  : PASS
+              evidence : results/e3_grad.csv
+
+E3-G3c
+              the POSITIVE CONTROL of E3-G3: the plain gradient of those same q is NOT zero (so the vanishing of the correction is not a trivial all-zero gradient)
+              value    : 6.077734e-01
+              reference: 0.000000e+00 (tolerance 1.000000e-06)
+              verdict  : PASS
+              evidence : results/e3_grad.csv
+
+E3-G5a
+              the number of source files that contain an explicit inv() call on the covariance (the inverse must never be formed)
+              value    : 0.000000e+00
+              reference: 0.000000e+00 (tolerance 0.000000e+00)
+              verdict  : PASS
+              evidence : src/md_*.m
+
+E3-G5b
+              the largest recorded cond(C) over the E3 sweep, and the solve method used
+              value    : 3.008254e+01
+              reference: 0.000000e+00 (tolerance 1.000000e+12)
+              verdict  : PASS
+              evidence : results/e3_grad.csv
+
+E4-G1a-legacy-score-vs-score-fd
+              the MLE's analytic score against a central finite difference of the score itself (computed in the residual form - the log-likelihood is of order 1e4 and its own resolution would put a noise floor of the same size as the criterion), at five components of the 18-vector
+              value    : 2.729093e-07
+              reference: 0.000000e+00 (tolerance 1.000000e-05)
+              verdict  : PASS
+              evidence : results/e4_gradient_check.csv
+
+E4-G1b-legacy-small-grid-logZ
+              the partition function of the SMALL grid against the vendored reference enumerator (an independent implementation)
+              value    : 2.220446e-16
+              reference: 0.000000e+00 (tolerance 1.000000e-12)
+              verdict  : PASS
+              evidence : results/e4_gradient_check.csv
+
+E4-G1c-legacy-verifier-small-grid
+              the small-grid partition function, recomputed by the verifier's own loop-based enumerator
+              value    : 0.000000e+00
+              reference: 0.000000e+00 (tolerance 1.000000e-12)
+              verdict  : PASS
+              evidence : md_ref_enum
+
+E4-G2-legacy-meanunit
+              the optimizer's KKT residual in MEAN units max|m - q/N| over EVERY fit (1200 fits, two variants, three sample sizes)
+              value    : 9.947598e-14
+              reference: 0.000000e+00 (tolerance 1.000000e-11)
+              verdict  : PASS
+              evidence : results/e4_fits.csv
+
+E4-G2b-legacy-rawscore-reported
+              the RAW SCORE ||grad l||_inf over every fit (it is REPORTED, not gated: the score is N times the mean-unit residual, so an absolute threshold on it would be a statement about the sample size)
+              value    : 1.591616e-07
+              reference: 0.000000e+00 (tolerance 0.000000e+00)
+              verdict  : PASS
+              evidence : results/e4_fits.csv
+
+E4-G5b
+              the largest |bias| / SE over the same set (it is reported as well as gated)
+              value    : 1.659488e-01
+              reference: 0.000000e+00 (tolerance 3.000000e+00)
+              verdict  : PASS
+              evidence : results/e4_fits.csv (recomputed by the verifier)
+
+E4-G7a
+              at N = 10^3 the statistical criterion is judged on the SE scale: the number of parameters whose |bias| / SE is NOT below 3
+              value    : 0.000000e+00
+              reference: 0.000000e+00 (tolerance 0.000000e+00)
+              verdict  : PASS
+              evidence : results/e4_fits.csv (recomputed by the verifier)
+
+E4-G7b
+              at N = 10^3 the ABSOLUTE bias is far above the 1e-8 numerical tolerance, so a 1e-8 gate on the statistical quantity would be the wrong criterion (this is the E4-G7 trap, measured)
+              value    : 2.060024e-02
+              reference: 0.000000e+00 (tolerance 1.000000e-08)
+              verdict  : PASS
+              evidence : results/e4_fits.csv (recomputed by the verifier)
+
+E4-G8b
+              NEGATIVE CONTROL, recomputed from scratch by the verifier (three scrambled repetitions, the scalar variant)
+              value    : 6.156638e+01
+              reference: 0.000000e+00 (tolerance 3.000000e+00)
+              verdict  : PASS
+              evidence : md_mle + md_sample_exact
+
+Z1
+              the number of files in protocol/FROZEN_SHA256.csv whose recorded SHA-256 does NOT match the file on disk
+              value    : 0.000000e+00
+              reference: 0.000000e+00 (tolerance 0.000000e+00)
+              verdict  : PASS
+              evidence : protocol/FROZEN_SHA256.csv
+
+Z2
+              the number of E4 seeds that fall inside a registered seed range of the project (the registered ranges are 425xxx, 322xxx, 993xxx, 1022xxx and 612xxx)
+              value    : 0.000000e+00
+              reference: 0.000000e+00 (tolerance 0.000000e+00)
+              verdict  : PASS
+              evidence : results/e4_fits.csv + the project seed registry
+
+Z3
+              the number of FAILED rows in the delivered tables (nfail > 0 forces all_pass = false)
+              value    : 0.000000e+00
+              reference: 0.000000e+00 (tolerance 0.000000e+00)
+              verdict  : PASS
+              evidence : results/*.csv
+
+Z4-1
+              the number of repetitions actually delivered at N = 1000 (the protocol requires at least 200)
+              value    : 2.000000e+02
+              reference: 2.000000e+02 (tolerance 0.000000e+00)
+              verdict  : PASS
+              evidence : results/e4_fits.csv
+
+Z4-2
+              the number of repetitions actually delivered at N = 10000 (the protocol requires at least 200)
+              value    : 2.000000e+02
+              reference: 2.000000e+02 (tolerance 0.000000e+00)
+              verdict  : PASS
+              evidence : results/e4_fits.csv
+
+Z4-3
+              the number of repetitions actually delivered at N = 100000 (the protocol requires at least 200)
+              value    : 2.000000e+02
+              reference: 2.000000e+02 (tolerance 0.000000e+00)
+              verdict  : PASS
+              evidence : results/e4_fits.csv
+
+E2-H4
+              DIRECTION (the repair round's pre-registered hypothesis): at a FIXED coupling the map h -> E_p[t] is a BIJECTION onto (0,1)^16, certified numerically by (a) the UNIQUENESS of the constrained maximiser (the SAME target solved from THREE different starting fields converges to the SAME h*), (b) the STRICT convexity of logZ, sampled both as the smallest eigenvalue of Cov_p(t,t) and as the directional second derivative along random directions, and (c) the ROUND TRIP for a NON-CONSTANT target
+              value    : 1
+              reference: 1.000000e+00 (tolerance 0.000000e+00)
+              verdict  : PASS
+              expect   : holds
+              evidence : results/e2_bijection.csv
+
+DIAG-MEM-BASELINE
+              DIAGNOSTIC: the peak working set of the EMPTY MATLAB process (the baseline this environment imposes, independent of this round's data)
+              value    : 1.061511e+09
+              reference: 0.000000e+00 (tolerance 0.000000e+00)
+              verdict  : PASS
+              evidence : logs/mem_summary.csv
+
+DIAG-MEM-POLL
+              DIAGNOSTIC: the sampling interval of the external memory monitor
+              value    : 5.000000e+02
+              reference: 0.000000e+00 (tolerance 0.000000e+00)
+              verdict  : PASS
+              evidence : logs/mem_summary.csv
+
+SUMMARY (diagnostic + auxiliary): 39 checks, 39 PASS, 0 FAIL

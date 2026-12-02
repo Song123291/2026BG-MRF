@@ -1,0 +1,5 @@
+the_figure,the_png_pixels,the_nonwhite_fraction,the_distinct_colours,the_verdict,the_problems
+F1_decomposition,2335x1828,0.0511,374,PASS,
+F2_gains_by_pair,2335x1828,0.0605,656,PASS,
+F3_adjacency,2121x1674,0.3067,211,PASS,
+F4_nmse_by_arm,2351x1828,0.0604,776,PASS,

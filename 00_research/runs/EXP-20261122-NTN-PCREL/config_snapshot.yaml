@@ -1,0 +1,140 @@
+experiment_id: "EXP-20261122-NTN-PCREL"
+frozen_on: "2026-11-21"
+
+# ---- 16 项必填（references/parameter-consistency.md）----
+algorithm_version: "ALG-SIXARM-REPAIRED-v1.0"
+algorithm_version_note: "the seven-arm table of this round = the six arms of the baseline plus the PC_CANDIDATE_PAPER_REL configuration of the 2026-11-15 repair (the baselines block below lists the seven engines)"
+channel_model: "NTN-CDL-B (TR 38.811 V15.4.0 Sec.6.9.1 Table 6.9.1-2, p89), 4 clusters x 20 rays, S-band LEO downlink; OTFS reduced-CP; DD grid 128 Doppler rows x 1024 delay columns; df = 15 kHz; dnu = 117.1875 Hz; dtau = 65.104167 ns; the public satellite Doppler is applied at the transmitter and COMPENSATED at the receiver (IDEAL_CFO = perfect Doppler knowledge, TIV-006)"
+dataset: "项目迁移/experiments/NTN_SCENARIO_CHANNEL_IMPLEMENTATION_20261112/data/cases/*.mat (40 cases) + the observation regenerated from that round's frozen config and seeds; the six reused arms' 1680 rows are copied verbatim from EXP-20261120-NTN-SIX-ARM-CURVE/results/case/"
+snr_range: "0:5:30 dB (DD-grid occupied-cell SNR; the same seven points as EXP-20261120-NTN-SIX-ARM-CURVE)"
+seeds:
+  channel_reused_from_EXP_20261120_NTN_SIX_ARM_CURVE: "612012001-612012016"
+  observation_noise_reused_from_EXP_20261120_NTN_SIX_ARM_CURVE: "612614001 + 1000 * the numeric part of the case id (the EXP-20261120-NTN-SIX-ARM prefix, reused verbatim)"
+  observation_operator_reused_from_EXP_20261120_NTN_SIX_ARM_CURVE: "612614101 (the same matrix seed as the parent round)"
+  bootstrap_seed_of_the_project_registration: "391028001"
+seed_reuse_declaration: "THIS ROUND **DELIBERATELY REUSES** THE 40 NTN CHANNELS AND THE 1680 DELIVERED ROWS OF EXP-20261120-NTN-SIX-ARM-CURVE: it is a **single-factor controlled comparison on the SAME observations** (only one new arm is fitted; the other six arms' rows are copied verbatim). The seed keys above are therefore NAMED AFTER THE ROUND THEY ARE REUSED FROM, which is the project's established convention (EXP-20261120-NTN-SIX-ARM-CURVE names its keys after EXP-20261120-NTN-SIX-ARM for exactly the same reason). => THIS ROUND IS **NOT** AN INDEPENDENT CONFIRMATION OF ANYTHING and must never be cited as one; the 40 channels themselves originate from EXP-20261112-NTN-SCENARIO (seeds 612012001-612012016), which was already the case for the two parent rounds."
+n_channels:
+  train: 0
+  eval: 40
+split:
+  tuning: "none__the arm hyper-parameters are frozen; b_rel = 1 is a UNITS CONVENTION (the source round measured b_rel in [0.1,10] to change the NMSE by at most 0.5 dB), NOT a tuned value"
+  holdout: "the 40 NTN cases of EXP-20261112-NTN-SCENARIO; every arm sees every case; the six reused arms' rows are the parent round's delivered rows, copied verbatim (gate M11)"
+initialization:
+  pcrel_alpha0: "ones(Q,1) (the production initialisation, identical to the b = 0.01 arm)"
+  v3_beta: 0.5
+  v3_a: 1
+  pcrel_b: 1e-4
+  pcrel_b_rel: 1
+  b001_b: 0.01
+  note: "the per-arm initialisation is the baseline's own; the two PC arms share alpha = 1 and differ ONLY in the rate mechanism"
+learning_mode:
+  sixarm_gmd_alpha: "learned_by_EM (the GMD arm's own rule; the arm is REUSED from the parent round and was NOT re-fitted here)"
+  sixarm_mrf_field: "learned_by_mstep (the MRF arm's own rule; the arm is REUSED from the parent round and was NOT re-fitted here)"
+  pcrel_hyperprior: "learned (the exact MAP M step); the rate b_eff = b * b_rel * mean(posterior second moments) is RELATIVE to the data's own scale"
+  note: "the noise variance tau is KNOWN and is never learned; nothing is re-tuned on this channel family"
+max_iter:
+  outer: 30
+  inner: 30
+stopping_tol:
+  mstep_tol: 1e-13
+  mstep_sweeps: 200
+  note: "the per-arm stopping rules are the baseline's own; the outer budget is 30 for every arm, as in the parent round"
+metrics:
+  - "linear NMSE on the full 128x1024 grid (the estimate is zero outside the candidate cells)"
+  - "NMSE_dB = 10*log10(linear NMSE)"
+  - "paired gain in dB (reference minus treatment, the same channel; POSITIVE means the treatment is better)"
+  - "the plateau drop: NMSE_dB(30 dB) minus NMSE_dB(25 dB) (and 20->30)"
+  - "wall clock per arm per case"
+baselines:
+  - id: "BG+MRF"
+    algorithm_id: "MCL_CLOSED_LOOP_V1"
+    engine: "MRF_CLOSED_LOOP_REPAIR_20261111/src/mcl_arm.m (reused from EXP-20261120-NTN-SIX-ARM-CURVE)"
+  - id: "BG"
+    algorithm_id: "UAMP_BG_EMV"
+    engine: "FROZEN tud_solve.m (reused)"
+  - id: "HB-VBI"
+    algorithm_id: "HB_CANDIDATE_BC"
+    engine: "CONTINUOUS_REPAIR_V3_20261110/src/v3_hb_*.m (reused)"
+  - id: "E-SBL"
+    algorithm_id: "UAMP_NIGPRIOR"
+    engine: "FROZEN fun5_nigprior_uamp_v2.m (reused)"
+  - id: "PC-SBL"
+    algorithm_id: "PC_CANDIDATE_UAMPE"
+    engine: "CONTINUOUS_REPAIR_V3_20261110/src/v3_pc_arm.m (b = 0.01 main control, SHA256 895508aba148...; reused)"
+  - id: "PC-SBL(paper_rel)"
+    algorithm_id: "PC_CANDIDATE_PAPER_REL"
+    engine: "THIS ROUND's src/tsr_pc_arm_repair.m (the 2026-11-15 repair, SHA256 44da4a593ae4..., bit-identical) + src/tsr_pc_mstep_repair.m (SHA256 78bbb325ed09...)"
+  - id: "GMD-GAMP-SBL"
+    algorithm_id: "GMD_GAMP_SBL"
+    engine: "FROZEN fun1_gmd_gamp_sbl_v2.m (reused)"
+environment:
+  os: "Windows 11 Pro 10.0.26200, win64"
+  matlab: "23.2.0.2365128 (R2023b) at <MATLAB>/bin/matlab.exe"
+  python: "3.12.13 at <WORKTREE>/.btsgm_venv/Scripts/python.exe (the report generator and the identity recovery tool)"
+  hardware: "see results/cost_by_snr.csv (the wall clock is a reported metric)"
+git_commit: "NOT_A_GIT_REPO"
+git_commit_note: "<WORKTREE> 不是 git 仓库（OI-004）；本轮的身份由 source_sha256.csv 承担"
+
+# 实际取值：每个键必须登记在 00_research/PARAMETER_REGISTRY.yaml 中
+# 键名即参数名；初值不得冒充固定值（可学习项另在 learning_mode 标注）
+parameters:
+  sixarm_outer_budget: 30
+  sixarm_tau_rule: "tau = norm(A*h)^2/P * 10^(-SNR/10); the complex noise variance is KNOWN, never learned, never re-drawn"
+  sixarm_gmd_alpha: "learned_by_EM"
+  sixarm_mrf_field: "learned_by_mstep"
+  ntn_grid_N: 128
+  ntn_grid_M: 1024
+  ntn_Q_candidates: "340 (17 Doppler rows x 20 delay columns; from the rule in the parent card, NOT from the truth)"
+  ntn_P_pilots: "238 (round(0.7 * 340))"
+  observation_doppler_condition: "IDEAL_CFO"
+  common_doppler_f_sat_hz: 29637.220476
+  carrier_frequency_hz: 2000000000
+  satellite_altitude_m: 600000
+  satellite_orbit_speed_mps: 7562.2
+  earth_radius_m: 6371000
+  speed_of_light_mps: 299792458
+  elevation_deg: 50
+  pcrel_rate_b: 1e-4
+  pcrel_rate_b_rel: 1
+  pcrel_beta: 0.5
+  pcrel_a: 1
+  pcrel_nD: "G.Lg = 20 (the NTN delay-grid length; a grid-derived quantity, identical to the b = 0.01 arm's nD = 20)"
+  pcrel_estep: "uamp"
+  pcrel_mstep: "exact"
+  pcrel_b001_rate_b: 0.01
+  bootstrap_replicates: 9999
+  bootstrap_seed: 391028001
+
+# 身份哈希**不是参数**（它们是实现身份，登记在 source_sha256.csv 与 evidence/ 里），
+# 故不放在 parameters: 段内。config_hash 仍覆盖本段（snapshot_config_hash 覆盖除
+# config_hash 以外的**全部**键），所以这三行同样被钉住。
+identity:
+  the_withdrawn_identity_row_recovered_sha256: "2c304097cd7ff7ff60509bd37de74e61012c4a590d4c07baeda5dd169d1feef4 (the PC-SBL row the baseline identity table carried on 2026-11-15 and withdrew on 2026-11-16; RECOVERED BIT-EXACTLY by this round as the b = 0.01 main-control file plus ONE blank line; the archive's identity table now registers 895508aba148... and records this hash in its note column)"
+  the_paper_rel_implementation_arm_sha256: "44da4a593ae4d0bec6f12de33471f8fe3f9422dcc0379a744c9958c62c0490ad (tsr_pc_arm_repair.m, the 2026-11-15 repair, copied bit-identically into this round's src/)"
+  the_paper_rel_implementation_mstep_sha256: "78bbb325ed091c953f2c43a8c4715a36e0d42c9aa7429c9262e3588de7c125e6 (tsr_pc_mstep_repair.m, the 2026-11-15 repair's M step, copied bit-identically into this round's src/)"
+
+
+# THE PRE-REGISTERED HYPOTHESES, IN A MACHINE-CHECKABLE FORM.
+# THE STANDING GATE `verify_hypothesis_direction.py` READS THIS BLOCK.
+hypotheses:
+  - id: H1
+    statement: "PC-SBL 的尺度相对速率版相对 b = 0.01 主控版的线性 NMSE 增益为正，且逐点 95 % 配对区间不跨零（至少在 30 dB 处）"
+    per_case_table: "results/per_case_all.csv"
+    gains_table: "results/gains_by_snr.csv"
+    new: "PC-SBL(paper_rel)"
+    reference: "PC-SBL"
+    gain: "reference_minus_new"
+    snr: all
+    expect: "holds"
+  - id: H3
+    statement: "paper_rel 相对 BG+MRF 在 30 dB 处仍无显著优势（区间跨零）"
+    per_case_table: "results/per_case_all.csv"
+    gains_table: "results/gains_by_snr.csv"
+    new: "BG+MRF"
+    reference: "PC-SBL(paper_rel)"
+    gain: "reference_minus_new"
+    snr: [30]
+    expect: "refuted"
+    scope_note: "H3 是**探索性**预登记：本轮实测该区间**不**跨零（BG+MRF 仍领先 +0.4365 dB），故 H3 被否证，已写进卡与账本。"
+
+config_hash: 0fd1cab521551fc3727093d6b1be32cfa7825ee622328280e19312837327d08a

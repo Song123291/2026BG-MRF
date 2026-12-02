@@ -1,0 +1,72 @@
+item,value,source
+round_id,EXP-20261128-MD-EXP001-REPAIR,this round
+experiment_family,MD-EXP-001 P1 REPAIR (E1-E4 + the E2 global-bijection certificate),07_documents/MD-EXP-001_P1整改收口实施方案与执行指令_20261128.md
+p0_verdict,P0 audit = modified pass (M1-M13),07_documents/MD-EXP-001_P0审核报告与任务卡草案_20261127.md section 0
+grid_K,4,this round (the P0 audit section 5.0)
+grid_L,4,this round (the P0 audit section 5.0)
+grid_Q,16,this round
+grid_n_nu,12,this round (the P0 audit section 2.2)
+grid_n_tau,12,this round (the P0 audit section 2.2)
+grid_n_edges,24,this round
+grid_degree_hist,{0 0 4 8 4},this round (degrees 2:4, 3:8, 4:4)
+direction_nu,the k index changes (a Doppler-like naming only),this round (P0 audit V5: a NAMING ONLY, no geometric equivalence with the production grid is claimed)
+direction_tau,the l index changes (a delay-like naming only),this round (P0 audit V5)
+prior_pi0,0.1,this round (the P0 audit section 5.0). NOT a production working point.
+prior_eta,1.0986122886681098,this round (-0.5*logit(0.1); the production eta is 0.4)
+coupling_scale_production_kappa,0; 0.05; 0.10; 0.15; 0.20; 0.30; 0.45; 0.60,this round (M2: the scan must cover the PRODUCTION scale)
+coupling_scale_0_1_beta01,0; 0.20; 0.40; 0.60; 0.80; 1.20; 1.80; 2.40,this round (beta01 = 4*kappa; the P0 audit section 3.1)
+coupling_conversion_factor,4,this round (P0 audit section 3.1: beta_01 = 4*kappa)
+production_beta_box,[0; 0.6],01_algorithms/bgmrf_package/modified_mrf/fa_config.m:140
+production_working_kappa,0.3,00_research/PARAMETER_REGISTRY.yaml (the working point of the attribution round)
+production_eta_init,0.4,01_algorithms/bgmrf_package/current_program_r2/config/uamp5_config_v1.m:14
+production_bp_maxit,30,01_algorithms/bgmrf_package/current_program_r2/config/uamp5_config_v1.m:9
+production_bp_tol,1e-6,01_algorithms/bgmrf_package/current_program_r2/config/uamp5_config_v1.m:10
+production_bp_damping,0.1,01_algorithms/bgmrf_package/current_program_r2/config/uamp5_config_v1.m:11
+production_eta_box,[-3; 3],01_algorithms/bgmrf_package/modified_mrf/fa_config.m:139
+ising_field_convention,"p(s) propto exp(sum_i a_i s_i + sum_e kappa_e s_i s_j), a_i = -eta",this round (the P0 audit section 2.1)
+ising_to_01_field_rule,h_i = 2 a_i - 2 (dnu_i*kappa_nu + dtau_i*kappa_tau),this round (the P0 audit section 3.1)
+logZ_offset_rule,logZ_01 = logZ_ising + sum_i a_i - sum_d n_d kappa_d,this round (the P0 audit section 3.1, certified by tests/t_conv_factor.m)
+e1_arms,A1_0_1_field_fixed; A2_ising_field_fixed; C_centred; D_exact_marginal_match; E_independent_BG; BP_production_bp,this round (the P0 audit section 5.1; the A1/A2 split is the fix of M1)
+e1_anisotropic_points,(0.20;0.00) (0.00;0.20) (0.30;0.10) (0.10;0.30),this round (the directed-edge consistency scenario)
+e2_uniform_fields,logit(0.05) logit(0.10) logit(0.20) logit(0.50),this round
+e2_uniform_kappas,0; 0.15; 0.30; 0.60,this round
+e2_degree_fields,(0;0) (-1;0.5) (-2.2;0.8) (0.5;-0.4) as (c0;c1) in h_i = c0 + c1*(deg_i-3),this round
+e2_degree_kappas,0; 0.30; 0.60,this round
+e3_eps_list,1e-2; 1e-3; 1e-4; 1e-5; 1e-6,this round (the P0 audit section 5.3)
+e3_q_list,p; bern_pi; bern_off; cluster; mix; emp,this round (the P0 audit section 5.3)
+e3_mix_alpha,0.5,this round
+e3_emp_N,10000,this round
+e4_truth_eta,0.40,this round (the production eta_init; ANISOTROPIC on purpose so that a nu/tau swap is visible)
+e4_truth_kappa_nu,0.20,this round (inside the production box [0;0.6])
+e4_truth_kappa_tau,0.35,this round (inside the production box [0;0.6])
+e4_N_list,1000; 10000; 100000,this round (the P0 audit section 5.4)
+e4_R,200,this round (the P0 audit section 5.4: at least 200 repetitions per sample size)
+e4_seed_base,261127001,this round (a fresh range; the registered ranges are 425xxx / 322xxx / 993xxx / 1022xxx / 612xxx)
+e4_seed_stride_N,1000,this round (the sample-size block inside the seed range)
+tol_match,1e-14,this round (the D arm's mean-marginal residual target)
+floor_tol_match,1e-11,this round (the precision floor at which a stalled solve is accepted)
+tol_xcheck,1e-12,this round (the enumeration-versus-stripe agreement)
+tol_grad_fd,1e-5,"THE ORIGINAL E3-G1 THRESHOLD, at EVERY (q, kappa, direction, eps) combination", E3-G1)
+tol_mle_res,1e-11,this round (E4-G2, the MEAN-UNIT KKT residual)
+tol_mle_grad,1e-8,"THE ORIGINAL E4-G2 THRESHOLD (the raw score). It is judged AS IT STANDS in checks_original.txt, where it FAILS; the legacy replacement (the mean-unit residual) is judged in the auxiliary block and CANNOT offset it.", not gated)
+mle_bias_over_se_max,3,this round (E4-G5)
+mle_rmse_over_se_band,[0.9; 1.2],this round (E4-G6)
+cond_C_max,1e12,this round (E1-G4)
+matlab_version,23.2.0.2365128 (R2023b),this round (the machine's MATLAB)
+max_num_comp_threads,1 (THE FORMAL RUN SETS IT AND THEN QUERIES IT; the setter returns the PREVIOUS value),this round (protocol/ACCEPTANCE_PROPOSED_v1.md P-3)
+compute_budget_s,600,this round (the P0 audit section 5.5: under 10 minutes of computation)
+csv_numeric_format,%.17g,"this round (the legacy round wrote %.12g, which silently discarded about five significant digits of every delivered number)"
+e2_bij_n_pi,8,this round (the repair round: the NON-CONSTANT target vectors of the global-bijection certificate)
+e2_bij_seed,261627002,this round (a NEW declared seed block; the intersection with the registered ranges is checked in results/seed_registry_check.csv)
+e2_bij_lo,0.05,this round
+e2_bij_hi,0.50,this round
+e2_bij_n_dirs,8,this round (the random directions of the curvature probe)
+e2_bij_dir_step,0.0001,this round
+e4_nonopt_delta,0.05,this round (the perturbation of the first field at the NON-OPTIMUM point of the E4-G1 check)
+tol_bij_multistart,1e-9,this round (the multi-start spread of the global-bijection certificate)
+tol_bij_roundtrip,1e-9,this round (the round trip of the global-bijection certificate)
+tol_bij_marginal,1e-12,this round (the constraint residual at h*)
+legacy_round_id,EXP-20261127-MD-EXP001,this round (READ-ONLY evidence; the repair round does NOT overwrite it)
+acceptance_original,protocol/ACCEPTANCE_ORIGINAL.md,"this round (the P0 criteria, extracted VERBATIM by tools/r1_acceptance_original.py)"
+acceptance_proposed,protocol/ACCEPTANCE_PROPOSED_v1.md,this round (STATUS PROPOSED; does NOT apply retroactively)
+identity_recipe,"path:sha256 lines, sorted, joined with a newline, hashed again",this round (CALIBRATED against the legacy identity 044f312c8aad26708dcf721741911b9ebb8ed26892b8470a02b5d70debadde46)

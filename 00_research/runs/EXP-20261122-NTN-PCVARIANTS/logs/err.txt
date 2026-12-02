@@ -1,0 +1,5 @@
+错误使用 assert
+CHECKS failed: 1 gates
+
+出错 run_pv (第 86 行)
+        assert(Rc.n_fail == 0, 'CHECKS failed: %d gates', Rc.n_fail);

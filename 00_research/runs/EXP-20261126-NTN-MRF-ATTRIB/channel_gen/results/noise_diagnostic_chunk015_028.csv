@@ -1,0 +1,1 @@
+case_id,snr_db_target,realisation,seed,signal_power_w,noise_variance_target,noise_power_actual,snr_db_actual,var_real,var_imag,var_ratio,dd_snr_occupied_db,dd_snr_empty_db,obs_rel_error,identity

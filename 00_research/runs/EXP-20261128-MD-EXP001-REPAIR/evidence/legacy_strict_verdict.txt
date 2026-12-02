@@ -1,0 +1,339 @@
+THE STRICT VERDICT ON THE LEGACY ROUND EXP-20261127-MD-EXP001,
+RE-JUDGED UNDER THE ORIGINAL P0 ACCEPTANCE CRITERIA.
+READ-ONLY: the legacy round's files are not modified.
+Produced by tools/r0_strict_verdict.py of EXP-20261128-MD-EXP001-REPAIR.
+==============================================================================
+
+The legacy round's own verdict was '59 checks, 59 PASS, 0 FAIL'.
+Re-judged under the ORIGINAL criteria: 30 PASS, 6 FAIL, 2 NOT_DISCHARGED
+(the counts differ because the legacy round ADDED gates beyond the
+ P0 set and SUBSTITUTED two of them; both directions are itemised below)
+
+E1-G1
+              ORIGINAL CRITERION: P0: the D arm's per-node marginal error max_i |E_p[t_i] - pi_0| (all 8 coupling points) < 1e-8
+              HOW IT IS RE-JUDGED HERE : independent Python enumeration at the DELIVERED h* (results/e1_dfield.csv)
+              value    : 1.4097750744568316e-12
+              reference: 0.0 (tolerance 1e-08)
+              verdict  : PASS
+              legacy   : S (legacy verdict: A)
+              note     : delivered column max = 8.437695e-15; the independent recomputation agrees
+
+E1-G2
+              ORIGINAL CRITERION: P0: the enumerator and the stripe transfer matrix agree on logZ, the 16 marginals, the 24 edge joints and E[T_d] (<= 1e-12)
+              HOW IT IS RE-JUDGED HERE : results/e1_crosscheck.csv, max over all columns and points
+              value    : 2.20670703932e-13
+              reference: 0.0 (tolerance 1e-12)
+              verdict  : PASS
+              legacy   : S (legacy verdict: A)
+
+E1-G2c
+              ORIGINAL CRITERION: REPAIR-ADDED (auxiliary, not an original gate): the repair round's OWN Python stripe transfer matrix against the repair round's OWN Python enumeration, at the delivered h* (two different algorithms)
+              HOW IT IS RE-JUDGED HERE : tools/md_py_ref.py
+              value    : 3.3306690738754696e-16
+              reference: 0.0 (tolerance 1e-12)
+              verdict  : PASS
+              legacy   : a (legacy verdict: /)
+              note     : this is the independent implementation the P0 audit item V3 asks for
+
+E1-G3
+              ORIGINAL CRITERION: P0: the normalisation error |sum_s p(s) - 1| (< 1e-12)
+              HOW IT IS RE-JUDGED HERE : results/e1_summary.csv, max over all 48 delivered models
+              value    : 2.33812968986e-13
+              reference: 0.0 (tolerance 1e-12)
+              verdict  : PASS
+              legacy   : S (legacy verdict: A)
+
+E1-G4
+              ORIGINAL CRITERION: P0: no non-finite values; cond(C) recorded for every model and < 1e12
+              HOW IT IS RE-JUDGED HERE : a full finite-value scan of every delivered E1 table + max cond(C)
+              value    : nonfinite=0 ; cond_max=9.324460e+01
+              reference: 0.0 (tolerance 1000000000000.0)
+              verdict  : PASS
+              legacy   : S (legacy verdict: A)
+              note     : the legacy round split this into G4a (non-finite) and G4b (cond)
+
+E1-G5
+              ORIGINAL CRITERION: P0 NEGATIVE CONTROL: the D field biased by +1e-3 must BREAK the E1-G1 criterion (the gate must fail on the corrupted field)
+              HOW IT IS RE-JUDGED HERE : independent Python enumeration at h* + 1e-3
+              value    : 0.0007259958225593194
+              reference: 0.0 (tolerance 1e-08)
+              verdict  : PASS
+              legacy   : S (legacy verdict: A)
+              note     : the criterion is > 1e-8 on the corrupted field, i.e. the gate breaks
+
+E1-G6
+              ORIGINAL CRITERION: P0 SMOKE (explicitly NOT a gate): at zero coupling the D arm and the independent BG arm have the same mean marginal (< 1e-10)
+              HOW IT IS RE-JUDGED HERE : results/e1_summary.csv
+              value    : nan
+              reference: 0.0 (tolerance 1e-10)
+              verdict  : PASS(smoke)
+              legacy   : S (legacy verdict: A)
+
+E2-G1
+              ORIGINAL CRITERION: P0: the parameter round trip ||h*(E_p[h],beta) - h||_inf (< 1e-9)
+              HOW IT IS RE-JUDGED HERE : results/e2_fields.csv, per-case max over the 16 nodes, then the max over the 28 cases
+              value    : 3.900002543133496e-11
+              reference: 0.0 (tolerance 1e-09)
+              verdict  : PASS
+              legacy   : S (legacy verdict: A)
+
+E2-G2
+              ORIGINAL CRITERION: P0: the full joint distribution recovery max_t |p*(t) - p(t)| over ALL 65536 states (<= 1e-12)
+              HOW IT IS RE-JUDGED HERE : results/e2_roundtrip.csv, max over the 28 cases
+              value    : 6.41708908233e-14
+              reference: 0.0 (tolerance 1e-12)
+              verdict  : PASS
+              legacy   : S (legacy verdict: A)
+
+E2-G3
+              ORIGINAL CRITERION: P0: pi lies inside (0,1)^16; cond(C) recorded
+              HOW IT IS RE-JUDGED HERE : results/e2_fields.csv + results/e2_roundtrip.csv
+              value    : pi_in_unit_interval=True ; cond_max=3.384906e+02
+              reference: 0.0 (tolerance 1000000000000.0)
+              verdict  : PASS
+              legacy   : S (legacy verdict: A)
+
+E2-G4
+              ORIGINAL CRITERION: P0 NEGATIVE CONTROL: the round trip run with the WRONG conversion factor (beta_01 = kappa instead of 4*kappa) must BREAK the E2-G2 criterion at every case with kappa > 0
+              HOW IT IS RE-JUDGED HERE : results/e2_negctl.csv, the rows with kappa_prod > 0
+              value    : 20 of 20 broken
+              reference: 20 (tolerance 0)
+              verdict  : PASS
+              legacy   : S (legacy verdict: A)
+              note     : the kappa = 0 cases are correctly NOT broken (the factor is irrelevant there)
+
+E2-H1
+              ORIGINAL CRITERION: P0 E2-H1 (research claim): the map h -> E_p[t] is a BIJECTION on (0,1)^16 at fixed beta
+              HOW IT IS RE-JUDGED HERE : the delivered evidence is 28 finite round trips + local invertibility (min eig C > 0) + rank 16; that is LOCAL invertibility, not the global existence/uniqueness of the minimiser of logZ(h) - h'pi
+              value    : local invertibility only
+              reference: global bijectivity (tolerance 0)
+              verdict  : NOT_DISCHARGED
+              legacy   : S (legacy verdict: B)
+              note     : REPAIR MUST deliver the global proof (strict convexity of logZ(h) at fixed beta + existence of the minimiser for every pi in (0,1)^16) and keep the 28 cases as NUMERICAL certificates only
+
+E3-G1
+              ORIGINAL CRITERION: P0: |g_a - g_FD| / max(1,|g_FD|) < 1e-5 AT EVERY (q, kappa, direction, eps) combination
+              HOW IT IS RE-JUDGED HERE : results/e3_fd.csv: the count of individual combinations whose rel_err reaches 1e-5 (the legacy round computed this number but did not judge it)
+              value    : 2
+              reference: 0 (tolerance 0)
+              verdict  : FAIL
+              legacy   : S (legacy verdict: A)
+              note     : VIOLATIONS: cluster k=0.6 dir=1 eps=0.01 rel=1.541709e-05; cluster k=0.6 dir=2 eps=0.01 rel=1.541709e-05
+
+E3-G2
+              ORIGINAL CRITERION: P0: the step-size stability -- a full error-versus-step-size curve is delivered for every (q, kappa, direction)
+              HOW IT IS RE-JUDGED HERE : results/e3_fd.csv: the number of combinations with all 5 step sizes
+              value    : 96
+              reference: 96 (tolerance 0)
+              verdict  : PASS
+              legacy   : S (legacy verdict: A)
+
+E3-G3
+              ORIGINAL CRITERION: P0 P1: for every q whose marginals are EXACTLY pi_0, the Lagrange multiplier lambda = C^{-1}(E_q[t] - pi_0) vanishes (< 1e-10)
+              HOW IT IS RE-JUDGED HERE : results/e3_grad.csv over the rows with exact_marginal_match = 1
+              value    : 8.51170985546e-14
+              reference: 0.0 (tolerance 1e-10)
+              verdict  : PASS
+              legacy   : S (legacy verdict: A)
+              note     : the positive control (the plain gradient of the same q is non-zero) is the legacy check E3-G3c = 0.000000e+00
+
+E3-G4
+              ORIGINAL CRITERION: P0 P2: with q = p the constrained gradient vanishes (< 1e-9)
+              HOW IT IS RE-JUDGED HERE : results/e3_grad.csv over the q = p rows
+              value    : 0.0
+              reference: 0.0 (tolerance 1e-09)
+              verdict  : PASS
+              legacy   : S (legacy verdict: A)
+
+E3-G5
+              ORIGINAL CRITERION: P0: C is obtained by a linear solve, never by an explicit inverse; cond(C) recorded
+              HOW IT IS RE-JUDGED HERE : a static scan of the legacy src/ for inv( on the covariance, WITH THE MATLAB COMMENTS STRIPPED (a documentation line that says 'never by an inv() call' must not be read as a call) + the recorded cond(C)
+              value    : inv_hits=0 ; cond_max=3.008254e+01
+              reference: 0 (tolerance 1000000000000.0)
+              verdict  : PASS
+              legacy   : S (legacy verdict: A)
+              note     : hits: none
+
+E3-G6
+              ORIGINAL CRITERION: P0 NEGATIVE CONTROL: with c_d replaced by c_d/2 the finite-difference criterion must BREAK on every combination where the corruption is detectable (kappa > 0 and the q is not exactly-marginal-matched)
+              HOW IT IS RE-JUDGED HERE : results/e3_grad.csv joined with results/e3_negctl.csv on (q_name, kappa_prod, direction); the max rel_err over the five step sizes per combination
+              value    : 0 of 42 detectable combinations did NOT break
+              reference: 0 (tolerance 0)
+              verdict  : PASS
+              legacy   : S (legacy verdict: A)
+              note     : 54 combinations are structurally inert and excluded
+
+E4-G1
+              ORIGINAL CRITERION: P0: the MLE's analytic gradient against a CENTRAL FINITE DIFFERENCE OF THE LOG-LIKELIHOOD (< 1e-5)
+              HOW IT IS RE-JUDGED HERE : the delivered e4_gradient_check.csv, re-judged against the CODE that produced it: src/md_e4.m computes llp/llm through ll_of (the log-likelihood) and fd = (llp - llm)/(2d); the legacy checks.txt DESCRIPTION ('a central finite difference of the score itself') does NOT describe the code, and the code is authoritative
+              value    : code_uses_loglik_FD=True ; max rel_diff over the 5 components = 1.819079e-07
+              reference: 0.0 (tolerance 1e-05)
+              verdict  : PASS
+              legacy   : S (legacy verdict: A)
+              note     : the criterion is discharged AS WRITTEN, but the check is evaluated only at the fitted point, where the score is ~0; see the auxiliary entry E4-G1-BLINDSPOT for the measured blind spot
+
+E4-G1-BLINDSPOT
+              ORIGINAL CRITERION: REPAIR-ADDED (auxiliary, NOT an original gate): the POWER of the E4-G1 check -- a score with the factor N omitted must be DETECTED
+              HOW IT IS RE-JUDGED HERE : tools/md_probe_e4g1_blindspot.m, run on the same sample and the same MLE; the log is logs/probe_e4g1_blindspot.log
+              value    : at the fitted point the WRONG score PASSES the 1e-5 criterion on 5 of 5 components; at a non-optimum point it FAILS on 5 of 5 while the correct score passes on 5 of 5
+              reference: 5 (tolerance 0)
+              verdict  : FAIL
+              legacy   : S (legacy verdict: A)
+              note     : the legacy E4-G1 check therefore cannot distinguish a correct score from one that omits the factor N; the repair must add non-optimum points (R2)
+
+E4-G2
+              ORIGINAL CRITERION: P0: the KKT residual ||grad l||_inf at convergence (< 1e-8)
+              HOW IT IS RE-JUDGED HERE : results/e4_fits.csv: the number of PARAMETER RECORDS whose grad_inf reaches 1e-8, grouped by variant and N
+              value    : 750 records in 250 fits
+              reference: 0 (tolerance 0)
+              verdict  : FAIL
+              legacy   : S (legacy verdict: A)
+              note     : bscalar N=1000: 0 of 600 records reach 1e-8 (max grad_inf 1.592e-09, 0 fits affected); bscalar N=10000: 195 of 600 records reach 1e-8 (max grad_inf 1.592e-08, 65 fits affected); bscalar N=100000: 555 of 600 records reach 1e-8 (max grad_inf 1.705e-07, 185 fits affected); bvector N=1000: 0 of 3600 records reach 1e-8 (max grad_inf 9.409e-11, 0 fits affected); bvector N=10000: 0 of 3600 records reach 1e-8 (max grad_inf 9.776e-10, 0 fits affected); bvector N=100000: 0 of 3600 records reach 1e-8 (max grad_inf 8.177e-09, 0 fits affected) | NOTE: ||grad l||_inf grows LINEARLY with N, so this absolute threshold is not scale-invariant: the bvector variant never reaches it, the bscalar variant does from N = 1e4 upwards. The replacement criterion (the mean-unit residual, scale-free) is justified, but the ORIGINAL gate still FAILS and must be reported as such.
+
+E4-G2b
+              ORIGINAL CRITERION: REPAIR-ADDED (auxiliary, not an original gate): the mean-unit residual max|m - q/N| and the consistency of the score's SCALING (grad_inf == N * res_inf for the bvector variant, whose score has one component per node)
+              HOW IT IS RE-JUDGED HERE : results/e4_fits.csv
+              value    : res_max=1.065814e-13 ; bvector records violating the scaling=0
+              reference: 0.0 (tolerance 1e-11)
+              verdict  : PASS
+              legacy   : S (legacy verdict: A)
+              note     : this is the criterion the legacy round gated instead of the original; the bscalar variant has only 3 score components, so its grad_inf is NOT N times the node residual and is excluded from the scaling check
+
+E4-G3
+              ORIGINAL CRITERION: P0: the log-likelihood's partition function on a small grid against an independent implementation (<= 1e-12)
+              HOW IT IS RE-JUDGED HERE : results/e4_gradient_check.csv, the small_grid_logZ row
+              value    : 2.22044604925e-16
+              reference: 0.0 (tolerance 1e-12)
+              verdict  : PASS
+              legacy   : S (legacy verdict: A)
+
+E4-G4
+              ORIGINAL CRITERION: P0: the solution does not depend on the initial value (>= 3 different initial values, spread < 1e-8)
+              HOW IT IS RE-JUDGED HERE : results/e4_init_independence.csv, max over the rows
+              value    : 2.27373675443e-13
+              reference: 0.0 (tolerance 1e-08)
+              verdict  : PASS
+              legacy   : S (legacy verdict: A)
+
+E4-G5
+              ORIGINAL CRITERION: P0: the |bias| / SE of every parameter at N = 1e4 and 1e5 is below 3
+              HOW IT IS RE-JUDGED HERE : results/e4_summary.csv
+              value    : 0
+              reference: 0 (tolerance 0)
+              verdict  : PASS
+              legacy   : S (legacy verdict: A)
+              note     : the largest |bias|/SE over that set = 1.659488e-01
+
+E4-G6
+              ORIGINAL CRITERION: P0: the RMSE / SE of every parameter at N = 1e5 lies inside [0.9, 1.2]
+              HOW IT IS RE-JUDGED HERE : results/e4_summary.csv
+              value    : 0
+              reference: 0 (tolerance 0)
+              verdict  : PASS
+              legacy   : S (legacy verdict: A)
+
+E4-G7
+              ORIGINAL CRITERION: P0: at N = 1e3 the statistical criterion is judged on the SE scale, and a 1e-8 gate on the statistical quantity is explicitly forbidden
+              HOW IT IS RE-JUDGED HERE : results/e4_summary.csv: the count of parameters whose |bias|/SE reaches 3, plus the measured absolute bias
+              value    : 0 violations ; max |bias| = 2.060024e-02
+              reference: 0 (tolerance 3)
+              verdict  : PASS
+              legacy   : S (legacy verdict: A)
+              note     : the absolute bias at N = 1e3 is 2.060024e-02, i.e. six orders of magnitude above 1e-8 -- the trap the criterion is written to avoid
+
+E4-G8
+              ORIGINAL CRITERION: P0 NEGATIVE CONTROL: with the sample labels scrambled the MLE must FAIL to reproduce the true parameters (the median over the repetitions of the largest |deviation| / SE)
+              HOW IT IS RE-JUDGED HERE : results/e4_negctl.csv
+              value    : 49.6149838023
+              reference: 0.0 (tolerance 3.0)
+              verdict  : PASS
+              legacy   : S (legacy verdict: A)
+              note     : the label permutation is a PARAMETER-RECOVERY control only; it is NOT the wrong-structure performance control that MD-EXP-002 would need
+
+Z1
+              ORIGINAL CRITERION: the legacy freeze manifest matches the files on disk
+              HOW IT IS RE-JUDGED HERE : protocol/FROZEN_SHA256.csv re-hashed
+              value    : 0
+              reference: 0 (tolerance 0)
+              verdict  : PASS
+              legacy   : S (legacy verdict: A)
+
+Z2
+              ORIGINAL CRITERION: no E4 seed falls inside a registered seed range
+              HOW IT IS RE-JUDGED HERE : the seeds recomputed from results/e4_fits.csv + results/e4_negctl.csv
+              value    : 0
+              reference: 0 (tolerance 0)
+              verdict  : PASS
+              legacy   : S (legacy verdict: A)
+
+Z3
+              ORIGINAL CRITERION: no FAILED row in the delivered tables
+              HOW IT IS RE-JUDGED HERE : a status scan of every delivered CSV
+              value    : 0
+              reference: 0 (tolerance 0)
+              verdict  : PASS
+              legacy   : S (legacy verdict: A)
+
+Z4-N1000
+              ORIGINAL CRITERION: at least 200 repetitions at N = 1000
+              HOW IT IS RE-JUDGED HERE : the distinct rep values in results/e4_fits.csv
+              value    : 200
+              reference: 200 (tolerance 0)
+              verdict  : PASS
+              legacy   : S (legacy verdict: A)
+
+Z4-N10000
+              ORIGINAL CRITERION: at least 200 repetitions at N = 10000
+              HOW IT IS RE-JUDGED HERE : the distinct rep values in results/e4_fits.csv
+              value    : 200
+              reference: 200 (tolerance 0)
+              verdict  : PASS
+              legacy   : S (legacy verdict: B)
+
+Z4-N100000
+              ORIGINAL CRITERION: at least 200 repetitions at N = 100000
+              HOW IT IS RE-JUDGED HERE : the distinct rep values in results/e4_fits.csv
+              value    : 200
+              reference: 200 (tolerance 0)
+              verdict  : PASS
+              legacy   : S (legacy verdict: B)
+
+R1-SINGLECORE
+              ORIGINAL CRITERION: P0 budget: the computation stage of E1-E4 under 600 s ON A SINGLE CORE
+              HOW IT IS RE-JUDGED HERE : the legacy round's own snapshot declares maxNumCompThreads = 6 and the report labels the 493.657 s as 'single core' -- the two contradict
+              value    : 493.657 s at maxNumCompThreads=6 (NOT single core)
+              reference: 600.0 (tolerance 0)
+              verdict  : NOT_DISCHARGED
+              legacy   : S (legacy verdict: A)
+              note     : REPAIR MUST measure the empty-process baseline, launch with -singleCompThread, set maxNumCompThreads(1) in the entry point, and record the returned value, the version and the configuration
+
+R2-MEMORY
+              ORIGINAL CRITERION: P0 budget: the MATLAB process working set below 300 MB
+              HOW IT IS RE-JUDGED HERE : the legacy round measured the MATLAB process at about 2.16 GB and judged the budget on its OWN data structures (49.2 MB) instead
+              value    : process ~2.16e9 bytes ; own structures 4.92e7 bytes
+              reference: 300000000.0 (tolerance 0)
+              verdict  : FAIL
+              legacy   : S (legacy verdict: A)
+              note     : under the literal reading the gate FAILS; the legacy round re-defined the scope and marked it PASS. REPAIR MUST report the process working set and the own-structures figure SEPARATELY and may not substitute one for the other
+
+Z5-SEEDS
+              ORIGINAL CRITERION: the declared seed ranges equal the seed ranges actually consumed
+              HOW IT IS RE-JUDGED HERE : protocol/SEEDS.csv compared with the seeds recomputed from the data and from the legacy source
+              value    : 4 of the 9 declarations are off by one at both ends; 3 consumed blocks are not declared at all; 1 declared seed is never consumed
+              reference: 0 (tolerance 0)
+              verdict  : FAIL
+              legacy   : S (legacy verdict: A)
+              note     : the rule is seed = base + rep with rep = 1..count, so the consumed range is base+1 .. base+count, not base .. base+count-1
+
+Z6-GROUPS
+              ORIGINAL CRITERION: the identity groups must classify by whether a change alters the numerical output
+              HOW IT IS RE-JUDGED HERE : protocol/FROZEN_SHA256.csv: the E1-E4 drivers are grouped ORCH with affects_per_case_results = no
+              value    : 5 drivers mis-grouped
+              reference: 0 (tolerance 0)
+              verdict  : FAIL
+              legacy   : S (legacy verdict: A)
+              note     : md_e1..md_e4 contain the q construction, the exact sampling, the sufficient statistics and the fit calls, so changing them DOES change every per-case result
+
+==============================================================================
+SUMMARY: 38 checks, 30 PASS, 6 FAIL, 2 NOT_DISCHARGED
+ALL_PASS under the ORIGINAL criteria: FALSE

@@ -1,0 +1,117 @@
+group,file,role,sha256,bytes,decision,reason
+G001,tmp/init32_smoke/p0_20261130_init32_smoke3_seed1_B0.npz,canonical_keep,12eeaba6089da439551927166aac5adc0ff74c76179b791e8a4039366399e0e6,8781,KEEP,canonical copy of the hash group
+G001,tmp\init32_smoke\p0_20261130_init32_smoke4_seed1_B0.npz,duplicate,12eeaba6089da439551927166aac5adc0ff74c76179b791e8a4039366399e0e6,8781,KEEP,computational evidence / log / test artifact
+G001,tmp\init32_smoke\p0_20261130_init32_smoke_seed1_B0.npz,duplicate,12eeaba6089da439551927166aac5adc0ff74c76179b791e8a4039366399e0e6,8781,KEEP,computational evidence / log / test artifact
+G002,tmp/docx_vendor/onnxruntime/transformers/models/bart/__init__.py,canonical_keep,17c1a697b803ee398cc8c2242af1e25cb7e3ee45b2cf5ef95f5fb9fe2685c799,495,KEEP,canonical copy of the hash group
+G002,tmp\docx_vendor\onnxruntime\transformers\models\bert\__init__.py,duplicate,17c1a697b803ee398cc8c2242af1e25cb7e3ee45b2cf5ef95f5fb9fe2685c799,495,KEEP,vendored dependency tree; in-place removal not justified
+G002,tmp\docx_vendor\onnxruntime\transformers\models\gpt2\__init__.py,duplicate,17c1a697b803ee398cc8c2242af1e25cb7e3ee45b2cf5ef95f5fb9fe2685c799,495,KEEP,vendored dependency tree; in-place removal not justified
+G002,tmp\docx_vendor\onnxruntime\transformers\models\longformer\__init__.py,duplicate,17c1a697b803ee398cc8c2242af1e25cb7e3ee45b2cf5ef95f5fb9fe2685c799,495,KEEP,vendored dependency tree; in-place removal not justified
+G002,tmp\docx_vendor\onnxruntime\transformers\models\sam2\__init__.py,duplicate,17c1a697b803ee398cc8c2242af1e25cb7e3ee45b2cf5ef95f5fb9fe2685c799,495,KEEP,vendored dependency tree; in-place removal not justified
+G002,tmp\docx_vendor\onnxruntime\transformers\models\stable_diffusion\__init__.py,duplicate,17c1a697b803ee398cc8c2242af1e25cb7e3ee45b2cf5ef95f5fb9fe2685c799,495,KEEP,vendored dependency tree; in-place removal not justified
+G002,tmp\docx_vendor\onnxruntime\transformers\models\t5\__init__.py,duplicate,17c1a697b803ee398cc8c2242af1e25cb7e3ee45b2cf5ef95f5fb9fe2685c799,495,KEEP,vendored dependency tree; in-place removal not justified
+G003,tmp/init32_timing/p0_20261130_init32_timing3_seed2_B0.npz,canonical_keep,583c9b2ebe32a9955682e25090f1565d31db365cbd63608aac3a5a3199b5143d,17713,KEEP,canonical copy of the hash group
+G003,tmp\init32_timing\p0_20261130_init32_timing_seed2_B0.npz,duplicate,583c9b2ebe32a9955682e25090f1565d31db365cbd63608aac3a5a3199b5143d,17713,KEEP,computational evidence / log / test artifact
+G004,tmp/docx_vendor/pymupdf4llm-2.2.dist-info/WHEEL,canonical_keep,7d96eacacc29e3984f68b09ae6ab23b7596da839f96e4e69ca985ad2683a9773,76,KEEP,canonical copy of the hash group
+G004,tmp\docx_vendor\pymupdf_layout-2.2.dist-info\WHEEL,duplicate,7d96eacacc29e3984f68b09ae6ab23b7596da839f96e4e69ca985ad2683a9773,76,KEEP,vendored dependency tree; in-place removal not justified
+G005,tmp/docx_vendor/numpy/f2py/tests/__init__.py,canonical_keep,977f1ba3b769a77bb595530f12b95cb7fe6e04b2a3df9cee4bfaf7e5eedcd7d7,345,KEEP,canonical copy of the hash group
+G005,tmp\docx_vendor\numpy\_pyinstaller\tests\__init__.py,duplicate,977f1ba3b769a77bb595530f12b95cb7fe6e04b2a3df9cee4bfaf7e5eedcd7d7,345,KEEP,vendored dependency tree; in-place removal not justified
+G006,tmp/docx_vendor/pymupdf/layout/resources/onnx/table_grid_model_v4.onnx,canonical_keep,9c41b156c94cdba4a9b474b5d9aab74288f1460207645dac5a38368013d32fe4,3652791,KEEP,canonical copy of the hash group
+G006,tmp\docx_vendor\pymupdf\layout\resources\onnx\table_grid_model_v4_do.onnx,duplicate,9c41b156c94cdba4a9b474b5d9aab74288f1460207645dac5a38368013d32fe4,3652791,KEEP,vendored dependency tree; in-place removal not justified
+G007,tmp/docx_vendor/onnxruntime-1.32.0.dist-info/WHEEL,canonical_keep,b2601f60075ce318a1cf4b08f2b52cc397e708f776ca360504cd2ea7a3a21031,101,KEEP,canonical copy of the hash group
+G007,tmp\docx_vendor\pyyaml-6.0.4.dist-info\WHEEL,duplicate,b2601f60075ce318a1cf4b08f2b52cc397e708f776ca360504cd2ea7a3a21031,101,KEEP,vendored dependency tree; in-place removal not justified
+G008,tmp/docx_vendor/numpy/random/LICENSE.md,canonical_keep,b4bc2f4fa1c95778f1ed3dd8f14706bece399475b978f9f34b5d3cd72521b48a,3582,KEEP,canonical copy of the hash group
+G008,tmp\docx_vendor\numpy-2.5.5.dist-info\licenses\numpy\random\LICENSE.md,duplicate,b4bc2f4fa1c95778f1ed3dd8f14706bece399475b978f9f34b5d3cd72521b48a,3582,KEEP,vendored dependency tree; in-place removal not justified
+G009,tmp/docx_vendor/pymupdf4llm/ocr/paddletess_api.py,canonical_keep,ba963634acb6dd78f3e44b40a04c8a6692df908be6572acdfa553d8502669ce4,849,KEEP,canonical copy of the hash group
+G009,tmp\docx_vendor\pymupdf4llm\ocr\rapidtess_api.py,duplicate,ba963634acb6dd78f3e44b40a04c8a6692df908be6572acdfa553d8502669ce4,849,KEEP,vendored dependency tree; in-place removal not justified
+G010,tmp/docx_vendor/onnxruntime/transformers/models/llama/__init__.py,canonical_keep,c91d85b9c370fa3b7fdc26cdb7ecee33b0e695d3ead6b24add257c811212ccdd,490,KEEP,canonical copy of the hash group
+G010,tmp\docx_vendor\onnxruntime\transformers\models\phi2\__init__.py,duplicate,c91d85b9c370fa3b7fdc26cdb7ecee33b0e695d3ead6b24add257c811212ccdd,490,KEEP,vendored dependency tree; in-place removal not justified
+G010,tmp\docx_vendor\onnxruntime\transformers\models\whisper\__init__.py,duplicate,c91d85b9c370fa3b7fdc26cdb7ecee33b0e695d3ead6b24add257c811212ccdd,490,KEEP,vendored dependency tree; in-place removal not justified
+G011,tmp/docx_vendor/pymupdf/layout/resources/onnx/table_grid_model_v1.onnx,canonical_keep,ca1bbdcf9ed6f322899ca70cc5043f3e6939aa2f9edcdd3a65168d28e717e05f,683875,KEEP,canonical copy of the hash group
+G011,tmp\docx_vendor\pymupdf\layout\resources\onnx\table_grid_model_v1_old.onnx,duplicate,ca1bbdcf9ed6f322899ca70cc5043f3e6939aa2f9edcdd3a65168d28e717e05f,683875,KEEP,vendored dependency tree; in-place removal not justified
+G012,tmp/docx_vendor/numpy/_core/include/numpy/random/LICENSE.txt,canonical_keep,d544761558b510866c21f7e8a2d5716fca76e0b98117e3b6b86314db7244d150,1039,KEEP,canonical copy of the hash group
+G012,tmp\docx_vendor\numpy-2.5.5.dist-info\licenses\numpy\_core\include\numpy\libdivide\LICENSE.txt,duplicate,d544761558b510866c21f7e8a2d5716fca76e0b98117e3b6b86314db7244d150,1039,KEEP,vendored dependency tree; in-place removal not justified
+G013,tmp/docx_vendor/numpy/ma/LICENSE,canonical_keep,d78dbb208b80d92b4d333e41a4baae50d12444f46e53199fa7726a91de6e2da7,1616,KEEP,canonical copy of the hash group
+G013,tmp\docx_vendor\numpy-2.5.5.dist-info\licenses\numpy\ma\LICENSE,duplicate,d78dbb208b80d92b4d333e41a4baae50d12444f46e53199fa7726a91de6e2da7,1616,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp/docx_vendor/flatbuffers-25.12.19.dist-info/REQUESTED,canonical_keep,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,canonical copy of the hash group
+G014,tmp\docx_vendor\networkx-3.7.dist-info\REQUESTED,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\numpy\py.typed,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\numpy-2.5.5.dist-info\REQUESTED,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\onnxruntime-1.32.0.dist-info\REQUESTED,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\packaging\py.typed,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\packaging-26.4.dist-info\REQUESTED,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\protobuf-7.36.2.dist-info\REQUESTED,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\psutil-7.2.2.dist-info\REQUESTED,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\pymupdf\py.typed,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\pymupdf-2.2.dist-info\REQUESTED,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\pymupdf4llm-2.2.dist-info\REQUESTED,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\pymupdf_layout-2.2.dist-info\REQUESTED,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\pypandoc_binary-1.17.dist-info\REQUESTED,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\pyyaml-6.0.4.dist-info\REQUESTED,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\tabulate-0.10.0.dist-info\REQUESTED,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\google\protobuf\compiler\__init__.py,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\google\protobuf\pyext\__init__.py,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\google\protobuf\testdata\__init__.py,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\google\protobuf\util\__init__.py,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\networkx\tests\__init__.py,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\networkx\algorithms\tests\__init__.py,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\networkx\algorithms\approximation\tests\__init__.py,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\networkx\algorithms\assortativity\tests\__init__.py,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\networkx\algorithms\bipartite\tests\__init__.py,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\networkx\algorithms\centrality\tests\__init__.py,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\networkx\algorithms\coloring\tests\__init__.py,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\networkx\algorithms\community\tests\__init__.py,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\networkx\algorithms\components\tests\__init__.py,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\networkx\algorithms\connectivity\tests\__init__.py,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\networkx\algorithms\flow\tests\__init__.py,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\networkx\algorithms\isomorphism\tests\__init__.py,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\networkx\algorithms\link_analysis\tests\__init__.py,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\networkx\algorithms\operators\tests\__init__.py,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\networkx\algorithms\shortest_paths\tests\__init__.py,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\networkx\algorithms\traversal\tests\__init__.py,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\networkx\algorithms\tree\tests\__init__.py,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\networkx\classes\tests\__init__.py,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\networkx\drawing\tests\__init__.py,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\networkx\generators\tests\__init__.py,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\networkx\linalg\tests\__init__.py,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\networkx\readwrite\tests\__init__.py,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\networkx\readwrite\json_graph\tests\__init__.py,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\networkx\utils\tests\__init__.py,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\numpy\core\_dtype.pyi,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\numpy\core\_dtype_ctypes.pyi,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\numpy\tests\__init__.py,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\numpy\_pyinstaller\__init__.py,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\numpy\_pyinstaller\__init__.pyi,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\numpy\fft\tests\__init__.py,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\numpy\lib\tests\__init__.py,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\numpy\linalg\tests\__init__.py,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\numpy\ma\tests\__init__.py,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\numpy\matrixlib\tests\__init__.py,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\numpy\polynomial\tests\__init__.py,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\numpy\random\tests\__init__.py,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\numpy\random\tests\data\__init__.py,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\numpy\testing\tests\__init__.py,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\numpy\testing\_private\__init__.py,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\numpy\testing\_private\__init__.pyi,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\numpy\typing\tests\__init__.py,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\onnxruntime\quantization\CalTableFlatBuffers\__init__.py,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\onnxruntime\tools\mobile_helpers\__init__.py,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\onnxruntime\tools\qdq_helpers\__init__.py,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\onnxruntime\tools\ort_format_model\ort_flatbuffers_py\__init__.py,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G014,tmp\docx_vendor\pymupdf\layout\onnx\global_config.yaml,duplicate,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,KEEP,vendored dependency tree; in-place removal not justified
+G015,tmp/docx_vendor/flatbuffers-25.12.19.dist-info/INSTALLER,canonical_keep,e6184ce10e266134fdcfa401e8f1a95005bcd4f18d16b62b757323e2833fe9a9,2,KEEP,canonical copy of the hash group
+G015,tmp\docx_vendor\networkx-3.7.dist-info\INSTALLER,duplicate,e6184ce10e266134fdcfa401e8f1a95005bcd4f18d16b62b757323e2833fe9a9,2,KEEP,vendored dependency tree; in-place removal not justified
+G015,tmp\docx_vendor\numpy-2.5.5.dist-info\INSTALLER,duplicate,e6184ce10e266134fdcfa401e8f1a95005bcd4f18d16b62b757323e2833fe9a9,2,KEEP,vendored dependency tree; in-place removal not justified
+G015,tmp\docx_vendor\onnxruntime-1.32.0.dist-info\INSTALLER,duplicate,e6184ce10e266134fdcfa401e8f1a95005bcd4f18d16b62b757323e2833fe9a9,2,KEEP,vendored dependency tree; in-place removal not justified
+G015,tmp\docx_vendor\packaging-26.4.dist-info\INSTALLER,duplicate,e6184ce10e266134fdcfa401e8f1a95005bcd4f18d16b62b757323e2833fe9a9,2,KEEP,vendored dependency tree; in-place removal not justified
+G015,tmp\docx_vendor\protobuf-7.36.2.dist-info\INSTALLER,duplicate,e6184ce10e266134fdcfa401e8f1a95005bcd4f18d16b62b757323e2833fe9a9,2,KEEP,vendored dependency tree; in-place removal not justified
+G015,tmp\docx_vendor\psutil-7.2.2.dist-info\INSTALLER,duplicate,e6184ce10e266134fdcfa401e8f1a95005bcd4f18d16b62b757323e2833fe9a9,2,KEEP,vendored dependency tree; in-place removal not justified
+G015,tmp\docx_vendor\pymupdf-2.2.dist-info\INSTALLER,duplicate,e6184ce10e266134fdcfa401e8f1a95005bcd4f18d16b62b757323e2833fe9a9,2,KEEP,vendored dependency tree; in-place removal not justified
+G015,tmp\docx_vendor\pymupdf4llm-2.2.dist-info\INSTALLER,duplicate,e6184ce10e266134fdcfa401e8f1a95005bcd4f18d16b62b757323e2833fe9a9,2,KEEP,vendored dependency tree; in-place removal not justified
+G015,tmp\docx_vendor\pymupdf_layout-2.2.dist-info\INSTALLER,duplicate,e6184ce10e266134fdcfa401e8f1a95005bcd4f18d16b62b757323e2833fe9a9,2,KEEP,vendored dependency tree; in-place removal not justified
+G015,tmp\docx_vendor\pypandoc_binary-1.17.dist-info\INSTALLER,duplicate,e6184ce10e266134fdcfa401e8f1a95005bcd4f18d16b62b757323e2833fe9a9,2,KEEP,vendored dependency tree; in-place removal not justified
+G015,tmp\docx_vendor\pyyaml-6.0.4.dist-info\INSTALLER,duplicate,e6184ce10e266134fdcfa401e8f1a95005bcd4f18d16b62b757323e2833fe9a9,2,KEEP,vendored dependency tree; in-place removal not justified
+G015,tmp\docx_vendor\tabulate-0.10.0.dist-info\INSTALLER,duplicate,e6184ce10e266134fdcfa401e8f1a95005bcd4f18d16b62b757323e2833fe9a9,2,KEEP,vendored dependency tree; in-place removal not justified
+G016,tmp/init32_operator_check.out,canonical_keep,e790d81acd0cd0c30c994ca95e590a9eaa24a46e6094f4cc2e55369ef136957d,2459,KEEP,canonical copy of the hash group
+G016,tmp\init32_operator_check2.out,duplicate,e790d81acd0cd0c30c994ca95e590a9eaa24a46e6094f4cc2e55369ef136957d,2459,KEEP,referenced outside tmp: 08_decisions/E_TMP_DUPLICATE_REPORT_20261130.csv
+G017,tmp/init32_smoke/p0_20261130_init32_smoke2_seed3_C_0.25.npz,canonical_keep,ea080e36d8dd9ca640374c6586c99d7d5ad6a99fd49ad2539de6376b006a3e6d,8788,KEEP,canonical copy of the hash group
+G017,tmp\init32_smoke\p0_20261130_init32_smoke2_seed3_C_1.npz,duplicate,ea080e36d8dd9ca640374c6586c99d7d5ad6a99fd49ad2539de6376b006a3e6d,8788,KEEP,computational evidence / log / test artifact

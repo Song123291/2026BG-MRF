@@ -1,0 +1,12 @@
+check_id,description,value,tolerance,unit,rule,verdict
+A1,single tone: the output equals the closed form with the phase derived from the delay rate,7.58299885413e-13,1e-10,rel,le,PASS
+A2,single tone: the output equals the closed form with the phase derived from the delay rate,7.59862814606e-13,1e-10,rel,le,PASS
+A3,drifting single tone: the output frequency equals f0-(f0+fc)*tau_dot,4.6719247196e-10,1e-08,rel,le,PASS
+A4a,comb of tones: the Doppler squint slope against f0 equals -tau_dot,0.000417016624166,0.001,rel,le,PASS
+A4b,comb of tones: the full-band Doppler squint equals B*tau_dot,0.000417016624166,0.001,rel,le,PASS
+A4c,comb of tones: the intercept of the frequency shift is the per-path Doppler,5.28140658523e-07,0.001,rel,le,PASS
+A4d,the Doppler squint in cells equals the delay drift eta in cells,0.000417016624166,0.001,rel,le,PASS
+A5,multi-path superposition: the joint propagation equals the sum of the single paths,0,1e-12,rel,le,PASS
+A6a,zero drift: this round's static model reproduces the upstream ns_propagate,1.8994549307e-16,1e-12,rel,le,PASS
+A6b,zero drift: without the Newton calibration the difference is the upstream calibration residual,0.00064490362281,0.005,rel,le,PASS
+A7,the upstream Newton calibration residual over the whole eps range,0.0010296481686,0.01,samples,le,PASS

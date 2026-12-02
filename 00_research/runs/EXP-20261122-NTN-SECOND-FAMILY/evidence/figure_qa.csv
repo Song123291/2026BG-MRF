@@ -1,0 +1,5 @@
+the_figure,the_png_pixels,the_nonwhite_fraction,the_distinct_colours,the_verdict,the_problems
+nmse_vs_snr_nine_arms_family2,3340x2241,0.0531,411,PASS,-
+gain_mrf_vs_bg_two_families,2930x2113,0.0568,231,PASS,-
+gain_nocoupling_vs_coupled_by_rate,2922x2109,0.0503,260,PASS,-
+cost_wall_and_iters_family2,3448x1770,0.0550,366,PASS,-

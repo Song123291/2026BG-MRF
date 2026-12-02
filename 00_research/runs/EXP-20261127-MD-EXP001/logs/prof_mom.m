@@ -1,0 +1,15 @@
+addpath('<WORKTREE>/00_research/runs/EXP-20261127-MD-EXP001/src');
+G = md_grid(4,4); S = md_states(G);
+Th = S.Theta01; h = -2.2*ones(16,1); th = [h;0.8;1.2];
+n = 200;
+lp = Th*th; mx = max(lp); W = exp(lp-mx); P = W/sum(W);
+t0=tic; for i=1:n, a = Th*th; end, fprintf('gemv            : %.3f ms\n', toc(t0)/n*1000);
+t0=tic; for i=1:n, b = exp(lp-mx); end, fprintf('exp             : %.3f ms\n', toc(t0)/n*1000);
+t0=tic; for i=1:n, c = sum(W); end, fprintf('sum             : %.3f ms\n', toc(t0)/n*1000);
+t0=tic; for i=1:n, d = W/sum(W); end, fprintf('div             : %.3f ms\n', toc(t0)/n*1000);
+t0=tic; for i=1:n, e = Th'*P; end, fprintf('mu gemv         : %.3f ms\n', toc(t0)/n*1000);
+t0=tic; for i=1:n, f = Th .* P; end, fprintf('broadcast       : %.3f ms\n', toc(t0)/n*1000);
+t0=tic; for i=1:n, g = S.Te'*P; end, fprintf('Te gemv         : %.3f ms\n', toc(t0)/n*1000);
+t0=tic; for i=1:n, pp = P(P>0); h2 = -sum(pp.*log(pp)); end, fprintf('entropy         : %.3f ms\n', toc(t0)/n*1000);
+t0=tic; for i=1:n, M2 = md_moments(S,G,th,'01',false,false,false); end, fprintf('md_moments nocov: %.3f ms\n', toc(t0)/n*1000);
+t0=tic; for i=1:n, M2 = md_moments(S,G,th,'01',false,true,false,true); end, fprintf('md_moments covs : %.3f ms\n', toc(t0)/n*1000);

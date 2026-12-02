@@ -1,0 +1,136 @@
+the_gate,the_slot,the_evidence,the_verdict,the_reference
+D3,MAIN01_S00,13 of 13 upstream rows carry the rebuilt input hash,PASS,13
+D4,MAIN01_S00,the closed-form NMSE minus the scorer = 5.551e-17,PASS,1e-12
+D1,MAIN01_S00,PC-SBL reproduces the upstream row (sha e0028cd078ed vs e0028cd078ed),PASS,identical SHA-256
+D7,MAIN01_S00,PC-SBL took 463 coordinate sweeps,PASS,> 0 at every round
+D8,MAIN01_S00,PC-SBL: the alpha ceiling (a+1)/b = 200,PASS,the documented value
+D4,MAIN01_S00,the closed-form NMSE minus the scorer = 1.388e-17,PASS,1e-12
+D7,MAIN01_S00,PC-SBL(paper) took 493 coordinate sweeps,PASS,> 0 at every round
+D8,MAIN01_S00,PC-SBL(paper): the alpha ceiling (a+1)/b = 20000,PASS,the documented value
+D4,MAIN01_S00,the closed-form NMSE minus the scorer = 0.000e+00,PASS,1e-12
+D2,MAIN01_S00,PC-SBL(paper_rel) reproduces the upstream row (sha 04e011236d34 vs 04e011236d34),PASS,identical SHA-256
+D7,MAIN01_S00,PC-SBL(paper_rel) took 542 coordinate sweeps,PASS,> 0 at every round
+D8,MAIN01_S00,PC-SBL(paper_rel): the alpha ceiling (a+1)/b = 20000,PASS,the documented value
+D4,MAIN01_S00,the closed-form NMSE minus the scorer = 1.110e-16,PASS,1e-12
+D5,MAIN01_S00,the no-coupling build took 0 coordinate sweeps (the separable branch takes none),PASS,0 at every round
+D6,MAIN01_S00,max |eta(t) - alpha(t-1)| over the rounds = 0.000e+00,PASS,exactly 0
+D3,MAIN01_S15,13 of 13 upstream rows carry the rebuilt input hash,PASS,13
+D4,MAIN01_S15,the closed-form NMSE minus the scorer = 0.000e+00,PASS,1e-12
+D1,MAIN01_S15,PC-SBL reproduces the upstream row (sha 76d5ff1a2a2f vs 76d5ff1a2a2f),PASS,identical SHA-256
+D7,MAIN01_S15,PC-SBL took 490 coordinate sweeps,PASS,> 0 at every round
+D8,MAIN01_S15,PC-SBL: the alpha ceiling (a+1)/b = 200,PASS,the documented value
+D4,MAIN01_S15,the closed-form NMSE minus the scorer = 8.674e-19,PASS,1e-12
+D7,MAIN01_S15,PC-SBL(paper) took 475 coordinate sweeps,PASS,> 0 at every round
+D8,MAIN01_S15,PC-SBL(paper): the alpha ceiling (a+1)/b = 20000,PASS,the documented value
+D4,MAIN01_S15,the closed-form NMSE minus the scorer = 0.000e+00,PASS,1e-12
+D2,MAIN01_S15,PC-SBL(paper_rel) reproduces the upstream row (sha 49c5bb3c1618 vs 49c5bb3c1618),PASS,identical SHA-256
+D7,MAIN01_S15,PC-SBL(paper_rel) took 535 coordinate sweeps,PASS,> 0 at every round
+D8,MAIN01_S15,PC-SBL(paper_rel): the alpha ceiling (a+1)/b = 20000,PASS,the documented value
+D4,MAIN01_S15,the closed-form NMSE minus the scorer = 6.939e-18,PASS,1e-12
+D5,MAIN01_S15,the no-coupling build took 0 coordinate sweeps (the separable branch takes none),PASS,0 at every round
+D6,MAIN01_S15,max |eta(t) - alpha(t-1)| over the rounds = 0.000e+00,PASS,exactly 0
+D3,MAIN01_S30,13 of 13 upstream rows carry the rebuilt input hash,PASS,13
+D4,MAIN01_S30,the closed-form NMSE minus the scorer = 0.000e+00,PASS,1e-12
+D1,MAIN01_S30,PC-SBL reproduces the upstream row (sha 4869b4f91e20 vs 4869b4f91e20),PASS,identical SHA-256
+D7,MAIN01_S30,PC-SBL took 498 coordinate sweeps,PASS,> 0 at every round
+D8,MAIN01_S30,PC-SBL: the alpha ceiling (a+1)/b = 200,PASS,the documented value
+D4,MAIN01_S30,the closed-form NMSE minus the scorer = 0.000e+00,PASS,1e-12
+D7,MAIN01_S30,PC-SBL(paper) took 511 coordinate sweeps,PASS,> 0 at every round
+D8,MAIN01_S30,PC-SBL(paper): the alpha ceiling (a+1)/b = 20000,PASS,the documented value
+D4,MAIN01_S30,the closed-form NMSE minus the scorer = 2.033e-20,PASS,1e-12
+D2,MAIN01_S30,PC-SBL(paper_rel) reproduces the upstream row (sha 6ab1cbdcdf58 vs 6ab1cbdcdf58),PASS,identical SHA-256
+D7,MAIN01_S30,PC-SBL(paper_rel) took 533 coordinate sweeps,PASS,> 0 at every round
+D8,MAIN01_S30,PC-SBL(paper_rel): the alpha ceiling (a+1)/b = 20000,PASS,the documented value
+D4,MAIN01_S30,the closed-form NMSE minus the scorer = 6.939e-18,PASS,1e-12
+D5,MAIN01_S30,the no-coupling build took 0 coordinate sweeps (the separable branch takes none),PASS,0 at every round
+D6,MAIN01_S30,max |eta(t) - alpha(t-1)| over the rounds = 0.000e+00,PASS,exactly 0
+D3,SPEED03_500_S00,13 of 13 upstream rows carry the rebuilt input hash,PASS,13
+D4,SPEED03_500_S00,the closed-form NMSE minus the scorer = 1.110e-16,PASS,1e-12
+D1,SPEED03_500_S00,PC-SBL reproduces the upstream row (sha e3496578d148 vs e3496578d148),PASS,identical SHA-256
+D7,SPEED03_500_S00,PC-SBL took 470 coordinate sweeps,PASS,> 0 at every round
+D8,SPEED03_500_S00,PC-SBL: the alpha ceiling (a+1)/b = 200,PASS,the documented value
+D4,SPEED03_500_S00,the closed-form NMSE minus the scorer = 1.388e-17,PASS,1e-12
+D7,SPEED03_500_S00,PC-SBL(paper) took 495 coordinate sweeps,PASS,> 0 at every round
+D8,SPEED03_500_S00,PC-SBL(paper): the alpha ceiling (a+1)/b = 20000,PASS,the documented value
+D4,SPEED03_500_S00,the closed-form NMSE minus the scorer = 0.000e+00,PASS,1e-12
+D2,SPEED03_500_S00,PC-SBL(paper_rel) reproduces the upstream row (sha 89256a60c956 vs 89256a60c956),PASS,identical SHA-256
+D7,SPEED03_500_S00,PC-SBL(paper_rel) took 545 coordinate sweeps,PASS,> 0 at every round
+D8,SPEED03_500_S00,PC-SBL(paper_rel): the alpha ceiling (a+1)/b = 20000,PASS,the documented value
+D4,SPEED03_500_S00,the closed-form NMSE minus the scorer = 0.000e+00,PASS,1e-12
+D5,SPEED03_500_S00,the no-coupling build took 0 coordinate sweeps (the separable branch takes none),PASS,0 at every round
+D6,SPEED03_500_S00,max |eta(t) - alpha(t-1)| over the rounds = 0.000e+00,PASS,exactly 0
+D3,SPEED03_500_S15,13 of 13 upstream rows carry the rebuilt input hash,PASS,13
+D4,SPEED03_500_S15,the closed-form NMSE minus the scorer = 0.000e+00,PASS,1e-12
+D1,SPEED03_500_S15,PC-SBL reproduces the upstream row (sha 63b71d23d71f vs 63b71d23d71f),PASS,identical SHA-256
+D7,SPEED03_500_S15,PC-SBL took 498 coordinate sweeps,PASS,> 0 at every round
+D8,SPEED03_500_S15,PC-SBL: the alpha ceiling (a+1)/b = 200,PASS,the documented value
+D4,SPEED03_500_S15,the closed-form NMSE minus the scorer = 8.674e-19,PASS,1e-12
+D7,SPEED03_500_S15,PC-SBL(paper) took 485 coordinate sweeps,PASS,> 0 at every round
+D8,SPEED03_500_S15,PC-SBL(paper): the alpha ceiling (a+1)/b = 20000,PASS,the documented value
+D4,SPEED03_500_S15,the closed-form NMSE minus the scorer = 0.000e+00,PASS,1e-12
+D2,SPEED03_500_S15,PC-SBL(paper_rel) reproduces the upstream row (sha e81ffa4e2a20 vs e81ffa4e2a20),PASS,identical SHA-256
+D7,SPEED03_500_S15,PC-SBL(paper_rel) took 539 coordinate sweeps,PASS,> 0 at every round
+D8,SPEED03_500_S15,PC-SBL(paper_rel): the alpha ceiling (a+1)/b = 20000,PASS,the documented value
+D4,SPEED03_500_S15,the closed-form NMSE minus the scorer = 6.939e-18,PASS,1e-12
+D5,SPEED03_500_S15,the no-coupling build took 0 coordinate sweeps (the separable branch takes none),PASS,0 at every round
+D6,SPEED03_500_S15,max |eta(t) - alpha(t-1)| over the rounds = 0.000e+00,PASS,exactly 0
+D3,SPEED03_500_S30,13 of 13 upstream rows carry the rebuilt input hash,PASS,13
+D4,SPEED03_500_S30,the closed-form NMSE minus the scorer = 3.469e-18,PASS,1e-12
+D1,SPEED03_500_S30,PC-SBL reproduces the upstream row (sha d86eef3067cd vs d86eef3067cd),PASS,identical SHA-256
+D7,SPEED03_500_S30,PC-SBL took 500 coordinate sweeps,PASS,> 0 at every round
+D8,SPEED03_500_S30,PC-SBL: the alpha ceiling (a+1)/b = 200,PASS,the documented value
+D4,SPEED03_500_S30,the closed-form NMSE minus the scorer = 0.000e+00,PASS,1e-12
+D7,SPEED03_500_S30,PC-SBL(paper) took 516 coordinate sweeps,PASS,> 0 at every round
+D8,SPEED03_500_S30,PC-SBL(paper): the alpha ceiling (a+1)/b = 20000,PASS,the documented value
+D4,SPEED03_500_S30,the closed-form NMSE minus the scorer = 2.033e-20,PASS,1e-12
+D2,SPEED03_500_S30,PC-SBL(paper_rel) reproduces the upstream row (sha bcc7c6eb6556 vs bcc7c6eb6556),PASS,identical SHA-256
+D7,SPEED03_500_S30,PC-SBL(paper_rel) took 535 coordinate sweeps,PASS,> 0 at every round
+D8,SPEED03_500_S30,PC-SBL(paper_rel): the alpha ceiling (a+1)/b = 20000,PASS,the documented value
+D4,SPEED03_500_S30,the closed-form NMSE minus the scorer = 1.388e-17,PASS,1e-12
+D5,SPEED03_500_S30,the no-coupling build took 0 coordinate sweeps (the separable branch takes none),PASS,0 at every round
+D6,SPEED03_500_S30,max |eta(t) - alpha(t-1)| over the rounds = 0.000e+00,PASS,exactly 0
+D3,DS02_20_S00,13 of 13 upstream rows carry the rebuilt input hash,PASS,13
+D4,DS02_20_S00,the closed-form NMSE minus the scorer = 1.110e-16,PASS,1e-12
+D1,DS02_20_S00,PC-SBL reproduces the upstream row (sha e13086c7d95b vs e13086c7d95b),PASS,identical SHA-256
+D7,DS02_20_S00,PC-SBL took 459 coordinate sweeps,PASS,> 0 at every round
+D8,DS02_20_S00,PC-SBL: the alpha ceiling (a+1)/b = 200,PASS,the documented value
+D4,DS02_20_S00,the closed-form NMSE minus the scorer = 1.388e-17,PASS,1e-12
+D7,DS02_20_S00,PC-SBL(paper) took 494 coordinate sweeps,PASS,> 0 at every round
+D8,DS02_20_S00,PC-SBL(paper): the alpha ceiling (a+1)/b = 20000,PASS,the documented value
+D4,DS02_20_S00,the closed-form NMSE minus the scorer = 6.939e-18,PASS,1e-12
+D2,DS02_20_S00,PC-SBL(paper_rel) reproduces the upstream row (sha fecae9743ad2 vs fecae9743ad2),PASS,identical SHA-256
+D7,DS02_20_S00,PC-SBL(paper_rel) took 542 coordinate sweeps,PASS,> 0 at every round
+D8,DS02_20_S00,PC-SBL(paper_rel): the alpha ceiling (a+1)/b = 20000,PASS,the documented value
+D4,DS02_20_S00,the closed-form NMSE minus the scorer = 5.551e-17,PASS,1e-12
+D5,DS02_20_S00,the no-coupling build took 0 coordinate sweeps (the separable branch takes none),PASS,0 at every round
+D6,DS02_20_S00,max |eta(t) - alpha(t-1)| over the rounds = 0.000e+00,PASS,exactly 0
+D3,DS02_20_S15,13 of 13 upstream rows carry the rebuilt input hash,PASS,13
+D4,DS02_20_S15,the closed-form NMSE minus the scorer = 3.469e-18,PASS,1e-12
+D1,DS02_20_S15,PC-SBL reproduces the upstream row (sha b061d8eb7488 vs b061d8eb7488),PASS,identical SHA-256
+D7,DS02_20_S15,PC-SBL took 494 coordinate sweeps,PASS,> 0 at every round
+D8,DS02_20_S15,PC-SBL: the alpha ceiling (a+1)/b = 200,PASS,the documented value
+D4,DS02_20_S15,the closed-form NMSE minus the scorer = 1.735e-18,PASS,1e-12
+D7,DS02_20_S15,PC-SBL(paper) took 474 coordinate sweeps,PASS,> 0 at every round
+D8,DS02_20_S15,PC-SBL(paper): the alpha ceiling (a+1)/b = 20000,PASS,the documented value
+D4,DS02_20_S15,the closed-form NMSE minus the scorer = 4.337e-19,PASS,1e-12
+D2,DS02_20_S15,PC-SBL(paper_rel) reproduces the upstream row (sha e7fd84fa0a41 vs e7fd84fa0a41),PASS,identical SHA-256
+D7,DS02_20_S15,PC-SBL(paper_rel) took 534 coordinate sweeps,PASS,> 0 at every round
+D8,DS02_20_S15,PC-SBL(paper_rel): the alpha ceiling (a+1)/b = 20000,PASS,the documented value
+D4,DS02_20_S15,the closed-form NMSE minus the scorer = 2.082e-17,PASS,1e-12
+D5,DS02_20_S15,the no-coupling build took 0 coordinate sweeps (the separable branch takes none),PASS,0 at every round
+D6,DS02_20_S15,max |eta(t) - alpha(t-1)| over the rounds = 0.000e+00,PASS,exactly 0
+D3,DS02_20_S30,13 of 13 upstream rows carry the rebuilt input hash,PASS,13
+D4,DS02_20_S30,the closed-form NMSE minus the scorer = 3.469e-18,PASS,1e-12
+D1,DS02_20_S30,PC-SBL reproduces the upstream row (sha ea351a214c77 vs ea351a214c77),PASS,identical SHA-256
+D7,DS02_20_S30,PC-SBL took 498 coordinate sweeps,PASS,> 0 at every round
+D8,DS02_20_S30,PC-SBL: the alpha ceiling (a+1)/b = 200,PASS,the documented value
+D4,DS02_20_S30,the closed-form NMSE minus the scorer = 3.253e-19,PASS,1e-12
+D7,DS02_20_S30,PC-SBL(paper) took 512 coordinate sweeps,PASS,> 0 at every round
+D8,DS02_20_S30,PC-SBL(paper): the alpha ceiling (a+1)/b = 20000,PASS,the documented value
+D4,DS02_20_S30,the closed-form NMSE minus the scorer = 2.033e-20,PASS,1e-12
+D2,DS02_20_S30,PC-SBL(paper_rel) reproduces the upstream row (sha d6ace22da571 vs d6ace22da571),PASS,identical SHA-256
+D7,DS02_20_S30,PC-SBL(paper_rel) took 531 coordinate sweeps,PASS,> 0 at every round
+D8,DS02_20_S30,PC-SBL(paper_rel): the alpha ceiling (a+1)/b = 20000,PASS,the documented value
+D4,DS02_20_S30,the closed-form NMSE minus the scorer = 1.735e-18,PASS,1e-12
+D5,DS02_20_S30,the no-coupling build took 0 coordinate sweeps (the separable branch takes none),PASS,0 at every round
+D6,DS02_20_S30,max |eta(t) - alpha(t-1)| over the rounds = 0.000e+00,PASS,exactly 0

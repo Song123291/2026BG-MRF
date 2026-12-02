@@ -1,0 +1,4 @@
+the SHA-256 of card.md BEFORE the execution record was appended
+(the proof that the acceptance criteria were not changed after the run):
+
+591b13ba87c9d970b8a619f432192d86bd32cbe4e5779517277c56ad1d7ecb92  card.md

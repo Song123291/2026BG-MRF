@@ -1,0 +1,8 @@
+item,value,unit,note
+total wall clock,240.4,s,the whole run script
+peak sampled heap,146.9,MB,the JVM heap sampled at the stage boundaries
+disk footprint,209.81,MB,"every file under the round directory, recursively"
+identity,4f9c2c504a7d75086b56fd43757d3e26693a03c7920fe6c360dcff68e9e9e9ad,-,the identity of the frozen manifest
+A,3.05,s,heap 85.5 MB at the end of the stage
+B,12.61,s,heap 138.6 MB at the end of the stage
+C,224.65,s,heap 146.9 MB at the end of the stage; decision: the chunked tables are written; the canonical merge happens when the LAST chunk completes

@@ -1,0 +1,32 @@
+hypotheses:
+  - id: H1
+    statement: "在 b = 0.01 的继承版与 b = 1e-4 的绝对速率版之间，配对 NMSE 增益为正且逐点 95 % 区间不跨零"
+    per_case_table: "results/per_case_all.csv"
+    gains_table: "results/gains_by_snr.csv"
+    new: "PC-SBL(paper)"
+    reference: "PC-SBL"
+    gain: "reference_minus_new"
+    snr: all
+    expect: "holds"
+  - id: H2
+    statement: "beta = 0（去掉先验耦合）相对 beta = 0.5 的配对增益不为正（即耦合对 NTN 的支撑结构有正贡献）"
+    per_case_table: "results/per_case_all.csv"
+    gains_table: "results/gains_by_snr.csv"
+    new: "PC-SBL(no-coupling)"
+    reference: "PC-SBL"
+    gain: "reference_minus_new"
+    snr: all
+    expect: "holds"
+    scope_note: "本条的增益表达式为 NMSE_dB(`beta=0.5`) − NMSE_dB(`beta=0`)，故**负值 = 耦合更好**（与交付表 the_arm_reference/the_arm_new 的表达式一致）。"
+  - id: H3
+    statement: "b = 1e-4 的尺度相对版与绝对版之间的差异，若区间跨零，则说明在该 SNR 段上速率口径不是主导因子"
+    per_case_table: "results/per_case_all.csv"
+    gains_table: "results/gains_by_snr.csv"
+    new: "PC-SBL(paper)"
+    reference: "PC-SBL(paper_rel)"
+    gain: "reference_minus_new"
+    snr: [5]
+    expect: "holds"
+    scope_note: "H3 是**条件式**的（『若区间跨零，则…』）：该条件**只在 5 dB 处成立**（区间 [-0.7535, +0.1091] 跨零），其余六个点不跨零 ⇒ 本轮的判决是『**两种速率口径可区分**』（CLM-NTN-009）。"
+
+config_hash: 2c0e710a1c1bb973ca2e606ab28480f44f48c7289da2dcc26a625c1bb8181754

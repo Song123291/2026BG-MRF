@@ -1,0 +1,16 @@
+the_check_id,the_description,the_value,the_reference,the_tolerance,the_unit,the_verdict,the_evidence
+G1,"the delivered per-case table holds every (case, SNR, arm) exactly once",1960,1960,0,rows,PASS,results/per_case_all.csv
+G2,no failed row and no non-finite or negative NMSE in the delivered table,0,0,0,rows,PASS,results/per_case_all.csv
+G3,the three-term decomposition closes on the headline (the closure residual),1.7763568394002505e-15,0,1.0000000000000001e-09,dB,PASS,results/decomposition.csv
+G4,the target has at most one adjacent occupied pair (the median over the cases),1,1,0,pairs,PASS,results/case_structure.csv
+G4b,the expected number of adjacent occupied pairs under a random placement (the median over the cases),0.050060553633217993,0.10000000000000001,0,pairs,PASS,results/case_structure.csv
+G4c,the expected number of adjacent occupied pairs under a random placement (the worst case),0.08899653979238753,0.08899653979238753,0,pairs,PASS,results/case_structure.csv
+G5,the delivered mean gain is the mean of the per-case dB gains (the convention the standing direction gate recomputes),0,0,1.0000000000000001e-09,dB,PASS,results/gains_by_snr.csv
+G6,this round's production MCL arm is bit for bit the upstream nt6_mcl_arm,0,0,0,abs,PASS,tests/nt6_mcl_arm.m (a byte-identical copy of the six-arm round's file)
+G7,the coupling-off arm really has beta == 0 (the learned coupling components),0,0,0,abs,PASS,results/diag_slot
+G8,the fixed-marginal arm really has eta == 0.4 (nothing was learned),0,0,0,abs,PASS,results/diag_slot
+G9,the permuted arm really ran on the permuted observation (and it differs from the unpermuted one),1,1,0,bool,PASS,results/per_case_all.csv
+G10,the BG arm's prior marginal is the production fixed one (0.3100) and the MRF arm's is lower,2.7755575615628914e-16,0,9.9999999999999998e-13,abs,PASS,results/diag_slot
+F1,the fault injection (a coupling-off arm with a non-zero coupling) is caught by the coupling check,1,1,0,bool,PASS,results/diag_slot
+F2,the fault injection (a permuted arm that is actually the unpermuted arm) is caught by the permutation check,1,1,0,bool,PASS,results/per_case_all.csv
+F3,the fault injection (a marginal that is claimed to be the production one but is not) is caught by the marginal check,1,1,0,bool,PASS,results/diag_slot

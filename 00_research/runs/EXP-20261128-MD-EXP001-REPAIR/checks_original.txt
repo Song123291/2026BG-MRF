@@ -1,0 +1,276 @@
+THE ORIGINAL ACCEPTANCE CRITERIA, JUDGED LITERALLY.
+ROUND: EXP-20261128-MD-EXP001-REPAIR
+EVERY CHECK RE-READS THE DELIVERED FILES FROM THE DISK AND RECOMPUTES ITS STATISTIC; NO RUN-TIME VARIABLE OF THE MAIN RUN IS USED.
+WHERE AN INDEPENDENT IMPLEMENTATION EXISTS IT IS USED: the stripe transfer matrix
+and md_ref_enum (a loop-based enumerator that shares no code with md_moments).
+A FAILURE IN THIS FILE CANNOT BE OFFSET BY ANY AUXILIARY OR DIAGNOSTIC EVIDENCE.
+THE CRITERIA ARE THE P0 AUDIT'S OWN (protocol/ACCEPTANCE_ORIGINAL.md); THE LEGACY
+ROUND'S REPLACEMENTS ARE IN checks_diagnostic.txt AND ARE NOT APPLIED HERE.
+
+E1-G1
+              the D arm's per-node marginal error max_i |E_p[t_i] - pi_0|, RECOMPUTED with the independent loop-based enumerator at the delivered h* (all 8 coupling points)
+              value    : 2.427225e-14
+              reference: 0.000000e+00 (tolerance 1.000000e-08)
+              verdict  : PASS
+              evidence : results/e1_dfield.csv
+
+E1-G2
+              the enumeration and the stripe transfer matrix agree on logZ, the 16 marginals, the 24 edge joints and E[T_d] (the two are different algorithms)
+              value    : 2.206707e-13
+              reference: 0.000000e+00 (tolerance 1.000000e-12)
+              verdict  : PASS
+              evidence : results/e1_crosscheck.csv
+
+E1-G3
+              the normalisation error |sum_s p(s) - 1| of every delivered model evaluation
+              value    : 2.338130e-13
+              reference: 0.000000e+00 (tolerance 1.000000e-12)
+              verdict  : PASS
+              evidence : results/e1_summary.csv
+
+E1-G5
+              NEGATIVE CONTROL: the D field biased by +1e-3 must BREAK the E1-G1 criterion (the gate must fail on the corrupted field)
+              value    : 1.178330e-04
+              reference: 0.000000e+00 (tolerance 1.000000e-08)
+              verdict  : PASS
+              evidence : results/e1_dfield.csv + md_ref_enum
+
+E1-G6
+              SMOKE (not a gate): at zero coupling the D arm and the independent BG arm have the same mean marginal
+              value    : 6.342149e-15
+              reference: 0.000000e+00 (tolerance 1.000000e-10)
+              verdict  : PASS
+              evidence : results/e1_summary.csv
+
+E2-G1
+              the parameter round trip ||h*(E_p[h],beta) - h||_inf, recomputed from the delivered per-node fields (all 28 cases)
+              value    : 2.166217e-11
+              reference: 0.000000e+00 (tolerance 1.000000e-09)
+              verdict  : PASS
+              evidence : results/e2_fields.csv
+
+E2-G2
+              the full joint distribution recovery max_t |p*(t) - p(t)| over ALL 65536 states, as delivered (all 28 cases)
+              value    : 1.931788e-14
+              reference: 0.000000e+00 (tolerance 1.000000e-12)
+              verdict  : PASS
+              evidence : results/e2_roundtrip.csv
+
+E2-G4
+              NEGATIVE CONTROL: the round trip run with the WRONG conversion factor (beta_01 = kappa instead of 4*kappa) must BREAK the E2-G2 criterion at every case with kappa > 0
+              value    : 8.892759e-02
+              reference: 0.000000e+00 (tolerance 1.000000e-12)
+              verdict  : PASS
+              evidence : results/e2_negctl.csv
+
+E3-TABLE-COMPLETE
+              the finite-difference table covers EVERY (q, kappa, direction) combination of the declared scan
+              value    : 9.600000e+01
+              reference: 9.600000e+01 (tolerance 0.000000e+00)
+              verdict  : PASS
+              evidence : results/e3_fd.csv
+
+E3-G2
+              the number of (q, kappa, direction) combinations for which the FULL five-point error-versus-step-size curve is delivered
+              value    : 9.600000e+01
+              reference: 9.600000e+01 (tolerance 0.000000e+00)
+              verdict  : PASS
+              evidence : results/e3_fd.csv
+
+E3-G3
+              property P1: for every q whose marginals are EXACTLY pi_0, the Lagrange multiplier lambda = C^{-1}(E_q[t] - pi_0) vanishes
+              value    : 7.105672e-14
+              reference: 0.000000e+00 (tolerance 1.000000e-10)
+              verdict  : PASS
+              evidence : results/e3_grad.csv
+
+E3-G4
+              property P2: with q = p the constrained gradient vanishes identically
+              value    : 0.000000e+00
+              reference: 0.000000e+00 (tolerance 1.000000e-09)
+              verdict  : PASS
+              evidence : results/e3_grad.csv
+
+E3-G6
+              NEGATIVE CONTROL: with c_d replaced by c_d/2 the finite-difference criterion must BREAK on every non-degenerate combination
+              value    : 2.114093e+00
+              reference: 0.000000e+00 (tolerance 1.000000e-05)
+              verdict  : PASS
+              evidence : results/e3_negctl.csv
+
+E4-G3
+              the log-likelihood's partition function on a small grid against an independent implementation
+              value    : 2.220446e-16
+              reference: 0.000000e+00 (tolerance 1.000000e-12)
+              verdict  : PASS
+              evidence : results/e4_gradient_check.csv
+
+E4-G4
+              the spread of the MLE over THREE different initial values (both variants, three repetitions)
+              value    : 3.743672e-13
+              reference: 0.000000e+00 (tolerance 1.000000e-08)
+              verdict  : PASS
+              evidence : results/e4_init_independence.csv
+
+E4-G5
+              the number of parameters (both variants, N = 10^4 and 10^5) whose |bias| / SE is NOT below 3
+              value    : 0.000000e+00
+              reference: 0.000000e+00 (tolerance 0.000000e+00)
+              verdict  : PASS
+              evidence : results/e4_fits.csv (recomputed by the verifier)
+
+E4-G6
+              the number of parameters at N = 10^5 whose RMSE / SE is OUTSIDE [0.9, 1.2] (recomputed by the verifier from the per-fit table)
+              value    : 0.000000e+00
+              reference: 0.000000e+00 (tolerance 0.000000e+00)
+              verdict  : PASS
+              evidence : results/e4_fits.csv (recomputed by the verifier)
+
+E4-G8
+              NEGATIVE CONTROL: with the sample labels scrambled the MLE must FAIL to reproduce the true parameters (the MEDIAN over the repetitions of the largest |deviation| / SE)
+              value    : 4.960248e+01
+              reference: 0.000000e+00 (tolerance 3.000000e+00)
+              verdict  : PASS
+              evidence : results/e4_negctl.csv
+
+E3-G1
+              the ORIGINAL criterion: the relative error |g_analytic - g_FD| / max(1,|g_FD|) is below 1e-5 at EVERY (q, kappa, direction, eps) combination.  VIOLATIONS:; cluster k=0.60 dir=1 eps=0.01 rel=1.541709e-05; cluster k=0.60 dir=2 eps=0.01 rel=1.541709e-05
+              value    : 2.000000e+00
+              reference: 0.000000e+00 (tolerance 0.000000e+00)
+              verdict  : FAIL
+              evidence : results/e3_fd.csv
+
+E3-M10-RESOLVE
+              the M10 protocol: at EVERY perturbed point the field h*(pi_0, b') was RE-SOLVED, and the constraint residual of that solve is below 1e-12
+              value    : 9.551804e-13
+              reference: 0.000000e+00 (tolerance 1.000000e-12)
+              verdict  : PASS
+              evidence : results/e3_solves.csv
+
+E3-M10-NOTCONV
+              the number of perturbed points whose h* re-solve did NOT converge
+              value    : 0.000000e+00
+              reference: 0.000000e+00 (tolerance 0.000000e+00)
+              verdict  : PASS
+              evidence : results/e3_solves.csv
+
+E4-G1
+              the ORIGINAL criterion: the MLE's analytic gradient against a CENTRAL FINITE DIFFERENCE OF THE LOG-LIKELIHOOD, at the five components of the 18-vector (the code computes the difference of the log-likelihood through ll_of, NOT of the score)
+              value    : 2.729093e-07
+              reference: 0.000000e+00 (tolerance 1.000000e-05)
+              verdict  : PASS
+              evidence : results/e4_gradient_check.csv
+
+E4-G1-NONOPT
+              the ORIGINAL criterion, evaluated at a NON-OPTIMUM point (the first field perturbed by 0.05), where the score is O(1) instead of ~1e-11
+              value    : 2.908574e-07
+              reference: 0.000000e+00 (tolerance 1.000000e-05)
+              verdict  : PASS
+              evidence : results/e4_gradient_check_nonoptimum.csv
+
+E4-G1-NEGCTL
+              NEGATIVE CONTROL for E4-G1: a score that OMITS the factor N must be DETECTED by the same check, i.e. its relative error must reach 1e-5 at every component
+              value    : 5.000000e+00
+              reference: 5.000000e+00 (tolerance 0.000000e+00)
+              verdict  : PASS
+              evidence : results/e4_gradient_check_wrongN.csv
+
+E4-G2
+              the ORIGINAL criterion: the KKT residual ||grad l||_inf at convergence is below 1e-8 (the RAW score).  NOTE: the raw score grows LINEARLY with N, so this absolute threshold is not scale-invariant; the scale-free replacement is judged in the auxiliary block and CANNOT offset a failure here
+              value    : 6.900000e+02
+              reference: 0.000000e+00 (tolerance 0.000000e+00)
+              verdict  : FAIL
+              evidence : results/e4_fits.csv + results/e4_fit_records.csv
+
+E4-FITREC-COUNT
+              the number of per-fit records (one row per fit: 3 sample sizes x 200 repetitions x 2 variants)
+              value    : 1.200000e+03
+              reference: 1.200000e+03 (tolerance 0.000000e+00)
+              verdict  : PASS
+              evidence : results/e4_fit_records.csv
+
+E4-FITREC-NONFINITE
+              the number of non-finite values seen by any fit's iteration
+              value    : 0.000000e+00
+              reference: 0.000000e+00 (tolerance 0.000000e+00)
+              verdict  : PASS
+              evidence : results/e4_fit_records.csv
+
+E4-FITREC-SUCCESS
+              the number of fits whose success flag is false
+              value    : 0.000000e+00
+              reference: 0.000000e+00 (tolerance 0.000000e+00)
+              verdict  : PASS
+              evidence : results/e4_fit_records.csv
+
+E2-H1-MULTISTART
+              the GLOBAL claim: for every test target the SAME marginal constraint solved from THREE different starting fields converges to the SAME h* (this is the numerical certificate of the uniqueness that the legacy round did not have)
+              value    : 1.865175e-13
+              reference: 0.000000e+00 (tolerance 1.000000e-09)
+              verdict  : PASS
+              evidence : results/e2_bijection.csv
+
+E2-H1-ROUNDTRIP
+              the round trip: solving again with the target E_p[h*] recovers h*
+              value    : 1.847411e-13
+              reference: 0.000000e+00 (tolerance 1.000000e-09)
+              verdict  : PASS
+              evidence : results/e2_bijection.csv
+
+E2-H1-MARGINAL
+              the constraint itself: E_p[t*] equals the requested target
+              value    : 8.826273e-15
+              reference: 0.000000e+00 (tolerance 1.000000e-12)
+              verdict  : PASS
+              evidence : results/e2_bijection.csv
+
+E2-H1-POSDEF
+              the strict convexity, sampled: the smallest eigenvalue of Cov_p(t,t) is positive at every test point (Cov_p(t,t) is the Hessian of logZ, so this is the strictness of the convexity)
+              value    : 2.075501e-02
+              reference: 0.000000e+00 (tolerance 0.000000e+00)
+              verdict  : PASS
+              evidence : results/e2_bijection.csv
+
+E2-H1-DIR2
+              the strict convexity, sampled along RANDOM DIRECTIONS: the directional second derivative of logZ is positive
+              value    : 5.279439e-02
+              reference: 0.000000e+00 (tolerance 0.000000e+00)
+              verdict  : PASS
+              evidence : results/e2_bijection.csv
+
+V2-COVERAGE
+              the V2 table covers EVERY row of the attribution round's per-slot records, and the rows without usable learned parameters are MARKED MISSING (they are never substituted by an initial value or a mean)
+              value    : 1.960000e+03
+              reference: 1.960000e+03 (tolerance 0.000000e+00)
+              verdict  : PASS
+              evidence : results/learned_parameter_prior.csv
+
+V2-CONTROL
+              the CONTROL of the V2 measurement: the BP at each arm's OWN initial parameters reproduces the attribution round's recorded prior marginal EXACTLY (this is what certifies the BP, the graph, the parameter convention and the per-arm initial coupling)
+              value    : 0.000000e+00
+              reference: 0.000000e+00 (tolerance 1.000000e-12)
+              verdict  : PASS
+              evidence : results/learned_parameter_prior.csv
+
+V2-BP-GAP
+              the V2 MEASUREMENT: the largest gap between the BP prior marginal and the EXACT prior marginal at the LEARNED parameters, on the attribution round's own 17x20 production graph.  PER ARM:; BG+MRF max 4.577e-04; MCL_fixed_nocpl max 4.441e-16; MCL_learn_nocpl max 3.893e-15; MCL_permuted max 1.108e-05
+              value    : 4.577266e-04
+              reference: 0.000000e+00 (tolerance 0.000000e+00)
+              verdict  : PASS
+              evidence : results/learned_parameter_prior.csv
+
+R1-SINGLECORE
+              the RESOURCE gate: the computation stage ran with maxNumCompThreads ACTUALLY equal to 1 (the legacy round declared 6 and labelled the runtime single core)
+              value    : 1.000000e+00
+              reference: 1.000000e+00 (tolerance 0.000000e+00)
+              verdict  : PASS
+              evidence : results/run_environment.csv
+
+R2-MEMORY
+              the RESOURCE gate: the PEAK WORKING SET of the whole MATLAB PROCESS is below 300 MB (the legacy round judged this gate on its own data structures and reported a 2.16 GB process)
+              value    : 1.817358e+09
+              reference: 3.000000e+08 (tolerance 0.000000e+00)
+              verdict  : FAIL
+              evidence : logs/mem_summary.csv
+
+SUMMARY (original + resource): 38 checks, 35 PASS, 3 FAIL

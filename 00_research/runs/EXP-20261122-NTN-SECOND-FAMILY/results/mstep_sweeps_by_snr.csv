@@ -1,0 +1,43 @@
+the_arm,the_snr_dB,the_total_sweeps,the_mean_sweeps,the_max_sweeps
+PC-SBL,0,18722,15.601666666666667,19
+PC-SBL(no-coupling),0,0,0,0
+"PC-SBL(no-coupling, paper)",0,0,0,0
+"PC-SBL(no-coupling, paper_rel)",0,0,0,0
+PC-SBL(paper),0,20003,16.669166666666666,19
+PC-SBL(paper_rel),0,21823,18.185833333333335,19
+PC-SBL,5,19362,16.135000000000002,19
+PC-SBL(no-coupling),5,0,0,0
+"PC-SBL(no-coupling, paper)",5,0,0,0
+"PC-SBL(no-coupling, paper_rel)",5,0,0,0
+PC-SBL(paper),5,20001,16.6675,19
+PC-SBL(paper_rel),5,21741,18.1175,19
+PC-SBL,10,19616,16.346666666666668,19
+PC-SBL(no-coupling),10,0,0,0
+"PC-SBL(no-coupling, paper)",10,0,0,0
+"PC-SBL(no-coupling, paper_rel)",10,0,0,0
+PC-SBL(paper),10,19489,16.240833333333335,19
+PC-SBL(paper_rel),10,21658,18.048333333333332,19
+PC-SBL,15,19683,16.4025,19
+PC-SBL(no-coupling),15,0,0,0
+"PC-SBL(no-coupling, paper)",15,0,0,0
+"PC-SBL(no-coupling, paper_rel)",15,0,0,0
+PC-SBL(paper),15,19329,16.107500000000002,19
+PC-SBL(paper_rel),15,21545,17.954166666666666,19
+PC-SBL,20,19638,16.364999999999998,19
+PC-SBL(no-coupling),20,0,0,0
+"PC-SBL(no-coupling, paper)",20,0,0,0
+"PC-SBL(no-coupling, paper_rel)",20,0,0,0
+PC-SBL(paper),20,19879,16.565833333333334,19
+PC-SBL(paper_rel),20,21483,17.9025,19
+PC-SBL,25,19588,16.323333333333334,19
+PC-SBL(no-coupling),25,0,0,0
+"PC-SBL(no-coupling, paper)",25,0,0,0
+"PC-SBL(no-coupling, paper_rel)",25,0,0,0
+PC-SBL(paper),25,20287,16.905833333333334,19
+PC-SBL(paper_rel),25,21451,17.875833333333333,19
+PC-SBL,30,19568,16.306666666666668,19
+PC-SBL(no-coupling),30,0,0,0
+"PC-SBL(no-coupling, paper)",30,0,0,0
+"PC-SBL(no-coupling, paper_rel)",30,0,0,0
+PC-SBL(paper),30,20436,17.030000000000001,19
+PC-SBL(paper_rel),30,21486,17.905000000000001,19

@@ -1,0 +1,22 @@
+item,description,unit,value,reference,source
+GEO-01,slant range from the 600 km / 50 deg geometry (eq 6.6-3),m,1075088.01693,eq (6.6-3),TR 38.811 p48
+GEO-02,absolute satellite propagation delay d/c,ms,3.58610761625,not covered by the CP,derived
+GEO-03,free space path loss at 2 GHz (eq 6.6-2),dB,159.099480337,eq (6.6-2),TR 38.811 p48
+GEO-04,"basic path loss PL_b = FSPL + CL + SF (eq 6.6-4, SF at its mean)",dB,188.099480337,eq (6.6-4),TR 38.811 p48-49
+GEO-05,slant range / propagation delay / FSPL / PL_b summary,summary,"d=1075.088 km, delay=3.5861 ms, FSPL=159.099 dB, PL_b=188.099 dB",-,-
+RX-01,UE G/T without the polarisation mismatch (Table 4.4-1 NOTE 1),dB/K,-33.623979979,-33.6,TR 38.811 p20
+RX-02,UE G/T with the 3 dB polarisation mismatch (Table 4.4-1 NOTE 2),dB/K,-36.623979979,-36.6,TR 38.811 p20
+RX-03,noise power in the occupied band (N0 + 10log10(B) + NF),dBm,-93.136087843,external N0,ITU-R kT0 at 290 K (declared)
+LINK-01,"whole-band C/N with the Annex A EIRP reference, no polarisation mismatch",dB,-17.1234603159,EIRP 36 dBW/MHz (Table A-1),TR 38.811 p125
+LINK-02,whole-band C/N with the Annex A EIRP reference and the 3 dB polarisation mismatch,dB,-20.1234603159,EIRP 36 dBW/MHz (Table A-1),TR 38.811 p125
+LINK-03,"shadow fading margin at 1 sigma (dense urban S-band NLOS, 50 deg)",dB,6,Table 6.6.2-1,TR 38.811 p49
+LINK-04,EIRP spectral density needed for C/N = 10 dB (with the polarisation mismatch),dBW/MHz,66.1234603159,C/N 10 dB (declared target),derived
+LINK-05,EIRP spectral density needed for C/N = 10 dB (no polarisation mismatch),dBW/MHz,63.1234603159,C/N 10 dB (declared target),derived
+LINK-06,EIRP spectral density gap with respect to the Annex A reference (polarisation matched),dB,30.1234603159,0 dB would close,derived
+PILOT-01,processing gain of a full-frame pilot grid (10log10 of the pilot cells),dB,51.1750992629,-,derived
+PILOT-02,"pilot SNR with the Annex A EIRP reference (full-frame pilot, polarisation matched)",dB,31.0516389469,whole-band C/N + processing gain,derived
+REQ-01,required EIRP spectral density for C/N = 0 dB (polarisation matched),dBW/MHz,56.1234603159,declared target,derived
+REQ-02,required EIRP spectral density for C/N = 5 dB (polarisation matched),dBW/MHz,61.1234603159,declared target,derived
+REQ-03,required EIRP spectral density for C/N = 10 dB (polarisation matched),dBW/MHz,66.1234603159,declared target,derived
+REQ-04,required EIRP spectral density for C/N = 15 dB (polarisation matched),dBW/MHz,71.1234603159,declared target,derived
+REQ-05,required EIRP spectral density for C/N = 20 dB (polarisation matched),dBW/MHz,76.1234603159,declared target,derived

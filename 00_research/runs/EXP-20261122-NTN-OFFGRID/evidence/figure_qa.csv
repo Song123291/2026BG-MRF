@@ -1,0 +1,5 @@
+the_figure,the_measured_pixels,the_nonwhite_fraction,the_n_distinct_colours,the_n_source_rows,the_n_legend_entries,the_verdict,the_detail
+nmse_two_worlds_vs_snr_ntn,5313x1938,0.0884,210,7,7,PASS,
+nmse_occupied_two_worlds_ntn,5313x1938,0.0361,223,7,7,PASS,
+gain_mrf_vs_bg_two_criteria_ntn,3750x2250,0.1498,201,7,4,PASS,
+floor_and_proxy_fidelity_ntn,4688x2000,0.0534,231,40,2,PASS,

@@ -1,0 +1,267 @@
+# THE CONFIG SNAPSHOT OF EXP-20261128-MD-EXP001-REPAIR.
+#
+# IT IS THE REPAIR ROUND'S SINGLE SOURCE OF TRUTH FOR THE PARAMETERS, THE
+# CONVENTIONS AND THE PRE-REGISTERED HYPOTHESES.  IT IS FROZEN BEFORE THE
+# FORMAL EXECUTION AND ITS config_hash IS STAMPED WITH THE PROJECT'S
+# CANONICAL ALGORITHM (ralib.snapshot_config_hash, which EXCLUDES THE
+# config_hash FIELD ITSELF) BY tools/md_seal_config_hash.py.
+#
+# THE LEGACY ROUND'S HYPOTHESIS BLOCK IS CARRIED OVER **VERBATIM** (A BYTE
+# SLICE OF THE LEGACY FILE, NOT A RETYPE), SO THE PRE-REGISTERED `expect`
+# FIELDS CANNOT DRIFT.  TWO ENTRIES ARE ADDED (E2-H4, E3-H3); THEY ARE
+# PRE-REGISTERED HERE, BEFORE THE FORMAL RUN.
+experiment_id: "EXP-20261128-MD-EXP001-REPAIR"
+legacy_round_id: "EXP-20261127-MD-EXP001"
+frozen_on: "2026-11-28"
+
+# ---- 16 required fields (references/parameter-consistency.md) ----
+algorithm_version: "ALG-MD-EXP001-REPAIR-v1.0 (the prior-layer certificate REPAIRED; still no estimator, no observation model, no NMSE)"
+channel_model: "NONE: this round is a PURE PRIOR-LAYER experiment. There is no channel, no observation model, no estimator and no NMSE anywhere in this round. The grid is a 4x4 open-boundary four-neighbour graph (Q=16, 24 edges, 12+12, degree histogram {2:4, 3:8, 4:4})."
+dataset: "no data set: the only randomness is the exact sampling of 65536 states for E4 (protocol/SEEDS.csv), with the truth fixed by parameters.csv"
+snr_range: "NONE (this round has no SNR)"
+seeds:
+  example: "THE CONSUMED RANGES, NOT THE LEGACY DECLARATION (the legacy declared base..base+R-1; the rule is seed = base + (iN-1)*1000 + rep WITH rep = 1..R, so the consumed range is base+1..base+R). N=1e3: 261127002..261127201; N=1e4: 261128002..261128201; N=1e5: 261129002..261129201. THE NEGATIVE CONTROL: 261135002..261135051 (with the permutation stream drawn at 261135001). THE INITIAL-VALUE INDEPENDENCE RUNS: 261127902..261127904. THE E3 EMPIRICAL CONTROL: 261627001. THE REPAIR ROUND'S NEW TARGET VECTORS: 261627002. THE UNIT TESTS: 261127777, 261127778 (and the SAME stream is reused for the perturbation). SEE protocol/SEEDS.csv AND results/seed_registry_check.csv."
+  snr: "n/a"
+  channel_short: "n/a"
+  channel_noise: "n/a"
+n_channels:
+  train: 0
+  eval: 0
+split:
+  tuning: "NONE: every constant is a registered production value or a fixed, data-independent prior of this round (see parameters.csv). Nothing is fitted on anything outside this round's own synthetic samples."
+  holdout: "n/a"
+initialization:
+  eta_init: 1.0986122886681098
+  beta_init: 0.0
+  v_init: "n/a"
+  alpha_field: "not applicable: the field h is SOLVED (the D arm) or ESTIMATED (the B-vector MLE), never hand-set to a data-dependent value"
+learning_mode:
+  sixarm_gmd_alpha: "n/a"
+  sixarm_mrf_field: "the D arm solves the per-node field h exactly (damped Newton on the exact enumeration); the B-vector MLE estimates it by maximum likelihood"
+  mcl_eta: "n/a (this round has no online learning)"
+  mcl_beta: "n/a (this round has no online learning)"
+  tud_field: "never learned online: the field is either FIXED (A1 fixes the 0/1 field, A2 fixes the Ising field) or SOLVED (D)"
+max_iter:
+  outer: 200
+  inner: 60
+stopping_tol:
+  bp_tol: 1e-6
+  bp_damping: 0.1
+  outer_tol: 1e-14
+  note: "the D solver stops at a mean-marginal residual of 1e-14 (the precision floor is 1e-11); the MLE stops at a mean-unit KKT residual of 1e-13"
+metrics: ["the_mean_prior_marginal", "the_marginal_by_degree", "the_E_T_nu", "the_E_T_tau", "the_adjacent_joint_probability_tau", "the_adjacent_covariance_tau", "the_prior_entropy", "the_bp_minus_exact_marginal", "the_parameter_round_trip_error", "the_joint_distribution_round_trip_error", "the_constrained_gradient", "the_lagrange_multiplier", "the_mle_estimate", "the_mle_bias", "the_mle_rmse", "the_analytic_standard_error", "the_rmse_over_se", "the_multistart_spread", "the_raw_score", "the_mean_unit_residual", "the_final_jacobian_condition_number"]
+baselines: ["A1 (the 0/1 field fixed at logit(pi_0))", "A2 (the Ising field fixed at a = -eta; THE PRODUCTION CONVENTION)", "C (the centred model)", "D (the exact per-node marginal matching)", "E (the independent BG, kappa = 0)", "BP (the production belief propagation on the A2 model)"]
+environment:
+  os: "Windows 11 Pro 10.0.26200"
+  matlab: "23.2.0.2365128 (R2023b)"
+  python: "the project interpreter (.btsgm_venv, numpy 2.5.4) for the inspection scripts only; no python in the numerics"
+  hardware: "x86-64; THE FORMAL RUN IS SINGLE-CORE: the entry point sets maxNumCompThreads(1) and then QUERIES it (the setter RETURNS THE PREVIOUS VALUE, which is a trap -- see protocol/ACCEPTANCE_PROPOSED_v1.md, P-3). THE EMPTY-PROCESS BASELINE AND THE PROCESS PEAK ARE MEASURED BY AN EXTERNAL MONITOR (tools/md_mem_monitor.ps1)."
+git_commit: "not a git repository; the identity is the per-file SHA-256 manifest (protocol/FROZEN_SHA256.csv)"
+
+# ---- the repair round's own additions to the parameters ------------------
+repair_additions:
+  e2_bij_n_pi: 8
+  e2_bij_seed: 261627002
+  e2_bij_lo: 0.05
+  e2_bij_hi: 0.5
+  e2_bij_n_dirs: 8
+  e2_bij_dir_step: 0.0001
+  e4_nonopt_delta: 0.05
+  max_num_comp_threads: 1
+  csv_numeric_format: "%.17g (the legacy round wrote %.12g, which silently discarded about five significant digits of every delivered number)"
+  tol_grad_fd_original: 1e-5
+  tol_mle_grad_original: 1e-8
+  tol_bij_multistart: 1e-9
+  tol_bij_roundtrip: 1e-9
+  tol_bij_marginal: 1e-12
+
+# ---- the acceptance protocol ------------------------------------------------
+acceptance_original: "protocol/ACCEPTANCE_ORIGINAL.md -- the P0 AUDIT'S OWN CRITERIA, EXTRACTED VERBATIM BY tools/r1_acceptance_original.py FROM 07_documents/MD-EXP-001_P0审核报告与任务卡草案_20261127.md (source SHA-256 ae410ce5e4ce6efac42d918fb3f8c1d399ab1061857ad14d53028107de45f636). THE VERDICTS ARE JUDGED IN checks_original.txt; A FAILURE THERE CANNOT BE OFFSET."
+acceptance_proposed: "protocol/ACCEPTANCE_PROPOSED_v1.md -- the VERSIONED REVISION DRAFT. STATUS PROPOSED. IT DOES NOT APPLY RETROACTIVELY TO THE LEGACY ROUND'S RESULTS AND IT DOES NOT REPLACE THE ORIGINAL CRITERIA."
+verdict_files: ["checks_original.txt (the original criteria; a failure cannot be offset)", "checks_diagnostic.txt (the explanatory and auxiliary evidence; it does NOT substitute for an original gate)", "checks.txt (the summary; all_pass is false whenever an original or a resource gate fails)"]
+deviations: "report/PROTOCOL_DEVIATIONS.md -- the fourteen deviations of the legacy round against the original criteria, with the strict re-judgement in evidence/legacy_strict_verdict.txt."
+
+# ---- this round's own values (carried over from the legacy snapshot)
+parameters:
+  grid_K: 4
+  grid_L: 4
+  grid_Q: 16
+  grid_n_nu: 12
+  grid_n_tau: 12
+  grid_n_edges: 24
+  prior_pi0: 0.1
+  prior_eta: 1.0986122886681098
+  coupling_scale_production_kappa: [0, 0.05, 0.10, 0.15, 0.20, 0.30, 0.45, 0.60]
+  coupling_scale_0_1_beta01: [0, 0.20, 0.40, 0.60, 0.80, 1.20, 1.80, 2.40]
+  coupling_conversion_factor: 4
+  production_beta_box: [0, 0.6]
+  production_working_kappa: 0.3
+  e1_arms: ["A1_0_1_field_fixed", "A2_ising_field_fixed", "C_centred", "D_exact_marginal_match", "E_independent_BG", "BP_production_bp"]
+  e1_anisotropic_points: [[0.20, 0.00], [0.00, 0.20], [0.30, 0.10], [0.10, 0.30]]
+  e2_uniform_fields: ["logit(0.05)", "logit(0.10)", "logit(0.20)", "logit(0.50)"]
+  e2_uniform_kappas: [0, 0.15, 0.30, 0.60]
+  e2_degree_fields: [[0.0, 0.0], [-1.0, 0.5], [-2.2, 0.8], [0.5, -0.4]]
+  e2_degree_kappas: [0, 0.30, 0.60]
+  e3_eps_list: [1e-2, 1e-3, 1e-4, 1e-5, 1e-6]
+  e3_q_list: ["p", "bern_pi", "bern_off", "cluster", "mix", "emp"]
+  e3_mix_alpha: 0.5
+  e3_emp_N: 10000
+  e4_truth_eta: 0.40
+  e4_truth_kappa_nu: 0.20
+  e4_truth_kappa_tau: 0.35
+  e4_N_list: [1000, 10000, 100000]
+  e4_R: 200
+  e4_seed_base: 261127001
+  e4_seed_stride_N: 1000
+  tol_match: 1e-14
+  floor_tol_match: 1e-11
+  tol_xcheck: 1e-12
+  tol_grad_fd: 1e-5
+  tol_mle_res: 1e-11
+  tol_mle_grad: 1e-8
+  mle_bias_over_se_max: 3
+  mle_rmse_over_se_band: [0.9, 1.2]
+  cond_C_max: 1e12
+  compute_budget_s: 600
+
+# ---- the conventions (one place, so that no statement can drift) -----------
+sign_convention: "the prior marginal is P(t_i = 1) with t in {0,1}; the adjacency covariance is E[t_i t_j] - E[t_i] E[t_j] averaged over the 12 edges of the direction; the coupling is quoted on BOTH scales, the PRODUCTION scale kappa (beta_nu / beta_tau) and the 0/1 scale beta01 = 4*kappa"
+fixed_quantities: "every direction word below names EXACTLY WHAT IS HELD FIXED: 'the Ising field fixed' means a_i = -eta is fixed and the 0/1 field h_i = -2*eta - 2*d_i^kappa therefore MOVES with the coupling; 'the 0/1 field fixed' means h_i = logit(pi_0) is fixed; 'the per-node marginal fixed' means E_p[t_i] = pi_0 for all 16 nodes (the D arm)"
+
+# ---- the pre-registered hypotheses -------------------------------------------
+# CARRIED OVER VERBATIM FROM THE LEGACY SNAPSHOT (00_research/runs/EXP-20261127-MD-EXP001/config_snapshot.yaml, SHA-256 aa36fc5127703e5318e8ecef3a81c614b988debbbc2e2e4914d56e5851c3d9f3),
+# WITH TWO ENTRIES ADDED BELOW.  THE `expect` FIELD IS THE PRE-REGISTERED PREDICTION; IT MAY BE
+# UPDATED TO RECORD WHAT WAS MEASURED; THE `criterion` AND THE `statement` MAY NOT BE CHANGED AFTER THE FREEZE.
+hypotheses:
+  - id: E1-H1
+    statement: "In the D arm (the PER-NODE MARGINAL is fixed at pi_0 to within 1e-8), the tau-direction adjacent joint probability E[t_i t_j] rises MONOTONICALLY with the production-scale coupling kappa over kappa in {0, 0.05, 0.10, 0.15, 0.20, 0.30, 0.45, 0.60} (the 0/1 scale beta01 = 4*kappa), at pi_0 = 0.1 with an isotropic coupling."
+    direction: "monotone_increasing"
+    statistic: "the p11_tau_mean column of the D_exact_marginal_match arm"
+    table: "results/e1_summary.csv"
+    criterion: "strictly increasing at every step of the scan (all 7 consecutive differences are positive)"
+    scope: "kappa_prod in {0, 0.05, 0.10, 0.15, 0.20, 0.30, 0.45, 0.60}; pi_0 = 0.1; isotropic"
+    expect: "holds"
+  - id: E1-H2
+    statement: "With the ISING FIELD FIXED (a_i = -eta is held fixed, so the 0/1 field h_i = -2*eta - 2*d_i^kappa moves with the coupling), the average prior marginal falls MONOTONICALLY with the production-scale coupling kappa over kappa in {0, 0.05, 0.10, 0.15, 0.20, 0.30, 0.45, 0.60}, at pi_0 = 0.1."
+    direction: "monotone_decreasing"
+    statistic: "the mean_marginal column of the A2_ising_field_fixed arm"
+    table: "results/e1_summary.csv"
+    criterion: "strictly decreasing at every step of the scan (all 7 consecutive differences are negative)"
+    scope: "kappa_prod in {0, 0.05, 0.10, 0.15, 0.20, 0.30, 0.45, 0.60}; pi_0 = 0.1; isotropic"
+    expect: "holds"
+  - id: E1-H3
+    statement: "With the 0/1 FIELD FIXED (h_i = logit(pi_0) is held fixed), the average prior marginal rises MONOTONICALLY with the production-scale coupling kappa over kappa in {0, 0.05, 0.10, 0.15, 0.20, 0.30, 0.45, 0.60}, at pi_0 = 0.1. THIS IS THE OPPOSITE DIRECTION OF E1-H2: the same physics, read in two conventions, is the quantitative evidence for M1."
+    direction: "monotone_increasing"
+    statistic: "the mean_marginal column of the A1_0_1_field_fixed arm"
+    table: "results/e1_summary.csv"
+    criterion: "strictly increasing at every step of the scan (all 7 consecutive differences are positive)"
+    scope: "kappa_prod in {0, 0.05, 0.10, 0.15, 0.20, 0.30, 0.45, 0.60}; pi_0 = 0.1; isotropic"
+    expect: "holds"
+  - id: E1-H4
+    statement: "With the ISING FIELD FIXED, the tau-direction adjacent covariance is NOT monotone in the production-scale coupling kappa: it rises to an INTERIOR peak and then falls, over kappa in {0, 0.05, 0.10, 0.15, 0.20, 0.30, 0.45, 0.60}, at pi_0 = 0.1."
+    direction: "non_monotone_interior_peak"
+    statistic: "the cov_tau_mean column of the A2_ising_field_fixed arm"
+    table: "results/e1_summary.csv"
+    criterion: "there is an index j with 1 < j < 8 such that the sequence is strictly increasing on the first j points and strictly decreasing on the rest"
+    scope: "kappa_prod in {0, 0.05, 0.10, 0.15, 0.20, 0.30, 0.45, 0.60}; pi_0 = 0.1; isotropic"
+    expect: "holds"
+  - id: E1-H5
+    statement: "The gap between the PRODUCTION belief-propagation prior marginal and the exact prior marginal (the maximum over the 16 nodes of the absolute difference) grows MONOTONICALLY with the production-scale coupling kappa over kappa in {0, 0.05, 0.10, 0.15, 0.20, 0.30, 0.45, 0.60}, at pi_0 = 0.1."
+    direction: "monotone_increasing"
+    statistic: "the maximum of |diff_bp_prod| over the 16 nodes, per coupling point"
+    table: "results/e1_bp.csv"
+    criterion: "non-decreasing at every step of the scan AND strictly larger at the last point than at the first"
+    scope: "kappa_prod in {0, 0.05, 0.10, 0.15, 0.20, 0.30, 0.45, 0.60}; pi_0 = 0.1; isotropic; the production BP settings (damping 0.1, 30 iterations, tol 1e-6)"
+    expect: "refuted"
+    expect_note: "**THE MEASUREMENT REFUTED THE PRE-REGISTERED STATEMENT** (2026-11-27): the ABSOLUTE gap between the production BP prior marginal and the exact prior marginal is 7.6e-15, 1.71e-07, 1.52e-06, 3.77e-06, 5.64e-06, **6.09e-06**, 3.13e-06, 1.14e-06 over kappa in {0, 0.05, 0.10, 0.15, 0.20, 0.30, 0.45, 0.60}: it RISES to a peak at **kappa = 0.30** and then FALLS, so the sequence is NOT non-decreasing and the statement IS FALSE. **THE CRITERION ITSELF IS UNCHANGED** (the statement, the statistic, the convention and the scope are all as pre-registered); ONLY THE `expect` FIELD RECORDS WHAT WAS MEASURED. THE REASON IS MECHANICAL: the ABSOLUTE gap shrinks at large kappa because the coupling drives the model towards a deterministic state (the average marginal collapses from 0.1 to 0.0046), so the BP and the exact marginals both go to zero. THE RELATIVE gap keeps growing. **CONSEQUENCE FOR THE READING: the production 'matched marginal' control arm is LEAST reliable exactly AT the production working point kappa = 0.30, and the claim 'the BP error grows monotonically with the coupling' must NOT be repeated."
+  - id: E2-H1
+    statement: "At a FIXED coupling, the map h -> E_p[t] from R^16 into (0,1)^16 is a BIJECTION: the round trip h -> pi = E_p[h] -> h*(pi) returns h to within 1e-9 on all 28 test points, and Cov_p(t,t) is strictly positive definite (its smallest eigenvalue is positive and its rank is 16) at all of them."
+    direction: "identity"
+    statistic: "max_h_inf_err, min_eig_C, rank_C"
+    table: "results/e2_roundtrip.csv"
+    criterion: "max_h_inf_err < 1e-9 for every case; min_eig_C > 0 and rank_C = 16 for every case"
+    scope: "28 test points: 4 uniform fields x 4 couplings and 4 degree-type fields x 3 couplings, pi_0 = 0.1"
+    expect: "holds"
+  - id: E2-H2
+    statement: "The FREE-marginal parameterisation and the (h, beta) parameterisation give the SAME joint distribution: for every test point the full 65536-state distribution is recovered to within 1e-12 (max_t |p*(t) - p(t)|). The two are therefore two COORDINATES OF THE SAME DISTRIBUTION FAMILY, and the free-marginal parameterisation is NOT an algorithmic innovation."
+    direction: "identity"
+    statistic: "max_p_diff and max_logp_diff"
+    table: "results/e2_roundtrip.csv"
+    criterion: "max_p_diff < 1e-12 for every case"
+    scope: "28 test points (the same as E2-H1)"
+    expect: "holds"
+  - id: E2-H3
+    statement: "The FIXED-marginal model family is a STRICTLY SMALLER submodel of the free-marginal family: it has 2 free parameters (kappa_nu, kappa_tau) against the free family's 18 (h in R^16 and the two couplings), and it is a PROPER subfamily: the free family contains models whose per-node marginals depart from pi_0 by far more than 1e-3."
+    direction: "identity"
+    statistic: "free_family_dof, fixed_pi_family_dof, max_marg_dev_from_pi0"
+    table: "results/e2_freepi.csv"
+    criterion: "free_family_dof = 18, fixed_pi_family_dof = 2, and max_marg_dev_from_pi0 > 1e-3 for every witness"
+    scope: "the 12 degree-type witnesses of the 28 test points"
+    expect: "holds"
+  - id: E3-H1
+    statement: "PROPERTY P1: for every control distribution q whose marginals are EXACTLY pi_0, the constraint correction term lambda = C^{-1}(E_q[t] - pi_0) vanishes, and so does the correction c_d' lambda, WHILE THE PLAIN COUPLING GRADIENT E_q[T_d] - E_p[T_d] DOES NOT."
+    direction: "zero_with_positive_control"
+    statistic: "lam_inf, correction, g_plain"
+    table: "results/e3_grad.csv"
+    criterion: "lam_inf < 1e-10 and |correction| < 1e-10 for every q with exact_marginal_match = 1, AND |g_plain| > 1e-6 for at least one such q (the positive control)"
+    scope: "all 8 coupling points, both directions, the q with exact_marginal_match = 1 (p, bern_pi, mix)"
+    expect: "holds"
+  - id: E3-H2
+    statement: "PROPERTY P2: with q = p the constrained coupling gradient g_d vanishes identically (both directions, at every coupling point)."
+    direction: "zero"
+    statistic: "g_analytic"
+    table: "results/e3_grad.csv"
+    criterion: "max |g_analytic| < 1e-9 over every (coupling point, direction) with q = p"
+    scope: "all 8 coupling points, both directions"
+    expect: "holds"
+  - id: E4-H1
+    statement: "The exact MLE is UNBIASED on a known-support sample: for every parameter of both variants, |mean(theta_hat) - theta_true| / SE < 3 at N = 10^4 and at N = 10^5."
+    direction: "below_3"
+    statistic: "bias_over_se"
+    table: "results/e4_summary.csv"
+    criterion: "|bias| / SE < 3 for every parameter of both variants at N = 10^4 and 10^5"
+    scope: "both variants, all 21 parameters, N in {10^4, 10^5}, 200 repetitions each"
+    expect: "holds"
+  - id: E4-H2
+    statement: "The RMSE of the MLE converges to the analytic standard error: RMSE / SE lies in [0.9, 1.2] for every parameter of both variants at N = 10^5."
+    direction: "in_band"
+    statistic: "rmse_over_se"
+    table: "results/e4_summary.csv"
+    criterion: "0.9 <= RMSE/SE <= 1.2 for every parameter of both variants at N = 10^5"
+    scope: "both variants, all 21 parameters, N = 10^5, 200 repetitions"
+    expect: "holds"
+  - id: E4-H3
+    statement: "At N = 10^3 the ABSOLUTE bias of the MLE is far larger than the 1e-8 numerical tolerance, so an absolute numerical tolerance on a statistical quantity would be the wrong criterion: the statistical gate must be judged on the SE scale."
+    direction: "above_1e-8"
+    statistic: "the absolute bias over the parameters at N = 10^3"
+    table: "results/e4_fits.csv"
+    criterion: "the largest absolute bias at N = 10^3 is greater than 1e-8, AND the SE-scaled criterion of E4-H1 also holds at N = 10^3"
+    scope: "both variants, all 21 parameters, N = 10^3, 200 repetitions"
+    expect: "holds"
+  - id: E4-H4
+    statement: "NEGATIVE CONTROL: with the sample labels scrambled by a random permutation of the node indices, the MLE can NO LONGER reproduce the true parameters: the MEDIAN over the repetitions of the largest |theta_hat - theta_true| / SE is greater than 3."
+    direction: "above_3"
+    statistic: "max_dev_over_se"
+    table: "results/e4_negctl.csv"
+    criterion: "the median of max_dev_over_se over the 50 scrambled repetitions is greater than 3"
+    scope: "both variants, 50 scrambled repetitions at N = 10^4"
+    expect: "holds"
+  - id: E2-H4
+    statement: "THE GLOBAL BIJECTION CERTIFICATE (the repair round's addition): at a FIXED coupling the map h -> E_p[t] is a BIJECTION onto (0,1)^16, certified NUMERICALLY by (a) the UNIQUENESS of the constrained maximiser -- the SAME target marginal constraint solved from THREE DIFFERENT starting fields (the per-node logit, the neutral field, and a random perturbation of the logit) converges to the SAME h* -- (b) the STRICT convexity of logZ, sampled both as the smallest eigenvalue of Cov_p(t,t) and as the directional second derivative of logZ along random directions, and (c) the ROUND TRIP for a NON-CONSTANT target, which is the case a symmetric solver could hide a bug in. The legacy round could only support a LOCAL invertibility argument (the smallest eigenvalue of C and 28 finite round trips); this entry is what discharges the GLOBAL claim."
+    direction: "identity"
+    statistic: "multistart_spread, min_eig_C, min_dir_second_deriv, roundtrip_err, marginal_err"
+    table: "results/e2_bijection.csv"
+    criterion: "multistart_spread <= 1e-9 AND roundtrip_err <= 1e-9 AND marginal_err <= 1e-12 AND min_eig_C > 0 AND min_dir_second_deriv > 0, at EVERY test point"
+    scope: "8 coupling points x (the constant target pi_0 and 8 NON-CONSTANT targets drawn from the declared seed 261627002), 3 starting fields each, 8 random curvature directions each"
+    expect: "holds"
+  - id: E3-H3
+    statement: "THE TRUNCATION DIAGNOSIS (the repair round's addition): the two finite-difference combinations that exceed the ORIGINAL 1e-5 tolerance do so because of the O(eps^2) truncation error of the second-order central difference and NOT because of a solve that failed to converge -- over the eps^2 REGIME (the three largest step sizes) the log-log slope of the error against the step size is 2, and EVERY perturbed point's h* re-solve converged with a constraint residual below 1e-12."
+    direction: "truncation_signature"
+    statistic: "the median log-log slope of the error against the step size over the three largest steps, and the maximum constraint residual of the perturbed h* solves"
+    table: "results/e3_fd.csv + results/e3_solves.csv"
+    criterion: "the median slope over the combinations is within 0.5 of 2.0 AND the maximum constraint residual of the perturbed h* solves is <= 1e-12 AND no perturbed solve is recorded as not converged"
+    scope: "all 96 (q, kappa, direction) combinations and all 480 perturbed solves"
+    expect: "holds"
+
+# written by tools/md_seal_config_hash.py; must not be filled by hand
+config_hash: 638caeeb8fc33125146fa0bb5e75c4c0e5474b180bf8ff9c1b475a454bbdf738

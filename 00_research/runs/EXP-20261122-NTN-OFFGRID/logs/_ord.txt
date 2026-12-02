@@ -1,0 +1,18 @@
+  12| **回答审稿人的那一问（真实径是分数的，量化到格上的损失会不会改变排序）**：
+  14| - **排序是否改变**：`GRID/SC_I`（代理口径）与 `OFFGRID/SC_C`（连续口径）的七臂名次在 **3 / 7** 个 SNR 点上完全相同，4 个点上不同。
+ 113| ## 3. 排序是否改变（G1 / H2）
+ 115| - **0 dB**：代理口径（GRID/SC_I）`BG+MRF > PC-SBL(paper) > PC-SBL(paper_rel) > E-SBL > BG > PC-SBL > PC-SBL(no-coupling)`；连续口径（OFFGRID/SC_C）`BG+MRF > PC-SBL(paper) > PC-SBL(paper_rel) > E-SBL > BG 
+ 118|     （注：这两行是**“只换评分口径”**的对照：它们的全部能力都被地板压在不可分辨的量级上，因此这两行**不能拿来读排序**；它们只说明“换了口径就没了分辨力”。
+ 119| - **5 dB**：代理口径（GRID/SC_I）`BG+MRF > PC-SBL(paper) > PC-SBL(paper_rel) > E-SBL > BG > PC-SBL > PC-SBL(no-coupling)`；连续口径（OFFGRID/SC_C）`BG+MRF > PC-SBL(paper) > PC-SBL(paper_rel) > E-SBL > BG 
+ 122|     （注：这两行是**“只换评分口径”**的对照：它们的全部能力都被地板压在不可分辨的量级上，因此这两行**不能拿来读排序**；它们只说明“换了口径就没了分辨力”。
+ 123| - **10 dB**：代理口径（GRID/SC_I）`BG+MRF > PC-SBL(paper_rel) > BG > PC-SBL(paper) > E-SBL > PC-SBL > PC-SBL(no-coupling)`；连续口径（OFFGRID/SC_C）`BG+MRF > PC-SBL(paper_rel) > BG > PC-SBL(paper) > E-SBL
+ 126|     （注：这两行是**“只换评分口径”**的对照：它们的全部能力都被地板压在不可分辨的量级上，因此这两行**不能拿来读排序**；它们只说明“换了口径就没了分辨力”。
+ 127| - **15 dB**：代理口径（GRID/SC_I）`BG+MRF > PC-SBL(paper_rel) > BG > E-SBL > PC-SBL(paper) > PC-SBL > PC-SBL(no-coupling)`；连续口径（OFFGRID/SC_C）`BG+MRF > BG > PC-SBL(paper_rel) > E-SBL > PC-SBL(paper)
+ 130|     （注：这两行是**“只换评分口径”**的对照：它们的全部能力都被地板压在不可分辨的量级上，因此这两行**不能拿来读排序**；它们只说明“换了口径就没了分辨力”。
+ 131| - **20 dB**：代理口径（GRID/SC_I）`PC-SBL(paper_rel) > BG+MRF > BG > E-SBL > PC-SBL(paper) > PC-SBL > PC-SBL(no-coupling)`；连续口径（OFFGRID/SC_C）`BG+MRF > PC-SBL(paper_rel) > BG > E-SBL > PC-SBL(paper)
+ 134|     （注：这两行是**“只换评分口径”**的对照：它们的全部能力都被地板压在不可分辨的量级上，因此这两行**不能拿来读排序**；它们只说明“换了口径就没了分辨力”。
+ 135| - **25 dB**：代理口径（GRID/SC_I）`BG+MRF > BG > PC-SBL(paper_rel) > E-SBL > PC-SBL(paper) > PC-SBL > PC-SBL(no-coupling)`；连续口径（OFFGRID/SC_C）`PC-SBL(paper_rel) > BG+MRF > BG > E-SBL > PC-SBL(paper)
+ 138|     （注：这两行是**“只换评分口径”**的对照：它们的全部能力都被地板压在不可分辨的量级上，因此这两行**不能拿来读排序**；它们只说明“换了口径就没了分辨力”。
+ 139| - **30 dB**：代理口径（GRID/SC_I）`BG+MRF > BG > PC-SBL(paper_rel) > E-SBL > PC-SBL(paper) > PC-SBL > PC-SBL(no-coupling)`；连续口径（OFFGRID/SC_C）`PC-SBL(paper_rel) > BG+MRF > BG > E-SBL > PC-SBL(paper)
+ 142|     （注：这两行是**“只换评分口径”**的对照：它们的全部能力都被地板压在不可分辨的量级上，因此这两行**不能拿来读排序**；它们只说明“换了口径就没了分辨力”。
+ 234| | `results/ranking_by_snr.csv` | 两世界 × 两口径的七臂名次 |

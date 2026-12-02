@@ -1,0 +1,8 @@
+     0 dB: the ranking agrees on 7/7 arms; the swaps: []
+     5 dB: the ranking agrees on 7/7 arms; the swaps: []
+    10 dB: the ranking agrees on 7/7 arms; the swaps: []
+    15 dB: the ranking agrees on 5/7 arms; the swaps: [('PC-SBL(paper_rel)', 2, 3), ('BG', 3, 2)]
+    20 dB: the ranking agrees on 5/7 arms; the swaps: [('PC-SBL(paper_rel)', 1, 2), ('BG+MRF', 2, 1)]
+    25 dB: the ranking agrees on 4/7 arms; the swaps: [('PC-SBL(paper_rel)', 3, 1), ('BG', 2, 3), ('BG+MRF', 1, 2)]
+    30 dB: the ranking agrees on 4/7 arms; the swaps: [('PC-SBL(paper_rel)', 3, 1), ('BG', 2, 3), ('BG+MRF', 1, 2)]
+  the off-grid floor: mean 0.298 dB (min -8.978, max 5.765), the outside energy fraction mean 0.0563

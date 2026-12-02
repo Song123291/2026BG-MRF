@@ -1,6 +1,6 @@
 {
   "registry_version": 1,
-  "updated": "2026-11-20",
+  "updated": "2026-11-27",
   "note": "Machine-readable index. It is the single source of truth for states; the Markdown files are views. Generated/edited by scripts under .claude/skills/research-algorithm-lifecycle/scripts.",
   "baselines": [
     {
@@ -217,7 +217,7 @@
       ],
       "evidence": {
         "acceptance_criteria": "00_research/runs/EXP-20261120-NTN-SIX-ARM/card.md Sec.10",
-        "code_version": "00_research/runs/EXP-20261120-NTN-SIX-ARM/source_sha256.csv (41 files)",
+        "code_version": "00_research/runs/EXP-20261120-NTN-SIX-ARM/source_sha256.csv (75 files: the round's own code + the 33 arm implementation files of ALG-SIXARM-REPAIRED-v1.0; re-frozen 2026-11-21, OI-010 closed)",
         "parameter_config": "00_research/runs/EXP-20261120-NTN-SIX-ARM/config_snapshot.yaml",
         "random_seeds": "00_research/runs/EXP-20261120-NTN-SIX-ARM/results/per_case_all.csv (the_obs_seed column, 120 slots)",
         "raw_results": [
@@ -288,7 +288,7 @@
       ],
       "evidence": {
         "acceptance_criteria": "research/runs/EXP-20261120-NTN-SIX-ARM-CURVE/card.md Sec.10",
-        "code_version": "research/runs/EXP-20261120-NTN-SIX-ARM-CURVE/source_sha256.csv (41 files)",
+        "code_version": "research/runs/EXP-20261120-NTN-SIX-ARM-CURVE/source_sha256.csv (75 files: the main round's code + the 33 arm implementation files of ALG-SIXARM-REPAIRED-v1.0; re-frozen 2026-11-21, OI-010 closed)",
         "parameter_config": "research/runs/EXP-20261120-NTN-SIX-ARM-CURVE/config_snapshot.yaml",
         "random_seeds": "research/runs/EXP-20261120-NTN-SIX-ARM-CURVE/results/per_case_all.csv (the_obs_seed column, 280 slots)",
         "raw_results": [
@@ -335,6 +335,707 @@
           "note": "MAIN 门 11/11 PASS；七件套证据齐备；CLM-NTN-006 登记"
         }
       ]
+    },
+    {
+      "id": "EXP-20261122-NTN-PCREL",
+      "title": "NTN 整数格路径栅格上的 PC-SBL 尺度相对速率版对照（paper_rel vs b=0.01 vs BG+MRF）",
+      "state": "VERIFIED",
+      "baseline": "ALG-SIXARM-REPAIRED-v1.0",
+      "card": "00_research/runs/EXP-20261122-NTN-PCREL/card.md",
+      "run_dir": "00_research/runs/EXP-20261122-NTN-PCREL",
+      "config_snapshot": "00_research/runs/EXP-20261122-NTN-PCREL/config_snapshot.yaml",
+      "code_dir": "00_research/runs/EXP-20261122-NTN-PCREL/src (this round's OWN src: the harness copied bit-identically from the parent round plus the 2026-11-15 paper_rel implementation, copied bit-identically)",
+      "purpose": "判定 PC-SBL 的 30 dB 平台是先验本身弱，还是继承来的实现缺陷：只拟合一条新臂（PC_CANDIDATE_PAPER_REL，b=1e-4 + 尺度相对速率 b_rel=1，280 槽位），其余六臂的 1680 行从 EXP-20261120-NTN-SIX-ARM-CURVE 逐字复用",
+      "hypothesis": "在同一份 NTN 已补偿观测、同一算子、同一 tau、同一预算、同一初始化下，PC-SBL 的尺度相对速率版相对 b=0.01 主控版的线性 NMSE 配对增益为正且逐点 95% 区间不跨零（至少在 30 dB 处）",
+      "authorization": "CONFIRM",
+      "dependencies": [
+        "EXP-20261120-NTN-SIX-ARM-CURVE",
+        "EXP-20261112-NTN-SCENARIO",
+        "ALG-SIXARM-REPAIRED-v1.0"
+      ],
+      "claims": [
+        "CLM-NTN-007"
+      ],
+      "evidence": {
+        "acceptance_criteria": "00_research/runs/EXP-20261122-NTN-PCREL/card.md Sec.10",
+        "code_version": "00_research/runs/EXP-20261122-NTN-PCREL/source_sha256.csv (this round's src INCLUDING the arm implementation files -- the gap of the two parent rounds)",
+        "parameter_config": "00_research/runs/EXP-20261122-NTN-PCREL/config_snapshot.yaml",
+        "random_seeds": "00_research/runs/EXP-20261122-NTN-PCREL/results/per_case_all.csv (the_obs_seed column, 280 fitted slots)",
+        "raw_results": [
+          "00_research/runs/EXP-20261122-NTN-PCREL/results/per_case_all.csv",
+          "00_research/runs/EXP-20261122-NTN-PCREL/results/summary_by_snr.csv",
+          "00_research/runs/EXP-20261122-NTN-PCREL/results/gains_by_snr.csv",
+          "00_research/runs/EXP-20261122-NTN-PCREL/results/cost_by_snr.csv"
+        ],
+        "verification_record": "00_research/runs/EXP-20261122-NTN-PCREL/checks.txt",
+        "evidence_paths": [
+          "00_research/runs/EXP-20261122-NTN-PCREL/checks.txt",
+          "00_research/runs/EXP-20261122-NTN-PCREL/results/dev_checks.csv",
+          "00_research/runs/EXP-20261122-NTN-PCREL/report/RESULTS_ZH.md",
+          "00_research/runs/EXP-20261122-NTN-PCREL/evidence/identity_recovery.csv",
+          "00_research/runs/EXP-20261122-NTN-PCREL/evidence/mstep_equivalence.csv",
+          "00_research/runs/EXP-20261122-NTN-PCREL/evidence/implementation_identity.csv"
+        ]
+      },
+      "history": [
+        {
+          "from": null,
+          "to": "PLANNED",
+          "date": "2026-11-21",
+          "note": "the task card is drafted; BEFORE the run, two byte facts are established that differ from the brief: (a) the identity table's withdrawn row 2c304097cd7f... IS recoverable bit-exactly and is NOT a paper_rel implementation (it is the b = 0.01 main-control file plus one blank line); (b) the REAL paper_rel implementation is still on disk (tsr_pc_arm_repair.m / tsr_pc_mstep_repair.m, the 2026-11-15 repair) and is therefore copied bit-identically instead of being rewritten from a hash"
+        },
+        {
+          "from": "PLANNED",
+          "to": "IN_PROGRESS",
+          "date": "2026-11-21",
+          "note": "the round's own src/ (the harness copied bit-identically + the paper_rel implementation copied bit-identically), the driver, the statistics / verdict / report generators; the freeze list holds 370 files (the ARM IMPLEMENTATION files themselves + the 280 reused upstream per-slot checkpoints)"
+        },
+        {
+          "from": "IN_PROGRESS",
+          "to": "IMPLEMENTED",
+          "date": "2026-11-21",
+          "note": "the DEV gates are 7/7 PASS: D1 reproduces the parent round's b = 0.01 PC arm bit for bit; D2 all 280 rebuilt observations hash identically to the parent round; D3 the two M-step builds are bit-identical at beta = 0.5; D4 the implementation is bit-identical to the 2026-11-15 repair; D5 the withdrawn identity row is recovered bit-exactly; D6 the smoke slot has 7 rows and 0 failures"
+        },
+        {
+          "from": "IMPLEMENTED",
+          "to": "EXECUTED",
+          "date": "2026-11-21",
+          "note": "MAIN is run: 1960 arm-case slots (280 newly fitted + 1680 copied verbatim from EXP-20261120-NTN-SIX-ARM-CURVE), 0 hard failures, 113 s of wall clock"
+        },
+        {
+          "from": "EXECUTED",
+          "to": "VERIFIED",
+          "date": "2026-11-21",
+          "note": "the MAIN gates are 16/16 PASS (checks.txt); H1 holds (the scale-relative rate breaks the 30 dB plateau) and H3 (exploratory) is falsified; CLM-NTN-007 is registered"
+        }
+      ]
+    },
+    {
+      "id": "EXP-20261121-NTN-FAIRNESS-AUDIT",
+      "title": "PC-SBL 与 E-SBL 的身份与实现公平性审计（论文前审计第一阶段）",
+      "state": "VERIFIED",
+      "baseline": "ALG-SIXARM-REPAIRED-v1.0",
+      "card": "00_research/runs/EXP-20261121-NTN-FAIRNESS-AUDIT/card.md",
+      "run_dir": "00_research/runs/EXP-20261121-NTN-FAIRNESS-AUDIT",
+      "config_snapshot": "00_research/runs/EXP-20261121-NTN-FAIRNESS-AUDIT/config_snapshot.yaml",
+      "code_dir": "00_research/runs/EXP-20261121-NTN-FAIRNESS-AUDIT/src (this round's own harness; the audited arms are the FROZEN files used unmodified -- the E-SBL is additionally run through an instrumented copy whose neutrality is proved by gate FA1)",
+      "purpose": "在论文成稿前判定 PC-SBL 与 E-SBL 的曲线差异里有多少来自实现与口径：逐字段公平性表、逐轮轨迹、alpha 的支撑内外分布与 (a+1)/b 标度触碰率、PC 结构邻接与 NTN 实际 DD 几何的实测对照；不产生新的性能比较，两轮交付表的数字一个字节未改",
+      "hypothesis": "（审计轮，无性能假设）FA1-F7：插桩的 E-SBL 与审计重跑的 PC 均逐位复现交付 NMSE（<=1e-9）；两臂的输入哈希与交付轮逐槽位相同；估计器源码与调用点不含真值/支撑/物理路径参数；560 槽位与 2800 个轨迹轮次齐备；闭式逐轮 NMSE 与独立评分器一致",
+      "authorization": "AUTO",
+      "dependencies": [
+        "EXP-20261120-NTN-SIX-ARM-CURVE",
+        "EXP-20261122-NTN-PCREL",
+        "ALG-SIXARM-REPAIRED-v1.0"
+      ],
+      "claims": [
+        "CLM-NTN-008"
+      ],
+      "evidence": {
+        "acceptance_criteria": "00_research/runs/EXP-20261121-NTN-FAIRNESS-AUDIT/card.md Sec.5",
+        "code_version": "00_research/runs/EXP-20261121-NTN-FAIRNESS-AUDIT/source_sha256.csv",
+        "parameter_config": "00_research/runs/EXP-20261121-NTN-FAIRNESS-AUDIT/config_snapshot.yaml",
+        "random_seeds": "the upstream curve round's seeds (the observation is rebuilt identically; gate FA3 compares the input hash slot by slot)",
+        "raw_results": [
+          "00_research/runs/EXP-20261121-NTN-FAIRNESS-AUDIT/results/per_slot_all.csv",
+          "00_research/runs/EXP-20261121-NTN-FAIRNESS-AUDIT/results/per_round_all.csv",
+          "00_research/runs/EXP-20261121-NTN-FAIRNESS-AUDIT/results/geometry.csv",
+          "00_research/runs/EXP-20261121-NTN-FAIRNESS-AUDIT/results/field_table.csv",
+          "00_research/runs/EXP-20261121-NTN-FAIRNESS-AUDIT/results/executed_files.csv"
+        ],
+        "verification_record": "00_research/runs/EXP-20261121-NTN-FAIRNESS-AUDIT/results/checks.txt",
+        "evidence_paths": [
+          "00_research/runs/EXP-20261121-NTN-FAIRNESS-AUDIT/results/checks.txt",
+          "00_research/runs/EXP-20261121-NTN-FAIRNESS-AUDIT/report/RESULTS_ZH.md"
+        ]
+      },
+      "history": [
+        {
+          "from": null,
+          "to": "PLANNED",
+          "date": "2026-11-21",
+          "note": "研究者的论文前审计提纲第一阶段；本卡冻结审计范围、字段清单与八道门"
+        },
+        {
+          "from": "PLANNED",
+          "to": "IN_PROGRESS",
+          "date": "2026-11-21",
+          "note": "自有 src 装配：E-SBL 的插桩副本、审计驱动、判决与报告生成器"
+        },
+        {
+          "from": "IN_PROGRESS",
+          "to": "IMPLEMENTED",
+          "date": "2026-11-21",
+          "note": "SMOKE 通过（MAIN01 @ 20 dB，两臂逐位复现交付 NMSE）"
+        },
+        {
+          "from": "IMPLEMENTED",
+          "to": "EXECUTED",
+          "date": "2026-11-21",
+          "note": "MAIN 跑完：560 槽位（40 案例 x 7 SNR x 2 臂）、16,800 条逐轮记录、40 行几何，墙钟 116.8 s，0 硬失败"
+        },
+        {
+          "from": "EXECUTED",
+          "to": "VERIFIED",
+          "date": "2026-11-21",
+          "note": "判决门 8/8 PASS（FA1 8.3e-17、FA2 2.2e-16、FA3 560/560、FA4a 0 命中、FA4b 成立、FA5 2800/2800、FA6 40 行、FA7 2.2e-16）；报告交付；两轮交付表的数字一个字节未改 => CLM-NTN-008 登记"
+        }
+      ]
+    },
+    {
+      "id": "EXP-20261122-NTN-PCVARIANTS",
+      "title": "NTN 整数格路径栅格上的 PC 变体消融轮：速率标度 / 速率口径 / 先验耦合三因子分离（七臂 · 八图）",
+      "state": "VERIFIED",
+      "baseline": "ALG-SIXARM-REPAIRED-v1.0",
+      "card": "00_research/runs/EXP-20261122-NTN-PCVARIANTS/card.md",
+      "run_dir": "00_research/runs/EXP-20261122-NTN-PCVARIANTS",
+      "config_snapshot": "00_research/runs/EXP-20261122-NTN-PCVARIANTS/config_snapshot.yaml",
+      "code_dir": "00_research/runs/EXP-20261122-NTN-PCVARIANTS/src (this round's OWN src: the harness copied bit-identically from the PCREL round plus the 2026-11-15 paper_rel implementation, copied bit-identically)",
+      "purpose": "在同一份已补偿观测、同一算子、同一 tau、同一预算、同一评分器下，分离 PC 先验族的三个因子（速率 b、速率口径 b_rel、耦合 beta）：只拟合两条新臂（PC_CANDIDATE_PAPER_ABS 与 PC_CANDIDATE_NOCPL，280 槽位/臂），其余五行逐字复用（曲线轮四条 + PCREL 轮一条），并交付八张论文主图级图件",
+      "hypothesis": "在同一观测上，PC 臂的高 SNR 表现由速率正则化的绝对标度 b 决定（b=1e-4 的绝对速率版相对 b=0.01 的继承版配对增益为正且逐点区间不跨零），而先验耦合 beta 在这张图上是正贡献（beta=0 的配对增益不为正）",
+      "authorization": "CONFIRM",
+      "dependencies": [
+        "EXP-20261120-NTN-SIX-ARM-CURVE",
+        "EXP-20261122-NTN-PCREL",
+        "EXP-20261121-NTN-FAIRNESS-AUDIT",
+        "EXP-20261112-NTN-SCENARIO",
+        "ALG-SIXARM-REPAIRED-v1.0"
+      ],
+      "claims": [
+        "CLM-NTN-009"
+      ],
+      "evidence": {
+        "acceptance_criteria": "00_research/runs/EXP-20261122-NTN-PCVARIANTS/card.md Sec.10",
+        "code_version": "00_research/runs/EXP-20261122-NTN-PCVARIANTS/source_sha256.csv (this round's src INCLUDING the two arm implementation files -- the gap of the two parent rounds)",
+        "parameter_config": "00_research/runs/EXP-20261122-NTN-PCVARIANTS/config_snapshot.yaml",
+        "random_seeds": "00_research/runs/EXP-20261122-NTN-PCVARIANTS/results/per_case_all.csv (the_obs_seed column, 560 fitted slots) + the seed_reuse_declaration in the config snapshot",
+        "raw_results": [
+          "00_research/runs/EXP-20261122-NTN-PCVARIANTS/results/per_case_all.csv",
+          "00_research/runs/EXP-20261122-NTN-PCVARIANTS/results/summary_by_snr.csv",
+          "00_research/runs/EXP-20261122-NTN-PCVARIANTS/results/gains_by_snr.csv",
+          "00_research/runs/EXP-20261122-NTN-PCVARIANTS/results/cost_by_snr.csv",
+          "00_research/runs/EXP-20261122-NTN-PCVARIANTS/results/occupied_cell_by_snr.csv",
+          "00_research/runs/EXP-20261122-NTN-PCVARIANTS/results/alpha_mechanism_by_snr.csv",
+          "00_research/runs/EXP-20261122-NTN-PCVARIANTS/results/trajectory_by_snr_round.csv",
+          "00_research/runs/EXP-20261122-NTN-PCVARIANTS/results/pc_slot_all.csv",
+          "00_research/runs/EXP-20261122-NTN-PCVARIANTS/results/pc_round_all.csv",
+          "00_research/runs/EXP-20261122-NTN-PCVARIANTS/results/row_provenance.csv"
+        ],
+        "verification_record": "00_research/runs/EXP-20261122-NTN-PCVARIANTS/checks.txt",
+        "evidence_paths": [
+          "00_research/runs/EXP-20261122-NTN-PCVARIANTS/checks.txt",
+          "00_research/runs/EXP-20261122-NTN-PCVARIANTS/results/checks_table.csv",
+          "00_research/runs/EXP-20261122-NTN-PCVARIANTS/results/dev_checks.csv",
+          "00_research/runs/EXP-20261122-NTN-PCVARIANTS/report/RESULTS_ZH.md",
+          "00_research/runs/EXP-20261122-NTN-PCVARIANTS/figures/",
+          "00_research/runs/EXP-20261122-NTN-PCVARIANTS/data/"
+        ]
+      },
+      "history": [
+        {
+          "from": null,
+          "to": "PLANNED",
+          "date": "2026-11-21",
+          "note": "the task card is drafted; BEFORE the run, ONE byte fact is established that changes the brief: `v3_pc_mstep.m`'s SEPARABLE BRANCH (beta == 0) DOES NOT ASSIGN ITS OUTPUT `nsw`, so the unrepaired engine DIES on the beta = 0 arm. The beta > 0 path is byte-for-byte unchanged in the 2026-11-15 repair, so the round runs all four PC builds on the repaired engine and PROVES the swap is behaviour-neutral by reproducing the upstream b = 0.01 row BIT FOR BIT (gate M11)"
+        },
+        {
+          "from": "PLANNED",
+          "to": "IN_PROGRESS",
+          "date": "2026-11-21",
+          "note": "the round's own src/ (the harness copied bit-identically from the PCREL round + the two PC implementation files copied bit-identically), the driver, the statistics / figure / verdict generators; the freeze list holds this round's src, the two arm implementation files, the read-only frozen sources and the 560 reused upstream per-slot checkpoints"
+        },
+        {
+          "from": "IN_PROGRESS",
+          "to": "IMPLEMENTED",
+          "date": "2026-11-21",
+          "note": "the DEV gates are 135/135 PASS: D1 reproduces the upstream b = 0.01 PC arm BIT FOR BIT, D2 reproduces the upstream paper_rel arm BIT FOR BIT, D3 the rebuilt observation carries the upstream input hash on every row, D4 the closed-form NMSE equals the independent scorer, D5 the no-coupling build takes the separable closed-form branch, D6 it is really decoupled (eta(t) == alpha(t-1) exactly), D7 the three coupled builds do sweep, D8 the alpha ceilings are the documented ones"
+        },
+        {
+          "from": "IMPLEMENTED",
+          "to": "EXECUTED",
+          "date": "2026-11-21",
+          "note": "MAIN is run: 280 slots x 4 instrumented fits (1120 fits, 0 hard failures, 331 s of wall clock); the delivered table holds 1960 rows = 1400 copied verbatim from the two parent rounds + 560 fitted here; the eight figures and the statistics are produced from the delivered tables"
+        },
+        {
+          "from": "EXECUTED",
+          "to": "VERIFIED",
+          "date": "2026-11-21",
+          "note": "the MAIN gates are re-judged from disk (checks.txt): the reused rows are VERBATIM, the instrumented re-fit reproduces both upstream PC rows BIT FOR BIT, the figures' numbers equal the delivered tables' numbers, and the frozen manifest (WITH the arm implementation files) matches on disk; CLM-NTN-009 is registered"
+        }
+      ]
+    },
+    {
+      "id": "EXP-20261122-NTN-CFORESID",
+      "title": "NTN 六臂先验比较在残余公共多普勒补偿误差下的稳健性轮（理想补偿上限 vs 现实补偿条件）",
+      "state": "VERIFIED",
+      "baseline": "ALG-SIXARM-REPAIRED-v1.0",
+      "card": "00_research/runs/EXP-20261122-NTN-CFORESID/card.md",
+      "run_dir": "00_research/runs/EXP-20261122-NTN-CFORESID",
+      "config_snapshot": "00_research/runs/EXP-20261122-NTN-CFORESID/config_snapshot.yaml",
+      "code_dir": "00_research/runs/EXP-20261122-NTN-CFORESID/src (this round's OWN src: the CFO scene, the driver, the statistics, the verdict and the report generators; the six arms and the harness are the UPSTREAM round's src, resolved read-only and asserted by gate G13)",
+      "purpose": "判定既有的两条 NTN 六臂结论（BG+MRF 相对 BG 的低到中等 SNR 增益、PC-SBL 的高 SNR 平台）在**残余公共多普勒补偿误差**下是否稳健：九个条件（df = 0/1/5/10/20/117.1875 Hz、逐信道随机误差 E = 5/20 Hz、分数格 split 模型），噪声逐位复用，条件 A 必须逐位复现上游交付",
+      "hypothesis": "H1（主，可证伪）：残余公共多普勒补偿误差不改变结论——(a) 每个条件下 0 dB 处 BG+MRF 相对 BG 的配对增益 95% 区间不跨零；(b) 每个条件下 PC-SBL 的 20->30 dB 落差仍小于其余臂的最小落差。H2（探索性）：残余频偏造成的绝对 NMSE 劣化主要来自信道相对估计栅格的位移（几何效应），而不是估计器本身变差",
+      "authorization": "CONFIRM",
+      "dependencies": [
+        "EXP-20261120-NTN-SIX-ARM-CURVE",
+        "EXP-20261120-NTN-SIX-ARM",
+        "EXP-20261112-NTN-SCENARIO",
+        "ALG-SIXARM-REPAIRED-v1.0"
+      ],
+      "claims": [
+        "CLM-NTN-010"
+      ],
+      "evidence": {
+        "acceptance_criteria": "00_research/runs/EXP-20261122-NTN-CFORESID/card.md Sec.10",
+        "code_version": "00_research/runs/EXP-20261122-NTN-CFORESID/source_sha256.csv (this round's src + the upstream round's src)",
+        "parameter_config": "00_research/runs/EXP-20261122-NTN-CFORESID/config_snapshot.yaml",
+        "random_seeds": "00_research/runs/EXP-20261122-NTN-CFORESID/results/diag/<condition>/*.csv (the_obs_seed in the result rows, the per-case residual draw in the_df_hz column)",
+        "raw_results": [
+          "00_research/runs/EXP-20261122-NTN-CFORESID/results/per_case_all.csv",
+          "00_research/runs/EXP-20261122-NTN-CFORESID/results/summary_by_cond_snr.csv",
+          "00_research/runs/EXP-20261122-NTN-CFORESID/results/gains_by_cond_snr.csv",
+          "00_research/runs/EXP-20261122-NTN-CFORESID/results/delta_vs_ideal.csv",
+          "00_research/runs/EXP-20261122-NTN-CFORESID/results/displacement.csv"
+        ],
+        "verification_record": "00_research/runs/EXP-20261122-NTN-CFORESID/checks.txt",
+        "evidence_paths": [
+          "00_research/runs/EXP-20261122-NTN-CFORESID/checks.txt",
+          "00_research/runs/EXP-20261122-NTN-CFORESID/report/RESULTS_ZH.md",
+          "00_research/runs/EXP-20261122-NTN-CFORESID/report/PROVENANCE_ZH.md",
+          "00_research/runs/EXP-20261122-NTN-CFORESID/report/PROVENANCE.csv",
+          "00_research/runs/EXP-20261122-NTN-CFORESID/report/PAPER_CLAIMS_ZH.md",
+          "00_research/runs/EXP-20261122-NTN-CFORESID/report/PAPER_CLAIMS_ZH.template.md",
+          "00_research/runs/EXP-20261122-NTN-CFORESID/evidence/upstream_unchanged.txt",
+          "00_research/runs/EXP-20261122-NTN-CFORESID/results/case/",
+          "00_research/runs/EXP-20261122-NTN-CFORESID/results/diag/"
+        ]
+      },
+      "history": [
+        {
+          "from": null,
+          "to": "PLANNED",
+          "date": "2026-11-22",
+          "note": "the task card is drafted; the residual model (the receiver's grid is displaced by df/dnu Doppler bins, the channel of record is NOT changed), the nine conditions, the metrics and the gates are frozen; the execution environment is pinned (maxNumCompThreads = 6, the count at which the UPSTREAM's input hash is reproduced)"
+        },
+        {
+          "from": "PLANNED",
+          "to": "IN_PROGRESS",
+          "date": "2026-11-22",
+          "note": "this round's src/ (the CFO scene, the driver, the checkpoint, the statistics, the verdict, the report generator), the driver, the freeze list; the SMOKEALL stage exercises all nine conditions on one case and one SNR"
+        },
+        {
+          "from": "IN_PROGRESS",
+          "to": "IMPLEMENTED",
+          "date": "2026-11-22",
+          "note": "the assembly is proven: the CONTROL condition reproduces the upstream's input hash BIT FOR BIT (f614b6e2... on MAIN01_S00) and the upstream's result rows field for field; the nine conditions run end to end with 0 hard failures"
+        },
+        {
+          "from": "IMPLEMENTED",
+          "to": "EXECUTED",
+          "date": "2026-11-22",
+          "note": "MAIN is run: 9 conditions x 40 cases x 7 SNR x 6 arms = 15120 slots, the noise vector is reused bit for bit in every condition (common random numbers)"
+        },
+        {
+          "from": "EXECUTED",
+          "to": "VERIFIED",
+          "date": "2026-11-22",
+          "note": "the MAIN gates are all PASS (checks.txt); H1 (the conclusions survive the residual) and H2 (the penalty is a grid misalignment, not an estimation failure) are judged; CLM-NTN-010 is registered"
+        }
+      ]
+    },
+    {
+      "id": "EXP-20261122-NTN-SECOND-FAMILY",
+      "title": "NTN 第二个信道族（TR 38.811 城区 NLOS / S 波段 / 30°）上的九臂复现：关闭 OI-011（第一个风险：结论不再只落在一个信道族上），并补齐 OI-013 的两行 no-coupling 配对",
+      "state": "VERIFIED",
+      "baseline": "ALG-SIXARM-REPAIRED-v1.0",
+      "card": "00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/card.md",
+      "run_dir": "00_research/runs/EXP-20261122-NTN-SECOND-FAMILY",
+      "config_snapshot": "00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/config_snapshot.yaml",
+      "code_dir": "00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/src (this round's OWN src: the harness copied bit-identically from the six-arm round and the PCVARIANTS round) + 00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/channel_gen (the frozen channel generator, a BIT-IDENTICAL copy with only protocol/CONFIG.json changed)",
+      "purpose": "把全部九个臂在**第二个信道族**上重做一遍：信道是**新标准场景点**(TR 38.811 Table 6.7.2-4a, URBAN Scenario (NLOS) at S band, 30 deg -- the environment table AND the elevation column both change), 种子全部换新, 候选格按同一规则重算(Q = 340, P = 238, 与第一族逐个相同)。主判决: BG+MRF 相对 BG 的配对增益在第二族上的形状与第一族是否同向。副判决: 补齐 no-coupling 与两个修正后速率版本的配对 (OI-013)。",
+      "hypothesis": "H1 (OI-011): 第二族上 BG+MRF 相对 BG 的配对增益在低 SNR 为正且逐点 95 % 区间不跨零, 且增益随 SNR 的形状与第一族同向; H3 (OI-013): no-coupling 相对耦合在三档速率上的配对增益都不为正, 即耦合在修正后的速率版本上仍是净正贡献",
+      "authorization": "CONFIRM",
+      "dependencies": [
+        "EXP-20261112-NTN-SCENARIO",
+        "EXP-20261120-NTN-SIX-ARM-CURVE",
+        "EXP-20261122-NTN-PCVARIANTS",
+        "EXP-20261121-NTN-FAIRNESS-AUDIT",
+        "EXP-20261122-NTN-CFORESID",
+        "ALG-SIXARM-REPAIRED-v1.0"
+      ],
+      "claims": [
+        "CLM-NTN-011"
+      ],
+      "evidence": {
+        "acceptance_criteria": "00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/card.md Sec.10",
+        "code_version": "00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/source_sha256.csv (this round's src INCLUDING the arm implementation files AND the bit-identical copy of the frozen channel generator)",
+        "parameter_config": "00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/config_snapshot.yaml",
+        "random_seeds": "00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/results/per_case_all.csv (the_obs_seed column, 2520 fitted slots) + the seed_reuse_declaration in the config snapshot",
+        "raw_results": [
+          "00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/results/per_case_all.csv",
+          "00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/results/summary_by_snr.csv",
+          "00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/results/gains_by_snr.csv",
+          "00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/results/gains_paired_by_snr.csv",
+          "00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/results/cost_by_snr.csv",
+          "00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/results/occupied_cell_by_snr.csv",
+          "00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/results/alpha_mechanism_by_snr.csv",
+          "00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/results/trajectory_by_snr_round.csv",
+          "00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/results/channel_structure_comparison.csv",
+          "00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/results/fidelity_gate.csv",
+          "00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/results/generator_checks_reconciliation.csv",
+          "00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/results/checks_table.csv"
+        ],
+        "verification_record": "00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/checks.txt",
+        "evidence_paths": [
+          "00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/checks.txt",
+          "00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/results/checks_table.csv",
+          "00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/report/RESULTS_ZH.md",
+          "00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/report/PROVENANCE_ZH.md",
+          "00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/figures/",
+          "00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/data/",
+          "00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/docs/std_pages/"
+        ]
+      },
+      "history": [
+        {
+          "from": null,
+          "to": "PLANNED",
+          "date": "2026-11-21",
+          "note": "the task card is drafted and the new scenario point is fixed BY THE STANDARD: TR 38.811 V15.4.0 Sec.6.9.1 (p88) defines a channel family as (band, environment scenario, elevation angle), so the second family is Table 6.7.2-4a (URBAN Scenario (NLOS) at S band), the 30 deg column, with mu_lgDS = -7.75 / sigma = 0.84, mu_lgASA = 0.52 / sigma = 2.71, mu_lgZSA = 1.03 / sigma = 1.29, ALL read off the rasterised page image (2400 px) of p71. The candidate grid is re-derived under the SAME rule and lands on Q = 340, P = 238 -- IDENTICAL to the first family, so the family-to-family difference is the CHANNEL and not the problem size"
+        },
+        {
+          "from": "PLANNED",
+          "to": "IN_PROGRESS",
+          "date": "2026-11-21",
+          "note": "the round's own src/ (the harness copied bit-identically from the six-arm round and the PCVARIANTS round, plus the new dispatcher, the runner, the diagnostics and the gate suite), channel_gen/ (the frozen channel generator, a BIT-IDENTICAL copy with only protocol/CONFIG.json changed), the freeze list, the statistics / figure / report generators"
+        },
+        {
+          "from": "IN_PROGRESS",
+          "to": "IMPLEMENTED",
+          "date": "2026-11-21",
+          "note": "GATE G1 (the generator-copy fidelity) PASSES: with the FAMILY-1 configuration the copy reproduces the frozen round's 40 delivered case files BIT FOR BIT (366 field comparisons, 0 failures). The FAMILY-1 CONTROL of the generator's own suite is 55/55 PASS. The SMOKE runs all nine arms with finite estimates, and the three beta = 0 builds take the CLOSED-FORM SEPARABLE BRANCH (0 coordinate sweeps) and are REALLY DECOUPLED (max|eta - alpha| = 0, bit for bit)"
+        },
+        {
+          "from": "IMPLEMENTED",
+          "to": "EXECUTED",
+          "date": "2026-11-21",
+          "note": "MAIN is run: 40 channels x 7 SNR x 9 arms = 2520 fits, 0 hard failures; the generator's own suite is 52/55 on the second family and the 3 FAILING checks are proved to be FAMILY-1-SPECIFIC HARD-CODED REFERENCES (C05's scaled delays and the two geometry-dependent Doppler-cell probes): each one is re-derived for the second family from the registered constants and the measured value matches it (results/generator_checks_reconciliation.csv)"
+        },
+        {
+          "from": "EXECUTED",
+          "to": "VERIFIED",
+          "date": "2026-11-21",
+          "note": "the acceptance suite is re-judged from disk (checks.txt): the nine arms of every slot see the SAME observation, the second family reuses NOT ONE of the first family's 40 channels, the figures' source tables equal the delivered tables' numbers, and the frozen manifest (WITH the arm implementation files AND the generator copy) matches on disk; CLM-NTN-011 is registered"
+        }
+      ]
+    },
+    {
+      "id": "EXP-20261122-NTN-OFFGRID",
+      "title": "NTN 整数格路径栅格代理的 off-grid / 分数时延失配对照轮（两个世界 × 两个评分口径 × 七臂）",
+      "state": "VERIFIED",
+      "baseline": "ALG-SIXARM-REPAIRED-v1.0",
+      "card": "00_research/runs/EXP-20261122-NTN-OFFGRID/card.md",
+      "run_dir": "00_research/runs/EXP-20261122-NTN-OFFGRID",
+      "config_snapshot": "00_research/runs/EXP-20261122-NTN-OFFGRID/config_snapshot.yaml",
+      "code_dir": "00_research/runs/EXP-20261122-NTN-OFFGRID/src (this round's OWN src: the continuous-criterion scorer og_score_cont, the continuous truth's fractional-bin split og_split, the two-world scene og_scene, the driver, the statistics, the verdict, the figures and the report generator; the six upstream arms and the harness are the UPSTREAM round's src, resolved read-only)",
+      "purpose": "隔离「真值被量化到整数格」这一步本身的代价：保留连续的 (delay, Doppler) 真值，用连续口径的表示（能量守恒的分数格劈裂）生成观测、用连续口径的评分器评分，并把整数格目标下的评分作为对照同时给出；回答审稿人的「真实径是分数的，量化到格上的损失会不会改变臂间排序」。两个世界：GRID（整数格真值，逐位就是上游程序）与 OFFGRID（连续真值）；两个口径：SC_I（冻结评分器 nt6_score 对整数格目标）与 SC_C（新写的 og_score_cont 对连续目标，真值恰在格上时与 SC_I **逐位一致**）",
+      "hypothesis": "H1（装配门）：真值恰在格上时两个评分器**浮点完全相等**（逐位一致），证明新评分器是冻结评分器的忠实推广。H2（主，可证伪）：连续口径下七臂的名次与代理口径下的名次在全部 7 个 SNR 点上相同（若不成立 ⇒ 排序确实改变，必须写进论文的 limit）。H3：BG+MRF 相对 BG 的配对增益在连续口径下保持符号。H4：登记「整数格目标在 off-grid 下的失配代价」（地板与候选格外能量占比）作为结论的解释上限。H5：连续口径对臂间差异的压缩量",
+      "authorization": "CONFIRM",
+      "dependencies": [
+        "EXP-20261112-NTN-SCENARIO",
+        "EXP-20261120-NTN-SIX-ARM",
+        "EXP-20261120-NTN-SIX-ARM-CURVE",
+        "EXP-20261122-NTN-PCREL",
+        "EXP-20261122-NTN-PCVARIANTS",
+        "EXP-20261122-NTN-CFORESID",
+        "ALG-SIXARM-REPAIRED-v1.0"
+      ],
+      "claims": [
+        "CLM-NTN-012"
+      ],
+      "evidence": {
+        "acceptance_criteria": "00_research/runs/EXP-20261122-NTN-OFFGRID/card.md Sec.10",
+        "code_version": "00_research/runs/EXP-20261122-NTN-OFFGRID/source_sha256.csv (this round's src + the upstream round's src)",
+        "parameter_config": "00_research/runs/EXP-20261122-NTN-OFFGRID/config_snapshot.yaml",
+        "random_seeds": "00_research/runs/EXP-20261122-NTN-OFFGRID/results/per_slot_all.csv (the_obs_seed and the_input_sha256 columns of the result rows; the channels are the 40 cases of EXP-20261112-NTN-SCENARIO)",
+        "raw_results": [
+          "00_research/runs/EXP-20261122-NTN-OFFGRID/results/per_slot_all.csv",
+          "00_research/runs/EXP-20261122-NTN-OFFGRID/results/summary_by_snr.csv",
+          "00_research/runs/EXP-20261122-NTN-OFFGRID/results/gains_by_snr.csv",
+          "00_research/runs/EXP-20261122-NTN-OFFGRID/results/ranking_by_snr.csv",
+          "00_research/runs/EXP-20261122-NTN-OFFGRID/results/floor_by_case.csv",
+          "00_research/runs/EXP-20261122-NTN-OFFGRID/results/floor_dirichlet.csv",
+          "00_research/runs/EXP-20261122-NTN-OFFGRID/results/cost_by_snr.csv"
+        ],
+        "verification_record": "00_research/runs/EXP-20261122-NTN-OFFGRID/checks.txt",
+        "evidence_paths": [
+          "00_research/runs/EXP-20261122-NTN-OFFGRID/checks.txt",
+          "00_research/runs/EXP-20261122-NTN-OFFGRID/report/RESULTS_ZH.md",
+          "00_research/runs/EXP-20261122-NTN-OFFGRID/evidence/probe_truth.csv",
+          "00_research/runs/EXP-20261122-NTN-OFFGRID/evidence/probe_floor.csv",
+          "00_research/runs/EXP-20261122-NTN-OFFGRID/evidence/figure_qa.csv",
+          "00_research/runs/EXP-20261122-NTN-OFFGRID/results/slot/",
+          "00_research/runs/EXP-20261122-NTN-OFFGRID/figures/",
+          "00_research/runs/EXP-20261122-NTN-OFFGRID/data/"
+        ]
+      },
+      "history": [
+        {
+          "from": null,
+          "to": "PLANNED",
+          "date": "2026-11-21",
+          "note": "the task card is drafted: the two worlds (GRID = the integer-grid truth, bitwise the upstream; OFFGRID = the continuous truth's fractional-bin split), the two criteria (SC_I = the frozen nt6_score; SC_C = the new og_score_cont, bitwise identical to SC_I on the grid), the seven arms, the seeds, the statistics and the gates are frozen; the two design probes (og_probe.m, og_probe2.m) MEASURED the continuous truth's fields and the fractional offsets (max |eps_delay| = 0.491, max |eps_doppler| ~ 0.496: the truth really is off the grid) and the floors of both conventions"
+        },
+        {
+          "from": "PLANNED",
+          "to": "IN_PROGRESS",
+          "date": "2026-11-21",
+          "note": "this round's src/ (og_config, og_scene, og_split, og_score_cont, og_arms, og_run, og_measure, og_stats, og_checks, og_figures, og_fig_qa, og_report), the driver, the two bit-identical PC engine copies, the sharded launcher; the SMOKE stage exercises both worlds on one case and one SNR"
+        },
+        {
+          "from": "IN_PROGRESS",
+          "to": "IMPLEMENTED",
+          "date": "2026-11-21",
+          "note": "the assembly is proven: the GRID world's observation hash equals the UPSTREAM's on every compared row (the SMOKE: 20 of 20) and the ON-GRID BITWISE GATE passes (the two scorers are floating-point equal on the real arm estimates and on random ones)"
+        },
+        {
+          "from": "IMPLEMENTED",
+          "to": "EXECUTED",
+          "date": "2026-11-23",
+          "note": "MAIN is run: 2 worlds x 40 cases x 7 SNR x 7 arms = 3920 slots, 0 hard failures; the GRID world reproduces the upstream's delivered rows (gates M5 and M6)"
+        },
+        {
+          "from": "EXECUTED",
+          "to": "VERIFIED",
+          "date": "2026-11-23",
+          "note": "the gates are judged (checks.txt); H1 (the bitwise gate), H2 (the order), H3 (the sign of the gain), H4 (the floor) and H5 (the compression) are read off the delivered tables; CLM-NTN-012 is registered"
+        }
+      ]
+    },
+    {
+      "id": "EXP-20261125-NTN-DELAY-DRIFT",
+      "title": "帧内时延漂移的模型验证与影响量化（NTN-CDL-B 族，Urban NLOS @30°）",
+      "state": "VERIFIED",
+      "baseline": "ALG-NTN-CDL-B-CHANNEL-v1.0",
+      "card": "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/card.md",
+      "run_dir": "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT",
+      "config_snapshot": "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/config_snapshot.yaml",
+      "code_dir": "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/src (this round's OWN src: the time-varying fractional-delay propagator, the path list with the delay-rate fields, the three compensation operators, the static refit, the metrics, the case matrix) + 00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/tools (the drivers, the statistics, the figures, the freeze and the archive update). The UPSTREAM generator and propagator are READ-ONLY inputs, registered by SHA-256 in 00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/protocol/FROZEN_SHA256.csv (group UPSTREAM).",
+      "purpose": "验证「帧内时延漂移」这一物理量在本工程冻结的 NTN-CDL-B 配置里的量级与后果：（A）动态时延是否**同源**地作用于包络与载波相位；（B）忽略它产生多大的**模型误差**；（C）公共频偏补偿之后它是否仍值得建模。本轮只做**模型层**的验证与量化，**不**做估计器、**不**重跑六臂/九臂。",
+      "hypothesis": "H1（主设计点）：理想公共**时间变化**补偿（O2）相对不补偿（O0）降低冻结时延模型的误差，配对增益 `A@O2/channel` 相对 `A@O0/channel` **为正**；H2（同一设计点）：理想公共**频偏**补偿（O1）**不**降低该误差，配对增益 `A@O1/channel` 相对 `A@O0/channel` **不为正**；H3（静态族能否吸收）：在训练窗上重拟合的静态模型只能小幅改善，配对增益 `B_train@O0/channel` 相对 `A@O0/channel` **为正**。（动态 oracle 的误差恒为 0 → 与它的配对增益未定义，因此三条假设均落在两个误差都严格为正的臂之间）",
+      "authorization": "CONFIRM",
+      "dependencies": [
+        "EXP-20261122-NTN-SECOND-FAMILY",
+        "ALG-NTN-CDL-B-CHANNEL-v1.0"
+      ],
+      "claims": [
+        "CLM-NTN-013",
+        "CLM-NTN-014",
+        "CLM-NTN-015"
+      ],
+      "evidence": {
+        "acceptance_criteria": "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/card.md Sec.8",
+        "code_version": "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/protocol/FROZEN_SHA256.csv (this round's src, tests and tools, plus the READ-ONLY upstream inputs)",
+        "parameter_config": "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/config_snapshot.yaml (sealed) + 00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/parameters.csv",
+        "random_seeds": "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/results/seed_registry_check.csv (the three fresh prefixes and their zero overlap) + 00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/protocol/SEEDS.csv",
+        "verification_record": "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/checks.txt",
+        "evidence_paths": [
+          "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/checks.txt",
+          "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/report/REPORT_ZH.md",
+          "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/card.md",
+          "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/figures/F1_compensation.png",
+          "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/figures/F4_paired_gain.png",
+          "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/figures/F5_squint.png",
+          "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/results/summary.csv",
+          "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/results/gains.csv"
+        ],
+        "raw_results": [
+          "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/results/per_case.csv",
+          "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/results/summary.csv",
+          "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/results/gains.csv",
+          "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/results/per_case_gate.csv",
+          "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/results/analytic_checks.csv",
+          "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/results/property_checks.csv",
+          "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/results/boundary_checks.csv",
+          "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/results/fault_checks.csv",
+          "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/results/compensation_checks.csv",
+          "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/results/figure_qa.csv",
+          "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/checks.txt",
+          "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/figures/",
+          "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/report/REPORT_ZH.md"
+        ]
+      },
+      "history": [
+        {
+          "from": null,
+          "to": "PLANNED",
+          "date": "2026-11-25",
+          "note": "the task card is drafted and the model contract is fixed (the sign convention nu = -fc*tau_dot, the delay trajectory tau_p(t) = tau_p(0)+tau_dot_p*t, the reference at the first CP sample, the three compensation operators, and the registration that the per-ray delay rate is a MODELLING ASSUMPTION and not something the standard prescribes)"
+        },
+        {
+          "from": "PLANNED",
+          "to": "IN_PROGRESS",
+          "date": "2026-11-25",
+          "note": "the literature mapping is done from the two arXiv LaTeX SOURCES (not from the abstracts): the delay trajectory, the frequency-dependent Doppler, the baseband input-output relation, the CP condition and the DD-domain DSE factor are mapped one by one onto this project's frame structure; one sub-agent misreading is corrected by an independent derivation"
+        },
+        {
+          "from": "IN_PROGRESS",
+          "to": "IMPLEMENTED",
+          "date": "2026-11-26",
+          "note": "the time-varying fractional-delay propagator, the three compensation operators (at the channel level and at the signal level), the static refit, the metrics and the five acceptance suites are implemented; the suites pass 39 checks with 0 failures, including the three fault injections, and the static model reproduces the upstream ns_propagate BIT FOR BIT at zero drift"
+        },
+        {
+          "from": "IMPLEMENTED",
+          "to": "EXECUTED",
+          "date": "2026-11-27",
+          "note": "the controlled impact experiment: 70 cases over 8 groups (PRIMARY, OBS_SWEEP, BW_SWEEP, SIGN_SWEEP, REFTIME, NOISE, DS_SWEEP, DEV), 4 models x 3 compensation operators x 2 compensation domains; the table is written incrementally so that a late failure does not discard the earlier cases"
+        },
+        {
+          "from": "EXECUTED",
+          "to": "VERIFIED",
+          "date": "2026-11-27",
+          "note": "the frozen manifest, the sealed config snapshot, the independent recomputation (checks.txt) and the figure QA all pass; the three pre-registered hypotheses are re-derived from the delivered tables by the standing gate"
+        }
+      ]
+    },
+    {
+      "id": "EXP-20261126-NTN-MRF-ATTRIB",
+      "title": "BG+MRF 在 NTN 上的增益归因：邻接耦合 / 边际先验 / 推断引擎的三因子可加分解",
+      "state": "VERIFIED",
+      "baseline": "ALG-SIXARM-REPAIRED-v1.0",
+      "card": "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/card.md",
+      "run_dir": "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB",
+      "config_snapshot": "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/config_snapshot.yaml",
+      "code_dir": "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/src (this round's OWN src: the nt6_* harness copied bit-identically from the six-arm round, PLUS the new arm dispatcher, the runner, the statistics, the acceptance suite and the two LOCAL MCL copies whose ONLY change is the two new learning policies) + 00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/tests (the byte-identical copy of the six-arm round's MCL arm, used as the FAITHFULNESS REFERENCE) + 00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/channel_gen (the frozen channel generator, a copy of the second family's generator with ONLY the seeds changed)",
+      "purpose": "把 NTN 六臂的头条 `BG+MRF - BG` 分解为**邻接耦合**、**边际先验**与**推断引擎**三条**可加**路径（同一个估计器内关耦合、边际率对齐、置换邻接负控），并用目标上的**相邻占用对数**给出「二维结构先验在什么目标上才有净贡献」的规则。",
+      "hypothesis": "H1: 把 BG 的固定边际换成 MRF 先验的节点边际带来的配对增益为正; H2: 随机置换观测后（真邻接 vs 随机邻接）的配对增益的 95 % 区间跨零; H3: 在 NTN 整数格代理上邻接耦合的净贡献的 95 % 区间跨零 **（实测被否证：区间不跨零 ⇒ expect 记为 refuted；陈述、臂对、符号约定与范围未改）**; H4: 在分数（连续）真值世界上邻接耦合的净贡献的配对增益为正",
+      "authorization": "CONFIRM",
+      "dependencies": [
+        "EXP-20261122-NTN-SECOND-FAMILY",
+        "EXP-20261122-NTN-OFFGRID",
+        "EXP-20261112-MRF-GAIN-MECH",
+        "ALG-SIXARM-REPAIRED-v1.0"
+      ],
+      "claims": [
+        "CLM-NTN-016"
+      ],
+      "evidence": {
+        "acceptance_criteria": "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/card.md Sec.10",
+        "code_version": "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/protocol/FROZEN_SHA256.csv (the three-column manifest with the identity groups; the read-only upstream inputs are listed as UPSTREAM) + 00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/evidence/mcl_copy_diff.csv (the line-level diff of the two local MCL copies against the upstream originals)",
+        "parameter_config": "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/config_snapshot.yaml + 00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/parameters.csv",
+        "random_seeds": "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/protocol/SEEDS.csv + the seed columns of the delivered tables (the_obs_seed) + the seed registry check of the channel generator",
+        "raw_results": [
+          "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/results/per_case_all.csv",
+          "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/results/summary_by_snr.csv",
+          "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/results/gains_by_snr.csv",
+          "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/results/gains_all_by_snr.csv",
+          "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/results/decomposition.csv",
+          "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/results/case_structure.csv",
+          "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/results/checks_table.csv",
+          "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/results/per_case_offgrid.csv",
+          "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/results/gains_offgrid_by_snr.csv",
+          "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/results/offgrid_structure.csv"
+        ],
+        "verification_record": "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/checks.txt",
+        "evidence_paths": [
+          "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/checks.txt",
+          "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/results/checks_table.csv",
+          "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/report/REPORT_ZH.md",
+          "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/figures/",
+          "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/data/",
+          "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/evidence/"
+        ]
+      },
+      "history": [
+        {
+          "from": null,
+          "to": "PLANNED",
+          "date": "2026-11-26",
+          "note": "the task card is drafted: the seven arms, the three-factor additive decomposition, the four pre-registered hypotheses and the completion criteria are frozen BEFORE any run"
+        },
+        {
+          "from": "PLANNED",
+          "to": "IN_PROGRESS",
+          "date": "2026-11-26",
+          "note": "the round's own src/ (the nt6_* harness copied bit-identically from the six-arm round, plus the new dispatcher, the runner, the statistics, the acceptance suite and the two LOCAL MCL copies whose ONLY change is the two new learning policies), the channel_gen/ copy with the new seed prefixes, the freezer, the statistics and the report generators"
+        },
+        {
+          "from": "IN_PROGRESS",
+          "to": "IMPLEMENTED",
+          "date": "2026-11-26",
+          "note": "the SMOKE runs all seven arms with finite estimates, the two coupling-off arms REALLY have beta == 0, the fixed-marginal arm REALLY has eta == 0.4, and THIS ROUND's production MCL arm is BIT FOR BIT the upstream nt6_mcl_arm (the faithfulness gate)"
+        },
+        {
+          "from": "IMPLEMENTED",
+          "to": "EXECUTED",
+          "date": "2026-11-27",
+          "note": "MAIN is run: 40 NEW channels x 7 SNR x 7 arms = 1960 fits, 0 hard failures; the three-term decomposition closes on the headline; MAINOFF (Block B, the continuous-truth world) is run too: 40 channels x 7 SNR x 4 arms = 1120 fits, 0 hard failures"
+        },
+        {
+          "from": "EXECUTED",
+          "to": "VERIFIED",
+          "date": "2026-11-27",
+          "note": "the acceptance suite is re-judged from disk (checks.txt), including the three fault injections; the standing direction gate checks the four hypotheses (H2 and H3 are recorded as REFUTED, with the criteria unchanged); CLM-NTN-016 is registered"
+        }
+      ]
+    },
+    {
+      "id": "EXP-20261128-MD-EXP001-REPAIR",
+      "title": "MD-EXP-001 的 P1 整改收口：按原判据重判旧轮 + 修复实现 + 单核正式执行",
+      "state": "EXECUTED",
+      "baseline": "ALG-MD-EXP001-REPAIR-v1.0",
+      "card": "00_research/runs/EXP-20261128-MD-EXP001-REPAIR/card.md",
+      "run_dir": "00_research/runs/EXP-20261128-MD-EXP001-REPAIR",
+      "config_snapshot": "00_research/runs/EXP-20261128-MD-EXP001-REPAIR/config_snapshot.yaml",
+      "code_dir": "00_research/runs/EXP-20261128-MD-EXP001-REPAIR/src (this round's OWN src: the legacy round's 35 .m files vendored bit-identically plus the repair round's changes)",
+      "purpose": "把 MD-EXP-001 的 P1 从「自报 59/59 全绿」改造成「按原判据逐条、可复算、独立可判」的整改轮：逐条记录并重判旧轮相对原判据的 14 条偏离；修复判据范围、标度、鉴别力盲区、CSV 精度、身份分组、单核与内存口径；补齐 V1-V8；冻结完整身份后单核正式执行。",
+      "hypothesis": "H(a) 旧轮相对原判据的偏离可逐条查清并如实重判（预期存在失败）；H(b) 固定逐节点边际时耦合仍单调改变邻接统计量；H(c) 固定 beta 时 h -> E_p[t] 是 (0,1)^16 上的双射，故自由边际参数化与联合学习是同一分布族的不同坐标、而固定边际是 2 维子模型；H(d) 超出原 1e-5 容差的两条有限差分是 O(eps^2) 截断而非求解失败。",
+      "authorization": "CONFIRM",
+      "dependencies": [
+        "EXP-20261127-MD-EXP001",
+        "EXP-20261126-NTN-MRF-ATTRIB"
+      ],
+      "claims": [],
+      "evidence": {
+        "acceptance_criteria": "00_research/runs/EXP-20261128-MD-EXP001-REPAIR/protocol/ACCEPTANCE_ORIGINAL.md (the P0 audit's own criteria, extracted verbatim)",
+        "code_version": "00_research/runs/EXP-20261128-MD-EXP001-REPAIR/protocol/FROZEN_SHA256.csv",
+        "parameters": "00_research/runs/EXP-20261128-MD-EXP001-REPAIR/parameters.csv",
+        "results": "00_research/runs/EXP-20261128-MD-EXP001-REPAIR/results",
+        "acceptance_verdict": "00_research/runs/EXP-20261128-MD-EXP001-REPAIR/checks_original.txt + checks_diagnostic.txt + checks.txt",
+        "independent_recheck": "00_research/runs/EXP-20261128-MD-EXP001-REPAIR/evidence/checks_python.txt (the second implementation)",
+        "mutation_test": "00_research/runs/EXP-20261128-MD-EXP001-REPAIR/evidence/mutation_test.txt",
+        "legacy_rejudgement": "00_research/runs/EXP-20261128-MD-EXP001-REPAIR/evidence/legacy_strict_verdict.txt",
+        "deviations": "00_research/runs/EXP-20261128-MD-EXP001-REPAIR/report/PROTOCOL_DEVIATIONS.md",
+        "report": "00_research/runs/EXP-20261128-MD-EXP001-REPAIR/report/REPORT_ZH.md",
+        "v_closeout": "00_research/runs/EXP-20261128-MD-EXP001-REPAIR/report/V1_V8_CLOSEOUT.md",
+        "p2_decision": "00_research/runs/EXP-20261128-MD-EXP001-REPAIR/report/P2_DECISION.md"
+      },
+      "history": [
+        {
+          "from": null,
+          "to": "PLANNED",
+          "date": "2026-11-28",
+          "note": "the task card is drafted and the acceptance protocol is extracted verbatim from the P0 audit report"
+        },
+        {
+          "from": "PLANNED",
+          "to": "IN_PROGRESS",
+          "date": "2026-11-28",
+          "note": "R0: the legacy round is re-judged under the ORIGINAL criteria (30 PASS / 6 FAIL / 2 NOT_DISCHARGED) and the fourteen deviations are recorded"
+        },
+        {
+          "from": "IN_PROGRESS",
+          "to": "IMPLEMENTED",
+          "date": "2026-11-28",
+          "note": "R1/R2: the implementation is repaired (the per-column CSV format, the per-fit record, the non-optimum-point score check, the global-bijection certificate, the identity grouping, the seed declaration) and the full identity is frozen"
+        },
+        {
+          "from": "IMPLEMENTED",
+          "to": "EXECUTED",
+          "date": "2026-11-28",
+          "note": "R4: the formal single-core run completes with zero failed rows (91.4 s of compute, 101.4 s with the figures, the process peak working set 1.82 GB) and the verdict is delivered: 82 checks, 79 PASS, 3 FAIL, all_pass = false"
+        }
+      ],
+      "notes": "THE ROUND IS **EXECUTED**, NOT VERIFIED: three of the ORIGINAL gates fail and are reported as failures, not worked around. The failures are (i) E3-G1, whose literal per-combination 1e-5 tolerance is mathematically unreachable at eps = 1e-2 (diagnosed as the O(eps^2) truncation of the central difference), (ii) E4-G2, whose absolute 1e-8 threshold on the RAW score is not scale-invariant (the score grows linearly with N), and (iii) the memory resource gate, because an EMPTY MATLAB process on this machine already peaks at 1.06 GB against a 300 MB budget. The revisions are filed as a versioned PROPOSED draft and do NOT apply retroactively."
     }
   ],
   "claims": [
@@ -504,6 +1205,199 @@
       "conditions": "扩展 SNR 曲线轮：0:5:30 dB（7 点）x 40 案例 x 6 臂 = 1680 臂例槽位；其余口径与主轮完全相同（目标=整数格路径栅格、观测已按理想公共多普勒补偿、Q=340、P=238、共同有效信道规则、配对 bootstrap 9999、逐点区间）；独立目录与独立冻结件，不复用主轮结果",
       "numbers": "BG+MRF 相对 BG：0 dB +7.049 [6.495,7.639] 40/40；5 dB +5.545 [4.922,6.215] 40/40；10 dB +2.041 [1.514,2.586] 37/40；15 dB +0.562 [0.278,0.857] 33/40；20 dB +0.249 [0.096,0.444] 33/40；25 dB +0.083 [0.013,0.196] 29/40；30 dB +0.017 [-0.045,+0.090] 21/40（区间跨零）。30 dB 逐例增益中位数 +0.017 dB、19/40 例 MRF 反而略差 ⇒ 归零非离群点所致。七点六臂排序完全同序：BG+MRF > E-SBL > HB-VBI > BG > GMD > PC-SBL；MRF 对其余臂的优势随 SNR 增大（对 PC-SBL +9.45→+25.43 dB）。硬失败 0；未收敛 158 行（GMD 臂的原生 short_budget 等，逐条有理由）；MAIN 门 11/11 PASS",
       "invalidation": "本轮 src/ 与 tools/ 任一文件变更（即 source_sha256.csv 不匹配）、观测口径变更、候选格集合变更即作废；见 TIV-006 / TIV-007 / OI-008"
+    },
+    {
+      "id": "CLM-NTN-007",
+      "statement": "在 NTN 整数格路径栅格目标上，PC-SBL 的 30 dB 平台是继承来的速率正则化缺陷（b = 0.01 使先验对真实格紧约 90 倍），而不是该先验族本身的能力上限；把速率改成尺度相对（b = 1e-4、b_rel = 1）后，PC-SBL 的高 SNR 表现显著改善。",
+      "level": "FACT_VERIFIED",
+      "experiments": [
+        "EXP-20261122-NTN-PCREL"
+      ],
+      "evidence": [
+        "00_research/runs/EXP-20261122-NTN-PCREL/report/RESULTS_ZH.md",
+        "00_research/runs/EXP-20261122-NTN-PCREL/results/gains_by_snr.csv",
+        "00_research/runs/EXP-20261122-NTN-PCREL/results/summary_by_snr.csv",
+        "00_research/runs/EXP-20261122-NTN-PCREL/checks.txt",
+        "00_research/runs/EXP-20261122-NTN-PCREL/evidence/identity_recovery.csv",
+        "00_research/runs/EXP-20261122-NTN-PCREL/evidence/implementation_identity.csv"
+      ],
+      "conditions": "NTN-CDL-B 的整数格路径栅格目标（代理目标，4-13 个被占格），观测按理想公共多普勒补偿（IDEAL_CFO），Q = 340 / P = 238，外层预算 30，SNR 0:5:30 dB，40 条信道，配对 bootstrap 9999 次、种子 391028001，逐点区间",
+      "numbers": "the numbers are read from the delivered tables: results/gains_by_snr.csv (the PC-SBL(paper_rel) vs PC-SBL(b=0.01) rows and the BG+MRF vs PC-SBL(paper_rel) rows), results/summary_by_snr.csv (the seven arms) and results/cost_by_snr.csv",
+      "invalidation": "src/ 变更、候选格或观测口径变更、统计口径变更即作废；另见 card Sec.14 的适用边界（代理目标口径）"
+    },
+    {
+      "id": "CLM-NTN-008",
+      "statement": "PC-SBL 与 E-SBL 的性能差异**不能**归因于「PC 先验不适合 NTN」：两臂只共享观测、似然与评分器，其余（先验族、结构假设、可学习量、内层更新、数值策略）全部不同；实测 PC 的 α 与有效精度在**支撑外高于支撑内**，而其**结构邻接与 NTN 支撑的实测邻接高度吻合** ⇒ 平台的主因是**速率正则化的标度**，不是结构失配。",
+      "level": "FACT_VERIFIED",
+      "experiments": [
+        "EXP-20261121-NTN-FAIRNESS-AUDIT"
+      ],
+      "evidence": [
+        "00_research/runs/EXP-20261121-NTN-FAIRNESS-AUDIT/results/checks.txt"
+      ],
+      "conditions": "审计轮，**不产生新的性能比较**；在**同一份** NTN 已补偿观测上重跑两个被审计的臂（40 案例 × 7 SNR × 2 臂 = **560 槽位**，墙钟 116.8 s，0 硬失败），**逐位复现** `EXP-20261120-NTN-SIX-ARM-CURVE` 的交付 NMSE（FA1 max 差 8.3e-17、FA2 2.2e-16）；**输入哈希 560/560 与交付轮相同**（FA3 ⇒ 同一份 `A`/`y`/`tau`）；估计器源码（**先剥注释行**再扫）与调用点**不含真值/支撑/物理路径参数**（FA4a/FA4b）；覆盖与逐轮轨迹齐备（FA5 2800/2800）；闭式逐轮 NMSE 与独立评分器 `nt6_score` 一致（FA7 2.2e-16）",
+      "numbers": " ",
+      "invalidation": "本轮 `src/` 任一文件变更（即 `source_sha256.csv` 不匹配）、被审计的两个臂的实现变更、观测口径变更、候选格集合变更 ⇒ 本条作废"
+    },
+    {
+      "id": "CLM-NTN-010",
+      "statement": "在 NTN-CDL-B 条件信道（TR 38.811 依据下的模型生成 realization）的整数格路径栅格目标上，残余公共多普勒补偿误差（固定残差 0–20 Hz、逐信道 U(-5,+5)/U(-20,+20) Hz 的估计误差、以及分数格 split 量化模型）**不改变**既有的主结论：低到中等观测 SNR 区间 BG+MRF 相对 BG 的配对增益区间仍不跨零；**但稳健性有界**——残余达到**一个多普勒格**（Δν = 117.1875 Hz）时该判据不再成立。残余频偏造成的绝对 NMSE 劣化**主要来自信道相对估计栅格的位移（几何效应）**，而不是估计器本身变差；该几何地板使**所有臂**的高 SNR 改善被吃掉，因而**「PC-SBL 的高 SNR 平台」这一判据在残余条件下不再可分辨**（**平台本身并未消失**，其成因仍由 CLM-NTN-007 独立确立）。",
+      "level": "FACT_VERIFIED",
+      "experiments": [
+        "EXP-20261122-NTN-CFORESID"
+      ],
+      "evidence": [
+        "00_research/runs/EXP-20261122-NTN-CFORESID/report/RESULTS_ZH.md",
+        "00_research/runs/EXP-20261122-NTN-CFORESID/results/gains_by_cond_snr.csv",
+        "00_research/runs/EXP-20261122-NTN-CFORESID/results/summary_by_cond_snr.csv",
+        "00_research/runs/EXP-20261122-NTN-CFORESID/results/delta_vs_ideal.csv",
+        "00_research/runs/EXP-20261122-NTN-CFORESID/results/displacement.csv",
+        "00_research/runs/EXP-20261122-NTN-CFORESID/checks.txt"
+      ],
+      "conditions": "NTN-CDL-B 条件模型（模型生成 realization，非实测信道），整数格路径栅格代理目标（OI-008），Q = 340 / P = 238，外层预算 30，SNR 0:5:30 dB，40 条信道，公共多普勒补偿残差 0/1/5/10/20/117.1875 Hz 与逐信道随机残差 U(-5,+5)/U(-20,+20) Hz，配对 bootstrap 9999 次、种子 391028001，逐点区间，噪声逐位复用（共同随机数）",
+      "numbers": "the numbers are read from the delivered tables: results/gains_by_cond_snr.csv (the BG+MRF vs BG rows per condition and SNR), results/summary_by_cond_snr.csv (the six arms per condition and SNR, with the receiver-frame NMSE), results/delta_vs_ideal.csv (the paired change against condition A) and results/displacement.csv (the per-case displacement diagnostics)",
+      "invalidation": "src/ 变更、候选格或观测口径变更、统计口径变更即作废；另见 card Sec.14 的适用边界（代理目标口径、非完整接收机实现、非实测信道）"
+    },
+    {
+      "id": "CLM-NTN-009",
+      "statement": "在 NTN 整数格路径栅格目标上，PC-SBL 家族的高 SNR 表现由**速率正则化的绝对标度** b 决定（把 b 从 0.01 改成 1e-4 的绝对速率版，配对 NMSE 增益为正且逐点区间不跨零），而不是该先验族的能力上限；先验耦合 beta 在这张图上是**正贡献**（beta = 0 的配对增益不为正）。",
+      "level": "FACT_VERIFIED",
+      "experiments": [
+        "EXP-20261122-NTN-PCVARIANTS"
+      ],
+      "evidence": [
+        "00_research/runs/EXP-20261122-NTN-PCVARIANTS/report/RESULTS_ZH.md",
+        "00_research/runs/EXP-20261122-NTN-PCVARIANTS/results/gains_by_snr.csv",
+        "00_research/runs/EXP-20261122-NTN-PCVARIANTS/results/summary_by_snr.csv",
+        "00_research/runs/EXP-20261122-NTN-PCVARIANTS/results/alpha_mechanism_by_snr.csv",
+        "00_research/runs/EXP-20261122-NTN-PCVARIANTS/results/occupied_cell_by_snr.csv",
+        "00_research/runs/EXP-20261122-NTN-PCVARIANTS/checks.txt"
+      ],
+      "conditions": "NTN-CDL-B 的整数格路径栅格目标（代理目标，4-13 个被占格），观测按理想公共多普勒补偿（IDEAL_CFO），Q = 340 / P = 238，外层预算 30，SNR 0:5:30 dB，40 条信道，配对 bootstrap 9999 次、种子 391028001，逐点区间；**故意复用**同一批 40 条信道 ⇒ **不是独立确认**",
+      "numbers": "the numbers are read from the delivered tables: results/gains_by_snr.csv (the PC-vs-PC rows and the BG+MRF-vs-BG row), results/summary_by_snr.csv (the seven arms), results/alpha_mechanism_by_snr.csv (the alpha field and the ceiling rates) and results/occupied_cell_by_snr.csv",
+      "invalidation": "src/ 变更、候选格或观测口径变更、统计口径变更即作废；另见 card Sec.14 的适用边界（代理目标口径、同批复用不是独立确认）"
+    },
+    {
+      "id": "CLM-NTN-011",
+      "statement": "在**第二个信道族**（TR 38.811 Table 6.7.2-4a：城区 NLOS / S 波段 / 30°，种子与第一族完全不重叠、候选格与第一族同为 Q=340 / P=238）上，BG+MRF 相对 BG 的配对增益**随 SNR 的形状与第一族同向**：低 SNR 处为正且逐点 95 % 区间不跨零 ⇒ `OI-011` 关闭——结论不再只落在一个信道族上；并且 `no-coupling` 相对**耦合**的配对增益在**三档速率**（b = 0.01 绝对、b = 1e-4 绝对、b = 1e-4 尺度相对）上都不为正 ⇒ 先验耦合在修正后的速率版本上仍是净正贡献，`OI-013` 的「是否只是相对一个坏基线」被排除。",
+      "level": "FACT_VERIFIED",
+      "experiments": [
+        "EXP-20261122-NTN-SECOND-FAMILY"
+      ],
+      "evidence": [
+        "00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/report/RESULTS_ZH.md",
+        "00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/results/gains_paired_by_snr.csv",
+        "00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/results/summary_by_snr.csv",
+        "00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/results/channel_structure_comparison.csv",
+        "00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/results/fidelity_gate.csv",
+        "00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/results/generator_checks_reconciliation.csv",
+        "00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/checks.txt"
+      ],
+      "conditions": "第二族 = TR 38.811 V15.4.0 Table 6.7.2-4a（城区 NLOS，S 波段，30° 仰角列），NTN-CDL-B 剖面不变，种子全部换新；整数格路径栅格代理目标（`OI-008`），观测按理想公共多普勒补偿（`IDEAL_CFO` / `TIV-006`），Q = 340 / P = 238（与第一族逐个相同），外层预算 30，SNR 0:5:30 dB，40 条信道，配对 bootstrap 9999 次、种子 391028001，逐点区间；**绝对 NMSE 电平不可与 TDL-C 那张六臂图并列**（`TIV-007`）",
+      "numbers": "the numbers are read from the delivered tables: results/gains_paired_by_snr.csv (the two families' BG+MRF-vs-BG rows and the three no-coupling pairings), results/summary_by_snr.csv (the nine arms), results/channel_structure_comparison.csv (the measured structural difference between the two families)",
+      "invalidation": "src/ 变更、候选格或观测口径变更、统计口径变更即作废；另见 card Sec.14 的适用边界（代理目标口径 `OI-008`、理想补偿 `TIV-006`、绝对电平不可并列 `TIV-007`、条件式信道实现不是实测信道）"
+    },
+    {
+      "id": "CLM-NTN-012",
+      "statement": "在 NTN-CDL-B 条件信道（TR 38.811 依据下的模型生成 realization，非实测信道）的**整数格路径栅格**代理目标上，**off-grid / 分数时延失配对臂间排序的影响第一次被量化**（`OI-012`）：把真值保留在**连续的** (delay, Doppler) 上（用能量守恒的分数格劈裂表示），并用一个与冻结评分器 `nt6_score` **在真值恰在格上时逐位一致**的新连续口径评分器 `og_score_cont` 重新打分，两个世界（`GRID` = 整数格真值、**逐位就是上游程序**；`OFFGRID` = 连续真值）用**同一批臂、同一批信道、同一批种子、同一 30 轮预算**。结论是：**严格名次并不完全不变**——7 个 SNR 点中有 4 个至少有一对臂的相对名次发生交换，**但每一次交换都发生在代理口径下 NMSE 相差不超过 0.53 dB 的近并列臂之间**（相差更大的臂之间次序不变）；**`BG+MRF` 相对 `BG` 的配对增益在 7 个 SNR 点上全部保持符号**（0 dB 处由 +7.05 dB 缩到 +5.94 dB，30 dB 处由 +0.017 dB 变为 +0.042 dB），**但 20 dB 处连续口径的 95 % 区间跨零而代理口径下不跨零**（代理 [0.096, 0.444] dB，连续 [−0.132, 0.287] dB）⇒ 该点的显著性在 off-grid 下**不再成立**；**连续口径把七臂的极差压缩了 1.2–2.7 dB**。同时登记了此前从未量化的量：**整数格代理自身对连续真值的失配（地板）中位数为 −0.25 dB（劈裂口径）与 +0.88 dB（匹配滤波 DD 域口径），在全部 7 个 SNR 点上都高于各臂上报的 NMSE** ⇒ **本程序的 NMSE 电平是「对代理」的精度，不是「对物理信道」的精度**，论文必须把这一点写进 limit。",
+      "level": "FACT_VERIFIED",
+      "experiments": [
+        "EXP-20261122-NTN-OFFGRID"
+      ],
+      "evidence": [
+        "00_research/runs/EXP-20261122-NTN-OFFGRID/report/RESULTS_ZH.md",
+        "00_research/runs/EXP-20261122-NTN-OFFGRID/results/summary_by_snr.csv",
+        "00_research/runs/EXP-20261122-NTN-OFFGRID/results/gains_by_snr.csv",
+        "00_research/runs/EXP-20261122-NTN-OFFGRID/results/ranking_by_snr.csv",
+        "00_research/runs/EXP-20261122-NTN-OFFGRID/results/floor_by_case.csv",
+        "00_research/runs/EXP-20261122-NTN-OFFGRID/results/floor_dirichlet.csv",
+        "00_research/runs/EXP-20261122-NTN-OFFGRID/checks.txt"
+      ],
+      "conditions": "NTN-CDL-B 条件模型（TR 38.811 依据下的模型生成 realization，非实测信道），整数格路径栅格代理目标（OI-008），Q = 340 / P = 238，外层预算 30，SNR 0:5:30 dB，40 条信道（故意复用，非独立确认），两个世界（GRID = 整数格真值观测；OFFGRID = 连续真值的分数格劈裂观测），两个评分口径（SC_I = 冻结的 nt6_score；SC_C = 新的 og_score_cont，在格真值上与 SC_I 逐位一致），配对 bootstrap 9999 次、种子 391028001，逐点区间，共同有效集为七臂交集",
+      "numbers": "the numbers are read from the delivered tables: results/summary_by_snr.csv (the seven arms in the two worlds under the two criteria), results/gains_by_snr.csv (the paired gains), results/ranking_by_snr.csv (the ranks), results/floor_by_case.csv and results/floor_dirichlet.csv (the floors and the outside-candidate energy) and checks.txt (the gates)",
+      "invalidation": "src/ 变更、连续口径的表示变更、候选格或观测口径变更、统计口径变更即作废；另见 card Sec.14 的适用边界（代理目标口径 OI-008、理想多普勒补偿 TIV-006、非实测信道、非独立确认、本轮测的是口径而不是接收机）"
+    },
+    {
+      "id": "CLM-NTN-013",
+      "statement": "在本工程冻结的 NTN-CDL-B 配置（TR 38.811 依据、Urban NLOS @30°、fc = 2 GHz、600 km、M = 1024 / N = 128 / Δf = 15 kHz、整帧 8.533 ms）下，**帧内公共传播时延变化 170.4 ns = 2.617 个时延格**，等效于**带内 306.7 Hz = 2.617 个多普勒格**的 Doppler Squint；按 arXiv:2310.07200 自带的显著度判据 (N+2)M|τ̇|，公共项为 **2.658 > 1（显著）**、逐径项为 **0.037 ≪ 1（不显著）**。上游的生产传播算子把**包络冻结在参考时刻**而把**载波相位**按总多普勒旋转 ⇒ 二者**不同源**；本轮用同源模型（包络与载波相位都由同一条 τ_p(t) = τ_p(0) + τ̇_p t 导出）量化其后果：**在主设计点（无公共补偿 O0）静态模型的接收波形归一化误差中位数为 1.2828（≈ 1.08 dB），即使允许静态参数在评价窗上重新拟合（最有利情形），残差中位数仍为 0.8550（≈ -0.68 dB）⇒ **在本配置下帧内时延漂移不可被任何静态模型吸收**。",
+      "level": "FACT_VERIFIED",
+      "experiments": [
+        "EXP-20261125-NTN-DELAY-DRIFT"
+      ],
+      "evidence": [
+        "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/report/REPORT_ZH.md",
+        "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/results/per_case.csv",
+        "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/results/summary.csv",
+        "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/results/gains.csv",
+        "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/results/analytic_checks.csv",
+        "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/checks.txt",
+        "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/protocol/FROZEN_SHA256.csv"
+      ],
+      "conditions": "NTN-CDL-B 条件模型（TR 38.811 依据下的模型生成 realization，**不是实测信道**），族 = Table 6.7.2-4a（城区 NLOS，S 波段，30°），fc = 2 GHz、600 km、v_sat = 7562.2 m/s、v_ue = 300 km/h、帧 = M 1024 × N 128、Δf = 15 kHz、CP = 64、分数时延核 F = 49 / β = 8；主设计点**无噪声**（把模型误差与噪声分开）；三个补偿算子 O0/O1/O2 与两个补偿域 (channel/signal) 同时报告；确认集 12 条**换新种子**的信道（613025001–613025012），独立单元 = **信道**，配对比较，95 % 区间 = 配对百分位 bootstrap 9999 次、种子 20261126",
+      "numbers": "全部数字从交付表读出：results/summary.csv（各组各模型的中位/均值归一化误差）、results/gains.csv（配对增益与其区间）、results/analytic_checks.csv（解析检查）、checks.txt（独立复算判决）",
+      "invalidation": "src/ 或 tools/ 任一文件变更（即 protocol/FROZEN_SHA256.csv 不匹配）、配置变更、统计口径变更、BLAS 线程数变更（maxNumCompThreads ≠ 6）即作废；另见 card §0 的适用边界：本轮测的是**信道模型误差**不是估计器性能；绝对传播时延不进仿真；逐径时延变化率是**建模假设**不是标准规定；结论只对该冻结配置 + 该帧结构成立"
+    },
+    {
+      "id": "CLM-NTN-014",
+      "statement": "在本工程同一冻结配置下，**理想公共频偏补偿（O1）不能减少帧内时延漂移造成的模型误差**：O1 与 O0 下静态模型 A 的归一化波形误差**逐位相同**（O0 = 1.2828，O1 = 1.2828，配对增益 0.0000 dB），⇒ **「完美公共多普勒知识」不是一个充分的接收端假设**（对 `TIV-006` 的强化）；只有**理想公共时间变化补偿（O2）**把公共项完全还原后，残差才降到逐径（差分）漂移的量级（O2 = 0.0358，配对增益 15.4721 dB），⇒ **公共项是错差的主要来源**，剩下的是逐径差分漂移（本配置下为 0.0358，约 -14.46 dB）",
+      "level": "FACT_VERIFIED",
+      "experiments": [
+        "EXP-20261125-NTN-DELAY-DRIFT"
+      ],
+      "evidence": [
+        "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/report/REPORT_ZH.md",
+        "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/results/gains.csv",
+        "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/results/summary.csv",
+        "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/results/compensation_checks.csv",
+        "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/checks.txt"
+      ],
+      "conditions": "同 CLM-NTN-013；三个补偿算子定义在**信道层**（O0 不补偿；O1 公共多普勒离开载波相位而包络保留；O2 公共时延漂移在包络与载波相位里同时还原），另在**信号层**给出等价实现并交叉核对（results/compensation_checks.csv 的 A8a/A8b）",
+      "numbers": "results/gains.csv（A@O2 与 A@O1 相对 A@O0 的配对增益与 95 % 区间）、results/summary.csv（各补偿算子下静态模型的绝对误差水平）、results/compensation_checks.csv；注：动态 oracle（模型 C）的误差恒为 0，与它的配对增益是除零、**未定义**，所以与 oracle 的比较一律用**绝对误差水平**报告",
+      "invalidation": "同 CLM-NTN-013；另：补偿算子的定义若改变（尤其 O2 的语义：信道层 vs 信号层）即作废"
+    },
+    {
+      "id": "CLM-NTN-015",
+      "statement": "帧内时延漂移的**同源模型**（包络与载波相位由同一条 τ_p(t) 导出）在本轮的五套验收中**全部通过**（39 项 0 FAIL）：① 单音闭式逐位吻合（1e−13 量级）；② **用多音梳直接测出的多普勒弥散斜率 = −τ̇**（相对 4.2e−04），即文献所说的 DSE 在本工程被**独立测量**而不是假设；③ 「弥散格数 == 时延漂移 η 格数」的恒等式成立；④ 零漂移时本轮静态模型与上游 `ns_propagate` **逐位一致**（1.4e−16）；⑤ 三个**故障注入**（关包络漂移／反转符号／重复加入多普勒）**全部被对应检查抓到**；⑥ 独立复算（重读磁盘文件、统计量用另一套算法重算）全 PASS",
+      "level": "FACT_VERIFIED",
+      "experiments": [
+        "EXP-20261125-NTN-DELAY-DRIFT"
+      ],
+      "evidence": [
+        "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/results/analytic_checks.csv",
+        "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/results/property_checks.csv",
+        "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/results/boundary_checks.csv",
+        "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/results/fault_checks.csv",
+        "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/results/compensation_checks.csv",
+        "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/checks.txt",
+        "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/protocol/FROZEN_SHA256.csv",
+        "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/docs/MODEL_CONTRACT_ZH.md",
+        "00_research/runs/EXP-20261125-NTN-DELAY-DRIFT/docs/LITERATURE_MAP_ZH.md"
+      ],
+      "conditions": "本条的结论是**模型层**的结论，与信道族的统计无关；验收件对**上游生成器**的哈希变动敏感（protocol/FROZEN_SHA256.csv 的 UPSTREAM 组）",
+      "numbers": "results/*_checks.csv（五个套件的逐项数值与判据）、checks.txt（独立复算的十项判决）",
+      "invalidation": "src/ 或 tests/ 任一文件变更即作废；上游生成器变更亦作废（上游组 affects_per_case_results = yes）"
+    },
+    {
+      "id": "CLM-NTN-016",
+      "statement": "在 **NTN 整数格路径栅格代理**上（TR 38.811 Table 6.7.2-4a 城区 NLOS / S 波段 / 30°，**新种子**的 40 条信道；Q = 340 / P = 238；外层预算 30；SNR 0:5:30 dB；配对 bootstrap 9999 次、**逐条件独立种子**、逐点区间、不做族系校正），NTN 六臂的头条增益「`BG+MRF` 相对 `BG`」（0 dB 处 +11.4910 dB，30 dB 处 -0.0046 dB）**第一次被分解**为三条**可加**路径：**A 邻接耦合**（同引擎、同边际学习机制下关掉耦合的对照臂）= +0.7866 dB（0 dB）/ -0.0047 dB（30 dB）；**B 边际先验学习** = +10.6386 dB（0 dB）；**C 推断引擎**（同固定边际、同无耦合）= +0.0658 dB（0 dB）；三项之和与头条的**闭合残差 ≤ 1.8e-15 dB**（恒等式的机检）。两个对照：**边际对齐臂**（把 BG 的固定边际 0.3100 换成 MRF 先验的逐节点边缘）相对 BG = +8.6124 [+7.6732, +9.6583] dB（0 dB）；**随机置换观测的负控**（`BG+MRF` 相对 `MCL_permuted`，**正 = 真邻接更好**）= +0.0225 [-0.3997, +0.3960] dB（0 dB）。机制量：目标上的**相邻占用对数**中位 **1**（最大 2），随机放置下的**期望**相邻占用对数中位 **0.0501**（最大 0.0890），而占用格只有 2–4 个⇒ **该代理目标上几乎没有可供耦合使用的二维邻接结构**，**结构先验的净贡献必须与边际先验、推断引擎的贡献分开陈述**。**负控必须逐点读**：真邻接相对随机邻接的 95 % 区间在 **7 个 SNR 点中的 5 个**上跨零（0 dB 处 +0.0225，区间 [-0.3997, +0.3960]），**但在 5 dB（+0.3369，区间 [+0.0838, +0.6394]）与 15 dB（+0.2545，区间 [+0.0123, +0.5500]）上不跨零**。**在分数（连续）真值世界（同一批信道、劈裂表示、连续口径评分）上结论相反**：耦合的净贡献 = +0.9979 dB（0 dB，95 % 区间 [+0.7174, +1.2849]，**不跨零**），而**真邻接相对随机邻接** = +0.9351 dB（0 dB，95 % 区间 [+0.6310, +1.2623]，**不跨零**）（该目标的占用格 6–12 个、相邻占用对中位 10，随机放置期望中位 0.356）⇒ **耦合是否传递邻接信息，取决于目标上是否真的存在相邻占用对**：整数格代理上（相邻占用对的随机期望中位 0.050、最大 0.0890）它**在多数 SNR 点上不传递、但在 5 dB 与 15 dB 上确实传递**；连续真值世界上它**在全部 7 个 SNR 点上都传递**。（失败槽位 0；1960 行逐例表（Block A）＋1120 行（Block B）。）",
+      "level": "FACT_VERIFIED",
+      "experiments": [
+        "EXP-20261126-NTN-MRF-ATTRIB"
+      ],
+      "evidence": [
+        "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/report/REPORT_ZH.md",
+        "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/results/gains_by_snr.csv",
+        "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/results/decomposition.csv",
+        "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/results/case_structure.csv",
+        "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/results/summary_by_snr.csv",
+        "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/results/gains_offgrid_by_snr.csv",
+        "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/results/offgrid_structure.csv",
+        "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/results/per_case_offgrid.csv",
+        "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/checks.txt"
+      ],
+      "conditions": "NTN-CDL-B 族（TR 38.811 Table 6.7.2-4a：城区 NLOS / S 波段 / 30°），**新种子**的 40 条信道；整数格路径栅格代理目标（`OI-008`），观测按理想公共多普勒补偿（`TIV-006`），Q = 340 / P = 238，外层预算 30，SNR 0:5:30 dB，配对 bootstrap 9999 次、**逐条件独立种子**，逐点区间、不做族系校正；并给出**分数（连续）真值世界**（同一批信道、劈裂表示、连续口径评分）上的第二极；**绝对 NMSE 电平不可与 TDL-C 那张图并列**（`TIV-007`）；**两个世界的绝对电平不可直接并列**（口径不同），规则按**统计量**陈述",
+      "numbers": "the numbers are read from the delivered tables: results/gains_by_snr.csv (the seven named pairs), results/decomposition.csv (the three terms and the closure residual), results/case_structure.csv (the adjacent occupied pairs and the random-placement expectation), results/gains_offgrid_by_snr.csv (the Block B pairs in the continuous-truth world), results/offgrid_structure.csv (the same adjacency statistic on the continuous target)",
+      "invalidation": "src/ 或 tests/ 变更、候选格或观测口径变更、统计口径变更即作废；另见 card Sec.14 的适用边界（代理目标口径 `OI-008`、理想补偿 `TIV-006`、绝对电平不可并列 `TIV-007`、条件式信道实现不是实测信道、本轮**不跨信道族**推广）"
     }
   ]
 }

@@ -1,0 +1,210 @@
+THE INDEPENDENT PYTHON ACCEPTANCE CHECKS OF <WORKTREE>\00_research\runs\EXP-20261128-MD-EXP001-REPAIR.
+EVERY CHECK RE-READS THE DELIVERED FILES FROM THE DISK AND
+RECOMPUTES ITS STATISTIC WITH THE PYTHON REFERENCE (tools/md_py_ref.py), WHICH SHARES NO CODE
+WITH THE MATLAB ROUND: its own grid, its own enumeration, its own stripe transfer matrix.
+==============================================================================
+
+PY-E1-G1
+              the D arm's per-node marginal error at the DELIVERED h*, recomputed with the repair round's INDEPENDENT Python enumerator
+              value    : 3.201605647262795e-14
+              reference: 0.0 (tolerance 1e-08)
+              verdict  : PASS
+              evidence : results/e1_dfield.csv
+              note     : the delivered CSV carries only 12 significant digits in the legacy round; the repair round writes %.17g
+
+PY-E1-G2
+              the Python flat enumeration against the Python stripe transfer matrix at the delivered h* (two different algorithms)
+              value    : 3.3306690738754696e-16
+              reference: 0.0 (tolerance 1e-12)
+              verdict  : PASS
+              evidence : results/e1_dfield.csv
+
+PY-E1-G3
+              the normalisation error of every delivered model
+              value    : 2.3381296898605797e-13
+              reference: 0.0 (tolerance 1e-12)
+              verdict  : PASS
+              evidence : results/e1_summary.csv
+
+PY-E1-G4
+              the largest recorded cond(C) over the delivered models
+              value    : 93.24460063474892
+              reference: 0.0 (tolerance 1000000000000.0)
+              verdict  : PASS
+              evidence : results/e1_summary.csv
+
+PY-E2-G1
+              the parameter round trip ||h* - h||_inf over the cases
+              value    : 2.1662172056124973e-11
+              reference: 0.0 (tolerance 1e-09)
+              verdict  : PASS
+              evidence : results/e2_fields.csv
+
+PY-E2-H1-MULTISTART
+              the multi-start spread of the global-bijection certificate (three starting fields must reach the same h*)
+              value    : 1.865174681370263e-13
+              reference: 0.0 (tolerance 1e-09)
+              verdict  : PASS
+              evidence : results/e2_bijection.csv
+
+PY-E2-H1-MARGINAL
+              the constraint residual at h*
+              value    : 8.826273045769994e-15
+              reference: 0.0 (tolerance 1e-12)
+              verdict  : PASS
+              evidence : results/e2_bijection.csv
+
+PY-E2-H1-ROUNDTRIP
+              the round trip at the solved h*
+              value    : 1.8474111129762605e-13
+              reference: 0.0 (tolerance 1e-09)
+              verdict  : PASS
+              evidence : results/e2_bijection.csv
+
+PY-E2-H1-POSDEF
+              the smallest eigenvalue of Cov_p(t,t)
+              value    : 0.02075500618755671
+              reference: 0.0 (tolerance 0)
+              verdict  : PASS
+              evidence : results/e2_bijection.csv
+
+PY-E2-H1-DIR2
+              the directional second derivative of logZ along random directions
+              value    : 0.052794391081079084
+              reference: 0.0 (tolerance 0)
+              verdict  : PASS
+              evidence : results/e2_bijection.csv
+
+PY-E3-G1
+              the ORIGINAL criterion: the number of (q, kappa, direction, eps) combinations whose relative error reaches 1e-5
+              value    : 2
+              reference: 0 (tolerance 0)
+              verdict  : FAIL
+              evidence : results/e3_fd.csv
+              note     : violations: cluster k=0.59999999999999998 dir=1 eps=0.01 rel=1.541709e-05; cluster k=0.59999999999999998 dir=2 eps=0.01 rel=1.541709e-05
+
+PY-E3-G3
+              property P1: the Lagrange multiplier vanishes for every q whose marginals are exactly pi_0
+              value    : 7.105672472548562e-14
+              reference: 0.0 (tolerance 1e-10)
+              verdict  : PASS
+              evidence : results/e3_grad.csv
+
+PY-E3-G4
+              property P2: with q = p the constrained gradient vanishes
+              value    : 0.0
+              reference: 0.0 (tolerance 1e-09)
+              verdict  : PASS
+              evidence : results/e3_grad.csv
+
+PY-E3-M10
+              the constraint residual of EVERY perturbed h* re-solve
+              value    : 9.551803792362534e-13
+              reference: 0.0 (tolerance 1e-12)
+              verdict  : PASS
+              evidence : results/e3_solves.csv
+
+PY-E3-M10-NOTCONV
+              the number of perturbed h* solves that did not converge
+              value    : 0
+              reference: 0 (tolerance 0)
+              verdict  : PASS
+              evidence : results/e3_solves.csv
+
+PY-E4-G2
+              the ORIGINAL criterion: the number of fits whose RAW score ||grad l||_inf reaches 1e-8
+              value    : 230
+              reference: 0 (tolerance 0)
+              verdict  : FAIL
+              evidence : results/e4_fit_records.csv
+              note     : the raw score grows linearly with N, so this absolute threshold is not scale-invariant; the variant that fails: ['bscalar N=10000', 'bscalar N=100000']
+
+PY-E4-FITREC-COUNT
+              the number of per-fit records
+              value    : 1200
+              reference: 1200 (tolerance 0)
+              verdict  : PASS
+              evidence : results/e4_fit_records.csv
+
+PY-E4-FITREC-NONFINITE
+              the non-finite values seen by any fit
+              value    : 0
+              reference: 0 (tolerance 0)
+              verdict  : PASS
+              evidence : results/e4_fit_records.csv
+
+PY-E4-G1
+              the ORIGINAL criterion: the analytic gradient against a central finite difference of the log-likelihood
+              value    : 2.7290925075362793e-07
+              reference: 0.0 (tolerance 1e-05)
+              verdict  : PASS
+              evidence : results/e4_gradient_check.csv
+
+PY-E4-G1-NONOPT
+              the same criterion at a NON-OPTIMUM point
+              value    : 2.908574213700277e-07
+              reference: 0.0 (tolerance 1e-05)
+              verdict  : PASS
+              evidence : results/e4_gradient_check_nonoptimum.csv
+
+PY-E4-G1-NEGCTL
+              NEGATIVE CONTROL: the number of components at which a score that OMITS the factor N is DETECTED
+              value    : 5
+              reference: 5 (tolerance 0)
+              verdict  : PASS
+              evidence : results/e4_gradient_check_wrongN.csv
+
+PY-E4-G5
+              the parameters whose |bias|/SE is not below 3
+              value    : 0
+              reference: 0 (tolerance 0)
+              verdict  : PASS
+              evidence : results/e4_summary.csv
+
+PY-E4-G6
+              the parameters at N = 1e5 whose RMSE/SE is outside [0.9, 1.2]
+              value    : 0
+              reference: 0 (tolerance 0)
+              verdict  : PASS
+              evidence : results/e4_summary.csv
+
+PY-E4-G7
+              at N = 1e3 the parameters whose |bias|/SE is not below 3; the measured absolute bias is reported too (it is far above 1e-8, which is exactly why the statistical gate is on the SE scale)
+              value    : 0 violations ; max |bias| = 2.060024e-02
+              reference: 0 (tolerance 3)
+              verdict  : PASS
+              evidence : results/e4_summary.csv
+
+V2-CONTROL
+              the attribution round's recorded prior-marginal column IS the BP marginal at the INITIAL parameters (the recomputation reproduces it on every usable row)
+              value    : 0.0
+              reference: 0.0 (tolerance 1e-12)
+              verdict  : PASS
+              evidence : results/learned_parameter_prior.csv
+              note     : 1960 rows compared
+
+V2-BP-GAP
+              the BP-minus-exact prior-marginal gap at the INITIAL parameters is REPORTED for every usable row, PER ARM (the maximum over all rows would be CONFOUNDED: it mixes the coupling's own marginal effect with the BP's error, because the coupled arms and the uncoupled arms sit at different prior marginals)
+              value    : 0
+              reference: 0 (tolerance 0)
+              verdict  : PASS
+              evidence : results/learned_parameter_prior.csv
+              note     : BG: max nan; BG+MRF: max 8.432e-04; BG_matched: max nan; MCL_fixed_nocpl: max 2.348e-01; MCL_learn_nocpl: max 2.348e-01; MCL_permuted: max 8.432e-04; MRF_tud: max nan
+
+V2-COVERAGE
+              the coverage of the V2 reconstruction: the rows with usable learned parameters and the rows MISSING a field (the missing rows are NOT replaced by an initial value or a mean)
+              value    : 1120 usable, 840 MISSING, 1960 rows
+              reference: 1960 (tolerance 0)
+              verdict  : PASS
+              evidence : results/learned_parameter_prior.csv
+
+PY-SEED-REGISTRY
+              the number of consumed seeds that fall inside a registered seed range
+              value    : 0
+              reference: 0 (tolerance 0)
+              verdict  : PASS
+              evidence : results/e4_fit_records.csv
+              note     : the registered ranges are 425xxx, 322xxx, 993xxx, 1022xxx, 612xxx
+
+==============================================================================
+SUMMARY: 28 checks, 26 PASS, 2 FAIL

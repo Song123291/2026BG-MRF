@@ -1,0 +1,8 @@
+the_group,the_check,the_case,the_detail,the_verdict
+DEV,"the paper_rel implementation is the 2026-11-15 repair, bit for bit",tsr_pc_arm_repair.m / tsr_pc_mstep_repair.m,arm 44da4a593ae4 / mstep 78bbb325ed09,PASS
+DEV,the frozen b = 0.01 main-control arm on disk is untouched,CONTINUOUS_REPAIR_V3_20261110/src/v3_pc_arm.m,SHA256 895508aba1484154,PASS
+DEV,the WITHDRAWN identity row is recovered bit-exactly,the withdrawn PC-SBL row of algorithm_identity.csv (2026-11-15) vs the recovered bytes,the recovered file hashes to 2c304097cd7ff7ff (8956 bytes),PASS
+DEV,the harness reproduces the parent round's b = 0.01 PC arm,"three probe slots (MAIN01@0, DS01_10@20, SPEED01_500@30)","MAIN01@0dB: the input hash identical, the NMSE_dB difference 0.000000 dB; DS01_10@20dB: the input hash identical, the NMSE_dB difference 0.000000 dB; SPEED01_500@30dB: the input hash identical, the NM...",PASS
+DEV,every rebuilt observation hashes to the parent round's input hash,280 slots (40 cases x 7 SNR),280 of 280 slots identical,PASS
+DEV,the identity-registered and the paper_rel M-step builds agree,"MAIN01@0dB, a real (alpha, e) pair of the arm's own trajectory","the two builds return the same alpha vector: identical (340 entries, 19 sweeps)",PASS
+DEV,the smoke slot is complete and has no hard failure,"MAIN01 @ 0 dB, seven arms","7 rows, 1 fitted, 0 failed",PASS

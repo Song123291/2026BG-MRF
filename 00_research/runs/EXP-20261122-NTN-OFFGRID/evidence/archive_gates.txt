@@ -1,0 +1,198 @@
+# THE ARCHIVE GATES -- EXP-20261122-NTN-OFFGRID
+# (run at the END of the round, AFTER the registration and the final freeze)
+#
+# THE FIFTH GATE (verify_hypothesis_direction) IS THE STANDING DIRECTION GATE:
+# IT AUDITS THE TWO H3 DECLARATIONS IN THIS ROUND's config_snapshot.yaml AGAINST
+# THE CARD's OWN SENTENCE AND THE DELIVERED GAINS TABLE (43/43 PASS).
+
+=== validate_structure ===
+========================================================================
+validate_structure - archive + skill
+========================================================================
+[PASS] research archive located          <WORKTREE>\00_research
+[PASS] archive files present             8 files
+[PASS] INDEX.json parses                 80093 bytes
+[PASS] INDEX.json required keys          registry_version, updated, baselines, experiments, claims
+[PASS] baseline ids unique               4 baselines
+[PASS] experiment ids unique             10 experiments
+[PASS] experiment states legal           states: BLOCKED, EXECUTED, FAILED, IMPLEMENTED, IN_PROGRESS, PLANNED, SUPERSEDED, VERIFIED
+[PASS] claim ids unique                  16 claims
+[PASS] algorithm table has 14 fields     14 fields
+[PASS] PARAMETER_REGISTRY.yaml parses    4 top-level keys
+[PASS] parameter registry keys           registry_version, baselines, parameters
+[PASS] parameter names unique            80 parameters
+[PASS] parameter entries complete        name/default/learnable/source
+[PASS] ledger claims match index         16 claims
+[PASS] RESEARCH_STATUS.md freshness      matches current INDEX.json
+[PASS] experiment run directories exist  10 experiments
+[PASS] SKILL.md frontmatter name         research-algorithm-lifecycle
+[PASS] SKILL.md frontmatter description  250 chars
+[PASS] references/ has content           7 files
+[PASS] scripts/ has content              13 files
+[PASS] templates/ has content            6 files
+[PASS] skill scripts compile             13 scripts
+------------------------------------------------------------------------
+TOTAL: 22 checks, 22 PASS, 0 FAIL, 0 WARN
+
+=== verify_ledger ===
+========================================================================
+verify_ledger - closure by claim ID
+========================================================================
+[PASS] research archive loaded                    <WORKTREE>\00_research
+[PASS] ledger <-> index claim IDs                 16 claims
+[PASS] claim integrity                            16 claims checked
+[PASS] VERIFIED experiments are claimed           9 VERIFIED
+[PASS] no claim rests on a superseded experiment  16 claims
+------------------------------------------------------------------------
+TOTAL: 5 checks, 5 PASS, 0 FAIL, 0 WARN
+
+=== check_state_transitions ===
+========================================================================
+check_state_transitions
+========================================================================
+[PASS] research archive loaded  <WORKTREE>\00_research
+[PASS] transition/evidence      10 experiments, all legal and complete
+[PASS] state distribution       EXECUTED=1, VERIFIED=9
+------------------------------------------------------------------------
+TOTAL: 3 checks, 3 PASS, 0 FAIL, 0 WARN
+
+=== audit_parameters ===
+========================================================================
+audit_parameters - four-way consistency
+========================================================================
+[PASS] research archive loaded                                       <WORKTREE>\00_research
+[PASS] parameter registry parses                                     80 parameters
+[PASS] EXP-20261112-NTN-SCENARIO snapshot present                    00_research/runs/EXP-20261112-NTN-SCENARIO/config_snapshot.yaml
+[PASS] EXP-20261112-NTN-SCENARIO snapshot required fields            16/16
+[PASS] EXP-20261112-NTN-SCENARIO algorithm_version registered        ALG-NTN-CDL-B-CHANNEL-v1.0
+[PASS] EXP-20261112-NTN-SCENARIO snapshot params registered          6 parameters
+[PASS] EXP-20261112-NTN-SCENARIO required params present             6 required
+[PASS] EXP-20261112-NTN-SCENARIO learnable params not fixed          no learnable parameter in this baseline's scope
+[PASS] EXP-20261112-NTN-SCENARIO config_hash consistent              11050b9541f0
+[PASS] EXP-20261112-NTN-SCENARIO tuning/holdout separated            none__physical_channel_realisation_round__no_tuning_set | 612012001-612012016__main_physical_conditions
+[PASS] EXP-20261112-MRF-GAIN-MECH snapshot present                   00_research/runs/EXP-20261112-MRF-GAIN-MECH/config_snapshot.yaml
+[PASS] EXP-20261112-MRF-GAIN-MECH snapshot required fields           16/16
+[PASS] EXP-20261112-MRF-GAIN-MECH algorithm_version registered       ALG-MRF-GAIN-MECH-v1.0
+[PASS] EXP-20261112-MRF-GAIN-MECH snapshot params registered         6 parameters
+[PASS] EXP-20261112-MRF-GAIN-MECH required params present            6 required
+[PASS] EXP-20261112-MRF-GAIN-MECH learnable params not fixed         1 applicable learnable param(s)
+[PASS] EXP-20261112-MRF-GAIN-MECH config_hash consistent             0a43d9b7ab6b
+[PASS] EXP-20261112-MRF-GAIN-MECH tuning/holdout separated           training channels used for alpha/variance calibration (seed range not enumerated in delivered artifacts; project train = TEST_c111-c126) | evaluation channels (project eval = TEST_c151-c166; synthetic/ETU seeds 20001-20016)
+[PASS] EXP-20261120-NTN-SIX-ARM snapshot present                     00_research/runs/EXP-20261120-NTN-SIX-ARM/config_snapshot.yaml
+[PASS] EXP-20261120-NTN-SIX-ARM snapshot required fields             16/16
+[PASS] EXP-20261120-NTN-SIX-ARM algorithm_version registered         ALG-SIXARM-REPAIRED-v1.0
+[PASS] EXP-20261120-NTN-SIX-ARM snapshot params registered           16 parameters
+[PASS] EXP-20261120-NTN-SIX-ARM required params present              2 required
+[PASS] EXP-20261120-NTN-SIX-ARM learnable params not fixed           2 applicable learnable param(s)
+[PASS] EXP-20261120-NTN-SIX-ARM config_hash consistent               e065da24fc0b
+[PASS] EXP-20261120-NTN-SIX-ARM tuning/holdout separated             none__the arm hyper-parameters are frozen and are NOT tuned on this channel | 612012001-612012016__the 40 NTN cases (16 main seeds reused by the SPEED and DS sensitivity cases); every arm sees every case
+[PASS] EXP-20261120-NTN-SIX-ARM-CURVE snapshot present               research/runs/EXP-20261120-NTN-SIX-ARM-CURVE/config_snapshot.yaml
+[PASS] EXP-20261120-NTN-SIX-ARM-CURVE snapshot required fields       16/16
+[PASS] EXP-20261120-NTN-SIX-ARM-CURVE algorithm_version registered   ALG-SIXARM-REPAIRED-v1.0
+[PASS] EXP-20261120-NTN-SIX-ARM-CURVE snapshot params registered     16 parameters
+[PASS] EXP-20261120-NTN-SIX-ARM-CURVE required params present        2 required
+[PASS] EXP-20261120-NTN-SIX-ARM-CURVE learnable params not fixed     2 applicable learnable param(s)
+[PASS] EXP-20261120-NTN-SIX-ARM-CURVE config_hash consistent         a08b844db908
+[PASS] EXP-20261120-NTN-SIX-ARM-CURVE tuning/holdout separated       none__the arm hyper-parameters are frozen and are NOT tuned on this channel | 612012001-612012016__the 40 NTN cases (16 main seeds reused by the SPEED and DS sensitivity cases); every arm sees every case
+[PASS] EXP-20261122-NTN-PCREL snapshot present                       00_research/runs/EXP-20261122-NTN-PCREL/config_snapshot.yaml
+[PASS] EXP-20261122-NTN-PCREL snapshot required fields               16/16
+[PASS] EXP-20261122-NTN-PCREL algorithm_version registered           ALG-SIXARM-REPAIRED-v1.0
+[PASS] EXP-20261122-NTN-PCREL snapshot params registered             26 parameters
+[PASS] EXP-20261122-NTN-PCREL required params present                2 required
+[PASS] EXP-20261122-NTN-PCREL learnable params not fixed             2 applicable learnable param(s)
+[PASS] EXP-20261122-NTN-PCREL config_hash consistent                 0fd1cab52155
+[PASS] EXP-20261122-NTN-PCREL tuning/holdout separated               none__the arm hyper-parameters are frozen; b_rel = 1 is a UNITS CONVENTION (the source round measured b_rel in [0.1,10] to change the NMSE by at most 0.5 dB), NOT a tuned value | the 40 NTN cases of EXP-20261112-NTN-SCENARIO; every arm sees every case; the six reused arms' rows are the parent round's delivered rows, copied verbatim (gate M11)
+[PASS] EXP-20261121-NTN-FAIRNESS-AUDIT snapshot present              00_research/runs/EXP-20261121-NTN-FAIRNESS-AUDIT/config_snapshot.yaml
+[PASS] EXP-20261121-NTN-FAIRNESS-AUDIT snapshot required fields      16/16
+[PASS] EXP-20261121-NTN-FAIRNESS-AUDIT algorithm_version registered  ALG-SIXARM-REPAIRED-v1.0
+[PASS] EXP-20261121-NTN-FAIRNESS-AUDIT snapshot params registered    20 parameters
+[PASS] EXP-20261121-NTN-FAIRNESS-AUDIT required params present       2 required
+[PASS] EXP-20261121-NTN-FAIRNESS-AUDIT learnable params not fixed    2 applicable learnable param(s)
+[PASS] EXP-20261121-NTN-FAIRNESS-AUDIT config_hash consistent        b8cff286ff14
+[PASS] EXP-20261121-NTN-FAIRNESS-AUDIT tuning/holdout separated      none__no parameter is tuned; the audit only observes the two arms as they are | the same 40 NTN cases as the upstream curve round (the identical observation, gate FA3)
+[PASS] EXP-20261122-NTN-PCVARIANTS snapshot present                  00_research/runs/EXP-20261122-NTN-PCVARIANTS/config_snapshot.yaml
+[PASS] EXP-20261122-NTN-PCVARIANTS snapshot required fields          16/16
+[PASS] EXP-20261122-NTN-PCVARIANTS algorithm_version registered      ALG-SIXARM-REPAIRED-v1.0
+[PASS] EXP-20261122-NTN-PCVARIANTS snapshot params registered        30 parameters
+[PASS] EXP-20261122-NTN-PCVARIANTS required params present           2 required
+[PASS] EXP-20261122-NTN-PCVARIANTS learnable params not fixed        2 applicable learnable param(s)
+[PASS] EXP-20261122-NTN-PCVARIANTS config_hash consistent            dde9e210026e
+[PASS] EXP-20261122-NTN-PCVARIANTS tuning/holdout separated          none__the arm hyper-parameters are frozen; b = 1e-4, b_rel = 1 and beta = 0 are the SOURCE ROUND's / THE PAPER's values, carried over verbatim; nothing is tuned on this channel family | the 40 NTN cases of EXP-20261112-NTN-SCENARIO; every arm sees every case; the five reused arms' rows are the parent rounds' delivered rows, copied verbatim (gate M9)
+[PASS] EXP-20261122-NTN-CFORESID snapshot present                    00_research/runs/EXP-20261122-NTN-CFORESID/config_snapshot.yaml
+[PASS] EXP-20261122-NTN-CFORESID snapshot required fields            16/16
+[PASS] EXP-20261122-NTN-CFORESID algorithm_version registered        ALG-SIXARM-REPAIRED-v1.0
+[PASS] EXP-20261122-NTN-CFORESID snapshot params registered          21 parameters
+[PASS] EXP-20261122-NTN-CFORESID required params present             2 required
+[PASS] EXP-20261122-NTN-CFORESID learnable params not fixed          2 applicable learnable param(s)
+[PASS] EXP-20261122-NTN-CFORESID config_hash consistent              6a2a716dd9ae
+[PASS] EXP-20261122-NTN-CFORESID tuning/holdout separated            none__the arm hyper-parameters are frozen and are NOT tuned on this channel | the 40 NTN cases (every arm sees every case, in every condition)
+[PASS] EXP-20261122-NTN-SECOND-FAMILY snapshot present               00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/config_snapshot.yaml
+[PASS] EXP-20261122-NTN-SECOND-FAMILY snapshot required fields       16/16
+[PASS] EXP-20261122-NTN-SECOND-FAMILY algorithm_version registered   ALG-SIXARM-REPAIRED-v1.0
+[PASS] EXP-20261122-NTN-SECOND-FAMILY snapshot params registered     48 parameters
+[PASS] EXP-20261122-NTN-SECOND-FAMILY required params present        2 required
+[PASS] EXP-20261122-NTN-SECOND-FAMILY learnable params not fixed     2 applicable learnable param(s)
+[PASS] EXP-20261122-NTN-SECOND-FAMILY config_hash consistent         d938772b2366
+[PASS] EXP-20261122-NTN-SECOND-FAMILY tuning/holdout separated       none__the arm hyper-parameters are frozen; b = 1e-4, b_rel = 1 and beta = 0 are the SOURCE ROUND's / THE PAPER's values, carried over verbatim; nothing is tuned on this channel family | the 40 NTN cases of the SECOND family; every arm sees every case; the family-1 rows are the upstream rounds' delivered rows, copied verbatim and used only for the comparison figure
+[PASS] EXP-20261122-NTN-OFFGRID snapshot present                     00_research/runs/EXP-20261122-NTN-OFFGRID/config_snapshot.yaml
+[PASS] EXP-20261122-NTN-OFFGRID snapshot required fields             16/16
+[PASS] EXP-20261122-NTN-OFFGRID algorithm_version registered         ALG-SIXARM-REPAIRED-v1.0
+[PASS] EXP-20261122-NTN-OFFGRID snapshot params registered           30 parameters
+[PASS] EXP-20261122-NTN-OFFGRID required params present              2 required
+[PASS] EXP-20261122-NTN-OFFGRID learnable params not fixed           2 applicable learnable param(s)
+[PASS] EXP-20261122-NTN-OFFGRID config_hash consistent               56cca94688a7
+[PASS] EXP-20261122-NTN-OFFGRID tuning/holdout separated             none__the arm hyper-parameters are frozen (b = 1e-4, b_rel = 1, beta = 0 are the SOURCE ROUND's / THE PAPER's values, carried over verbatim); nothing is tuned on this channel family | the 40 NTN cases of EXP-20261112-NTN-SCENARIO; every arm sees every case in both worlds; the GRID world must reproduce the upstream delivery BIT FOR BIT (gates M5 and M6)
+[PASS] seed ranges disjoint                                          20 seed intervals
+------------------------------------------------------------------------
+TOTAL: 83 checks, 83 PASS, 0 FAIL, 0 WARN
+
+=== verify_hypothesis_direction ===
+========================================================================
+verify_hypothesis_direction
+========================================================================
+[PASS] research archive loaded                                            <WORKTREE>\00_research
+[PASS] the hypothesis direction | EXP-20261120-NTN-SIX-ARM/H1             the card's sentence agrees with the declared statement
+[PASS] the hypothesis direction | EXP-20261120-NTN-SIX-ARM/H1             3 rows in scope; the gain is positive on 3; the interval crosses zero on 0
+[PASS] the hypothesis direction | EXP-20261120-NTN-SIX-ARM-CURVE/H1       the card's sentence agrees with the declared statement
+[PASS] the hypothesis direction | EXP-20261120-NTN-SIX-ARM-CURVE/H1       6 rows in scope; the gain is positive on 6; the interval crosses zero on 0; 1 rows OUTSIDE the declared scope: the gain is positive on 1, the interval crosses zero on 1; the scope note is recorded in the snapshot
+[PASS] the hypothesis direction | EXP-20261120-NTN-SIX-ARM-CURVE/H1@30dB  1 rows in scope; the gain is positive on 1; the interval crosses zero on 1; 6 rows OUTSIDE the declared scope: the gain is positive on 6, the interval crosses zero on 0; the scope note is recorded in the snapshot
+[PASS] the hypothesis direction | EXP-20261122-NTN-PCREL/H1               the card's sentence agrees with the declared statement
+[PASS] the hypothesis direction | EXP-20261122-NTN-PCREL/H1               7 rows in scope; the gain is positive on 7; the interval crosses zero on 0
+[PASS] the hypothesis direction | EXP-20261122-NTN-PCREL/H3               the card's sentence agrees with the declared statement
+[PASS] the hypothesis direction | EXP-20261122-NTN-PCREL/H3               the statement is refuted and the measurement agrees: 1 rows in scope; the gain is positive on 1; the interval crosses zero on 0; 6 rows OUTSIDE the declared scope: the gain is positive on 5, the interval crosses zero on 2; the scope note is recorded in the snapshot
+[PASS] the hypothesis direction | EXP-20261122-NTN-PCVARIANTS/H1          the card's sentence agrees with the declared statement
+[PASS] the hypothesis direction | EXP-20261122-NTN-PCVARIANTS/H1          7 rows in scope; the gain is positive on 7; the interval crosses zero on 0
+[PASS] the hypothesis direction | EXP-20261122-NTN-PCVARIANTS/H2          the card's sentence agrees with the declared statement
+[PASS] the hypothesis direction | EXP-20261122-NTN-PCVARIANTS/H2          7 rows in scope; the gain is positive on 0; the interval crosses zero on 0
+[PASS] the hypothesis direction | EXP-20261122-NTN-PCVARIANTS/H3          the card's sentence agrees with the declared statement
+[PASS] the hypothesis direction | EXP-20261122-NTN-PCVARIANTS/H3          1 rows in scope; the gain is positive on 0; the interval crosses zero on 1; 6 rows OUTSIDE the declared scope: the gain is positive on 1, the interval crosses zero on 0; the scope note is recorded in the snapshot
+[PASS] the hypothesis direction | EXP-20261122-NTN-CFORESID/H1            the card's sentence agrees with the declared statement
+[PASS] the hypothesis direction | EXP-20261122-NTN-CFORESID/H1            1 rows in scope; the gain is positive on 1; the interval crosses zero on 0; 6 rows OUTSIDE the declared scope: the gain is positive on 6, the interval crosses zero on 1; the scope note is recorded in the snapshot
+[PASS] the hypothesis direction | EXP-20261122-NTN-CFORESID/H1            the card's sentence agrees with the declared statement
+[PASS] the hypothesis direction | EXP-20261122-NTN-CFORESID/H1            1 rows in scope; the gain is positive on 1; the interval crosses zero on 0; 6 rows OUTSIDE the declared scope: the gain is positive on 6, the interval crosses zero on 2; the scope note is recorded in the snapshot
+[PASS] the hypothesis direction | EXP-20261122-NTN-CFORESID/H1            the card's sentence agrees with the declared statement
+[PASS] the hypothesis direction | EXP-20261122-NTN-CFORESID/H1            1 rows in scope; the gain is positive on 1; the interval crosses zero on 0; 6 rows OUTSIDE the declared scope: the gain is positive on 6, the interval crosses zero on 1; the scope note is recorded in the snapshot
+[PASS] the hypothesis direction | EXP-20261122-NTN-CFORESID/H1            the card's sentence agrees with the declared statement
+[PASS] the hypothesis direction | EXP-20261122-NTN-CFORESID/H1            1 rows in scope; the gain is positive on 1; the interval crosses zero on 0; 6 rows OUTSIDE the declared scope: the gain is positive on 6, the interval crosses zero on 3; the scope note is recorded in the snapshot
+[PASS] the hypothesis direction | EXP-20261122-NTN-CFORESID/H1            the card's sentence agrees with the declared statement
+[PASS] the hypothesis direction | EXP-20261122-NTN-CFORESID/H1            1 rows in scope; the gain is positive on 1; the interval crosses zero on 0; 6 rows OUTSIDE the declared scope: the gain is positive on 6, the interval crosses zero on 1; the scope note is recorded in the snapshot
+[PASS] the hypothesis direction | EXP-20261122-NTN-CFORESID/H1            the card's sentence agrees with the declared statement
+[PASS] the hypothesis direction | EXP-20261122-NTN-CFORESID/H1            1 rows in scope; the gain is positive on 1; the interval crosses zero on 0; 6 rows OUTSIDE the declared scope: the gain is positive on 6, the interval crosses zero on 0; the scope note is recorded in the snapshot
+[PASS] the hypothesis direction | EXP-20261122-NTN-CFORESID/H1            the card's sentence agrees with the declared statement
+[PASS] the hypothesis direction | EXP-20261122-NTN-CFORESID/H1            the statement is refuted and the measurement agrees: 1 rows in scope; the gain is positive on 0; the interval crosses zero on 0; 6 rows OUTSIDE the declared scope: the gain is positive on 3, the interval crosses zero on 1; the scope note is recorded in the snapshot
+[PASS] the hypothesis direction | EXP-20261122-NTN-CFORESID/H1            the card's sentence agrees with the declared statement
+[PASS] the hypothesis direction | EXP-20261122-NTN-CFORESID/H1            1 rows in scope; the gain is positive on 1; the interval crosses zero on 0; 6 rows OUTSIDE the declared scope: the gain is positive on 6, the interval crosses zero on 1; the scope note is recorded in the snapshot
+[PASS] the hypothesis direction | EXP-20261122-NTN-CFORESID/H1            the card's sentence agrees with the declared statement
+[PASS] the hypothesis direction | EXP-20261122-NTN-CFORESID/H1            1 rows in scope; the gain is positive on 1; the interval crosses zero on 0; 6 rows OUTSIDE the declared scope: the gain is positive on 6, the interval crosses zero on 1; the scope note is recorded in the snapshot
+[PASS] the hypothesis direction | EXP-20261122-NTN-SECOND-FAMILY/H1       the card's sentence agrees with the declared statement
+[PASS] the hypothesis direction | EXP-20261122-NTN-SECOND-FAMILY/H1       1 rows in scope; the gain is positive on 1; the interval crosses zero on 0; 6 rows OUTSIDE the declared scope: the gain is positive on 5, the interval crosses zero on 2; the scope note is recorded in the snapshot
+[PASS] the hypothesis direction | EXP-20261122-NTN-SECOND-FAMILY/H3       the card's sentence agrees with the declared statement
+[PASS] the hypothesis direction | EXP-20261122-NTN-SECOND-FAMILY/H3       1 rows in scope; the gain is positive on 1; the interval crosses zero on 0; 6 rows OUTSIDE the declared scope: the gain is positive on 6, the interval crosses zero on 0; the scope note is recorded in the snapshot
+[PASS] the hypothesis direction | EXP-20261122-NTN-OFFGRID/H3             the card's sentence agrees with the declared statement
+[PASS] the hypothesis direction | EXP-20261122-NTN-OFFGRID/H3             7 rows in scope; the gain is positive on 7; the interval crosses zero on 2
+[PASS] the hypothesis direction | EXP-20261122-NTN-OFFGRID/H3             the card's sentence agrees with the declared statement
+[PASS] the hypothesis direction | EXP-20261122-NTN-OFFGRID/H3             7 rows in scope; the gain is positive on 7; the interval crosses zero on 1
+[PASS] the rounds with a structured hypothesis block                      7 rounds, 21 hypotheses
+------------------------------------------------------------------------
+TOTAL: 43 checks, 43 PASS, 0 FAIL, 0 WARN
+

@@ -1,0 +1,4 @@
+﻿timestamp,duplicate_path,canonical_path,sha256,action,note
+2026-11-30 20:03:53,fw04_refreeze_check.ps1,08_tools/fw04_refreeze_check.ps1,16068a8ed9298af99fd81d267653b7934d5c57d9d648f27e8bc3823c57de6d37,REMOVED_ROOT_COPY,根目录脚本副本已在2026-11-20迁移到08_tools；本次删除根目录重复实体，历史引用走既有file junction记录
+2026-11-30 20:03:53,verify_audit_manifest.ps1,08_tools/verify_audit_manifest.ps1,6b1ab5a7bee027480e55d62e89cf1b8c38f6e73900d9d876a0f94696375ebcba,REMOVED_ROOT_COPY,根目录脚本副本已在2026-11-20迁移到08_tools；本次删除根目录重复实体，历史引用走既有file junction记录
+2026-11-30 20:03:53,verify_migration_sha.ps1,08_tools/verify_migration_sha.ps1,764939d6508ffc1f224d9fa177368ccd7a8c042c69a8306d14a833ee72e05b7c,REMOVED_ROOT_COPY,根目录脚本副本已在2026-11-20迁移到08_tools；本次删除根目录重复实体，历史引用走既有file junction记录

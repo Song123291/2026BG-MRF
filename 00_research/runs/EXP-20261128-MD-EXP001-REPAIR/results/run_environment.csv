@@ -1,0 +1,9 @@
+item,value
+matlab_version,23.2.0.2365128 (R2023b)
+requested_maxNumCompThreads,1
+previous_maxNumCompThreads,1
+actual_maxNumCompThreads,1
+computer,win64
+num_cores_detected,14
+single_core_verified,1
+repair_round,EXP-20261128-MD-EXP001-REPAIR

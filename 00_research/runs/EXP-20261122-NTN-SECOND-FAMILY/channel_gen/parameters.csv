@@ -1,0 +1,64 @@
+item,value,unit,identity_class,source
+deployment_reference,D3,-,standard_reference,"TR 38.811 V15.4.0 Sec.5.1 Table 5.1-1 (p24): Non-GEO down to 600 km, approx 2 GHz, outdoor terminal."
+carrier_frequency_hz,2000000000,Hz,standard_reference,"TR 38.811 V15.4.0 Sec.5.1 Table 5.1-1 (p24) states 'approx 2 GHz'; 2e9 Hz is the reference value used by the standard's own 2 GHz case (Sec.5.3.4.3.1, p36) and by Table A-1 (p107)."
+satellite_altitude_m,600000,m,standard_reference,TR 38.811 V15.4.0 Sec.5.1 Table 5.1-1 (p24) D3 reference point (600 km).
+satellite_orbit_speed_mps,7562.2,m/s,standard_reference,"TR 38.811 V15.4.0 Sec.5.3.4.3 (p35): 'At 600 km : V = 7.5622 km.s-1'. Orbital speed, NOT ground-projected speed."
+earth_radius_m,6371000,m,standard_reference,TR 38.811 V15.4.0 Annex B (p111) and Sec.6.4: 'The Earth is approximated as a true sphere with radius of 6371 km'.
+speed_of_light_mps,299792458,m/s,formula_derived,SI exact definition of the metre (c = 299792458 m/s).
+elevation_deg,30,deg,standard_reference,TR 38.811 V15.4.0 Sec.6.7.2 Table 6.7.2-4a (p71): the 30 deg reference elevation column of the URBAN Scenario (NLOS) at S band. (The family-1 round used the Dense Urban NLOS table 6.7.2-2a at its 50 deg column.)
+slant_range_m,1075088.01693,m,formula_derived,"TR 38.811 V15.4.0 Sec.6.6.2 eq (6.6-3) (p48): d = sqrt(R_E^2*sin(alpha)^2 + h_0^2 + 2*h_0*R_E) - R_E*sin(alpha), R_E = earth radius."
+absolute_propagation_delay_s,0.00358610761625,s,formula_derived,the slant range divided by c; not the cyclic prefix's job
+free_space_path_loss_db,159.099480337,dB,formula_derived,"TR 38.811 V15.4.0 Sec.6.6.2 eq (6.6-2) (p48): FSPL(d,fc) = 32.45 + 20*log10(fc[GHz]) + 20*log10(d[m])."
+ue_speed_main_kmh,300,km/h,system_design,Research design point selected by the researcher (this round). NOT a standard requirement; TR 38.811 Sec.5.2 (p24) only lists evaluation envelopes up to 500 km/h (high speed trains) and 1000 km/h (aircraft).
+ue_speed_sensitivity_kmh,[120 500],km/h,system_design,Research sensitivity points. 500 km/h is the upper evaluation speed listed in TR 38.811 Sec.5.2 (p24) for high-speed trains; 120 km/h is a lower research point.
+ue_velocity_azimuth_deg,0,deg,research_assumption,Declared research convention: the UE velocity is horizontal and points along azimuth 0 deg of the receiver's local ENU frame (due north). Declared BEFORE any result; never adjusted to make a figure look better.
+receiver_frame,"ENU (x east, y north, z up)",-,research_assumption,"Local east-north-up frame at the UE: x = East, y = North, z = Up. Azimuth measured clockwise from North; zenith angle measured from Up."
+profile,NTN-CDL-B,-,standard_reference,TR 38.811 V15.4.0 Sec.6.9.1 Table 6.9.1-2 (p89). NLOS profile; 4 clusters.
+n_clusters,4,-,standard_reference,TR 38.811 V15.4.0 Sec.6.9.1 Table 6.9.1-2 (p89)
+rays_per_cluster,20,-,standard_reference,TR 38.811 V15.4.0 Sec.6.7.2 (p65) scenario table lists 20 rays per cluster for the link-level models; CDL ray generation follows the TR 38.901 Sec.7.8 procedure.
+c_ASA_deg,15,deg,standard_reference,TR 38.811 V15.4.0 Table 6.9.1-2 (p89)
+c_ZSA_deg,7,deg,standard_reference,TR 38.811 V15.4.0 Table 6.9.1-2 (p89)
+c_ASD_deg,0,deg,standard_reference,TR 38.811 V15.4.0 Table 6.9.1-2 (p89)
+c_ZSD_deg,0,deg,standard_reference,TR 38.811 V15.4.0 Table 6.9.1-2 (p89)
+XPR_db,10,dB,standard_reference,TR 38.811 V15.4.0 Table 6.9.1-2 (p89)
+ds_target_s,1.77827941004e-08,s,formula_derived,"TR 38.811 V15.4.0 Sec.6.7.2 Table 6.7.2-4a (p71): the log-median DS of the Urban NLOS scenario at S band, 30 deg elevation; the NTN-CDL-B profile is scaled to it (Sec.6.9.1 + TR 38.901 Sec.7.7.3)."
+asa_target_deg,3.31131121483,deg,formula_derived,"TR 38.811 V15.4.0 Sec.6.7.2 Table 6.7.2-4a (p71): log-mean of the azimuth angular spread, Urban NLOS at S band, 30 deg. VERIFIED by rasterised page image."
+zsa_target_deg,10.7151930524,deg,formula_derived,"TR 38.811 V15.4.0 Sec.6.7.2 Table 6.7.2-4a (p71): log-mean of the zenith angular spread, Urban NLOS at S band, 30 deg. VERIFIED by rasterised page image."
+ds_percentile_10_s,1.49106537381e-09,s,formula_derived,"10 % conditional quantile of the Sec.6.7.2 log-normal DS distribution, used ONLY as a controlled-variable sensitivity point."
+ds_percentile_90_s,2.12081758166e-07,s,formula_derived,"90 % conditional quantile of the Sec.6.7.2 log-normal DS distribution, used ONLY as a controlled-variable sensitivity point."
+ds_log_mean,-7.75,log10(s),standard_reference,TR 38.811 V15.4.0 Table 6.7.2-2a (p64)
+ds_log_std,0.84,log10(s),standard_reference,TR 38.811 V15.4.0 Table 6.7.2-2a (p64)
+common_satellite_doppler_hz,39930.1191289,Hz,formula_derived,"TR 38.811 V15.4.0 Sec.5.3.4.3 (p34-35) satellite-motion Doppler for the registered reference geometry (R, h, V, elevation). The elevation is 30 deg in this round (the family-1 round used 50 deg): the closed form gives 39930.119129 Hz instead of 29637.220476 Hz."
+common_doppler_sign_convention,approaching = positive,-,research_assumption,"Declared: the satellite is APPROACHING the UE over the registered reference passage, so the received carrier is UP-shifted and the common Doppler applied at the transmitter is +f_sat. The receding case is the exact sign mirror (-f_sat). The receiver compensates with -f_sat in the IDEAL_CFO condition."
+local_doppler_bound_300kmh_hz,555.940158664,Hz,formula_derived,fc*v/c with v = 300 km/h
+local_doppler_bound_500kmh_hz,926.566931106,Hz,formula_derived,fc*v/c with v = 500 km/h
+waveform,"OTFS reduced CP, rectangular pulse",-,system_design,Research waveform; not claimed to be a standardised NR air interface.
+M_subcarriers,1024,-,system_design,system design
+N_doppler_bins,128,-,system_design,system design
+df_hz,15000,Hz,system_design,system design
+bandwidth_fs_hz,15360000,Hz,formula_derived,M*df
+delay_resolution_s,6.51041666667e-08,s,formula_derived,1/(M*df)
+doppler_resolution_hz,117.1875,Hz,formula_derived,df/N
+useful_samples,131072,-,formula_derived,M*N
+useful_segment_s,0.00853333333333,s,formula_derived,N/df
+cp_samples,64,-,system_design,Initial reduced-CP length per serialised frame; verified against the maximum excess delay and the fractional-delay filter group delay in protocol/ACCEPTANCE.md.
+oversampling,1,-,system_design,"No oversampling, no band-edge guard band: the internal sample rate equals M*df and the occupied band equals the full Nyquist band. Changing this would change the physical DD resolution definition and is therefore out of scope for this round."
+frac_delay_filter_taps,49,-,system_design,F chosen so that the composite channel length (F-1) plus the maximum excess delay fits inside the 64-sample CP; the filter-length convergence study is a pre-formal probe.
+frac_delay_window,kaiser beta = 8,-,system_design,Kaiser-windowed sinc fractional-delay FIR; beta chosen by the pre-formal convergence probe.
+polarisation_model,"circular Tx, vertical linear Rx, single stream",-,research_assumption,"the declared single-stream reduction: circular Tx, vertical linear Rx (TR 38.811 Table 4.4-1 NOTE 2 and the S-band handheld row)"
+antenna_model,UE 0 dBi omnidirectional single element,-,standard_reference,TR 38.811 V15.4.0 Table 4.4-1 (p20): the S-band handheld antenna gain is 0 dBi; no hidden toolbox antenna pattern is used
+n_main_cases,16,-,system_design,system design
+n_speed_cases,12,-,system_design,system design
+n_ds_cases,12,-,system_design,system design
+n_total_cases,40,-,system_design,system design
+n_short_records,512,-,system_design,system design
+residual_cfo_multiples_dnu,[-0.1 -0.05 0 0.05 0.1],-,system_design,"Engineered sensitivity points, not a measured synchroniser error distribution."
+ue_antenna_gain_dbi,0,dBi,standard_reference,"TR 38.811 V15.4.0 Table 4.4-1 (p23) Handheld/IoT (3GPP class 3), S band: 'Tx and Rx: 0 dBi'."
+ue_noise_figure_db,9,dB,standard_reference,"TR 38.811 V15.4.0 Table 4.4-1 (p23) Handheld/IoT, S band: 'Noise figure 9 dB'."
+ue_gt_dbi_per_k,-33.623979979,dB/K,formula_derived,"TR 38.811 V15.4.0 Table 4.4-1 NOTE 1 (p23): G/T = Ga - NF - 10*LOG(To + (Ta-To)/(100*1.1^(NF/10))); with Ta = To = 290 K this reduces to Ga - NF - 10log10(T0) = -33.62 dB/K. NOTE 2 adds the 3 dB polarisation mismatch as a LOSS, giving the table's -36.6 dB/K."
+ue_gt_with_polarisation_mismatch_dbi_per_k,-36.623979979,dB/K,formula_derived,"TR 38.811 V15.4.0 Table 4.4-1 NOTE 1 (p23): G/T = Ga - NF - 10*LOG(To + (Ta-To)/(100*1.1^(NF/10))); with Ta = To = 290 K this reduces to Ga - NF - 10log10(T0) = -33.62 dB/K. NOTE 2 adds the 3 dB polarisation mismatch as a LOSS, giving the table's -36.6 dB/K."
+clutter_loss_db,29,dB,standard_reference,"TR 38.811 V15.4.0 Sec.6.6.2 Table 6.6.2-2 (p50), URBAN scenario, S band, NLOS, 30 deg: CL = 29.0 dB. (The family-1 round used Table 6.6.2-1, dense urban, S band, NLOS, 50 deg: CL = 26.8 dB.)"
+shadow_fading_db,6,dB,standard_reference,"TR 38.811 V15.4.0 Sec.6.6.2 Table 6.6.2-2 (p50), URBAN scenario, S band, NLOS, 30 deg: sigma_SF = 6 dB (a distribution parameter, not a margin)."
+satellite_eirp_reference_dbw_per_mhz,36,dBW/MHz,standard_reference,"TR 38.811 V15.4.0 Annex A Table A-1 (p107) 'Satellite EIRP 36 dBW/MHz' - the standard's own large-scale-calibration reference at 2 GHz. It belongs to a different scenario (1500 km NGSO, 5 MHz); it is used here only as a REFERENCE POINT, and the required EIRP is delivered as a parametric table."
+n0_dbm_per_hz,-174,dBm/Hz,external_reference,ITU-R thermal noise reference at T0 = 290 K (kT = -173.975 dBm/Hz). NOT a TR 38.811 value; declared as an external reference.
+target_cn_db,10,dB,research_assumption,Engineering target used to parameterise the required EIRP table. Not a standard requirement and not a measured operating point.

@@ -1,0 +1,18 @@
+registry_entry,kind,range_start,range_end,n_overlap,overlaps_this_round,note
+PHYS_FEAS_CHANNEL,consumed,425012001,425013600,0,no,no overlap
+PHYS_FEAS_BUDGET,consumed,425022001,425026000,0,no,no overlap
+CLUSTER_NEXT_ROUND,consumed,322012001,322012001,0,no,no overlap
+CLUSTER_NEXT_ROUND,consumed,322019001,322019001,0,no,no overlap
+CLUSTER_NEXT_ROUND,consumed,322029001,322029001,0,no,no overlap
+GUARD_CHANNEL,consumed,993001,993300,0,no,no overlap
+GUARD_DISABLED,consumed,1022001,1022300,0,no,no overlap
+GUARD_NOISE,consumed,4290000000,4290000000,0,no,no overlap
+GUARD_BOOTSTRAP,consumed,982001,982001,0,no,no overlap
+RESERVED_DEV_CHANNEL,reserved,345012001,345012060,0,no,no overlap
+RESERVED_SMOKE_CHANNEL,reserved,345019001,345019002,0,no,no overlap
+RESERVED_BOOTSTRAP,reserved,345029001,345029001,0,no,no overlap
+RESERVED_DEV_NOISE,reserved,4140120000,4140120000,0,no,no overlap
+RESERVED_SMOKE_NOISE,reserved,4140190000,4140190000,0,no,no overlap
+FAMILY2_MAIN,this_round,612022001,612022016,0,no,this round's own range
+FAMILY2_SHORT,this_round,612023001,612023512,0,no,this round's own range
+FAMILY2_NOISE,this_round,612024001,612024004,0,no,this round's own range

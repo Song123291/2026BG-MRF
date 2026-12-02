@@ -1,0 +1,7 @@
+figure,what it shows,note,requirement,verdict
+F1_compensation.png,model error vs the compensation operator,"median over the PRIMARY group, channel domain",finite,PASS
+F2_obs_length.png,model error vs the observed fraction,"median over the OBS_SWEEP group, O0, channel domain",finite,PASS
+F3_bandwidth.png,model error vs the bandwidth,"median over the BW_SWEEP group, O0, channel domain",finite,PASS
+F4_paired_gain.png,the per-case paired gain of the two compensations,"A@O2 and A@O1 against A@O0, the PRIMARY group, channel domain",finite,PASS
+F5_squint.png,the measured Doppler squint,the measured slope is +1.9957e-05 vs the analytic +1.9965e-05,finite,PASS
+F6_noise.png,the O2 resampling effect on the noise power,"the NOISE group, signal domain",finite,PASS

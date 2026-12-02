@@ -88,4 +88,8 @@
 - 提升到 `VERIFIED` 必须具备七件套证据，缺一不可。
 
 <!-- new-experiments -->
+| `EXP-20261128-MD-EXP001-REPAIR` | MD-EXP-001 的 P1 整改收口：按原判据重判旧轮 + 修复实现 + 单核正式执行 | **EXECUTED** | `ALG-MD-EXP001-REPAIR-v1.0` | CONFIRM | （原判据 33 项中 31 项通过；E3-G1 与 E4-G2 与内存资源门如实记 FAIL） | [card](runs/EXP-20261128-MD-EXP001-REPAIR/card.md) |
+
+| `EXP-20261126-NTN-MRF-ATTRIB` | BG+MRF 在 NTN 上的增益归因：邻接耦合 / 边际先验 / 推断引擎的三因子可加分解 | PLANNED | `ALG-SIXARM-REPAIRED-v1.0` | CONFIRM | 把 NTN 六臂头条 +7.05 dB 分解为邻接耦合、边际先验与推断引擎三条可加路径，并在分数真值世界上给出「结构先验何时有净贡献」的规则 |
+| `EXP-20261125-NTN-DELAY-DRIFT` | 帧内时延漂移的模型验证与影响量化（NTN-CDL-B 族，Urban NLOS @30°） | **VERIFIED** | `ALG-NTN-CDL-B-CHANNEL-v1.0` | CONFIRM | CLM-NTN-013, CLM-NTN-014, CLM-NTN-015 | [card](runs/EXP-20261125-NTN-DELAY-DRIFT/card.md) |
 | `EXP-20261120-NTN-SIX-ARM` | NTN 真实场景信道上的六臂先验比较（已补偿观测口径） | PLANNED | `ALG-SIXARM-REPAIRED-v1.0` | CONFIRM | 在真实场景 NTN-CDL-B 信道上（观测口径已锁定为已补偿），比较六种先验驱动的稀疏信道估计器，判定既有六臂排序在真实场景信道上是否成立 |

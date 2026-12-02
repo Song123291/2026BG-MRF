@@ -1,0 +1,212 @@
+{
+  "_comment": "Single source of truth for round EXP-20261125-NTN-DELAY-DRIFT (frame-internal delay drift: model validation and impact quantification). The upstream NTN channel configuration is READ-ONLY and is pinned by SHA-256 in protocol/UPSTREAM_CONFIG.json; this file holds only the round-specific design, model conventions and tolerances.",
+  "round": {
+    "id": "EXP-20261125-NTN-DELAY-DRIFT",
+    "created": "2026-11-25",
+    "title": "Frame-internal delay drift: model validation and impact quantification (NTN-CDL-B family, Urban NLOS @ 30 deg)",
+    "scope_in": "model contract; time-varying fractional-delay propagation; independent verification; controlled impact experiment (single path then small-scale multi-path paired); three compensation operators; frozen formal diagnostic; figures; Chinese report; archive update",
+    "scope_out": "joint estimator for an unknown drift rate; six-arm / nine-arm performance rerun; DD-grid DSE correction; off-grid / residual-CFO joint mismatch (that is OI-012, a different card)",
+    "baseline": "ALG-NTN-CDL-B-CHANNEL-v1.0",
+    "baseline_upstream_run": "EXP-20261122-NTN-SECOND-FAMILY/channel_gen",
+    "matlab": "<MATLAB>/bin/matlab.exe",
+    "matlab_version": "23.2.0.2365128 (R2023b)",
+    "max_num_comp_threads": 6,
+    "max_num_comp_threads_note": "The upstream NTN rounds' observation hashes are reproducible ONLY at maxNumCompThreads = 6 (this machine's default). Any change to this value invalidates this round's identity."
+  },
+  "upstream": {
+    "config_file": "protocol/UPSTREAM_CONFIG.json",
+    "config_sha256": "aadcbed663ce6050a6df6e334c48a34c46f383502ee642f668fa00358e5e4074",
+    "src_dir": "<WORKTREE>/00_research/runs/EXP-20261122-NTN-SECOND-FAMILY/channel_gen/src",
+    "usage": "READ-ONLY. Used for (a) the path list (profile, rays, scaling, per-ray Doppler) so that this round operates on the SAME frozen channel configuration, and (b) the zero-drift compatibility comparison. The upstream files are NOT copied into src/ and are NOT part of this round's identity; their SHA-256 values are recorded in protocol/FROZEN_SHA256.csv as upstream inputs.",
+    "files_used": [
+      "ns_profile_cdl_b.m",
+      "ns_cdl_rays.m",
+      "ns_scale_profile.m",
+      "ns_gen_paths.m",
+      "ns_doppler.m",
+      "ns_frac_delay.m",
+      "ns_propagate.m",
+      "ns_otfs_mod.m",
+      "ns_otfs_demod.m",
+      "ns_apply_cfo.m",
+      "ns_config.m"
+    ]
+  },
+  "model": {
+    "sign_convention": "nu = -fc * tau_dot  (nu > 0 = up-shift = approaching; tau_dot < 0 = range shrinking)",
+    "sign_convention_sources": [
+      "this round's MODEL_CONTRACT_ZH.md Sec.1.3",
+      "arXiv:2302.06156 eq. (4)-(5) and arXiv:2310.07200 eq. (5)-(6): tau_i(t) = tau_i - (v_i/c) t with nu_i = (v_i/c) fc, i.e. nu_i = -fc * tau'_i (INDEPENDENTLY IDENTICAL)",
+      "this round's upstream cross-check: -fc * tau_dot_c = 39930.119128893 Hz == upstream f_sat (delta 0.000e+00)"
+    ],
+    "reference_time": "frame_start",
+    "reference_time_note": "t0 = 0 at absolute sample n = 0 (the first CP sample), so that the phase reference is literally the upstream's absolute sample index. The frame-centred reference is registered as a controlled-variable sensitivity (the REFTIME group).",
+    "modes": {
+      "PHYSICAL": "envelope and carrier phase both derived from the same delay trajectory tau_p(t); this is the ORACLE TRUTH (model C)",
+      "STATIC": "envelope frozen at the reference time tau_p(0); carrier phase keeps the full per-path Doppler; this is model A",
+      "ABLATE_NO_ENVELOPE": "FAULT INJECTION: envelope does not drift, carrier phase does. Mimics the upstream production model. Negative control only.",
+      "ABLATE_SIGN_FLIP": "FAULT INJECTION: tau_dot -> -tau_dot. Negative control only.",
+      "ABLATE_DOUBLE_DOPPLER": "FAULT INJECTION: drifting envelope PLUS a second, same-origin Doppler phase. Negative control only; forbidden in every other mode."
+    },
+    "tau_dot_common_source": "geometry: tau_dot_c = -(V/c)*(R_E/(R_E+h))*cos(alpha), obtained by inverting the TR 38.811 Sec.5.3.4.3 common-Doppler closed form through nu = -fc*tau_dot",
+    "tau_dot_per_ray_source": "derived from the upstream per-ray Doppler: tau_dot_p_dif = -nu_p_dif/fc (the upstream ns_doppler is exactly (fc/c)(u.v), i.e. the far-field first-order delay rate of receiver motion)",
+    "tau_dot_absolute_delay_note": "The absolute propagation delay tau_abs = R/c is NOT simulated (the receiver timing reference absorbs it, exactly as in the upstream round). Only its RATE tau_dot_c enters. See MODEL_CONTRACT_ZH.md Sec.2.1.",
+    "carrier_conventions": {
+      "PHYSICAL": "the constant carrier factor exp(-j2*pi*fc*tau_p(0)) and the ramp exp(+j2*pi*nu_tot_p*t): the baseband form of y_p(t) = g_p x(t-tau_p(t)) exp(-j2 pi fc tau_p(t))",
+      "UPSTREAM": "the constant factor 1 and the ramp uses the per-ray Doppler ONLY: the common Doppler is expected to be ALREADY in x (the upstream applies it at the transmitter, where the phase is referenced to the TRANSMISSION index). Used only for the zero-drift compatibility check."
+    }
+  },
+  "interp": {
+    "frac_delay_filter_taps": 49,
+    "frac_delay_beta": 8,
+    "frac_delay_window": "kaiser",
+    "calibrate_eps": false,
+    "calibrate_eps_note": "The upstream ns_frac_delay runs a Newton calibration of eps against the measured DC group delay. THIS round's propagator does NOT calibrate: with a time-varying fractional offset a per-sample calibration would cost O(F) group-delay evaluations per sample. The upstream's own measured calibration residual (max over the whole eps range: 1.0296e-03 samples, see results/analytic_checks.csv A7) is therefore the difference to be attributed in the zero-drift compatibility report, separately from physical correctness.",
+    "kernel_family_note": "Same kernel family as the upstream (Kaiser-windowed sinc, same F and beta) so that the static model is directly comparable with ns_propagate; the ONLY difference in the dynamic model is that the fractional offset varies with the sample index."
+  },
+  "design": {
+    "primary": {
+      "M": 1024,
+      "N": 128,
+      "df_hz": 15000,
+      "obs_fraction": 1.0,
+      "noise_snr_db": null,
+      "stress": false,
+      "note": "The current physical configuration, unchanged. The primary point is NOISE-FREE so that model error is isolated from noise."
+    },
+    "obs_fraction_sweep": [
+      0.125,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "obs_fraction_note": "The receiver observes the FIRST obs_fraction of the useful frame. The frame structure (M, N, df) is unchanged, so the delay and Doppler grid resolutions are NOT coupled to this sweep.",
+    "bandwidth_sweep_M": [
+      128,
+      256,
+      512,
+      1024
+    ],
+    "bandwidth_note": "Bandwidth is swept through M (B = M*df). M is also the delay-grid length; the physical excess delays are unchanged and their sample counts follow M, so the drift measured in CELLS changes with the bandwidth.",
+    "stress_bandwidth_M": [
+      2048
+    ],
+    "stress_note": "M = 2048 exceeds the current physical configuration (B = 30.72 MHz). Results at this point are labelled stress = true and must NOT replace the primary design point.",
+    "reference_time_sweep": [
+      "frame_start",
+      "frame_centre"
+    ],
+    "drift_sign_sweep": [
+      -1,
+      1
+    ],
+    "drift_sign_note": "The primary sign is the upstream convention (satellite approaching => tau_dot_c < 0). The opposite sign is a controlled-variable check that the measurement is sign-sensitive.",
+    "compensation_operators": [
+      "O0",
+      "O1",
+      "O2"
+    ],
+    "models": [
+      "A",
+      "B_train",
+      "B_oracle",
+      "C"
+    ],
+    "models_note": "A = static delay frozen at the reference time; B_train = A refit on a TRAINING window (the honest receiver); B_oracle = A refit on the WHOLE observation (the best case for the static family, registered for the PRIMARY group only); C = dynamic oracle. The truth for every comparison is C under the same compensation operator.",
+    "case_groups": [
+      "PRIMARY",
+      "OBS_SWEEP",
+      "BW_SWEEP",
+      "SIGN_SWEEP",
+      "REFTIME",
+      "NOISE",
+      "DS_SWEEP",
+      "DEV"
+    ],
+    "case_groups_note": "The DEV group uses the UPSTREAM round's own channels and is for the development probes and the tolerance determination ONLY; it is NOT part of the confirmation."
+  },
+  "fit_static": {
+    "parameters": [
+      "delta_c_samples",
+      "delta_nu_hz",
+      "common_gain"
+    ],
+    "delta_c_samples_range": [
+      -4.0,
+      4.0
+    ],
+    "delta_c_samples_coarse_step": 0.5,
+    "delta_c_samples_fine_step": 0.0625,
+    "refine_dc_span": 0.5,
+    "delta_nu_hz_range": [
+      -40.0,
+      40.0
+    ],
+    "delta_nu_hz_coarse_step": 5.0,
+    "delta_nu_hz_fine_step": 0.625,
+    "refine_dnu_span": 5.0,
+    "train_fraction": 0.25,
+    "train_fraction_note": "The TRAINING window of model B_train is the first 25 % of the observation; the model is then evaluated on the WHOLE observation, i.e. on samples it was not fitted on.",
+    "objective": "normalised waveform error || g_c*P - T || / || T ||, with P the compensated prediction and T the compensated truth",
+    "information_used": "model B_train uses the first 25 % of the observation; model B_oracle uses the WHOLE observation it is evaluated on and is therefore the best case for the static family, so its residual is the SMALLEST error the static family reaches ON THE SEARCHED GRID; it is NOT a rigorous lower bound on the unavoidable static error, because a static model outside the grid could do better.",
+    "solver": "for each delta_c on the grid the static model is propagated ONCE and the delta_nu sweep is then cheap (a common Doppler offset is a pure phase ramp on the output); the refinement pass repeats the sweep around the best point",
+    "max_sweeps": 2,
+    "convergence_tol": 1e-12,
+    "not_a_claim": "This is a low-dimensional grid plus refinement solution. It is NOT a global optimum over all static models and must NOT be reported as one.",
+    "registered_limitation": "B does NOT refit per-cluster or per-path delays: TR 38.901 CDL has NO intra-cluster delay spread, so the per-path delay refit space is degenerate within a cluster. The independent bound on the per-path effect is the differential drift eta (0.0364 delay cells), reported separately."
+  },
+  "metrics": {
+    "primary": [
+      "rel_err_waveform_full",
+      "rel_err_waveform_guard",
+      "rel_err_operator_impulse"
+    ],
+    "secondary": [
+      "delta_tau_in_frame_s",
+      "eta_delay_cells",
+      "eta_doppler_cells_squint",
+      "doppler_squint_hz",
+      "wall_s",
+      "noise_power_ratio"
+    ],
+    "rel_err_waveform_full": "|| yhat - y ||_2 / || y ||_2 over the whole observation window",
+    "rel_err_waveform_guard": "the same over the window with the first and last guard_samples removed, so that CP / truncation / filter-transient boundary effects cannot masquerade as a drift effect",
+    "rel_err_operator_impulse": "the relative error of the effective channel operator, measured on the INDEPENDENT impulse probe (the delay-axis pilot), not on the observation itself",
+    "eta_definition": "eta = |tau_dot| * T_obs / dtau  (delay grid cells). By the identity B*tau_dot/dnu = T_obs*tau_dot/dtau this is ALSO the number of Doppler cells of squint across the band.",
+    "guard_samples": 256
+  },
+  "seeds": {
+    "dev_channel_base": 612022001,
+    "dev_channel_count": 6,
+    "dev_note": "DEV ONLY: the upstream round's own main-case seeds 612022001..612022006. Read-only reuse, used to develop the probes and the tolerances. NOT part of the confirmation.",
+    "confirm_channel_base": 613025001,
+    "confirm_channel_count": 12,
+    "confirm_noise_base": 613026001,
+    "confirm_note": "INDEPENDENT CONFIRMATION: fresh prefixes, disjoint from every registered consumed range (see protocol/SEEDS.csv and results/seed_registry_check.csv).",
+    "pilot_base": 613027001,
+    "waveform_seed_offset": 90001,
+    "waveform_seed_offset_note": "The OTFS training grid of a case uses seed + 90001, and the noise uses seed + confirm_noise_base, so that the channel, the waveform and the noise are three INDEPENDENT random streams."
+  },
+  "tolerances": {
+    "_status": "The analytic tolerances are FINAL (they are numerical properties of the interpolation, measured by the analytic suite). Any remaining tolerance is filled by the development probes and then frozen in config_snapshot.yaml before the formal diagnostic runs. A tolerance may NOT be chosen from a hoped-for performance conclusion.",
+    "analytic_single_tone_rel": 1e-10,
+    "analytic_drift_frequency_rel": 1e-08,
+    "analytic_squint_slope_rel": 0.001,
+    "zero_drift_compat_rel": 1e-12,
+    "zero_drift_phys_rel": 0.005,
+    "multipath_superposition_rel": 1e-12,
+    "scorer_separation_min": 0.05,
+    "fault_must_be_detected": true,
+    "drift_presence_rel": 0.0001,
+    "drift_presence_rel_note": "The measured non-ideality of the Kaiser-sinc kernel's phase response: the checker's analytic reference is exact only for an ideal bandlimited kernel, so the tolerance is the kernel's own phase bias, NOT a performance target. Measured: 2.36e-05 relative on the DRIFT_PRESENT checker. The fault that the checker must catch sits at 1.0 relative, i.e. 4e4 times the tolerance.",
+    "drift_sign_rel": 0.0001,
+    "drift_sign_rel_note": "The same kernel phase bias, for the sign-sweep magnitude check."
+  },
+  "identity_groups": {
+    "EST": "the numerical core: changing it invalidates every per-case result",
+    "STAT": "aggregation and statistics: per-case results stay valid",
+    "XCHK": "the independent recomputation and the acceptance code: per-case results stay valid, the verdict is invalidated",
+    "PRES": "figures and presentation: per-case results stay valid",
+    "ORCH": "orchestration and entry points: per-case results stay valid"
+  }
+}

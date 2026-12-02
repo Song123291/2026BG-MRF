@@ -94,7 +94,6 @@ C.ntn.fs_Hz = C.ntn.M * C.ntn.df_Hz;              % 15.36 MHz
 C.ntn.dnu_Hz = C.ntn.df_Hz / C.ntn.N;             % 117.1875 Hz
 C.ntn.dtau_s = 1 / C.ntn.fs_Hz;                   % 65.1041667 ns
 C.ntn.T_budget = 30;
-C.ntn.P = 588;                                    % CARD: the pilot count
 C.ntn.fc_Hz = 2e9;
 C.ntn.c_light = 299792458;
 C.ntn.v_ue_kmh = 500;                             % TR 38.811 Sec.5.2 envelope
@@ -116,6 +115,17 @@ C.ntn.k_min = -ceil((C.ntn.fc_Hz*(C.ntn.v_ue_kmh/3.6)/C.ntn.c_light)/C.ntn.dnu_H
 C.ntn.k_max =  ceil((C.ntn.fc_Hz*(C.ntn.v_ue_kmh/3.6)/C.ntn.c_light)/C.ntn.dnu_Hz);
 C.ntn.l_min = 0;
 C.ntn.l_max = ceil((max(C.ntn.ds_design_points_s)*C.ntn.profile_max_norm_delay)/C.ntn.dtau_s);
+% THE CANDIDATE-CELL COUNT AND THE MEASUREMENT COUNT ARE **DERIVED** HERE.
+% THEY WERE HARDCODED (Q = 340, P = 588) AND THE P WAS THE **SOURCE
+% ROUND's VALUE**, WHICH BELONGS TO THE TDL-C SCENE (Q = 840): THE NTN
+% SCENE'S MEASUREMENT COUNT IS round(0.7*Q) = 238 (THE SAME COMPRESSION
+% RATIO). THE MISMATCH ALSO **NARROWED THE D2a NOISE BAND BY 36 %**
+% (4/sqrt(n*P) WITH P = 588 INSTEAD OF 238) => THE AGGREGATE NOISE CHECK
+% WAS JUDGED AGAINST THE WRONG BAND. DERIVING IT HERE MEANS IT CANNOT
+% DRIFT AGAIN.
+C.ntn.p_ratio = 0.7;                                % THE SOURCE ROUND's RATIO
+C.ntn.Q = (C.ntn.k_max - C.ntn.k_min + 1) * (C.ntn.l_max - C.ntn.l_min + 1);
+C.ntn.P = round(C.ntn.p_ratio * C.ntn.Q);
 
 % ---- the SIX ARMS (IDENTITY: ALG-SIXARM-REPAIRED-v1.0) ----------------
 C.arm_names = {'BG+MRF','BG','HB-VBI','E-SBL','PC-SBL','GMD-GAMP-SBL'};

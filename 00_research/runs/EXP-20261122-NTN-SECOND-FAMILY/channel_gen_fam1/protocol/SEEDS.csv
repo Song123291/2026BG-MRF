@@ -1,0 +1,18 @@
+registry_entry,kind,range_start,range_end,count,source,intends_this_round,note
+PHYS_FEAS_CHANNEL,consumed,425012001,425013600,1600,experiments/CHANNEL_PHYS_FEASIBILITY_20261013/pf_driver.m:26,no,physical-feasibility channel seeds
+PHYS_FEAS_BUDGET,consumed,425022001,425026000,4000,UPD report seed table,no,physical-feasibility budget batch
+CLUSTER_NEXT_ROUND,consumed,322012001,322012001,1,experiments/CHANNEL_CLUSTER_20261012/NEXT_ROUND_PLAN_AND_INSTRUCTIONS_ZH.md:66-70,no,cluster planning
+CLUSTER_NEXT_ROUND,consumed,322019001,322019001,1,experiments/CHANNEL_CLUSTER_20261012/NEXT_ROUND_PLAN_AND_INSTRUCTIONS_ZH.md:66-70,no,cluster planning
+CLUSTER_NEXT_ROUND,consumed,322029001,322029001,1,experiments/CHANNEL_CLUSTER_20261012/NEXT_ROUND_PLAN_AND_INSTRUCTIONS_ZH.md:66-70,no,cluster planning
+GUARD_CHANNEL,consumed,993001,993300,300,current_program_r2/guards/r2_replay_guard.m:11,no,replay guard blacklist
+GUARD_DISABLED,consumed,1022001,1022300,300,current_program_r2/guards/r2_replay_guard.m:16,no,disabled-segment blacklist
+GUARD_NOISE,consumed,4290000000,4290000000,1,current_program_r2/guards/r2_replay_guard.m,no,replay guard noise base
+GUARD_BOOTSTRAP,consumed,982001,982001,1,current_program_r2/guards/r2_replay_guard.m,no,guard bootstrap
+RESERVED_DEV_CHANNEL,reserved,345012001,345012060,60,project seed registry (reserved, unconsumed),no,reserved for an OTFS dev channel
+RESERVED_SMOKE_CHANNEL,reserved,345019001,345019002,2,project seed registry (reserved, unconsumed),no,reserved for a smoke channel
+RESERVED_BOOTSTRAP,reserved,345029001,345029001,1,project seed registry (reserved, unconsumed),no,reserved bootstrap
+RESERVED_DEV_NOISE,reserved,4140120000,4140120000,1,project seed registry (reserved, unconsumed),no,reserved dev noise base
+RESERVED_SMOKE_NOISE,reserved,4140190000,4140190000,1,project seed registry (reserved, unconsumed),no,reserved smoke noise base
+THIS_ROUND_MAIN,this_round,612012001,612012016,16,this round: 16 main physical conditions,this,main seeds; seeds 1-6 are reused by the speed and DS sensitivity cases
+THIS_ROUND_SHORT,this_round,612013001,612013512,512,this round: 512 short records for the PDP and power statistics,this,short-record seeds
+THIS_ROUND_NOISE,this_round,612014001,612014004,4,this round: noise diagnostics on the first registered main case,this,noise bases

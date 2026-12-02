@@ -1,0 +1,85 @@
+experiment_id: "EXP-20261121-NTN-FAIRNESS-AUDIT"
+frozen_on: "2026-11-21"
+
+# ---- 16 项必填（references/parameter-consistency.md）----
+algorithm_version: "ALG-SIXARM-REPAIRED-v1.0"
+channel_model: "NTN-CDL-B (TR 38.811 V15.4.0 Sec.6.9.1 Table 6.9.1-2, p89), 4 clusters x 20 rays, S-band LEO downlink; OTFS reduced-CP; DD grid 128 Doppler rows x 1024 delay columns; df = 15 kHz; dnu = 117.1875 Hz; dtau = 65.104167 ns; the public satellite Doppler is COMPENSATED at the receiver (IDEAL_CFO = perfect Doppler knowledge, TIV-006)"
+dataset: "the SAME 40 NTN-CDL-B cases as the upstream curve round (EXP-20261120-NTN-SIX-ARM-CURVE); the observation is REBUILT from the frozen config and seeds and its input hash is compared with the delivered one (gate FA3)"
+snr_range: "0:5:30 dB (the same grid as the upstream curve round; DD-grid occupied-cell SNR)"
+seeds:
+  channels_inherited_by_the_fairness_audit_from_EXP_20261120_NTN_SIX_ARM_CURVE: "612012001-612012016"
+  observation_rebuilt_identically_from_EXP_20261120_NTN_SIX_ARM_CURVE: "the matrix seed 612614101 and the noise seed 612614001 + 1000*case_index (the upstream round's own; **NOT RE-DRAWN**)"
+  noise_draws: "NOT RE-DRAWN: the same (case, SNR) rebuilds the same noise (gate FA3 compares the input hash)"
+seed_reuse_declaration: "THIS ROUND **DELIBERATELY SHARES** THE 40 NTN CHANNELS AND THE OBSERVATIONS OF EXP-20261120-NTN-SIX-ARM-CURVE (and of EXP-20261122-NTN-PCREL, which shares them too): an **audit** of those runs CANNOT use other data, and the fairness claim (the SAME observation for the two audited arms) DEPENDS on it. **THIS ROUND DRAWS NO NEW SEED AT ALL**: the observation is REBUILT deterministically and its input hash is compared with the delivered one (gate FA3). => THIS ROUND IS **NOT** AN INDEPENDENT CONFIRMATION OF ANYTHING and must never be cited as one; the 40 channels themselves originate from EXP-20261112-NTN-SCENARIO (seeds 612012001-612012016)."
+n_channels:
+  train: 0
+  eval: 40
+split:
+  tuning: "none__no parameter is tuned; the audit only observes the two arms as they are"
+  holdout: "the same 40 NTN cases as the upstream curve round (the identical observation, gate FA3)"
+initialization:
+  pc_alpha0: "ones(Q,1) (the production initialisation of v3_pc_arm.m:72)"
+  es_alpha0: "ones(Q,1); es_tau0: ones(Q,1) (fun5_nigprior_uamp_v2.m:39-40)"
+  v3_b: 0.01
+  v3_beta: 0.5
+  v3_a: 1
+  es_nu: 1
+  es_theta: 0.01
+  es_kappa: 0.3
+  note: "NO PARAMETER IS CHANGED BY THIS ROUND; the values are the arms' own, quoted from the delivered tables and the arms' configs"
+learning_mode:
+  note: "this round LEARNS NOTHING OF ITS OWN: it observes the two arms' own learning (PC: alpha by the exact MAP M step; E-SBL: alpha and tau by the NIG updates)"
+  noise_variance_tau: "KNOWN and never learned (as in the upstream round)"
+  sixarm_gmd_alpha: "NOT TOUCHED BY THIS ROUND (the GMD arm is not audited and not run here); it is learned by EM in the arms' own runs"
+  sixarm_mrf_field: "NOT TOUCHED BY THIS ROUND (the MRF arm is not audited and not run here); it is learned by the M step in the arms' own runs"
+max_iter:
+  outer: 30
+  inner: "the PC M step's cyclic ascent: up to 200 sweeps, relative-step tolerance 1e-13 (the arm's own defaults; the round's pc_cfg does not override them)"
+stopping_tol:
+  note: "BOTH ARMS USE THE FIXED BUDGET ONLY: stop_reason is ALWAYS 'fixed-budget-end' (no early stop, no residual gate)"
+metrics:
+  - "linear NMSE on the full 128x1024 grid (the estimate is zero outside the candidate cells; the same scorer as every arm)"
+  - "the per-round NMSE (the same quantity, closed form, cross-checked against nt6_score by gate FA7)"
+  - "alpha: mean/max/min, the in-support and the off-support distributions, and the rate of touching the (a+1)/b scale"
+  - "the effective prior precision (PC: eta = alpha + beta*(neighbours); E-SBL: tau*alpha)"
+  - "the number of estimated active cells at |mu| >= {0.1, 0.01, 0.001} * max|mu|"
+  - "the participation ratio of alpha"
+  - "the geometry of the support against the PC arm's edge set"
+baselines:
+  - id: "PC-SBL"
+    algorithm_id: "PC_CANDIDATE_UAMPE"
+    engine: "CONTINUOUS_REPAIR_V3_20261110/src/v3_pc_arm.m (FROZEN, UNMODIFIED)"
+  - id: "E-SBL"
+    algorithm_id: "UAMP_NIGPRIOR"
+    engine: "current_program_r2/algorithms/nig_prior_uamp/fun5_nigprior_uamp_v2.m (FROZEN; the audit runs an instrumented COPY, proved neutral by gate FA1)"
+environment:
+  os: "Windows 11 Pro 10.0.26200, win64"
+  matlab: "23.2.0.2365128 (R2023b) at <MATLAB>/bin/matlab.exe"
+  python: "n/a (MATLAB round)"
+  hardware: "TBD (the wall clock is a reported quantity; the audit's MAIN took 116.8 s for the 560 slots)"
+git_commit: "NOT_A_GIT_REPO"
+git_commit_note: "<WORKTREE> is not a git repository (OI-004); this round's identity is carried by source_sha256.csv"
+
+# 实际取值：每个键必须登记在 00_research/PARAMETER_REGISTRY.yaml 中
+parameters:
+  audit_scope: "the identity and the implementation fairness of PC-SBL vs E-SBL on the NTN integer-grid proxy target"
+  audit_arms: "PC_CANDIDATE_UAMPE (b = 0.01) and UAMP_NIGPRIOR (the frozen NIG arm)"
+  audit_slots: 560
+  audit_snr_grid: "0:5:30 dB (7 points)"
+  sixarm_tau_rule: "tau = norm(A*h)^2/P * 10^(-SNR/10); the complex noise variance is KNOWN, never learned, never re-drawn"
+  sixarm_gmd_alpha: "learned_by_EM"
+  sixarm_mrf_field: "learned_by_mstep"
+  sixarm_outer_budget: 30
+  ntn_grid_N: 128
+  ntn_grid_M: 1024
+  ntn_Q_candidates: "340 (17 Doppler rows x 20 delay columns; from the RULE in the upstream card, NOT from the truth)"
+  ntn_P_pilots: "238 (round(0.7 * 340))"
+  observation_doppler_condition: "IDEAL_CFO"
+  common_doppler_f_sat_hz: 29637.220476
+  carrier_frequency_hz: 2000000000
+  satellite_altitude_m: 600000
+  satellite_orbit_speed_mps: 7562.2
+  earth_radius_m: 6371000
+  speed_of_light_mps: 299792458
+  elevation_deg: 50
+config_hash: b8cff286ff14652de59a114cb85e75e45ef141757ec18afb2062acaa9ca8e088

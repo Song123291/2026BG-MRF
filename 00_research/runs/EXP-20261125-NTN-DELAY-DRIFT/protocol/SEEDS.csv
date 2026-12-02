@@ -1,0 +1,6 @@
+prefix,start,end,n_overlaps,overlapping_ranges,verdict
+confirm_channel,613025001,613025012,0,no overlap with any consumed range,PASS
+confirm_noise,613026001,613026012,0,no overlap with any consumed range,PASS
+pilot,613027001,613027100,0,no overlap with any consumed range,PASS
+waveform_offset,90001,190000,0,no overlap with any consumed range,PASS
+dev_channel,612022001,612022006,0,"DELIBERATE REUSE of the upstream own channels (development only, not the confirmation)",DECLARED

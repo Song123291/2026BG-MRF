@@ -1,5 +1,5 @@
 registry_version: 1
-updated: 2026-11-13
+updated: 2026-11-23
 
 # 每个参数的 source 必须精确到 文件:行 / 标准表号 / 推导出处。
 # learnable: true 的参数，其 default 是【初值】，不是固定值。
@@ -329,3 +329,540 @@ parameters:
     scope: [ALG-SIXARM-REPAIRED-v1.0]
     source: "项目迁移/experiments/MRF_CLOSED_LOOP_REPAIR_20261111/src/mcl_arm.m:10 (the M STEP RUNS; cfg.learn = true)"
     notes: "default 是【学习方式】不是数值；BG+MRF 臂的 M 步学习一元场/耦合/活动参数，参数集合以 mcl_mstep.m 与 v3_mrf_mstep.m 为准"
+
+  # ---------- EXP-20261122-NTN-PCREL (the PC-SBL paper_rel arm of
+  # ALG-SIXARM-REPAIRED-v1.0 and the statistics of the NTN rounds) ------
+  - name: pcrel_rate_b
+    default: 1e-4
+    learnable: false
+    unit: "1 (the hyperprior's rate regularisation)"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "项目迁移/experiments/TDLC_SIX_ARM_REPAIRED_RERUN_20261111/src/tsr_ext_config.m:115 (E.pc_variants.paper_rel.cfg 'b',1e-4 = the paper's Eq (26) value)"
+    notes: "PC-SBL 的尺度相对速率版的**速率**；与 pcrel_b_rel 一起决定 b_eff = b * b_rel * mean(posterior second moments)。**不是**在本信道上调出来的（源轮规格照抄）"
+
+  - name: pcrel_rate_b_rel
+    default: 1
+    learnable: false
+    unit: "1 (a units convention)"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "项目迁移/experiments/TDLC_SIX_ARM_REPAIRED_RERUN_20261111/src/tsr_ext_config.m:116 (E.pc_variants.paper_rel.cfg 'b_rel',1)"
+    notes: "把**有量纲**的速率常数 b 变成**相对于数据自身二阶矩尺度**的量；源轮实测 b_rel in [0.1,10] 只改 <= 0.5 dB ⇒ b_rel = 1 是**单位约定**而不是调出来的参数"
+
+  - name: pcrel_beta
+    default: 0.5
+    learnable: false
+    unit: "-"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "项目迁移/experiments/TDLC_SIX_ARM_REPAIRED_RERUN_20261111/src/tsr_ext_config.m:115 (E.pc_variants.paper_rel.cfg 'beta',0.5)"
+    notes: "PC 臂的耦合强度（冻结）"
+
+  - name: pcrel_a
+    default: 1
+    learnable: false
+    unit: "-"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "项目迁移/experiments/TDLC_SIX_ARM_REPAIRED_RERUN_20261111/src/tsr_ext_config.m:115 (E.pc_variants.paper_rel.cfg 'a',1)"
+    notes: "超先验的形状参数（冻结）"
+
+  - name: pcrel_estep
+    default: "uamp"
+    learnable: false
+    unit: "-"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "项目迁移/experiments/TDLC_SIX_ARM_REPAIRED_RERUN_20261111/src/tsr_ext_config.m:116 (E.pc_variants.paper_rel.cfg 'estep','uamp')"
+    notes: "PC 臂的 E 步模式：'uamp' = 生产近似，'exact' = 声明模型的精确后验（本轮与 b = 0.01 版**同为** uamp，故两臂只差速率机制）"
+
+  - name: pcrel_mstep
+    default: "exact"
+    learnable: false
+    unit: "-"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "项目迁移/experiments/TDLC_SIX_ARM_REPAIRED_RERUN_20261111/src/tsr_ext_config.m:116 (E.pc_variants.paper_rel.cfg 'mstep','exact')"
+    notes: "PC 臂的 M 步模式：'exact' = 声明模型完整数据目标上的精确 MAP M 步；'frozen' = 生产更新（源轮的**主控**）"
+
+  - name: pcrel_nD
+    default: 20
+    learnable: false
+    unit: cells
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "00_research/runs/EXP-20261120-NTN-SIX-ARM/src/nt6_arms.m:110 (the NTN dispatch rule cfg.nD = G.Lg = the scene's delay-grid length); the source round's literal value 40 is at 项目迁移/experiments/TDLC_SIX_ARM_REPAIRED_RERUN_20261111/src/tsr_ext_config.m:115"
+    notes: "**场景导出量**，不是调出来的参数：源轮的 40 是**那一轮**的时延格长度（TDL-C 栅格 Lg = 40）；NTN 栅格的 Lg = 20，两条 PC 臂**都**取 G.Lg ⇒ 比较保持**单因子**"
+
+  - name: pcrel_b001_rate_b
+    default: 0.01
+    learnable: false
+    unit: "1 (the hyperprior's rate regularisation)"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "00_research/runs/EXP-20261120-NTN-SIX-ARM/src/nt6_config.m:146 (C.pc_cfg 'b',0.01)"
+    notes: "**对照臂**（PC-SBL b = 0.01 主控版）的速率；该值使 alpha 的上限 (a+1)/b 只有 200 ⇒ 先验对真实格紧约 90 倍（R14 的缺陷）"
+
+  - name: bootstrap_replicates
+    default: 9999
+    learnable: false
+    unit: replicates
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "00_research/runs/EXP-20261120-NTN-SIX-ARM/src/nt6_config.m:160 (C.bootstrap_B = 9999)"
+    notes: "配对 bootstrap 的重采样次数（**逐点**区间，不做族系校正）"
+
+  - name: bootstrap_seed
+    default: 391028001
+    learnable: false
+    unit: "-"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "00_research/runs/EXP-20261120-NTN-SIX-ARM/src/nt6_config.m:159 (C.seed_bootstrap = 391028001)"
+    notes: "配对 bootstrap 的种子（项目登记值；**固定** ⇒ 统计表是确定性的、可逐位复算）"
+
+  - name: audit_scope
+    default: "the identity and the implementation fairness of PC-SBL vs E-SBL on the NTN integer-grid proxy target"
+    learnable: false
+    unit: "-"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "00_research/runs/EXP-20261121-NTN-FAIRNESS-AUDIT/card.md Sec.1"
+    notes: "审计轮的范围登记；**不产生新的性能比较**，只判定「差异里有多少来自实现与口径」"
+
+  - name: audit_arms
+    default: "PC_CANDIDATE_UAMPE (b = 0.01) and UAMP_NIGPRIOR (the frozen NIG arm)"
+    learnable: false
+    unit: "-"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "00_research/runs/EXP-20261121-NTN-FAIRNESS-AUDIT/card.md Sec.2"
+    notes: "被审计的两个臂（**冻结文件，未改**；E-SBL 另做插桩副本，其中性由门 FA1 证明）"
+
+  - name: audit_slots
+    default: 560
+    learnable: false
+    unit: slots
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "00_research/runs/EXP-20261121-NTN-FAIRNESS-AUDIT/src/fa_run.m (40 cases x 7 SNR x 2 arms)"
+    notes: "审计轮重跑的槽位数；**逐位复现**上游交付 NMSE（门 FA1/FA2）"
+
+  - name: audit_snr_grid
+    default: "0:5:30 dB (7 points)"
+    learnable: false
+    unit: dB
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "00_research/runs/EXP-20261121-NTN-FAIRNESS-AUDIT/src/run_fa.m (C.audit_snr)"
+    notes: "与上游曲线轮相同的 SNR 网格 ⇒ 逐槽位可比（门 FA3 比对输入哈希）"
+
+  # ---------- EXP-20261122-NTN-PCVARIANTS (the PC-factor ablation) ----------
+  - name: pcvar_paper_rate_b
+    default: 1e-4
+    learnable: false
+    unit: "1 (the hyperprior's rate regularisation)"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "00_research/runs/EXP-20261122-NTN-PCVARIANTS/src/pv_config.m (C.pc_paper_abs 'b',1e-4 = the paper's Eq (26) value)"
+    notes: "**绝对速率**版的 b（b_rel = 0 ⇒ b_eff = b）：把论文的速率常数照搬到本工程的幅度尺度上。与 pcrel_rate_b 数值相同但**口径不同**（一个有量纲、一个相对）"
+
+  - name: pcvar_paper_rate_b_rel
+    default: 0
+    learnable: false
+    unit: "-"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "00_research/runs/EXP-20261122-NTN-PCVARIANTS/src/pv_config.m (the paper build's cfg has NO b_rel field, so b_eff = b)"
+    notes: "**0 = 绝对速率**（与 pcrel_rate_b_rel = 1 的尺度相对版相对照）；这正是本轮要分离的两个因子之一"
+
+  - name: pcvar_nocpl_rate_b
+    default: 0.01
+    learnable: false
+    unit: "1 (the hyperprior's rate regularisation)"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "00_research/runs/EXP-20261122-NTN-PCVARIANTS/src/pv_config.m (C.pc_nocpl 'b',0.01)"
+    notes: "**无耦合**版的速率：与对照臂 PC-SBL(b = 0.01) **完全相同**，⇒ 与对照臂的差异**只有** beta 这一个因子"
+
+  - name: pcvar_nocpl_beta
+    default: 0
+    learnable: false
+    unit: "-"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "00_research/runs/EXP-20261122-NTN-PCVARIANTS/src/pv_config.m (C.pc_nocpl 'beta',0)"
+    notes: "耦合强度置零 ⇒ eta = alpha（无邻接混合），M 步走**可分离闭式分支** anew = (a+1)/(w+b)；未修复的 v3_pc_mstep.m 在该分支上会因 nsw 未赋值而崩溃，故本轮用 2026-11-15 的修复版 M 步"
+
+  # ---------- EXP-20261122-NTN-CFORESID (the residual public-Doppler
+  # compensation-error contrast of ALG-SIXARM-REPAIRED-v1.0) -------------
+  - name: cfo_residual_model
+    default: "every ray's Doppler is displaced by df in the receiver's frame; the integer path-gain map is re-quantised there; the CHANNEL OF RECORD is NOT changed"
+    learnable: false
+    unit: "-"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "00_research/runs/EXP-20261122-NTN-CFORESID/card.md Sec.3 and Sec.6.1"
+    notes: "本轮唯一的自变量。**不是**频偏估计器：**没有**捕获/跟踪/插值、**没有** ICI、**没有**分数格（off-grid）失配模型。代理目标是整数格路径增益地图（OI-008），它**无法**表达连续多普勒的分数格泄漏 ⇒ 本轮只测**整数格位移**这一分量"
+
+  - name: cfo_quantisation_models
+    default: "snap (the upstream's own round() rule) and split (the energy-preserving fractional-bin split g*sqrt(1-frac), g*sqrt(frac))"
+    learnable: false
+    unit: "-"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "00_research/runs/EXP-20261122-NTN-CFORESID/card.md Sec.6.1 and src/cfo_scene.m (the model branch)"
+    notes: "两种量化模型是**同一物理含义的两种实现**；`split` 是对模型本身选择的稳健性检查（它连续、能量守恒 ⇒ SNR 不变；`snap` 与上游自己的 round() 规则逐字一致）"
+
+  - name: cfo_condition_ids
+    default: "A_IDEAL (df=0), B_DF001, B_DF005, B_DF010, B_DF020, B_DF117 (= dnu), C_E005 (per-case U(-5,+5) Hz), C_E020 (per-case U(-20,+20) Hz), B_DF020_SPLIT (df=20 Hz, the split model)"
+    learnable: false
+    unit: "-"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "00_research/runs/EXP-20261122-NTN-CFORESID/src/cfo_config.m (local_conditions) and card.md Sec.6.2"
+    notes: "117.1875 Hz = dnu = df_Hz/N = 15000/128，是**栅格滑移**地标（全部射线整移一格）。条件 C 的随机残差是**声明的**有界零均值估计误差模型，**不是**任何同步器的实测误差分布"
+
+  - name: cfo_random_seed_offset
+    default: 7070701
+    learnable: false
+    unit: "-"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "00_research/runs/EXP-20261122-NTN-CFORESID/src/cfo_config.m (C.cfo.random_seed_offset)"
+    notes: "逐信道随机残差的**专用** RNG 流的种子偏移：种子 = 该槽位的噪声种子 + 本偏移 ⇒ 与噪声流独立、逐信道可复现、**不与噪声种子区间冲突**"
+
+  - name: cfo_max_num_comp_threads
+    default: 6
+    learnable: false
+    unit: "threads"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "00_research/runs/EXP-20261122-NTN-CFORESID/src/cfo_config.m (C.cfo.max_num_comp_threads); tools/probe_threads.m is the 1..32 scan"
+    notes: "**复现要求**：观测的输入哈希对 BLAS 线程数敏感（末位的求和次序随线程数改变），上游的哈希**只在本机 MATLAB 默认线程数 6 下复现** ⇒ 该档位是本轮**身份**的一部分，不是性能旋钮"
+
+  # ---------- EXP-20261122-NTN-SECOND-FAMILY (the SECOND channel family) ----------
+  - name: fam2_scenario_table
+    default: "TR 38.811 V15.4.0 Sec.6.7.2 Table 6.7.2-4a (p71): URBAN Scenario (NLOS) at S band, the 30 deg elevation column"
+    learnable: false
+    unit: "-"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "TR 38.811 V15.4.0 Sec.6.7.2 Table 6.7.2-4a (p71), read off the rasterised page image (2400 px); the family definition is Sec.6.9.1 (p88)"
+    notes: "the SECOND CHANNEL FAMILY's standard scenario point. The family-1 round used Table 6.7.2-2a (Dense Urban NLOS, S band, 50 deg). TR 38.811 Sec.6.9.1 (p88) defines a channel family as (band, environment scenario, elevation angle), so this is a different family, NOT a resampling"
+
+  - name: fam2_elevation_deg
+    default: 30
+    learnable: false
+    unit: "deg"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "TR 38.811 V15.4.0 Sec.6.7.2 Table 6.7.2-4a (p71); the geometry uses Sec.6.6.2 eq. (6.6-3) (p48), Sec.6.9.2 (p91) and Sec.6.9.1 eq. (6.9-1) (p88)"
+    notes: "the elevation of the second family. It is BOTH a standard scenario column (Table 6.7.2-4a) and the geometry input of the slant range, the common Doppler and the cluster ZOD (90 + alpha)"
+
+  - name: fam2_ds_log_mean
+    default: -7.75
+    learnable: false
+    unit: "log10(s)"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "TR 38.811 V15.4.0 Sec.6.7.2 Table 6.7.2-4a (p71), the 30 deg column"
+    notes: "the log-median delay spread of the second family: 10^(mu) s = 1.7783e-8 s"
+
+  - name: fam2_ds_log_std
+    default: 0.84
+    learnable: false
+    unit: "log10(s)"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "TR 38.811 V15.4.0 Sec.6.7.2 Table 6.7.2-4a (p71), the 30 deg column"
+    notes: "the log standard deviation of the delay spread of the second family"
+
+  - name: fam2_asa_target_deg
+    default: 3.3113112148
+    learnable: false
+    unit: "deg"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "TR 38.811 V15.4.0 Sec.6.7.2 Table 6.7.2-4a (p71) + Sec.6.9.1 and TR 38.901 Sec.7.7.5.1"
+    notes: "the target azimuth angular spread of the second family: 10^0.52 deg (the NTN-CDL-B profile is scaled to it)"
+
+  - name: fam2_zsa_target_deg
+    default: 10.7151930524
+    learnable: false
+    unit: "deg"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "TR 38.811 V15.4.0 Sec.6.7.2 Table 6.7.2-4a (p71) + Sec.6.9.1 eq. (6.9-2) (p88) and TR 38.901 Sec.7.7.5.1"
+    notes: "the target zenith angular spread of the second family: 10^1.03 deg"
+
+  - name: fam2_ds_design_points_s
+    default: "[1.49106537380623e-09 1.77827941003892e-08 2.12081758165710e-07]"
+    learnable: false
+    unit: "s"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "10^(mu +/- sigma*norminv(p)) from fam2_ds_log_mean / fam2_ds_log_std; the grid rule is the family-1 round's rule (card Sec.6)"
+    notes: "the 10 %, 50 % and 90 % quantiles of the second family's log-normal DS; they SET the candidate grid's delay extent (l_max = 19)"
+
+  - name: fam2_Q_candidates
+    default: "340 (17 Doppler rows x 20 delay columns; RE-COMPUTED from the family-2 registered constants, NOT copied)"
+    learnable: false
+    unit: "cells"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "the family-1 round's rule, re-applied to the family-2 constants (the round's src/sf_config.m); gate G4 re-computes it"
+    notes: "the candidate count of the second family. It is IDENTICAL to the family-1 round's 340, so the family-to-family difference is the CHANNEL and not the problem size"
+
+  - name: fam2_P_pilots
+    default: "238 (round(0.7 * 340))"
+    learnable: false
+    unit: "measurements"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "the family-1 round's rule (round(0.7 Q))"
+    notes: "the measurement count of the second family: the same compression ratio, and the same value as the family-1 round's"
+
+  - name: fam2_common_doppler_f_sat_hz
+    default: 39930.119129
+    learnable: false
+    unit: "Hz"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "TR 38.811 V15.4.0 Sec.5.3.4.3 (p34-35) and Sec.6.9.2 (p91), with the 30 deg elevation"
+    notes: "the public satellite Doppler of the second family (at 30 deg elevation; the family-1 round's 50 deg gives 29637.220476 Hz)"
+
+  - name: fam2_slant_range_m
+    default: 1075088.0169
+    learnable: false
+    unit: "m"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "TR 38.811 V15.4.0 Sec.6.6.2 eq. (6.6-3) (p48), with the 30 deg elevation"
+    notes: "the slant range of the second family (the family-1 round's 50 deg gives 760823.178 m)"
+
+  - name: fam2_nocpl_paper_rate_b
+    default: 0.0001
+    learnable: false
+    unit: "1 (the hyperprior's rate regularisation)"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "the paper's Eq (26) value, transferred verbatim (as in pcvar_paper_rate_b)"
+    notes: "the rate of the NEW `no-coupling, paper` build (beta = 0, ABSOLUTE rate). This is the OI-013 row: the coupling is tested against the CORRECTED rate, not only against b = 0.01"
+
+  - name: fam2_nocpl_paper_beta
+    default: 0
+    learnable: false
+    unit: "-"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "the family-1 round's C.pc_nocpl (the same zero-coupling build, at b = 0.01)"
+    notes: "the coupling of the NEW `no-coupling, paper` build: zero => eta = alpha and the M step takes the separable closed-form branch anew = (a+1)/(w+b). A PURE CONFIGURATION CHANGE: no new algorithm code"
+
+  - name: fam2_nocpl_paper_rel_rate_b
+    default: 0.0001
+    learnable: false
+    unit: "1 (the hyperprior's rate regularisation)"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "the paper's Eq (26) value, transferred verbatim (as in pcrel_rate_b)"
+    notes: "the rate of the NEW `no-coupling, paper_rel` build (beta = 0, SCALE-RELATIVE rate). The second OI-013 row"
+
+  - name: fam2_nocpl_paper_rel_rate_b_rel
+    default: 1
+    learnable: false
+    unit: "-"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "the 2026-11-15 repair's scale-relative rate (the family-1 round's C.pc_paper_rel)"
+    notes: "the rate SCALE of the NEW `no-coupling, paper_rel` build: b_eff = b * b_rel * mean(posterior second moments). b_rel = 1 is a UNITS CONVENTION, not a tuned value"
+
+  - name: fam2_channel_seed_base
+    default: 612022001
+    learnable: false
+    unit: "seed"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "the round's channel_gen/protocol/CONFIG.json (seeds.main_base); the overlap check is channel_gen/protocol/SEED_REGISTRY_CHECK.csv"
+    notes: "the base seed of the SECOND family's 16 main physical conditions. A FRESH prefix: the family-1 round's 612012001 is NOT reused, so this round is a NEW FAMILY and not a resampling"
+
+  - name: fam2_observation_noise_base
+    default: 612624001
+    learnable: false
+    unit: "seed"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "the round's src/sf_config.m (C.ntn.seed_noise_base)"
+    notes: "the base seed of the second family's observation noise: seed_noise_base + 1000 * the case index. The family-1 round's 612614001 is NOT reused"
+
+  - name: fam2_observation_operator_seed
+    default: 612624101
+    learnable: false
+    unit: "seed"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "the round's src/sf_config.m (C.ntn.seed_matrix)"
+    notes: "the seed of the second family's measurement operator (a random subsample of the rows of the Q-point DFT). The family-1 round's 612614101 is NOT reused"
+
+  # ---------- EXP-20261122-NTN-OFFGRID (the off-grid / fractional-delay
+  # mismatch control of ALG-SIXARM-REPAIRED-v1.0) ------------------------
+  - name: og_split_model
+    default: "energy_preserving_fractional_bin_split"
+    learnable: false
+    unit: "-"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "00_research/runs/EXP-20261122-NTN-OFFGRID/src/og_split.m and card.md Sec.2.1"
+    notes: "连续 (delay, Doppler) 真值到**分数格**的表示：每条射线的四个候选格权重为 √(1−fr)√(1−rn)、√(fr)√(1−rn)、√(1−fr)√(rn)、√(fr)√(rn)，**能量严格守恒**（四个权重平方和 = 1 ⇒ ‖H_cont‖² == ‖H_grid‖²，门 M2）；分数部分为零时 `H_cont` 与 `H_grid` **逐位相同**。这是 `EXP-20261122-NTN-CFORESID` 已登记的 `split` 模型（**同一约定**，不是新发明的口径）；劈裂只把占用的格数从 8–12 增到 14–20 ⇒ **稀疏性没有被破坏**，本轮仍是**单因子**对照"
+
+  - name: og_score_cont
+    default: "og_score_cont"
+    learnable: false
+    unit: "-"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "00_research/runs/EXP-20261122-NTN-OFFGRID/src/og_score_cont.m"
+    notes: "**连续口径的评分器**（本轮新写）：对**连续真值**评分。它在**真值恰在格上时**与冻结评分器 `nt6_score` **浮点完全相等**（门 M1，**完全相等，不是「接近」**）⇒ 它是冻结评分器的**忠实推广**，而不是换了一套约定。两个口径在**同一份观测上同时计算**（每槽位两列）⇒ 「只换评分/目标口径」是**严格成立**的"
+
+  - name: og_worlds
+    default: "GRID+OFFGRID"
+    learnable: false
+    unit: "-"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "00_research/runs/EXP-20261122-NTN-OFFGRID/src/og_config.m (C.og.worlds) and card.md Sec.2"
+    notes: "两个世界：`GRID`（观测由**整数格真值**生成，**逐位就是上游程序**，门 M5/M6）与 `OFFGRID`（观测由**连续真值**的分数格劈裂生成）。两个世界用**同一批臂、同一批信道、同一批观测/算子/噪声种子、同一 30 轮外层预算、同一 SNR 网格** ⇒ **唯一变的是「真值口径 ⇒ 观测口径」**"
+
+  - name: og_max_num_comp_threads
+    default: 6
+    learnable: false
+    unit: "threads"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "00_research/runs/EXP-20261122-NTN-OFFGRID/src/og_config.m (C.og.max_num_comp_threads); tools/run_shards.sh pins MKL_DYNAMIC=FALSE and OMP_DYNAMIC=FALSE"
+    notes: "**复现要求**：观测的输入哈希对 BLAS 线程数敏感（末位的求和次序随线程数改变），上游的哈希**只在本机 MATLAB 默认线程数 6 下复现** ⇒ 该档位是本轮**身份**的一部分，不是性能旋钮（门 M12）"
+
+  # ---------- EXP-20261126-NTN-MRF-ATTRIB (the attribution round) ----------
+  - name: attr_eta_init
+    default: 0.4
+    learnable: false
+    unit: "1 (the MRF unary field is h0 = -2*eta)"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "项目迁移/experiments/BGMRF_TDLC_OTFS_EQSNR_FULLADAPT_SNR_P_20261104/src/fa_config.m:137"
+    notes: "THE PRODUCTION VALUE, UNCHANGED BY THIS ROUND. In arm MCL_fixed_nocpl it is FROZEN (the 'learn_nothing_always' policy); in the other MCL arms it is the INITIAL value of a LEARNED eta."
+
+  - name: attr_beta_init
+    default: 0.3
+    learnable: false
+    unit: "1 (the Ising coupling strength)"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "项目迁移/experiments/BGMRF_TDLC_OTFS_EQSNR_FULLADAPT_SNR_P_20261104/src/fa_config.m:139"
+    notes: "THE PRODUCTION VALUE, UNCHANGED BY THIS ROUND. 0 in the two coupling-off arms of this round (a NEW arm instance, not a change of the production value)."
+
+  - name: attr_v_init
+    default: 0.0236921
+    learnable: false
+    unit: "1 (the slab variance)"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "项目迁移/experiments/BGMRF_TDLC_OTFS_EQSNR_FULLADAPT_SNR_P_20261104/src/fa_config.m:141"
+    notes: "THE PRODUCTION VALUE, UNCHANGED BY THIS ROUND."
+
+  - name: attr_eta_box
+    default: [-3, 3]
+    learnable: false
+    unit: "1 (the box of the learned eta)"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "项目迁移/experiments/BGMRF_TDLC_OTFS_EQSNR_FULLADAPT_SNR_P_20261104/src/fa_config.m:138"
+    notes: "THE PRODUCTION BOX, UNCHANGED BY THIS ROUND."
+
+  - name: attr_beta_box
+    default: [0, 0.6]
+    learnable: false
+    unit: "1 (the box of the learned coupling)"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "项目迁移/experiments/BGMRF_TDLC_OTFS_EQSNR_FULLADAPT_SNR_P_20261104/src/fa_config.m:140"
+    notes: "THE PRODUCTION BOX, UNCHANGED BY THIS ROUND. The coupling-off arms of this round sit at the LOWER bound 0 of the SAME box."
+
+  - name: attr_bp_maxit
+    default: 30
+    learnable: false
+    unit: "sweeps"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "项目迁移/experiments/BGMRF_TDLC_UAMP_BP_EM_DIAG_20261029/src/tud_config.m:16"
+    notes: "THE PRODUCTION BP BUDGET, UNCHANGED BY THIS ROUND."
+
+  - name: attr_bp_tol
+    default: 1e-6
+    learnable: false
+    unit: "-"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "项目迁移/experiments/BGMRF_TDLC_UAMP_BP_EM_DIAG_20261029/src/tud_config.m:17"
+    notes: "THE PRODUCTION BP TOLERANCE, UNCHANGED BY THIS ROUND."
+
+  - name: attr_bp_damping
+    default: 0.1
+    learnable: false
+    unit: "-"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "项目迁移/experiments/BGMRF_TDLC_UAMP_BP_EM_DIAG_20261029/src/tud_config.m:16"
+    notes: "THE PRODUCTION BP DAMPING, UNCHANGED BY THIS ROUND."
+
+  - name: attr_Q
+    default: 340
+    learnable: false
+    unit: "candidate cells"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/src/attr_config.m (C.ntn.Q = 17 x 20, DERIVED from the registered constants)"
+    notes: "THE CANDIDATE GRID OF THE NTN FAMILY (k in [-8,8] x l in [0,19]). Derived from the registered constants, NEVER from the realisation."
+
+  - name: attr_P
+    default: 238
+    learnable: false
+    unit: "measurements"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/src/attr_config.m (C.ntn.P = round(0.7*Q))"
+    notes: "THE COMPRESSION RATIO IS THE SOURCE ROUND's (0.7), NOT A CHOICE OF THIS ROUND."
+
+  - name: attr_n_doppler_edges
+    default: 320
+    learnable: false
+    unit: "edges"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/src/nt6_grid.m:44 ((K-1)*Lg)"
+    notes: "THE CANDIDATE GRAPH's DOPPLER EDGES (the consecutive k bins)."
+
+  - name: attr_n_delay_edges
+    default: 323
+    learnable: false
+    unit: "edges"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/src/nt6_grid.m:45 (K*(Lg-1))"
+    notes: "THE CANDIDATE GRAPH's DELAY EDGES (the consecutive l bins)."
+
+  - name: attr_snr_grid
+    default: "0:5:30"
+    learnable: false
+    unit: "dB"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/src/attr_config.m (C.ntn.snr_grid)"
+    notes: "THE SAME SEVEN POINTS AS THE FAMILY-2 ROUND, so the two tables are comparable point by point."
+
+  - name: attr_n_channels
+    default: 40
+    learnable: false
+    unit: "channels"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/channel_gen/protocol/CONFIG.json (cases: 16 MAIN + 12 SPEED + 12 DS)"
+    notes: "**NEW SEEDS** (612026xxx). The family-2 round's 40 channels are NOT reused."
+
+  - name: attr_n_arms
+    default: 7
+    learnable: false
+    unit: "arms"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/card.md Sec.4"
+    notes: "THE TWO PRODUCTION ARMS PLUS FIVE CONFIGURATION-DERIVED ARMS (no new algorithm code)."
+
+  - name: attr_bg_T_budget
+    default: 30
+    learnable: false
+    unit: "iterations"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/src/attr_config.m (C.bg_cfg_T)"
+    notes: "THE BG ARM's OUTER SWEEP COUNT (the family-2 round's value)."
+
+  - name: attr_bootstrap_B
+    default: 9999
+    learnable: false
+    unit: "replicates"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/src/attr_config.m (C.bootstrap_B)"
+    notes: "THE PROJECT's REGISTERED REPLICATE COUNT."
+
+  - name: attr_bootstrap_seed
+    default: 612027301
+    learnable: false
+    unit: "-"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/src/attr_config.m (C.seed_bootstrap)"
+    notes: "**THIS ROUND's OWN SEED**. THE RESAMPLING INDICES ARE **PER CONDITION** (DERIVED FROM THIS SEED AND THE CONDITION's NAME), SO TWO CONDITIONS DO NOT SHARE THEM (THE PRECEDENT ROUND REUSED ONE SET EVERYWHERE)."
+
+  - name: attr_permutation_seed
+    default: 612027201
+    learnable: false
+    unit: "-"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/src/attr_config.m (C.perm_seed)"
+    notes: "THE FIXED PERMUTATION OF THE NEGATIVE CONTROL (the observation's columns and the truth are permuted together, so the prior's adjacency no longer matches the data)."
+
+  - name: attr_seed_noise_base
+    default: 612027001
+    learnable: false
+    unit: "-"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/src/attr_config.m (C.ntn.seed_noise_base)"
+    notes: "THE OBSERVATION NOISE BASE (the per-case seed is base + 1000*case_index)."
+
+  - name: attr_seed_matrix
+    default: 612027101
+    learnable: false
+    unit: "-"
+    scope: [ALG-SIXARM-REPAIRED-v1.0]
+    source: "00_research/runs/EXP-20261126-NTN-MRF-ATTRIB/src/attr_config.m (C.ntn.seed_matrix)"
+    notes: "THE OPERATOR (THE COMPRESSED MEASUREMENT MATRIX) SEED."

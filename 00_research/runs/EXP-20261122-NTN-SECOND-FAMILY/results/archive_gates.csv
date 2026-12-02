@@ -1,0 +1,5 @@
+the_gate,the_n_pass,the_n_fail,the_n_warn,the_exit_code,the_failures_of_this_round,the_failures_of_other_rounds
+audit_parameters,11,0,0,0,-,-
+verify_ledger,5,0,0,0,-,-
+validate_structure,22,0,0,0,-,-
+check_state_transitions,3,0,0,0,-,-

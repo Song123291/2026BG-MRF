@@ -1,0 +1,47 @@
+item,value,source
+carrier_fc_hz,2000000000,standard: TR 38.811 V15.4.0 Sec.5.1 Table 5.1-1 (p24)
+altitude_m,600000,"standard: TR 38.811 Sec.5.1 Table 5.1-1 (p24), D3 reference point"
+v_sat_mps,7562.2,"standard: TR 38.811 Sec.5.3.4.3 (p35), 600 km orbital speed"
+elevation_deg,30,standard: TR 38.811 Sec.6.7.2 Table 6.7.2-4a (p71)
+slant_range_m,1075088.01693,standard: TR 38.811 Sec.6.6.2 eq. (6.6-3) (p48)
+f_sat_hz,39930.1191289,standard: TR 38.811 Sec.5.3.4.3 (p34-35)
+tau_dot_common_s_per_s,-1.99650595644e-05,"this round: -f_sat/fc, the sign convention nu = -fc*tau_dot"
+delta_tau_in_frame_s,-1.70368508283e-07,this round: tau_dot_common * T_obs
+eta_delay_cells,2.61686028723,this round: |tau_dot| T_obs / dtau
+doppler_squint_hz,-306.66331491,this round: B * tau_dot_common
+eta_doppler_cells,2.61686028723,this round: |B tau_dot| / dnu
+dse_significance_paper_metric,2.65774872922,"standard: arXiv:2310.07200 Sec.III.2, (N+2)M|tau_dot|"
+eta_delay_cells_ray_max,0.0364340942382,this round: the bound |v_ue|/c (far-field first order)
+M_subcarriers,1024,this round: the upstream frozen configuration (system_design)
+N_doppler_bins,128,this round: the upstream frozen configuration (system_design)
+df_hz,15000,this round: the upstream frozen configuration (system_design)
+fs_hz,15360000,this round: M*df
+ts_s,6.51041666667e-08,this round: 1/fs
+dtau_s,6.51041666667e-08,this round: 1/fs
+dnu_hz,117.1875,this round: df/N
+cp_samples,64,this round: the upstream frozen configuration (system_design)
+frac_delay_filter_taps,49,this round: the upstream frozen configuration (system_design)
+frac_delay_beta,8,this round: the upstream frozen configuration (system_design)
+frac_delay_calibration,off,this round: the propagator does not calibrate (see the config note)
+guard_samples,256,this round: the boundary guard (the config)
+v_ue_kmh_main,300,this round: the upstream frozen configuration (system_design)
+ds_target_s,1.77827941004e-08,"standard: TR 38.811 Table 6.7.2-4a (p71), log-median"
+seed_dev_base,612022001,this round: the upstream own channels (development only)
+seed_confirm_base,613025001,this round: fresh prefix (the independent confirmation)
+seed_confirm_noise_base,613026001,this round: fresh prefix (the noise stream)
+fit_delta_c_range_samples,"[-4, 4]",this round: the fit grid (the config)
+fit_delta_c_coarse_step_samples,0.5,this round: the fit grid (the config)
+fit_delta_c_fine_step_samples,0.0625,this round: the fit grid (the config)
+fit_delta_nu_range_hz,"[-40, 40]",this round: the fit grid (the config)
+fit_delta_nu_coarse_step_hz,5,this round: the fit grid (the config)
+fit_delta_nu_fine_step_hz,0.625,this round: the fit grid (the config)
+fit_train_fraction,0.25,this round: the training window of model B_train (the config)
+bootstrap_replicates,9999,this round: the paired percentile bootstrap (the tables tool)
+bootstrap_seed,20261126,this round: the paired percentile bootstrap (the tables tool)
+max_num_comp_threads,6,this round: pinned (the upstream identity requirement)
+compensation_operators,"O0, O1, O2",this round: the model contract Sec.5.3
+compensation_domains,"channel, signal",this round: the model contract Sec.6.4
+models,"A, B_train, B_oracle, C",this round: the model contract Sec.6.1
+sign_convention,nu = -fc * tau_dot,this round: the model contract Sec.1.3; confirmed by arXiv:2302.06156 eq.(4)-(5) and arXiv:2310.07200 eq.(5)-(6)
+delay_trajectory,tau_p(t) = tau_p(0) + tau_dot_p * t,this round: the model contract Sec.3.1; equals arXiv:2302.06156 eq.(4)-(5)
+reference_time,frame_start (t0 = the first CP sample),this round: the model contract Sec.1.1

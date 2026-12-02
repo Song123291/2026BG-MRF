@@ -1,0 +1,17 @@
+phase,metric,value
+baseline,peak_working_set_bytes,1061511168
+baseline,peak_private_bytes_bytes,1174228992
+baseline,mean_working_set_bytes,983846473
+baseline,n_samples,28
+baseline,wall_s,29.075
+run,peak_working_set_bytes,1817358336
+run,peak_private_bytes_bytes,1892159488
+run,mean_working_set_bytes,1412878269
+run,n_samples,123
+run,wall_s,169.887
+run,delta_peak_working_set_bytes,755847168
+monitor,poll_interval_ms,500
+monitor,sample_file,logs/mem_samples.csv
+monitor,gate_object,the peak working set of the whole MATLAB PROCESS
+monitor,diagnostic_object,the increment over the empty-process baseline
+monitor,note,the gate is judged on the PROCESS figure; the increment is a DIAGNOSTIC and cannot make a failing gate pass

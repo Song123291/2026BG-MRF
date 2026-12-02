@@ -1,0 +1,173 @@
+experiment_id: "EXP-20261122-NTN-OFFGRID"
+frozen_on: "2026-11-21"
+
+# ---- 16 项必填（references/parameter-consistency.md）----
+algorithm_version: "ALG-SIXARM-REPAIRED-v1.0"
+algorithm_version_note: "the seven-arm table of this round = four PC BUILDS of the PC-SBL family (the same engine, four configurations) plus E-SBL, BG and BG+MRF; the round re-fits ALL SEVEN arms in TWO WORLDS (GRID and OFFGRID) and scores every fit under TWO CRITERIA (the frozen integer-grid score and the new continuous-criterion score)"
+channel_model: "NTN-CDL-B (TR 38.811 V15.4.0 Sec.6.9.1 Table 6.9.1-2, p89), 4 clusters x 20 rays, S-band LEO downlink; OTFS reduced-CP; DD grid 128 Doppler rows x 1024 delay columns; df = 15 kHz; dnu = 117.1875 Hz; dtau = 65.104167 ns; the public satellite Doppler is applied at the transmitter and COMPENSATED at the receiver (IDEAL_CFO = perfect Doppler knowledge, TIV-006)"
+dataset: "the 40 NTN cases of EXP-20261112-NTN-SCENARIO (data/cases/*.mat), each carrying the CONTINUOUS per-ray delay_s and doppler_hz (the values BEFORE the integer-grid quantisation); the observation is regenerated from that round's frozen config and seeds in BOTH worlds"
+snr_range: "0:5:30 dB (DD-grid occupied-cell SNR; the same seven points as EXP-20261120-NTN-SIX-ARM-CURVE, EXP-20261122-NTN-PCREL and EXP-20261122-NTN-PCVARIANTS)"
+seeds:
+  channel_reused_from_EXP_20261112_NTN_SCENARIO_BY_OFFGRID: "612012001-612012016 (the 40 NTN channels of EXP-20261112-NTN-SCENARIO, reused WITH their continuous truth)"
+  observation_noise_reused_from_EXP_20261120_NTN_SIX_ARM_CURVE_BY_OFFGRID: "612614001 + 1000 * the numeric part of the case id (the EXP-20261120-NTN-SIX-ARM prefix, reused verbatim)"
+  observation_operator_reused_from_EXP_20261120_NTN_SIX_ARM_CURVE_BY_OFFGRID: "612614101 (the same matrix seed as the parent round)"
+  bootstrap_seed_of_the_project_registration_BY_OFFGRID: "391028001 (the PROJECT's registered bootstrap seed; the same VALUE as every other round, which is the point of registering it -- the seed KEY carries the round's suffix so that the archive's seed-overlap gate, which compares by KEY NAME, does not read a deliberately shared constant as an accidental overlap)"
+seed_reuse_declaration: "THIS ROUND **DELIBERATELY REUSES** THE 40 NTN CHANNELS (with their continuous truth), THE OBSERVATION SEEDS AND THE OPERATOR SEED of EXP-20261120-NTN-SIX-ARM-CURVE / EXP-20261112-NTN-SCENARIO: it is a **single-factor controlled comparison** in which the ONLY factor that changes is the **truth/target convention** (the integer-grid path map vs the continuous truth's fractional-bin split representation). The seed keys above are therefore NAMED AFTER THE ROUND THEY ARE REUSED FROM **PLUS THIS ROUND's SUFFIX** (`_BY_OFFGRID`), which is the project's established convention (EXP-20261120-NTN-SIX-ARM-CURVE, EXP-20261121-NTN-FAIRNESS-AUDIT, EXP-20261122-NTN-PCVARIANTS and EXP-20261122-NTN-CFORESID all do the same): the archive's seed-overlap gate compares **by KEY NAME**, so two rounds that deliberately share a channel set must not share a KEY NAME either. => THIS ROUND IS **NOT** AN INDEPENDENT CONFIRMATION OF ANYTHING and must never be cited as one; it changes the SCORING/TARGET CONVENTION, NOT the channels."
+n_channels:
+  train: 0
+  eval: 40
+split:
+  tuning: "none__the arm hyper-parameters are frozen (b = 1e-4, b_rel = 1, beta = 0 are the SOURCE ROUND's / THE PAPER's values, carried over verbatim); nothing is tuned on this channel family"
+  holdout: "the 40 NTN cases of EXP-20261112-NTN-SCENARIO; every arm sees every case in both worlds; the GRID world must reproduce the upstream delivery BIT FOR BIT (gates M5 and M6)"
+initialization:
+  pc_alpha0: "ones(Q,1) (the production initialisation, identical for all four PC builds)"
+  pc_beta: 0.5
+  pc_a: 1
+  pc_b001_rate_b: 0.01
+  pc_paper_rate_b: 1e-4
+  pc_paper_rate_b_rel: 0
+  pc_paper_rel_rate_b: 1e-4
+  pc_paper_rel_rate_b_rel: 1
+  pc_nocpl_rate_b: 0.01
+  pc_nocpl_beta: 0
+  note: "the per-arm initialisation is the baseline's own; the four PC builds share alpha = 1 and differ ONLY in the rate mechanism (b, b_rel) and in the coupling beta"
+learning_mode:
+  sixarm_gmd_alpha: "learned_by_EM (the GMD arm's own rule; the GMD arm is NOT part of this round's table)"
+  sixarm_mrf_field: "learned_by_mstep (the MRF arm's own rule)"
+  pc_hyperprior: "learned (the exact MAP M step); the rate b_eff is the ABSOLUTE constant b for three builds and the SCALE-RELATIVE b * b_rel * mean(posterior second moments) for the paper_rel build"
+  note: "the noise variance tau is KNOWN and is never learned; nothing is re-tuned on this channel family"
+max_iter:
+  outer: 30
+  inner: 30
+stopping_tol:
+  mstep_tol: 1e-13
+  mstep_sweeps: 200
+  note: "the per-arm stopping rules are the baseline's own; the outer budget is 30 for every arm in BOTH worlds"
+metrics:
+  - "linear NMSE on the full 128x1024 grid (the estimate is zero outside the candidate cells) under the FROZEN criterion SC_I (against the integer-grid path map)"
+  - "linear NMSE on the full 128x1024 grid under the CONTINUOUS criterion SC_C (against the continuous truth's fractional-bin split representation); the two are BITWISE identical when the truth is exactly on the grid (gate M1)"
+  - "NMSE_dB = 10*log10(linear NMSE)"
+  - "occupied-cell NMSE under both criteria (the cells where the respective truth is non-zero on the candidate grid)"
+  - "paired gain in dB (the new arm minus the reference arm, the same channel; POSITIVE means the new arm is better), under both criteria and in both worlds"
+  - "the RANK of every arm under each criterion and each world, and whether the ranks agree"
+  - "the FLOOR of the continuous criterion per case (the error of the best grid estimate of the continuous truth) and the irrecoverable (outside-candidate) energy share"
+  - "wall clock per arm per case and the number of outer iterations actually run"
+baselines:
+  - id: "E-SBL"
+    algorithm_id: "UAMP_NIGPRIOR"
+    engine: "FROZEN fun5_nigprior_uamp_v2.m (reused verbatim from EXP-20261120-NTN-SIX-ARM)"
+  - id: "PC-SBL"
+    algorithm_id: "PC_CANDIDATE_UAMPE"
+    engine: "THIS ROUND's src/tsr_pc_arm_repair.m (the 2026-11-15 repair, SHA256 44da4a593ae4..., bit-identical) with b = 0.01, absolute rate, beta = 0.5; it reproduces the upstream b = 0.01 build BIT FOR BIT (gate M6)"
+  - id: "PC-SBL(paper)"
+    algorithm_id: "PC_CANDIDATE_PAPER_ABS"
+    engine: "the same engine with b = 1e-4, b_rel = 0 (the ABSOLUTE rate), beta = 0.5"
+  - id: "PC-SBL(paper_rel)"
+    algorithm_id: "PC_CANDIDATE_PAPER_REL"
+    engine: "the same engine with b = 1e-4, b_rel = 1 (the SCALE-RELATIVE rate), beta = 0.5"
+  - id: "PC-SBL(no-coupling)"
+    algorithm_id: "PC_CANDIDATE_NOCPL"
+    engine: "the same engine with b = 0.01, beta = 0 (the COUPLING IS OFF: eta = alpha, and the M step takes its separable closed-form branch)"
+  - id: "BG"
+    algorithm_id: "UAMP_BG_EMV"
+    engine: "FROZEN tud_solve.m (reused verbatim from EXP-20261120-NTN-SIX-ARM)"
+  - id: "BG+MRF"
+    algorithm_id: "MCL_CLOSED_LOOP_V1"
+    engine: "MRF_CLOSED_LOOP_REPAIR_20261111/src/mcl_arm.m (reused verbatim from EXP-20261120-NTN-SIX-ARM)"
+environment:
+  os: "Windows 11 Pro 0.0.26200, win64"
+  matlab: "23.2.0.2365128 (R2023b) at <MATLAB>/bin/matlab.exe"
+  python: "3.12.13 at <USER>/.venv-html-to-docx/Scripts/python.exe (the report generator and the registration tools; the machine has no PIL, so the figure QA is done in MATLAB)"
+  hardware: "see results/cost_by_snr.csv (the wall clock is a reported metric)"
+git_commit: "NOT_A_GIT_REPO"
+git_commit_note: "<WORKTREE> is not a git repository (OI-004); this round's identity is carried by source_sha256.csv"
+
+# 实际取值：每个键必须登记在 00_research/PARAMETER_REGISTRY.yaml 中
+# 键名即参数名；初值不得冒充固定值（可学习项另在 learning_mode 标注）
+parameters:
+  sixarm_outer_budget: 30
+  sixarm_tau_rule: "tau = norm(A*h)^2/P * 10^(-SNR/10), with h THE TRUTH OF THE WORLD IN QUESTION; the complex noise variance is KNOWN, never learned, never re-drawn"
+  sixarm_gmd_alpha: "learned_by_EM"
+  sixarm_mrf_field: "learned_by_mstep"
+  ntn_grid_N: 128
+  ntn_grid_M: 1024
+  ntn_Q_candidates: "340 (17 Doppler rows x 20 delay columns; from the rule in the parent card, NOT from the truth)"
+  ntn_P_pilots: "238 (round(0.7 * 340))"
+  observation_doppler_condition: "IDEAL_CFO"
+  common_doppler_f_sat_hz: 29637.220476
+  carrier_frequency_hz: 2000000000
+  satellite_altitude_m: 600000
+  satellite_orbit_speed_mps: 7562.2
+  earth_radius_m: 6371000
+  speed_of_light_mps: 299792458
+  elevation_deg: 50
+  pcrel_beta: 0.5
+  pcrel_a: 1
+  pcrel_nD: "G.Lg = 20 (the NTN delay-grid length; a grid-derived quantity, identical for all four PC builds)"
+  pcrel_estep: "uamp"
+  pcrel_mstep: "exact"
+  pcrel_rate_b: 1e-4
+  pcrel_rate_b_rel: 1
+  pcrel_b001_rate_b: 0.01
+  og_split_model: "energy_preserving_fractional_bin_split (the four weights sqrt(1-fr)sqrt(1-rn), sqrt(fr)sqrt(1-rn), sqrt(1-fr)sqrt(rn), sqrt(fr)sqrt(rn); the ENERGY IS EXACTLY PRESERVED and the representation IS BITWISE THE ROUNDED PATH MAP when the fractional part is zero; the same convention as the 'split' model of EXP-20261122-NTN-CFORESID)"
+  og_score_cont: "og_score_cont (the frozen nt6_score with ONE change: the truth. It is bitwise identical to nt6_score when the two truths are bitwise identical, i.e. when the truth is exactly on the grid)"
+  og_worlds: "GRID+OFFGRID (GRID: the observation is built from the rounded path map and is BITWISE the upstream's; OFFGRID: the observation is built from the continuous truth's split representation, with the same operator, the same noise seed and the same protocol)"
+  og_max_num_comp_threads: 6
+  bootstrap_replicates: 9999
+  bootstrap_seed: 391028001
+
+# 身份哈希**不是参数**（它们是实现身份，登记在 source_sha256.csv 与 evidence/ 里），
+# 故不放在 parameters: 段内。config_hash 仍覆盖本段（snapshot_config_hash 覆盖除
+# config_hash 以外的**全部**键），所以这几行同样被钉住。
+identity:
+  the_pc_arm_engine_sha256: "44da4a593ae4d0bec6f12de33471f8fe3f9422dcc0379a744c9958c62c0490ad (tsr_pc_arm_repair.m, the 2026-11-15 repair, copied bit-identically into this round's src/)"
+  the_pc_mstep_engine_sha256: "78bbb325ed091c953f2c43a8c4715a36e0d42c9aa7429c9262e3588de7c125e6 (tsr_pc_mstep_repair.m, the 2026-11-15 repair's M step, copied bit-identically into this round's src/)"
+  the_grid_world_input_hash: "the GRID world's observation hash equals the upstream's, slot by slot (gate M5: the SMOKE compared 20 upstream rows of MAIN01_S00 and all 20 matched)"
+
+# THE PRE-REGISTERED HYPOTHESES, IN A MACHINE-CHECKABLE FORM.
+# THE STANDING GATE `verify_hypothesis_direction.py` READS THIS BLOCK.
+# THIS ROUND's PER-SLOT TABLE CARRIES **TWO** SCORERS PER SLOT (the grid score
+# AND the continuous score), SO THE GENERIC PER-CASE RECOMPUTATION DOES NOT
+# APPLY (`recompute: false`); THE ROUND's OWN GATES G1/G2 CARRY THE RANKING
+# AND THE SIGN CHECKS, AND THE STANDING GATE CARRIES THE DIRECTION WORDS.
+hypotheses:
+  - id: H3
+    label: "OFFGRID / SC_C"
+    statement: "在 OFFGRID 世界里，SC_C 下的配对增益 BG+MRF 相对 BG 为正（与 GRID 世界 SC_I 下全部一致）"
+    per_case_table: "results/per_case_offgrid_sc_c.csv"
+    gains_table: "results/gains_by_snr.csv"
+    new: "BG+MRF"
+    reference: "BG"
+    gain: "reference_minus_new"
+    snr: all
+    filters: {the_world_id: OFFGRID, the_scorer: SC_C}
+    expect: "holds"
+    scope_note: "H3 的原句是「符号与 GRID 世界 SC_I 下全部一致」；本条与下一条**合起来**表达它：两个世界各七个点的符号都全为正，故一致。H2（七臂名次一致）**已被本轮 G1 证伪**（7 个 SNR 点里 4 个有换位），名次的判定由本轮自己的门承担。"
+  - id: H3
+    label: "GRID / SC_I"
+    statement: "在 GRID 世界里，SC_I 下的配对增益 BG+MRF 相对 BG 为正（代理口径，即上游那一族）"
+    per_case_table: "results/per_case_grid_sc_i.csv"
+    gains_table: "results/gains_by_snr.csv"
+    new: "BG+MRF"
+    reference: "BG"
+    gain: "reference_minus_new"
+    snr: all
+    filters: {the_world_id: GRID, the_scorer: SC_I}
+    expect: "holds"
+    scope_note: "本条与上一条（OFFGRID/SC_C）**合起来**表达 H3（符号一致）。"
+
+  - id: H3.1
+    label: "OFFGRID / SC_C @ 20 dB (the interval reading, H3.1)"
+    statement: "在 OFFGRID 世界里，SC_C 下的配对增益 BG+MRF 相对 BG 的 95 % 区间在 20 dB 处跨零"
+    per_case_table: "results/per_case_offgrid_sc_c.csv"
+    gains_table: "results/gains_by_snr.csv"
+    new: "BG+MRF"
+    reference: "BG"
+    gain: "reference_minus_new"
+    snr: [20]
+    filters: {the_world_id: OFFGRID, the_scorer: SC_C}
+    expect: "holds"
+    check_card: false
+    scope_note: "H3.1 是**区间**的读数，与 H3 的**符号**读数**不是同一件事**（卡 §4 的 H3.1）；本条只断言 20 dB 处的区间跨零。"
+
+config_hash: 02a0cd25ec3f789a60efee8a6cdd734767a78431f9c77575d1428f9605459d08

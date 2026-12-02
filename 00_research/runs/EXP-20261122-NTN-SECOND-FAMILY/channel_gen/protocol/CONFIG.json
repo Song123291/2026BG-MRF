@@ -1,0 +1,534 @@
+{
+  "_comment": "Single source of truth for round NTN_SCENARIO_CHANNEL_IMPLEMENTATION_20261112. Every numeric item carries an 'expr' string (the un-rounded expression that must be evaluated) and a 'value' (double-check of that expression). Parameters are grouped by identity class: standard_reference | formula_derived | system_design | research_assumption.",
+  "round": {
+    "name": "NTN_SCENARIO_CHANNEL_FAMILY2_URBAN_NLOS_30DEG_20261121",
+    "created": "2026-11-21",
+    "matlab": "<MATLAB>/bin/matlab.exe",
+    "matlab_version": "23.2.0.2365128 (R2023b)",
+    "primary_standard": {
+      "id": "3GPP TR 38.811 V15.4.0 (2020-09)",
+      "file": "<WORKTREE>/项目迁移/experiments/BGMRF_LEO_NTN_OTFS_20261109/standard/38811-f40.pdf",
+      "sha256": "BE9E45BB72D631B1136C923AB9946D49B65D58C69F3FF3784BFFF14B31CD21D1",
+      "pdf_pages": 127,
+      "note": "PDF page index equals printed page number (verified by rasterising pages 30 and 44)."
+    },
+    "secondary_standard": {
+      "id": "3GPP TR 38.901 V14.0.0 (Release 14) - the version TR 38.811 reference [12] cites",
+      "file": "<WORKTREE>/项目迁移/experiments/BGMRF_LEO_NTN_OTFS_20261109/standard/38901-e00.pdf",
+      "sha256": "4e155a6fe43e9bcb43826f49e997b665958be9043a760b9c6563e40dcff4835f",
+      "note": "TR 38.811 ref [12] reads: '3GPP TR 38.901: Study on channel model for frequencies from 0.5 to 100 GHz (Release 14)'."
+    },
+    "family": {
+      "id": "FAMILY2",
+      "family1": "Dense Urban NLOS / S band / 50 deg (TR 38.811 Table 6.7.2-2a, p64) -- the family of EXP-20261112-NTN-SCENARIO and of all six NTN rounds",
+      "family2": "Urban NLOS / S band / 30 deg (TR 38.811 Table 6.7.2-4a, p71) -- THIS round",
+      "recipe": "TR 38.811 V15.4.0 Sec.6.9.1 (p88): \"Depending on the frequency band, environment scenario, and elevation angle of the intended link level simulations, suitable DS, ASA, ZSA, and Rician K-factor in case of LOS, can be determined from the channel model parameters in Section 6.7.2.\"",
+      "profile_unchanged": "NTN-CDL-B (Table 6.9.1-2, p89): the CDL profile is the SHAPE; the scenario supplies the DS/ASA/ZSA targets it is scaled to.",
+      "math_unchanged": "the generator source tree is a BIT-IDENTICAL copy of 项目迁移/experiments/NTN_SCENARIO_CHANNEL_IMPLEMENTATION_20261112; gate G1 reproduces that round's 40 case files bit for bit with the family-1 configuration."
+    }
+  },
+  "identity_class_legend": {
+    "standard_reference": "value taken directly from a 3GPP table/clause of the cited version",
+    "formula_derived": "value computed from standard formulas; the expression is stored verbatim",
+    "system_design": "researcher's waveform/design choice, not a standard requirement",
+    "research_assumption": "explicit modelling convention chosen by the researcher"
+  },
+  "geometry": {
+    "deployment": {
+      "value": "D3",
+      "expr": "D3",
+      "class": "standard_reference",
+      "source": "TR 38.811 V15.4.0 Sec.5.1 Table 5.1-1 (p24): Non-GEO down to 600 km, approx 2 GHz, outdoor terminal."
+    },
+    "fc_hz": {
+      "value": 2000000000,
+      "expr": "2e9",
+      "class": "standard_reference",
+      "source": "TR 38.811 V15.4.0 Sec.5.1 Table 5.1-1 (p24) states 'approx 2 GHz'; 2e9 Hz is the reference value used by the standard's own 2 GHz case (Sec.5.3.4.3.1, p36) and by Table A-1 (p107)."
+    },
+    "altitude_m": {
+      "value": 600000,
+      "expr": "600000",
+      "class": "standard_reference",
+      "source": "TR 38.811 V15.4.0 Sec.5.1 Table 5.1-1 (p24) D3 reference point (600 km)."
+    },
+    "v_sat_mps": {
+      "value": 7562.2,
+      "expr": "7562.2",
+      "class": "standard_reference",
+      "source": "TR 38.811 V15.4.0 Sec.5.3.4.3 (p35): 'At 600 km : V = 7.5622 km.s-1'. Orbital speed, NOT ground-projected speed."
+    },
+    "r_earth_m": {
+      "value": 6371000,
+      "expr": "6371000",
+      "class": "standard_reference",
+      "source": "TR 38.811 V15.4.0 Annex B (p111) and Sec.6.4: 'The Earth is approximated as a true sphere with radius of 6371 km'."
+    },
+    "c_light_mps": {
+      "value": 299792458,
+      "expr": "299792458",
+      "class": "formula_derived",
+      "source": "SI exact definition of the metre (c = 299792458 m/s)."
+    },
+    "elevation_deg": {
+      "value": 30,
+      "expr": "30",
+      "class": "standard_reference",
+      "source": "TR 38.811 V15.4.0 Sec.6.7.2 Table 6.7.2-4a (p71): the 30 deg reference elevation column of the URBAN Scenario (NLOS) at S band. (The family-1 round used the Dense Urban NLOS table 6.7.2-2a at its 50 deg column.)"
+    },
+    "slant_range_m": {
+      "value": null,
+      "expr": "sqrt(r_earth_m^2*sin(elevation_deg*pi/180)^2 + altitude_m^2 + 2*altitude_m*r_earth_m) - r_earth_m*sin(elevation_deg*pi/180)",
+      "class": "formula_derived",
+      "source": "TR 38.811 V15.4.0 Sec.6.6.2 eq (6.6-3) (p48): d = sqrt(R_E^2*sin(alpha)^2 + h_0^2 + 2*h_0*R_E) - R_E*sin(alpha), R_E = earth radius."
+    },
+    "fspl_db": {
+      "value": null,
+      "expr": "32.45 + 20*log10(fc_hz/1e9) + 20*log10(slant_range_m)",
+      "class": "formula_derived",
+      "source": "TR 38.811 V15.4.0 Sec.6.6.2 eq (6.6-2) (p48): FSPL(d,fc) = 32.45 + 20*log10(fc[GHz]) + 20*log10(d[m])."
+    },
+    "prop_delay_s": {
+      "value": null,
+      "expr": "slant_range_m/c_light_mps",
+      "class": "formula_derived",
+      "source": "Absolute satellite propagation delay d/c. This is NOT the CP's job and is excluded from the CP budget by construction."
+    }
+  },
+  "mobility": {
+    "v_ue_kmh_main": {
+      "value": 300,
+      "expr": "300",
+      "class": "system_design",
+      "source": "Research design point selected by the researcher (this round). NOT a standard requirement; TR 38.811 Sec.5.2 (p24) only lists evaluation envelopes up to 500 km/h (high speed trains) and 1000 km/h (aircraft)."
+    },
+    "v_ue_kmh_sensitivity": {
+      "value": [
+        120,
+        500
+      ],
+      "expr": "[120, 500]",
+      "class": "system_design",
+      "source": "Research sensitivity points. 500 km/h is the upper evaluation speed listed in TR 38.811 Sec.5.2 (p24) for high-speed trains; 120 km/h is a lower research point."
+    },
+    "ue_azimuth_deg": {
+      "value": 0,
+      "expr": "0",
+      "class": "research_assumption",
+      "source": "Declared research convention: the UE velocity is horizontal and points along azimuth 0 deg of the receiver's local ENU frame (due north). Declared BEFORE any result; never adjusted to make a figure look better."
+    },
+    "receiver_frame": {
+      "value": "ENU",
+      "expr": "ENU",
+      "class": "research_assumption",
+      "source": "Local east-north-up frame at the UE: x = East, y = North, z = Up. Azimuth measured clockwise from North; zenith angle measured from Up."
+    }
+  },
+  "scenario": {
+    "profile": {
+      "value": "NTN-CDL-B",
+      "expr": "NTN-CDL-B",
+      "class": "standard_reference",
+      "source": "TR 38.811 V15.4.0 Sec.6.9.1 Table 6.9.1-2 (p89). NLOS profile; 4 clusters."
+    },
+    "num_clusters": {
+      "value": 4,
+      "expr": "4",
+      "class": "standard_reference",
+      "source": "TR 38.811 V15.4.0 Sec.6.9.1 Table 6.9.1-2 (p89), 4 cluster rows."
+    },
+    "rays_per_cluster": {
+      "value": 20,
+      "expr": "20",
+      "class": "standard_reference",
+      "source": "TR 38.811 V15.4.0 Sec.6.7.2 (p65) scenario table lists 20 rays per cluster for the link-level models; CDL ray generation follows the TR 38.901 Sec.7.8 procedure."
+    },
+    "c_asd_deg": {
+      "value": 0,
+      "expr": "0",
+      "class": "standard_reference",
+      "source": "Table 6.9.1-2 per-cluster parameter (p89)."
+    },
+    "c_asa_deg": {
+      "value": 15,
+      "expr": "15",
+      "class": "standard_reference",
+      "source": "Table 6.9.1-2 per-cluster parameter (p89)."
+    },
+    "c_zsd_deg": {
+      "value": 0,
+      "expr": "0",
+      "class": "standard_reference",
+      "source": "Table 6.9.1-2 per-cluster parameter (p89)."
+    },
+    "c_zsa_deg": {
+      "value": 7,
+      "expr": "7",
+      "class": "standard_reference",
+      "source": "Table 6.9.1-2 per-cluster parameter (p89)."
+    },
+    "xpr_db": {
+      "value": 10,
+      "expr": "10",
+      "class": "standard_reference",
+      "source": "Table 6.9.1-2 per-cluster parameter (p89). Fixed profile XPR; NOT the Sec.6.7.2 random scenario XPR distribution."
+    },
+    "ds_target_s": {
+      "value": null,
+      "expr": "10^(ds_log_mean)",
+      "class": "formula_derived",
+      "source": "TR 38.811 V15.4.0 Sec.6.7.2 Table 6.7.2-4a (p71): the log-median DS of the Urban NLOS scenario at S band, 30 deg elevation; the NTN-CDL-B profile is scaled to it (Sec.6.9.1 + TR 38.901 Sec.7.7.3)."
+    },
+    "asa_target_deg": {
+      "value": null,
+      "expr": "10^(0.52)",
+      "class": "formula_derived",
+      "source": "TR 38.811 V15.4.0 Sec.6.7.2 Table 6.7.2-4a (p71): log-mean of the azimuth angular spread, Urban NLOS at S band, 30 deg. VERIFIED by rasterised page image."
+    },
+    "zsa_target_deg": {
+      "value": null,
+      "expr": "10^(1.03)",
+      "class": "formula_derived",
+      "source": "TR 38.811 V15.4.0 Sec.6.7.2 Table 6.7.2-4a (p71): log-mean of the zenith angular spread, Urban NLOS at S band, 30 deg. VERIFIED by rasterised page image."
+    },
+    "ds_log_mean": {
+      "value": -7.75,
+      "expr": "-7.75",
+      "class": "standard_reference",
+      "source": "TR 38.811 V15.4.0 Sec.6.7.2 Table 6.7.2-8a/4a family, Table 6.7.2-4a (p71), Urban NLOS at S band, 30 deg column: log10(DS/1s) median. VERIFIED by rasterised page image (2400 px)."
+    },
+    "ds_log_std": {
+      "value": 0.84,
+      "expr": "0.84",
+      "class": "standard_reference",
+      "source": "TR 38.811 V15.4.0 Sec.6.7.2 Table 6.7.2-4a (p71), Urban NLOS at S band, 30 deg column: log10(DS/1s) standard deviation. VERIFIED by rasterised page image (2400 px)."
+    },
+    "ds_percentile_low": {
+      "value": null,
+      "expr": "10^(ds_log_mean + ds_log_std*norminv(0.10))",
+      "class": "formula_derived",
+      "source": "10 % conditional quantile of the Sec.6.7.2 log-normal DS distribution, used ONLY as a controlled-variable sensitivity point."
+    },
+    "ds_percentile_high": {
+      "value": null,
+      "expr": "10^(ds_log_mean + ds_log_std*norminv(0.90))",
+      "class": "formula_derived",
+      "source": "90 % conditional quantile of the Sec.6.7.2 log-normal DS distribution, used ONLY as a controlled-variable sensitivity point."
+    },
+    "n_clusters_note": "The 4-cluster NTN-CDL-B profile is a fixed shape (Table 6.9.1-2, p89). The scenario distribution in Table 6.7.2-4a supplies the DS/ASA/ZSA targets only; this round does NOT draw a joint large-scale random realisation. The scenario table's own N (number of clusters) and the per-cluster C_DS/C_ASA/C_ZSA of the SCENARIO model are NOT used: the LINK-LEVEL profile carries them."
+  },
+  "common_doppler": {
+    "f_sat_hz": {
+      "value": null,
+      "expr": "(v_sat_mps*fc_hz/c_light_mps)*(r_earth_m/(r_earth_m+altitude_m))*cos(elevation_deg*pi/180)",
+      "class": "formula_derived",
+      "source": "TR 38.811 V15.4.0 Sec.5.3.4.3 (p34-35) satellite-motion Doppler for the registered reference geometry (R, h, V, elevation). The elevation is 30 deg in this round (the family-1 round used 50 deg): the closed form gives 39930.119129 Hz instead of 29637.220476 Hz."
+    },
+    "sign_convention": {
+      "value": "approaching_positive",
+      "expr": "approaching_positive",
+      "class": "research_assumption",
+      "source": "Declared: the satellite is APPROACHING the UE over the registered reference passage, so the received carrier is UP-shifted and the common Doppler applied at the transmitter is +f_sat. The receding case is the exact sign mirror (-f_sat). The receiver compensates with -f_sat in the IDEAL_CFO condition."
+    },
+    "applied_at": "transmitter (before the channel), compensated at the receiver",
+    "v_ue_local_bound_hz": {
+      "value": null,
+      "expr": "fc_hz*v_ue_mps/c_light_mps",
+      "class": "formula_derived",
+      "source": "Maximum local UE Doppler = fc*v/c; 120/300/500 km/h give 222.3761 / 555.9402 / 926.5669 Hz."
+    }
+  },
+  "waveform": {
+    "waveform_type": {
+      "value": "OTFS reduced-CP, rectangular pulse",
+      "expr": "OTFS reduced-CP, rectangular pulse",
+      "class": "system_design",
+      "source": "Research waveform; not claimed to be a standardised NR air interface."
+    },
+    "M": {
+      "value": 1024,
+      "expr": "1024",
+      "class": "system_design",
+      "source": "Subcarrier count; also the delay-grid length."
+    },
+    "N": {
+      "value": 128,
+      "expr": "128",
+      "class": "system_design",
+      "source": "Doppler-grid length; also the number of OFDM symbols per OTFS frame."
+    },
+    "df_hz": {
+      "value": 15000,
+      "expr": "15000",
+      "class": "system_design",
+      "source": "Subcarrier spacing."
+    },
+    "fs_hz": {
+      "value": null,
+      "expr": "M*df_hz",
+      "class": "formula_derived",
+      "source": "Effective bandwidth / base sampling rate."
+    },
+    "ts_s": {
+      "value": null,
+      "expr": "1/(M*df_hz)",
+      "class": "formula_derived",
+      "source": "Sample interval."
+    },
+    "dtau_s": {
+      "value": null,
+      "expr": "1/(M*df_hz)",
+      "class": "formula_derived",
+      "source": "Delay-Doppler grid delay resolution."
+    },
+    "dnu_hz": {
+      "value": null,
+      "expr": "df_hz/N",
+      "class": "formula_derived",
+      "source": "Delay-Doppler grid Doppler resolution."
+    },
+    "useful_samples": {
+      "value": null,
+      "expr": "M*N",
+      "class": "formula_derived",
+      "source": "Useful samples per OTFS frame."
+    },
+    "useful_time_s": {
+      "value": null,
+      "expr": "N/df_hz",
+      "class": "formula_derived",
+      "source": "Useful segment duration of one OTFS frame."
+    },
+    "cp_samples": {
+      "value": 64,
+      "expr": "64",
+      "class": "system_design",
+      "source": "Initial reduced-CP length per serialised frame; verified against the maximum excess delay and the fractional-delay filter group delay in protocol/ACCEPTANCE.md."
+    },
+    "oversampling": {
+      "value": 1,
+      "expr": "1",
+      "class": "system_design",
+      "source": "No oversampling, no band-edge guard band: the internal sample rate equals M*df and the occupied band equals the full Nyquist band. Changing this would change the physical DD resolution definition and is therefore out of scope for this round."
+    },
+    "conventions": {
+      "value": "documented in docs/SOURCES.md and src/ns_otfs_mod.m header",
+      "expr": "DD grid X[l,k]: l = Doppler bin 0..N-1 (signed nu = l*dnu, wrapped), k = delay bin 0..M-1 (signed tau = k*dtau, wrapped). ISFFT = N-point IDFT along the Doppler axis (1/sqrt(N)); then M-point IDFT along the delay axis per OFDM symbol (1/sqrt(M)); then the N-yquist carrier exp(j2 pi n/M) per sample; CP taken from the end of the same frame. Demodulator: discard CP, multiply by exp(-j2 pi n/M), M-point DFT along n, then N-point DFT along m. A positive Doppler maps to a positive Doppler bin l; a positive delay maps to delay bin k = round(tau/(M*df)).",
+      "class": "research_assumption"
+    }
+  },
+  "channel_impl": {
+    "frac_delay_filter_taps": {
+      "value": 49,
+      "expr": "49",
+      "class": "system_design",
+      "source": "F chosen so that the composite channel length (F-1) plus the maximum excess delay fits inside the 64-sample CP; the filter-length convergence study is a pre-formal probe."
+    },
+    "frac_delay_window": {
+      "value": "kaiser",
+      "expr": "kaiser",
+      "class": "system_design",
+      "source": "Kaiser-windowed sinc fractional-delay FIR; beta chosen by the pre-formal convergence probe."
+    },
+    "frac_delay_beta": {
+      "value": 8,
+      "expr": "8",
+      "class": "system_design",
+      "source": "See protocol/ACCEPTANCE.md for the frozen convergence criteria."
+    },
+    "power_normalisation": {
+      "value": "cluster powers from the profile are used verbatim; the total path power is normalised to 1 once, before ray generation; individual implementations are NOT re-normalised",
+      "expr": "see note",
+      "class": "research_assumption"
+    },
+    "polarisation": {
+      "value": "single-stream, path-level scalar complex gain; the profile XPR is applied inside the per-ray complex gain (ray polarisation vector collapsed onto the single receive polarisation with the standard XPR mixture); no polarisation mismatch is applied beyond that",
+      "expr": "see note",
+      "class": "research_assumption"
+    },
+    "antenna": {
+      "value": "omnidirectional 0 dBi single element at the UE (TR 38.811 Table 4.4-1 handheld S-band row); no hidden toolbox antenna pattern is used",
+      "expr": "see note",
+      "class": "standard_reference"
+    }
+  },
+  "cases": {
+    "n_main": {
+      "value": 16,
+      "expr": "16",
+      "class": "system_design"
+    },
+    "n_speed": {
+      "value": 12,
+      "expr": "12",
+      "class": "system_design",
+      "source": "6 main seeds x 2 extra speeds; identical initial phases and ray coupling to the main case at the same seed."
+    },
+    "n_ds": {
+      "value": 12,
+      "expr": "12",
+      "class": "system_design",
+      "source": "6 main seeds x 2 DS quantiles; ASA/ZSA held at the main point; controlled-variable sensitivity, NOT a joint scenario draw."
+    },
+    "n_total": {
+      "value": 40,
+      "expr": "16+12+12",
+      "class": "system_design"
+    },
+    "inputs_per_case": {
+      "value": [
+        "DD impulse pilot",
+        "pre-registered QPSK training grid"
+      ],
+      "expr": "see note",
+      "class": "system_design"
+    },
+    "cfo_conditions": {
+      "value": [
+        "RAW",
+        "IDEAL_CFO",
+        "RESIDUAL_CFO"
+      ],
+      "expr": "see note",
+      "class": "system_design"
+    },
+    "residual_cfo_multiples_dnu": {
+      "value": [
+        0,
+        -0.1,
+        -0.05,
+        0.05,
+        0.1
+      ],
+      "expr": "[-0.1 -0.05 0 0.05 0.1]*dnu_hz",
+      "class": "system_design",
+      "source": "Engineered sensitivity points, not a measured synchroniser error distribution."
+    },
+    "n_short_records": {
+      "value": 512,
+      "expr": "512",
+      "class": "system_design"
+    },
+    "noise_snr_db": {
+      "value": [
+        0,
+        10,
+        20
+      ],
+      "expr": "[0 10 20]",
+      "class": "system_design",
+      "source": "Diagnostic only, on the first registered main case."
+    }
+  },
+  "seeds": {
+    "main_base": {
+      "value": 612022001,
+      "expr": "612022001",
+      "class": "system_design",
+      "source": "Fresh prefix for the SECOND channel family. Intersection with every registered consumed range checked in protocol/SEEDS.csv."
+    },
+    "short_base": {
+      "value": 612023001,
+      "expr": "612023001",
+      "class": "system_design"
+    },
+    "noise_base": {
+      "value": 612024001,
+      "expr": "612024001",
+      "class": "system_design"
+    }
+  },
+  "link_budget": {
+    "ue_antenna_gain_dbi": {
+      "value": 0,
+      "expr": "0",
+      "class": "standard_reference",
+      "source": "TR 38.811 V15.4.0 Table 4.4-1 (p23) Handheld/IoT (3GPP class 3), S band: 'Tx and Rx: 0 dBi'."
+    },
+    "ue_noise_figure_db": {
+      "value": 9,
+      "expr": "9",
+      "class": "standard_reference",
+      "source": "TR 38.811 V15.4.0 Table 4.4-1 (p23) Handheld/IoT, S band: 'Noise figure 9 dB'."
+    },
+    "ue_antenna_temp_k": {
+      "value": 290,
+      "expr": "290",
+      "class": "standard_reference",
+      "source": "TR 38.811 V15.4.0 Table 4.4-1 NOTE 1 (p23): 'Antenna temperature: Ta (typically 290 K with 0 dBi gain ...)'; T0 = 290 K."
+    },
+    "t0_k": {
+      "value": 290,
+      "expr": "290",
+      "class": "standard_reference",
+      "source": "TR 38.811 V15.4.0 Table 4.4-1 NOTE 1 (p23): 'Ambient Temperature: T0 (usually 290 K)'."
+    },
+    "gt_formula": {
+      "value": null,
+      "expr": "gt_dbi - nf_db - 10*log10(t0_k) - pol_mismatch_db",
+      "class": "formula_derived",
+      "source": "TR 38.811 V15.4.0 Table 4.4-1 NOTE 1 (p23): G/T = Ga - NF - 10*LOG(To + (Ta-To)/(100*1.1^(NF/10))); with Ta = To = 290 K this reduces to Ga - NF - 10log10(T0) = -33.62 dB/K. NOTE 2 adds the 3 dB polarisation mismatch as a LOSS, giving the table's -36.6 dB/K."
+    },
+    "pol_mismatch_db": {
+      "value": 3,
+      "expr": "3",
+      "class": "standard_reference",
+      "source": "TR 38.811 V15.4.0 Table 4.4-1 NOTE 2 (p23): 'a polarization mismatch of 3 dB has to be taken into account'; equivalent G/T under satellite coverage = -36.6 dB/K."
+    },
+    "gt_table_dbi_per_k": {
+      "value": -33.6,
+      "expr": "-33.6",
+      "class": "standard_reference",
+      "source": "TR 38.811 V15.4.0 Table 4.4-1 (p23) G/T row for handheld S band."
+    },
+    "gt_table_pol_dbi_per_k": {
+      "value": -36.6,
+      "expr": "-36.6",
+      "class": "standard_reference",
+      "source": "TR 38.811 V15.4.0 Table 4.4-1 NOTE 2 (p23): 'Equivalent G/T of -36,6 dB/K under satellite coverage'."
+    },
+    "sat_eirp_dbw_per_mhz": {
+      "value": 36,
+      "expr": "36",
+      "class": "standard_reference",
+      "source": "TR 38.811 V15.4.0 Annex A Table A-1 (p107) 'Satellite EIRP 36 dBW/MHz' - the standard's own large-scale-calibration reference at 2 GHz. It belongs to a different scenario (1500 km NGSO, 5 MHz); it is used here only as a REFERENCE POINT, and the required EIRP is delivered as a parametric table."
+    },
+    "clutter_loss_db": {
+      "value": 29.0,
+      "expr": "29.0",
+      "class": "standard_reference",
+      "source": "TR 38.811 V15.4.0 Sec.6.6.2 Table 6.6.2-2 (p50), URBAN scenario, S band, NLOS, 30 deg: CL = 29.0 dB. (The family-1 round used Table 6.6.2-1, dense urban, S band, NLOS, 50 deg: CL = 26.8 dB.)"
+    },
+    "shadow_fading_db": {
+      "value": 6,
+      "expr": "6",
+      "class": "standard_reference",
+      "source": "TR 38.811 V15.4.0 Sec.6.6.2 Table 6.6.2-2 (p50), URBAN scenario, S band, NLOS, 30 deg: sigma_SF = 6 dB (a distribution parameter, not a margin)."
+    },
+    "shadow_fading_db_los": {
+      "value": 4,
+      "expr": "4",
+      "class": "standard_reference",
+      "source": "TR 38.811 V15.4.0 Sec.6.6.2 Table 6.6.2-2 (p50), URBAN scenario, S band, LOS, 30 deg: sigma_SF = 4 dB (reference only; this round is NLOS)."
+    },
+    "los_probability_dense_urban_50deg": {
+      "value": 0.493,
+      "expr": "0.493",
+      "class": "standard_reference",
+      "source": "TR 38.811 V15.4.0 Sec.6.6.1 Table 6.6.1-1 (p48): URBAN scenario LOS probability at 30 deg elevation = 49.3%. THE KEY NAME IS THE FROZEN GENERATOR's SCHEMA (ns_config.m maps it by that name, and renaming the key would change the generator's identity and break the bit-for-bit fidelity gate G1): the KEY NAME IS LEGACY, the VALUE is the Urban/30 deg entry."
+    },
+    "n0_dbm_per_hz": {
+      "value": -174,
+      "expr": "-174",
+      "class": "external_reference",
+      "source": "ITU-R thermal noise reference at T0 = 290 K (kT = -173.975 dBm/Hz). NOT a TR 38.811 value; declared as an external reference."
+    },
+    "target_cn_db": {
+      "value": 10,
+      "expr": "10",
+      "class": "research_assumption",
+      "source": "Engineering target used to parameterise the required EIRP table. Not a standard requirement and not a measured operating point."
+    },
+    "_key_name_legacy_note": "The key \"los_probability_dense_urban_50deg\" is the frozen generator's schema name. In THIS round it carries the URBAN scenario / 30 deg value (0.493, Table 6.6.1-1 p48). The key is NOT renamed because ns_config.m reads it by that exact name and a rename would change the generator's identity, invalidating gate G1."
+  }
+}

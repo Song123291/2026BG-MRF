@@ -1,0 +1,19 @@
+THE DIRECTION GATE OF EXP-20261127-MD-EXP001
+EVERY HYPOTHESIS' DIRECTION IS RECOMPUTED FROM THE DELIVERED TABLES.
+
+  E1-H1    PASS  expect=holds    measured=holds     p11_tau_mean over kappa: 0.01 0.0117263 0.0136774 0.0158769 0.0183607 0.0244391 0.0383184 0.0606478
+  E1-H2    PASS  expect=holds    measured=holds     mean_marginal over kappa: 0.1 0.0798304 0.0627262 0.0487188 0.0375548 0.0220948 0.0100089 0.00464569
+  E1-H3    PASS  expect=holds    measured=holds     mean_marginal over kappa: 0.1 0.106362 0.115352 0.128755 0.15049 0.280294 0.858076 0.973577
+  E1-H4    PASS  expect=holds    measured=holds     cov_tau_mean over kappa: -5.20272e-16 0.00113126 0.00153288 0.0015246 0.00133019 0.000842706 0.0003539 0.000139379
+  E1-H5    PASS  expect=refuted  measured=refuted   max|BP-exact| over kappa: 7.64666e-15 1.70778e-07 1.52239e-06 3.76549e-06 5.63902e-06 6.08576e-06 3.13405e-06 1.14459e-06
+  E2-H1    PASS  expect=holds    measured=holds     max_h_inf_err=3.878e-11  min_eig_C=6.185e-05  rank_C=16
+  E2-H2    PASS  expect=holds    measured=holds     max_p_diff=6.417e-14
+  E2-H3    PASS  expect=holds    measured=holds     free dof={18.0} fixed dof={2.0}  min deviation=0.0978
+  E3-H1    PASS  expect=holds    measured=holds     lam_inf=8.512e-14  |correction|=8.241e-14  max|g_plain|=6.078e-01
+  E3-H2    PASS  expect=holds    measured=holds     max|g| over q=p: 0.000e+00
+  E4-H1    PASS  expect=holds    measured=holds     max |bias|/SE over N in {1e4,1e5}: 0.166
+  E4-H2    PASS  expect=holds    measured=holds     0 parameters outside [0.9,1.2]; the worst deviation from 1 is 0.0759
+  E4-H3    PASS  expect=holds    measured=holds     max |bias| at N=1e3 = 2.060e-02 ; max |bias|/SE = 0.195
+  E4-H4    PASS  expect=holds    measured=holds     the median of max|dev|/SE over the scrambled repetitions: 49.602
+
+SUMMARY: 14 hypotheses, 14 agree with the pre-registered expect, 0 disagree

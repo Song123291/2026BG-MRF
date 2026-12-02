@@ -1,0 +1,5 @@
+﻿timestamp,junction_path,target,reason,status
+2026-11-30 20:03:03,_channel_summary_tools,99_quarantine/_channel_summary_tools,历史绝对路径兼容,ACTIVE
+2026-11-30 20:03:03,_lit_scratch_20261126,99_quarantine/_lit_scratch_20261126,历史绝对路径兼容,ACTIVE
+2026-11-30 20:03:03,_lit_tools_20261126,99_quarantine/_lit_tools_20261126,历史绝对路径兼容,ACTIVE
+2026-11-30 20:06:24,<USER>\Desktop\<WORKTREE>,<WORKTREE>\项目迁移,历史绝对路径契约；本轮曾误指向D盘根，已纠正,ACTIVE

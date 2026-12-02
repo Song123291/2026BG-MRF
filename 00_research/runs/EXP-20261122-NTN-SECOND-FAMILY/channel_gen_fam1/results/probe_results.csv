@@ -1,0 +1,16 @@
+probe_id,description,quantity,measured,reference,tolerance,verdict,note
+P1,"modulation/demodulation identity, no channel",max |Y - X|,4.09238161414e-13,0,1e-10,PASS,double precision identity of the declared OTFS chain
+P1b,the delay-axis pilot is a time-domain impulse,energy outside the impulse,1.90054517362e-21,0,1e-18,PASS,impulse at sample 1 of 131072
+P2,"single path, integer delay of 4 samples",delay cell of the DD peak (delay pilot),4,4,0,PASS,peak |h|=1.000000
+P5,"single path, fractional delay of 0.5 sample",delay cell of the DD peak (delay pilot),1,0 or 1,0,PASS,peak |h|=0.635636
+P3,"single path, positive Doppler of +1 bin",Doppler cell of the DD peak (Doppler pilot),1,1,0,PASS,peak |Y|=0.999900
+P4,"single path, negative Doppler of -1 bin",Doppler cell of the DD peak (Doppler pilot),-1,-1,0,PASS,peak |Y|=0.999900
+P6,"single path, fractional Doppler of 0.37 bin",Doppler cell of the DD peak (Doppler pilot),0,0 or 1,0,PASS,peak |Y|=0.789542
+P7,cyclic prefix: 64 samples vs 16 samples on the same channel,relative change of the received waveform,0.293457124047,0,0,FAIL_EXPECTED,a too-short CP MUST change the reception; the formal set uses 64 samples
+P8,whole-segment vs block-wise propagation (chunk 4096),relative difference,0,0,1e-12,PASS,identical absolute clock and carried filter state
+P9a,wrong-sign compensation must leave a residual,relative difference of the DD grids,1.41436240854,0,0,FAIL_EXPECTED,a wrong-sign compensation MUST change the observation
+P9b,wrong-sign compensation: Doppler cell shift,shift in Doppler cells,-6,-6,0,PASS,the residual is twice the common offset: 2*f_sat/dnu = 505.8 cells = -6.2 mod 128
+P9c,the ideal compensation must restore the reference Doppler cell,Doppler cell of the peak,0,0,0,PASS,the ideal compensation cancels the common offset exactly
+P9d,the raw (uncompensated) observation aliases the common offset,Doppler cell of the peak,-3,-3,0,PASS,"the raw offset is 252.9 cells, which folds to -3.1 cells in the slow-time range"
+P9e,ideal compensation: residual offset measured from the phase slope,residual offset (Hz),-0.00264589628059,0,0.01,PASS,the ideal compensation leaves no residual offset
+P9f,wrong-sign compensation: residual offset measured from the phase slope,residual offset (Hz),59274.4799711,59274.440951,0.1,PASS,the wrong-sign compensation leaves twice the common offset

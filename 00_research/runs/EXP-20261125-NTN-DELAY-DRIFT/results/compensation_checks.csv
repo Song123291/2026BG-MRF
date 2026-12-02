@@ -1,0 +1,5 @@
+check_id,description,value,tolerance,unit,rule,verdict
+A8a,O1: the channel-level and the signal-level operator agree exactly,1.40234638662e-14,1e-12,rel,le,PASS
+A8b,O2: the channel-level and the signal-level operator agree to the resampling kernel error,0.00310001497002,0.01,rel,le,PASS
+A8c,O0: the no-compensation operator is the identity in both domains,0,1e-12,rel,le,PASS
+A8d,the signal-level O2 resampling changes the noise power (the resampling is a time-varying filter),0.988519220568,0.999,ratio,compound,PASS

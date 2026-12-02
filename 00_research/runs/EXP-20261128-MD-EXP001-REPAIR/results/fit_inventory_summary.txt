@@ -1,0 +1,71 @@
+R0 FIT INVENTORY SUMMARY (legacy round EXP-20261127-MD-EXP001, read-only)
+==============================================================================
+main_fit_rows_in_e4_fits_csv                     12600
+main_fit_parameter_rows_expected                 12600
+distinct_main_fits_by_variant_N_rep              1200
+variants                                         bscalar;bvector
+N_values                                         1000;10000;100000
+reps_per_cell                                    1;2;3;4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23;24;25;26;27;28;29;30;31;32;33;34;35;36;37;38;39;40;41;42;43;44;45;46;47;48;49;50;51;52;53;54;55;56;57;58;59;60;61;62;63;64;65;66;67;68;69;70;71;72;73;74;75;76;77;78;79;80;81;82;83;84;85;86;87;88;89;90;91;92;93;94;95;96;97;98;99;100;101;102;103;104;105;106;107;108;109;110;111;112;113;114;115;116;117;118;119;120;121;122;123;124;125;126;127;128;129;130;131;132;133;134;135;136;137;138;139;140;141;142;143;144;145;146;147;148;149;150;151;152;153;154;155;156;157;158;159;160;161;162;163;164;165;166;167;168;169;170;171;172;173;174;175;176;177;178;179;180;181;182;183;184;185;186;187;188;189;190;191;192;193;194;195;196;197;198;199;200
+main_fits_expected_3N_x_200_x_2variants          1200
+missing_variant_N_rep_keys                       0
+fits_with_wrong_arity                            0
+fits_with_duplicate_parameter_names              0
+fits_with_nonfinite_values                       0
+fits_not_converged                               0
+auxiliary_fit_rows_total                         112
+seed_declarations_matching_actual                5
+seed_declarations_total                          9
+
+AUXILIARY FITS (registered separately; NOT main fits)
+------------------------------------------------------------------------------
+e4_negctl.csv                      negative_control_scrambled_labels          rows=100   keys=100   nonfinite=0
+e4_init_independence.csv           initial_value_independence                 rows=6     keys=6     nonfinite=0
+e4_gradient_check.csv              gradient_and_partition_checks              rows=6     keys=6     nonfinite=0
+
+SEEDS: DECLARED vs ACTUAL (actual recomputed from the data)
+------------------------------------------------------------------------------
+base=261127001 count=200
+  declared : 261127001..261127200
+  actual   : 261127002..261127201 (n=200)
+  match    : NO
+  purpose  : E4 the exact sampling at N=1e3 (the repetition index)
+base=261128001 count=200
+  declared : 261128001..261128200
+  actual   : 261128002..261128201 (n=200)
+  match    : NO
+  purpose  : E4 the exact sampling at N=1e4
+base=261129001 count=200
+  declared : 261129001..261129200
+  actual   : 261129002..261129201 (n=200)
+  match    : NO
+  purpose  : E4 the exact sampling at N=1e5
+base=261135001 count=50
+  declared : 261135001..261135050
+  actual   : 261135002..261135051 (n=50)
+  match    : NO
+  purpose  : E4 the NEGATIVE CONTROL (the scrambled labels)
+base=261627001 count=1
+  declared : 261627001
+  actual   : None..None (n=0)
+  match    : YES
+  purpose  : E3 the empirical control distribution q=emp (N=1e4)
+base=261127777 count=1
+  declared : 261127777
+  actual   : None..None (n=0)
+  match    : YES
+  purpose  : the unit test t_mle_small (the true model on the 2x3 grid)
+base=261127778 count=1
+  declared : 261127778
+  actual   : None..None (n=0)
+  match    : YES
+  purpose  : the unit test t_mle_small (the exact sampling on the 2x3 grid)
+base=261127779 count=1
+  declared : 261127779
+  actual   : None..None (n=0)
+  match    : YES
+  purpose  : the unit test t_mle_small (the perturbation of the estimate)
+base=261136001 count=1
+  declared : 261136001
+  actual   : None..None (n=0)
+  match    : YES
+  purpose  : the unit test t_negctl (the scrambled labels)

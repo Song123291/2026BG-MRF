@@ -1,0 +1,86 @@
+The independent recomputation of EXP-20261125-NTN-DELAY-DRIFT.
+Every value below was recomputed from the DELIVERED FILES on disk,
+without reusing any runtime variable of the stages it checks.
+=============================================================
+R1     every file registered in the frozen manifest still hashes to its registered value
+        value    : 56 match, 0 differ, 0 missing (of 56)
+        reference: 0 differ and 0 missing (tolerance 0)
+        verdict  : PASS
+
+R2     the identity recorded in every result row equals the identity recomputed from the files on disk
+        value    : 0 rows disagree
+        reference: 0 disagree (tolerance 0)
+        verdict  : PASS
+
+R3.1   the verdicts of analytic_checks.csv are re-derived from the delivered values and the delivered rule
+        value    : 0 of 11 re-derived rows disagree (0 FAIL); 0 rows carry a compound rule and are not re-derivable
+        reference: 0 disagree (tolerance 0)
+        verdict  : PASS
+
+R3.2   the verdicts of property_checks.csv are re-derived from the delivered values and the delivered rule
+        value    : 0 of 8 re-derived rows disagree (0 FAIL); 2 rows carry a compound rule and are not re-derivable
+        reference: 0 disagree (tolerance 0)
+        verdict  : PASS
+
+R3.3   the verdicts of boundary_checks.csv are re-derived from the delivered values and the delivered rule
+        value    : 0 of 8 re-derived rows disagree (0 FAIL); 0 rows carry a compound rule and are not re-derivable
+        reference: 0 disagree (tolerance 0)
+        verdict  : PASS
+
+R3.4   the verdicts of compensation_checks.csv are re-derived from the delivered values and the delivered rule
+        value    : 0 of 3 re-derived rows disagree (0 FAIL); 1 rows carry a compound rule and are not re-derivable
+        reference: 0 disagree (tolerance 0)
+        verdict  : PASS
+
+R6     the fault fixtures behave as declared: the true output passes, every injected fault is caught
+        value    : 0 rows contradict their expectation
+        reference: 0 contradictions (tolerance 0)
+        verdict  : PASS
+
+R7     the summary medians are reproduced by sorting and indexing instead of the delivered algorithm
+        value    : 0 rows disagree
+        reference: 0 disagree (tolerance 0)
+        verdict  : PASS
+
+R8     the eta of every row equals |delta_tau| divided by the delay cell implied by that row's own M and df
+        value    : 0 of 1332 rows disagree
+        reference: 0 disagree (tolerance 0)
+        verdict  : PASS
+
+R9     no case of the impact experiment failed
+        value    : 0 failed rows
+        reference: 0 failed (tolerance 0)
+        verdict  : PASS
+
+R10    the per-case table covers every case of the case matrix
+        value    : 1332 rows for 70 cases
+        reference: one or more rows per case (tolerance 0)
+        verdict  : PASS
+
+R11    every delivered mean gain is reproduced from the per-case table with an independent pairing and convention
+        value    : 0 of 228 rows disagree
+        reference: 0 disagree (tolerance 0)
+        verdict  : PASS
+
+R12.H1 the pre-registered hypothesis H1 (positive) holds on every cell recomputed from the per-case table
+        value    : 0 of 3 cells contradict it
+        reference: 0 contradict (tolerance 0)
+        verdict  : PASS
+
+R12.H2 the pre-registered hypothesis H2 (non-positive) holds on every cell recomputed from the per-case table
+        value    : 0 of 3 cells contradict it
+        reference: 0 contradict (tolerance 0)
+        verdict  : PASS
+
+R12.H3 the pre-registered hypothesis H3 (positive) is DECLARED refuted; the cells recomputed from the per-case table contradict it
+        value    : 1 of 3 cells contradict it
+        reference: at least one cell contradicts it (tolerance 0)
+        verdict  : PASS
+
+R13    the dynamic oracle reproduces the truth channel operator under the same compensation (its operator error is 0 in every row)
+        value    : 0 of 72 rows disagree
+        reference: 0 disagree (tolerance 0)
+        verdict  : PASS
+
+=============================================================
+16 checks, 0 failed

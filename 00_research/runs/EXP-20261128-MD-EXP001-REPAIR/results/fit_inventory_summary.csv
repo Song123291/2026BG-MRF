@@ -1,0 +1,10 @@
+seed_base,seed_count,purpose,declared_range,declared_lo,declared_hi,actual_lo,actual_hi,actual_n,range_matches_declared,intersects_registered_declared,note
+261127001,200,E4 the exact sampling at N=1e3 (the repetition index),261127001..261127200,261127001,261127200,261127002,261127201,200,0,NO,"the block stride is 1000, so the three sample sizes occupy disjoint blocks"
+261128001,200,E4 the exact sampling at N=1e4,261128001..261128200,261128001,261128200,261128002,261128201,200,0,NO,
+261129001,200,E4 the exact sampling at N=1e5,261129001..261129200,261129001,261129200,261129002,261129201,200,0,NO,
+261135001,50,E4 the NEGATIVE CONTROL (the scrambled labels),261135001..261135050,261135001,261135050,261135002,261135051,50,0,NO,the node permutation is drawn from the Mersenne Twister seeded with 261135001
+261627001,1,E3 the empirical control distribution q=emp (N=1e4),261627001,,,,,0,1,NO,
+261127777,1,the unit test t_mle_small (the true model on the 2x3 grid),261127777,,,,,0,1,NO,
+261127778,1,the unit test t_mle_small (the exact sampling on the 2x3 grid),261127778,,,,,0,1,NO,
+261127779,1,the unit test t_mle_small (the perturbation of the estimate),261127779,,,,,0,1,NO,
+261136001,1,the unit test t_negctl (the scrambled labels),261136001,,,,,0,1,NO,

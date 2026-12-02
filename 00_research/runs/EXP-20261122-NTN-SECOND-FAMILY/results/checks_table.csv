@@ -1,0 +1,30 @@
+the_gate_id,the_what,the_value,the_reference,the_tolerance,the_verdict,the_evidence
+G1,the generator copy reproduces the frozen round's case files bit for bit,366,0,0,PASS,results/fidelity_gate.csv
+G2,"the second family: 40 channels, 0 failures, the generator's own suite reconciled",0,0,0,PASS,channel_gen/checks.txt + results/generator_checks_reconciliation.csv
+G3a,the scenario table is Table 6.7.2-4a (Urban NLOS at S band),Urban NLOS / S band,Urban NLOS / S band,0,PASS,channel_gen/protocol/CONFIG.json + docs/std_pages/38811-f40_p71.png
+G3b,the elevation column is 30 deg,-7.75,-7.75,0,PASS,channel_gen/protocol/CONFIG.json + docs/std_pages/38811-f40_p71.png
+G3c,the ASA and ZSA targets are 10^0.52 and 10^1.03,1.7782794100389198e-08,1.7782794100389228e-08,1.0000000000000001e-18,PASS,channel_gen/protocol/CONFIG.json
+G3d,the rasterised standard pages are delivered as evidence,16,0,0,PASS,docs/std_pages/
+G4a,Q is RE-COMPUTED from the registered constants,340,340,0,PASS,src/sf_config.m
+G4b,P = round(0.7 Q),238,238,0,PASS,src/sf_config.m
+G4c,the candidate grid is NOT defined by the truth (the bounds are the registered constants),"k in [-8 8], l in [0 19]",registered,0,PASS,src/sf_config.m
+G4d,the second family's grid size equals the first family's,,,0,PASS,src/sf_config.m
+G5a,the delivered table has the expected number of rows,2520,2520,0,PASS,results/per_case_all.csv
+G5b,"every (case, SNR, arm) appears EXACTLY once",2520,2520,0,PASS,results/per_case_all.csv
+G5c,the delivered 27-column schema is the upstream's,28,28,0,PASS,results/per_case_all.csv vs the family-1 curve round
+G5d,every arm has exactly |cases| x |SNR| rows,280,280,0,PASS,results/per_case_all.csv
+G6a,the nine arms of every slot see the SAME observation,280,280,0,PASS,results/per_case_all.csv
+G6b,the slots are DISTINCT (no observation is reused),280,280,0,PASS,results/per_case_all.csv
+G9a,no hard failure,0,0,0,PASS,results/per_case_all.csv
+G9b,no non-finite NMSE,0,0,0,PASS,results/per_case_all.csv
+G9c,every unconverged row carries a reason,0,0,0,PASS,results/per_case_all.csv
+G9d,the number of unconverged rows is reported (not hidden),0,0,0,PASS,results/per_case_all.csv
+G10,the common valid set is the full channel set at every SNR,40,40,0,PASS,results/summary_by_snr.csv
+G7,the beta=0 builds take the separable closed-form branch and are decoupled,0,0,0,PASS,results/diag_round/ + results/diag_slot/
+G8,the inline full-grid NMSE equals the independent scorer,0,0,9.9999999999999998e-13,PASS,results/per_case_all.csv
+G11,"the frozen manifest is on disk, every hash matches, and the arm implementation files are in it",0,0,0,PASS,source_sha256.csv
+G12,the figures' source tables equal the delivered tables' numbers,0,0,0,PASS,data/ vs results/
+G13a,the card declares the premises and the two closed issues,0,0,0,PASS,card.md
+G13b,the seeds are disjoint from every registered consumed range,0,0,0,PASS,channel_gen/protocol/SEEDS.csv + protocol/SEED_REGISTRY_CHECK.csv
+G13c,NOT ONE of the first family's 40 channels is reused,0,0,0,PASS,data/cases/ vs the frozen round's data/cases/
+G14,the three `no-coupling` pairings are present at every SNR point,21,21,0,PASS,results/gains_paired_by_snr.csv

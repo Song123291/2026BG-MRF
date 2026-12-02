@@ -1,0 +1,9 @@
+the_figure,the_png_pixels,the_nonwhite_fraction,the_distinct_colours,the_verdict,the_problems
+nmse_vs_snr_seven_arms_ntn,3688x2375,0.1044,314,PASS,-
+nmse_occupied_vs_snr_ntn,3688x2375,0.0881,377,PASS,-
+alpha_ratio_in_out_vs_snr_ntn,3688x2375,0.0427,273,PASS,-
+alpha_ceiling_rate_vs_snr_ntn,3688x2375,0.0558,316,PASS,-
+nmse_trajectory_vs_round_ntn,3688x2375,0.0903,401,PASS,-
+gain_paper_rel_vs_b001_ntn,3688x2375,0.0513,205,PASS,-
+gain_mrf_vs_bg_ntn,3688x2375,0.1137,197,PASS,-
+cost_wall_and_iters_ntn,3688x2375,0.0787,451,PASS,-

@@ -1,0 +1,7 @@
+位置 1 处的索引超出数组边界。
+
+出错 fa_report (第 129 行)
+    w('| `%s` | `%s` | `%s` | %s |', e{1}, local_rel(e{2}), e{3}, e{4});
+
+出错 run_fa (第 69 行)
+        fa_report(C, cases, C.audit_snr);

@@ -1,0 +1,13 @@
+case_id,kappa_prod,beta01,max_marg_dev_from_pi0,free_family_dof,fixed_pi_family_dof,Q,verdict
+17,0,0,0.4,18,2,16,free_family_strictly_larger
+18,0.3,1.2,0.890056089972,18,2,16,free_family_strictly_larger
+19,0.6,2.4,0.899931068037,18,2,16,free_family_strictly_larger
+20,0,0,0.277540668798,18,2,16,free_family_strictly_larger
+21,0.3,1.2,0.873027064345,18,2,16,free_family_strictly_larger
+22,0.6,2.4,0.899881459934,18,2,16,free_family_strictly_larger
+23,0,0,0.0978161114414,18,2,16,free_family_strictly_larger
+24,0.3,1.2,0.587888877613,18,2,16,free_family_strictly_larger
+25,0.6,2.4,0.89958441527,18,2,16,free_family_strictly_larger
+26,0,0,0.610949502625,18,2,16,free_family_strictly_larger
+27,0.3,1.2,0.891660515415,18,2,16,free_family_strictly_larger
+28,0.6,2.4,0.899938064347,18,2,16,free_family_strictly_larger

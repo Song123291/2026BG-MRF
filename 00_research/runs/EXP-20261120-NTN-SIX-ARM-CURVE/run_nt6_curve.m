@@ -85,6 +85,22 @@ switch stage
         F2 = nt6_figures(C,'gains');
         fprintf('  FIGURE 2: %s (legend: %s)\n',F2.the_figure_files{1},F2.the_legend_location);
 
+    case 'CHECKS'
+        % RE-ISSUE THE VERDICT WITHOUT RE-FITTING ANYTHING: THE STATISTICS
+        % ARE RE-DERIVED FROM THE DELIVERED PER-CASE TABLE (THE BOOTSTRAP
+        % SEED IS FIXED, SO THE TABLES ARE BYTE-IDENTICAL), THE MAIN GATES
+        % ARE RE-JUDGED AGAINST THE CURRENT source_sha256.csv, AND THE
+        % REPORT IS REWRITTEN. NO SLOT IS FITTED AGAIN.
+        nt6_stats(C);
+
+        Rc = nt6_checks(C,cases,C.ntn.snr_grid);
+        assert(Rc.n_fail == 0, ...
+            'CHECKS failed: %d gates', Rc.n_fail);
+
+        nt6_report(C);
+
+        fprintf('FINAL PASS: stats, checks and report complete\n');
+
     otherwise
         error('Unknown stage: %s',stage);
 end

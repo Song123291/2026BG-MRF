@@ -1,0 +1,11 @@
+test_id,description,measured,reference,tolerance,verdict,evidence
+I1,"the SHA-256 routine reproduces the published digest of ""hello""",2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824,2cf24dba...b9824,0,PASS,src/ns_sha256_file.m
+I2,the SHA-256 of TR 38.811 V15.4.0 reproduces its registered digest,be9e45bb72d631b1136c923ab9946d49b65d58c69f3ff3784bfff14b31cd21d1,be9e45bb72d631b1136c923ab9946d49b65d58c69f3ff3784bfff14b31cd21d1,0,PASS,<WORKTREE>/项目迁移/experiments/BGMRF_LEO_NTN_OTFS_20261109/standard/38811-f40.pdf
+I2b,the SHA-256 of TR 38.901 V14.0.0 reproduces its registered digest,4e155a6fe43e9bcb43826f49e997b665958be9043a760b9c6563e40dcff4835f,4e155a6fe43e9bcb43826f49e997b665958be9043a760b9c6563e40dcff4835f,0,PASS,<WORKTREE>/项目迁移/experiments/BGMRF_LEO_NTN_OTFS_20261109/standard/38901-e00.pdf
+I3,the identity of a copy of the tree equals the original,3fe4ff8f79495e04b2272b8fe78ab4069348e04a14607dac8856bd9fc7e7d525,3fe4ff8f79495e04b2272b8fe78ab4069348e04a14607dac8856bd9fc7e7d525,0,PASS,the copy is bit-identical
+I4,a single-file mutation changes the identity,bd10c8e36d9956d7df216dfa4a0c079860cc59a96fdba4f6c58c89a565a344da,3fe4ff8f79495e04b2272b8fe78ab4069348e04a14607dac8856bd9fc7e7d525,0,PASS,src/ns_doppler.m was rewritten identically but the copy is a different file set
+I5,a changed constant inside a source file changes the identity,208c2c1cf644bfed85c4cbcc4ed68835d168b20471adbcc2d9c8bb8b7259c91d,3fe4ff8f79495e04b2272b8fe78ab4069348e04a14607dac8856bd9fc7e7d525,0,PASS,src/ns_doppler.m (the km/h conversion)
+I6,an added source file changes the identity,36dadfd82911ff7beb27ec1f483136adb69dfb456333e0b559b8b4cf3520a879,3fe4ff8f79495e04b2272b8fe78ab4069348e04a14607dac8856bd9fc7e7d525,0,PASS,src/ns_extra_probe.m
+I7,a removed source file changes the identity,3245877cead6077fb7a0bf9b0109741bd04ed9b0a888035c61844b71c1ae4bde,3fe4ff8f79495e04b2272b8fe78ab4069348e04a14607dac8856bd9fc7e7d525,0,PASS,src/ns_doppler.m was removed from the copy
+I8,a file whose name shares a long prefix with another is still distinguished,f918f3f80ca6e606e88fd1bd137192789e0bcc67a16b0e2a025f36f8d1806a34,3fe4ff8f79495e04b2272b8fe78ab4069348e04a14607dac8856bd9fc7e7d525,0,PASS,src/ns_doppler_longprefix_copy.m
+I9,the fault fixtures are not part of the identity,0,0,0,PASS,faultfixtures/ is excluded from the hashed set

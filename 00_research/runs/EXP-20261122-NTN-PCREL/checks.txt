@@ -1,0 +1,21 @@
+# EXP-20261122-NTN-PCREL -- THE MAIN GATES (CARD Sec.10)
+# the identity = EXP-20261122-NTN-PCREL
+# the_written_at = 2026-11-23 12:14:18
+# the_rows_of_the_delivered_table = 1960
+# the_verdict = 16 PASS / 0 FAIL
+M1   every slot is present in the delivered table             | 1960 rows, expected 1960 (40 x 7 SNR x 7 arms) | PASS
+M2   every (case, SNR, arm) appears exactly once              | 0 missing or duplicated                      | PASS
+M3   the non-finite estimates are zero                        | 0 non-finite NMSE values                     | PASS
+M4a  the HARD failures are zero                               | 0 failed slots (an exception, a non-finite estimate, a wrong length) | PASS
+M4b  every non-convergence is registered WITH a reason        | 158 non-convergent rows, 0 without a reasonDS01_10/15/GMD-GAMP-SBL:short_budget; DS01_10/20/GMD-GAMP-SBL:short_budget; DS01_10/25/GMD-GAMP-SBL:short_budget; DS01_10/30/GMD-GAMP-SBL:short_budget; DS01_20/... | PASS
+M5   the seven arms of a slot see the SAME observation        | 0 slots with more than one input hash        | PASS
+M6   no arm exceeded the outer budget                         | 0 rows above the budget                      | PASS
+M7   the ledger closes BY ID (not by total)                   | 1960 rows accounted for, expected 1960       | PASS
+M8   the result tables exist                                  | -                                            | PASS
+M9   the card declares the premises (TIV-006, TIV-007, OI-008) | -                                            | PASS
+M10  the frozen source hashes are on disk and match           | -                                            | PASS
+M10b the ARM IMPLEMENTATION files are frozen (the parent round's gap) | 4 arm implementation files in the freeze list (>= 2 required) | PASS
+M11  the reused rows are VERBATIM the parent round's rows     | 1680 parent rows matched field by field, 0 mismatched- | PASS
+M12  every fitted row declares b = 1e-4 and b_rel = 1         | 280 of 280 fitted rows carry the configuration in the_engine_version | PASS
+M13  the identity-registered and the paper_rel M-step builds agree | -                                            | PASS
+M14  the recovered identity file hashes to the withdrawn row's registered value | -                                            | PASS
