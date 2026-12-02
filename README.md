@@ -14,7 +14,7 @@ BG+MRF（贝叶斯先验 + 磁场正则化先验）稀疏信道估计课题的**
 | `02_channels/` | 信道模型族：TDL-C 合成、整数时延-多普勒网格、分数网格、多普勒扩展、NTN/CDL-B 物理场景，以及生成器、参数与图件 |
 | `04_experiments/` | 未登记轮次：配置、计划、manifest、源码与报告（不含运行产物） |
 | `05_results/` | 对外结果：指标表、报告、必要图件 |
-| `06_references/` | 文献与标准的**引用信息**（第三方原文不上传，版权未确认） |
+| `06_references/` | 文献与标准的**引用信息**（第三方原文不上传，版权未确认）；`shared_literature/` 下是共享文献库的**自撰**精读笔记与横向综合 |
 | `07_documents/` | 开题报告、开题答辩 PPT、执行指令与研究建议 |
 | `08_tools/` | 项目运维脚本（冻结检查、清单对账等） |
 | `tools/project-layout/` | 目录治理与**契约复验工装**（本库结论的可复验依据） |
@@ -60,17 +60,22 @@ python tools\project-layout\scripts\update_indexes.py --root <工作树根>
 
 ## 当前状态摘要
 
-| 项 | 值 |
-|---|---|
-| 登记实验 | 3（VERIFIED 2 / EXECUTED 1） |
-| 冻结契约记录 | 17,839 条 |
-| 契约 PASS | 17,736 |
-| 契约 FAIL（历史遗留，登记而不修复） | 103 |
-| 未决问题 | 16 条（`00_research/OPEN_ISSUES.md`） |
+| 项 | 值 | 事实源 |
+|---|---|---|
+| 登记实验 | 13（VERIFIED 11 / EXECUTED 2） | `00_research/INDEX.json` |
+| 登记结论 | 20 | `00_research/INDEX.json` |
+| 算法基线 | 4 | `00_research/INDEX.json` |
+| 冻结契约记录 | 17,839 条 | `00_research/layout/contracts_after_shared_library_20261130.csv` |
+| 契约 PASS | 17,738 | 同上 |
+| 契约 FAIL（历史遗留，登记而不修复） | 101（登记 103 条，其中 2 条已在修复后复验） | `00_research/layout/historical_contract_issues.csv` |
+| 未决问题 | 15 条 OPEN（共登记 21 条，6 条已关闭） | `00_research/OPEN_ISSUES.md` |
 
-契约失败全部是**历史遗留**：14 条指向已消失的系统临时文件，89 条是历史轮次源码漂移。
+契约失败全部是**历史遗留**：89 条是历史轮次源码漂移，14 条指向已消失的系统临时文件。
 处置纪律见 `00_research/OPEN_ISSUES.md` **OI-009**：
 不改判 PASS、不改写旧清单、不补造缺失文件。
+
+> 索引类数字的唯一事实源是 `00_research/INDEX.json`（最近更新 2026-11-27）；
+> 本表是它的快照，**不要手改本表去改档案状态**。
 
 ## 引用
 

@@ -44,15 +44,17 @@
 | `06_references/` | **仅自撰笔记与引用信息**；不含任何第三方原文 |
 | `07_documents/` | 项目文档（.md/.docx/.pptx）；不含 `_work/` 渲染区 |
 | `08_tools/` | 项目运维脚本 |
+| `SHARED_LITERATURE/` | 共享文献库的**自撰笔记与引用元数据**（仓库内落在 `06_references/shared_literature/`） |
 | `tools/project-layout/` | 目录治理与契约复验工装（精选复制，见 §6） |
 
 ## 3. 拒绝清单
 
 **目录**：`项目迁移/`、`90_archive/`、`99_quarantine/`、`.btsgm_venv/`、`.agents/`、`.claude/`、
-以及名称含 `scratch` / `cache` / `tmp` / `debug` / `__pycache__` / `_work` 的任何目录。
+名称含 `scratch` / `cache` / `tmp` / `debug` / `__pycache__` / `_work` 的任何目录，
+以及备份目录 `_bak/`。
 
 **扩展名**：`*.pyc`、`*.log`、`*.fig`、`*.mat`、`*.zip`、`*.p12`、`*.pem`、`*.key`、
-`*.crt`、`*.cer`、`*.pfx`、`*.jks`、`.env*`。
+`*.crt`、`*.cer`、`*.pfx`、`*.jks`、`.env*`、`*.bak`。
 
 **名称**：含 `credential` / `secret` / `password` / `token` / `apikey` / `access_key` 的文件名。
 
@@ -62,6 +64,14 @@
 
 **第三方材料**：3GPP 标准原文与抽取文本、论文 PDF——版权未确认，一律不上传。
 仓库里只保留**引用信息**（标准号、版本、章节、获取方式）。
+
+**共享文献库 `SHARED_LITERATURE/`**：只放**自撰**产物——
+`00_中文整理台账/`、`02_逐篇精读笔记/`、`03_横向综合/`、`04_项目启发与映射/`、
+`05_项目实测分析/`、`06_文献元数据/`、`08_逐篇深读与落地规划/` 以及库根的说明文档。
+`01_论文原文/`（第三方 PDF）与 `07_抽取文本_辅助/`（第三方抽取文本）**一律拒绝**——
+它们不是"我们的笔记"，只是别人的文章换了个后缀。仓库内这些自撰产物落在
+`06_references/shared_literature/`（源目录到仓库目录的重定位由
+`build_stage.py` 的 `PATH_MAP` 负责，清单同时记录源路径与落地路径）。
 
 ## 4. 体积规则
 
@@ -120,6 +130,7 @@
 | 日期 | 变更 |
 |---|---|
 | 2026-11-20 | 建立本规则与 `repo-publish` 工装；首次发布研究资产库 |
+| 2026-12-02 | 允许清单新增 `SHARED_LITERATURE/`（仅自撰笔记与引用元数据）；拒绝清单新增 `*.bak` 与 `_bak/`；发布工装新增 `PATH_MAP`（共享文献库 → `06_references/shared_literature/`） |
 
 ## 10. 相关
 
