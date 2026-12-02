@@ -11458,9 +11458,10 @@
 08_tools/verify_audit_manifest.ps1,1648,6b1ab5a7bee027480e55d62e89cf1b8c38f6e73900d9d876a0f94696375ebcba,08_tools/verify_audit_manifest.ps1,2026-12-02 20:37:24
 08_tools/verify_migration_sha.ps1,2223,764939d6508ffc1f224d9fa177368ccd7a8c042c69a8306d14a833ee72e05b7c,08_tools/verify_migration_sha.ps1,2026-12-02 20:37:24
 EXCLUSION_SUMMARY.csv,5493,6f94887419720c0224d2b157b97752cb1963e804956ad4344d6f1bd4cadcca25,(authored in staging),2026-12-02 20:43:37
+PUSH_RECORD.md,5849,62e53853a2c663316a05247d4e812e6bd6e91b8bfc2ca25814a7a70c9921072d,(authored in staging),2026-12-02 21:08:40
 README.md,4445,d90feab5dcbca5b0894dea67f1e55a3911f4ed208bafd057bdf4304591db9e2d,(authored in staging),2026-12-02 20:43:37
 SECRET_SCAN_SUMMARY.md,5316,849cc69963600e39fd050aee086b9f84bbe647a6dcc2f3f8ba0122b47f47af73,(authored in staging),2026-12-02 20:43:37
-UPLOAD_MANIFEST.csv,2874324,,(authored in staging),2026-12-02 20:44:47
+UPLOAD_MANIFEST.csv,2874452,,(authored in staging),2026-12-02 20:44:47
 UPLOAD_POLICY.md,7702,75559446895fdd2000d07ceac898a252fe133aaefd25fda95945381ed4df7ec9,(authored in staging),2026-12-02 20:43:37
 docs/LAYOUT.md,14921,8945a101e40b70cd0939542ec5f9f729bf373a353f7debecd4c2ac37c63d10cd,(authored in staging),2026-12-02 20:43:37
 tools/project-layout/SKILL.md,11417,d3150af7a0f694fcac9338eb6d5ac4aa4876b538bbc30d41b8e977a63dfeb7f8,.claude/skills/project-layout/SKILL.md,2026-12-02 20:37:24

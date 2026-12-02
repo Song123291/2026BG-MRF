@@ -1,0 +1,94 @@
+# PUSH_RECORD — 发布记录
+
+> 本文件记录**把工作目录发布到 GitHub 私有仓库**这一次动作的事实。
+> 长期规则见 [`UPLOAD_POLICY.md`](UPLOAD_POLICY.md)，敏感扫描见
+> [`SECRET_SCAN_SUMMARY.md`](SECRET_SCAN_SUMMARY.md)，逐规则排除统计见
+> [`EXCLUSION_SUMMARY.csv`](EXCLUSION_SUMMARY.csv)。
+
+## 1. 本次发布
+
+| 项 | 值 |
+|---|---|
+| 日期 | 2026-12-02 |
+| 远端 | `https://github.com/Song123291/2026BG-MRF.git`（**Private**） |
+| 分支 | `main`（本次新建，远端此前无任何提交） |
+| **内容提交** | `9c28291b4473d34bc68b35bddf71dd23989f3baa` |
+| 跟踪文件 | **11,479**（内容提交）／**11,480**（加上本记录文件后的仓库最终状态） |
+| 仓库内总大小 | **197.0 MB**（`UPLOAD_MANIFEST.csv` 逐条累计） |
+| 工作树 ALLOW 集合 | 11,456 文件 / 194.0 MB（另加 15 个 `tools/project-layout/` 精选副本） |
+| 提交批次 | 4 次（共享文献库 / 研究档案 / 轮次与文档 / 发布工装与清单） |
+
+> 本记录文件本身在内容提交之后单独提交，因此**它所在提交的 SHA 不等于上表的内容提交 SHA**；
+> 内容提交 `9c28291` 才是承载全部 11,479 个文件的那一次。
+
+## 2. 认证
+
+本机**没有** `gh` CLI、没有显式配置的 credential helper、没有 GitHub SSH 私钥——
+但 **Git Credential Manager 已安装**，其中存有 `github.com` 的有效凭据，`git` 通过它完成认证。
+
+**凭据从未写入任何文件、脚本或日志**。2026-11-20 那次之所以卡住，
+是因为当时判定"本机无凭据"；现在的结论是"凭据由 GCM 提供"。
+（那一版的 `AUTH_REQUIRED.md` 已随之删除；若日后 GCM 被清理，
+三条路径仍然有效：`gh auth login` / PAT / SSH。）
+
+## 3. 排除内容
+
+工作树共 **336,456 个文件被拒**、**10 个文件判为 LFS 候选**、**11,456 个文件放行**。
+
+| 被拒目录 | 文件 | 字节 | 说明 |
+|---|---:|---:|---|
+| `项目迁移/` | 318,896 | 81,740,659,743 | 冻结生产件 `current_program_r2` 与 176 个历史轮次（76.1 GiB） |
+| `99_quarantine/` | 12,377 | 418,054,628 | 待确认删除区 |
+| `.btsgm_venv/` | 3,114 | 100,170,445 | Python 虚拟环境（含绝对路径与第三方包） |
+| `.claude/` | 68 | 521,133 | 本地 Agent 配置与个人 Skill（`project-layout` 另作精选复制） |
+| `.agents/` | 65 | 488,865 | Agent 工具配置 |
+| `90_archive/` | 53 | 1,027,046 | 被取代的版本归档区 |
+
+被拒的第三方材料：共享文献库的 `01_论文原文/`（30 个第三方 PDF）、
+`07_抽取文本_辅助/`（172 个第三方抽取文本）、`_bak/`（18 个备份）、
+`06_references/` 下的标准原文与抽取文本、194 个散落的 PDF。
+
+**LFS_CANDIDATE（10 个，均未进仓库，合计 238.8 MB）**
+
+| 大小 | 路径 |
+|---:|---|
+| 99.8 MB | `00_research/inventory/publish/working_tree_inventory.csv` |
+| 65.3 MB | `00_research/inventory/files.csv` |
+| 19.3 MB | `00_research/runs/EXP-20261122-NTN-PCVARIANTS/results/pc_round_all.csv` |
+| 12.1 MB | `00_research/inventory/duplicates.csv` |
+| 10.0 MB | `07_documents/开题答辩PPT/src1.pptx` |
+| 8.3 MB | `00_research/layout/refscan.json` |
+| 6.9 MB | `00_research/runs/EXP-20261121-NTN-FAIRNESS-AUDIT/results/per_round_all.csv` |
+| 5.9 MB | `00_research/runs/EXP-20261122-NTN-CFORESID/results/per_case_all.csv` |
+| 5.7 MB | `00_research/layout/contracts_after.csv` |
+| 5.5 MB | `00_research/layout/contracts_before.csv` |
+
+> 其中 **3 个是 NTN 轮次的逐案例证据表**（PCVARIANTS / FAIRNESS-AUDIT / CFORESID）——
+> 结论在仓库里，逐案例原始表不在。需要它们时应走 LFS 或外部对象存储，
+> **不要**为省事直接提交（普通 Git 单文件上限 5 MB / GitHub 硬限制 100 MB）。
+
+## 4. 推送后的远端验证（全部通过）
+
+| # | 检查 | 结果 |
+|---|---|---|
+| 1 | 在干净临时目录克隆 | `git clone --depth 1` 成功，11,479 个文件落盘 |
+| 2 | 克隆 HEAD 与推送 HEAD 一致 | 均为 `9c28291b4473d34bc68b35bddf71dd23989f3baa` |
+| 3 | `UPLOAD_MANIFEST.csv` 文件数量 | 清单 11,479 条 / 磁盘 11,479 个，**MISSING 0、UNEXPECTED 0** |
+| 4 | **逐文件 SHA-256** | **11,479 / 11,479 全部一致，HASH MISMATCH 0** |
+| 5 | 复跑敏感扫描（文本） | 凭据类 **0**；本机路径 35 处、SSH 身份 2 处、邮箱 1 处——与暂存区**完全相同** |
+| 6 | 复跑敏感扫描（Office 档案内部） | 7 个档案 / 491 个部件，**0 命中** |
+| 7 | 凭据类文件名复查 | 仅命中 `SECRET_SCAN_SUMMARY.md` 自身（有记录的例外，不含样本） |
+| 8 | `_work/`（含样本的扫描明细） | **不在克隆中** |
+| 9 | 仓库可见性 | 匿名访问 `api.github.com/repos/...` → **404**；用户主页 → 200 ⇒ 仍为 **Private** |
+| 10 | 暂存副本 vs 工作树源文件 | 11,471 份**逐字节一致**，0 差异、0 源缺失 |
+
+## 5. 本轮同时修掉的三个缺陷
+
+| 缺陷 | 后果 | 处置 |
+|---|---|---|
+| `finalize_manifest.py` 跳过清单自身行 | `verify_manifest.py` 把 `UPLOAD_MANIFEST.csv` 判为 UNEXPECTED → 门永远 FAIL | 改为写入自身行（SHA 留空表示"只校验存在"），并迭代到文件大小自洽 |
+| `_work/secrets_findings.csv` 被纳入跟踪 | **含样本的扫描明细进了仓库**，违反本仓库自己的策略 | 取消跟踪（`.gitignore` 本就排除它），克隆中已确认不存在 |
+| 暂存区重建脚本用 `*` 通配符还原脚手架 | `.gitignore` / `.gitattributes` 是点开头文件，**被静默丢弃** | 脚本改为按名还原并补 `rm -rf` |
+
+> 第三个缺陷值得单记一笔：它**不会报错**，只会让两个 Git 规则文件悄悄从暂存区消失。
+> 这类"看起来成功了"的静默失败，只有靠推送前的"清单 vs 磁盘"逐条比对才抓得到。
