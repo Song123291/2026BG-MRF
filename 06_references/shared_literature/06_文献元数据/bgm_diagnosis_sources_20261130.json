@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-30",
+  "authorization": "user explicitly requested archiving five papers in existing literature area",
+  "papers": [
+    {
+      "id": "Vila2013",
+      "source": "<USER>\\Desktop\\Expectation-Maximization_Gaussian-Mixture_Approximate_Message_Passing.pdf",
+      "archive": "<LIBRARY>\\papers\\LIT-E-016_vila2013_em_gm_amp.pdf",
+      "version": "IEEE TSP published PDF",
+      "pages": 15,
+      "bytes": 5292564,
+      "sha256": "324558d107c3c2658dc5e629662ba4a15533d6d5421f313d5d502b45ca123e82"
+    },
+    {
+      "id": "Luo2021",
+      "source": "<USER>\\Desktop\\Unitary_Approximate_Message_Passing_for_Sparse_Bayesian_Learning.pdf",
+      "archive": "<LIBRARY>\\papers\\LIT-E-018_luo2021_uamp_sbl.pdf",
+      "version": "IEEE TSP published PDF",
+      "pages": 17,
+      "bytes": 2588726,
+      "sha256": "e68a1590c57e5edfe743aa5ce85bf1042f6344757690e07ded76ea200997df5d"
+    },
+    {
+      "id": "Song2023",
+      "source": "<USER>\\Desktop\\B-GM\\B-TSGM信道先验-CL Hybrid Message Passing Channel Estimation Algorithm for Massive MIMO-OFDM Systems.pdf",
+      "archive": "<LIBRARY>\\papers\\LIT-D-002_song2023_hmp_btsgm.pdf",
+      "version": "local original; inspect title",
+      "pages": 5,
+      "bytes": 2361055,
+      "sha256": "b476ea7488e106aa601c19da4e8c74f57f2878d4b78d4f801ce3b7c4a8be6a78"
+    },
+    {
+      "id": "Raviteja2019",
+      "source": "<USER>\\Desktop\\Embedded_Pilot-Aided_Channel_Estimation_for_OTFS_in_DelayDoppler_Channels.pdf",
+      "archive": "<LIBRARY>\\papers\\LIT-E-020_raviteja2019_ep_desktop_20261130.pdf",
+      "version": "desktop PDF variant; older archived copy preserved",
+      "pages": 12,
+      "bytes": 1914779,
+      "sha256": "bcfca1adb144b657e04381bfa317b5ada19c1acec4783dc2214ebc7249ef96b2"
+    },
+    {
+      "id": "Ray2022",
+      "source": "<LIBRARY>\\papers\\LIT-E-017_ray2020_sparse_vb.pdf",
+      "archive": "<LIBRARY>\\papers\\LIT-E-017_ray2020_sparse_vb.pdf",
+      "version": "author preprint v3 2020; JASA publication 2022",
+      "pages": 42,
+      "bytes": 1221500,
+      "sha256": "d88fd3d99e97d9acf7a1f83b631d8663e597356e22aba9c77e66c8583a901c50"
+    }
+  ]
+}

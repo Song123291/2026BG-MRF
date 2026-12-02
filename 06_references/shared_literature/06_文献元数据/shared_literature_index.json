@@ -1,0 +1,826 @@
+[
+ {
+  "id": "LIT-D-001",
+  "sha256": "0fb5d34a2313abf2fea4e0bcceb5f6ea86f8da3d57d79d97771f101d739e57b4",
+  "path": "01_论文原文/LIT-D-001_walter2020_geometry_doppler.pdf",
+  "original_filename": "LIT-D-001_walter2020_geometry_doppler.pdf",
+  "title": "Geometric Analysis of the Doppler Frequency for General Non-Stationary 3D Mobile-to-Mobile Channels Based on Prolate Spheroidal Coordinates",
+  "authors": "Michael Walter; Dmitriy Shutin; Martin Schmidhammer; David W. Matolak; Alenka Zajic",
+  "year": "2020",
+  "venue": "IEEE Transactions on Vehicular Technology 69(10):10419-10434",
+  "doi_or_arxiv": "10.1109/TVT.2020.3011408",
+  "topics": [
+   "geometry Doppler",
+   "LEO",
+   "NTN"
+  ],
+  "project_tags": [
+   "frozen-reference",
+   "deep-read"
+  ],
+  "added_date": "2026-11-30",
+  "added_by": "D-side Agent / shared-library consolidation",
+  "notes": "PDF已真实入库 | 2026-12-01 深读完成并核对书目",
+  "sha256_of": "the file at `path`",
+  "original_pdf": "01_论文原文/LIT-D-001_walter2020_geometry_doppler.pdf",
+  "original_pdf_sha256": "0fb5d34a2313abf2fea4e0bcceb5f6ea86f8da3d57d79d97771f101d739e57b4"
+ },
+ {
+  "id": "LIT-D-002",
+  "sha256": "b476ea7488e106aa601c19da4e8c74f57f2878d4b78d4f801ce3b7c4a8be6a78",
+  "path": "01_论文原文/LIT-D-002_song2023_hmp_btsgm.pdf",
+  "original_filename": "LIT-D-002_song2023_hmp_btsgm.pdf",
+  "title": "Hybrid Message Passing Channel Estimation Algorithm for Massive MIMO-OFDM Systems",
+  "authors": "Yi Song; Chuanzong Zhang; Fabio Saggese; Xinhua Lu; Zhongyong Wang; Zhengyu Zhu",
+  "year": "2023",
+  "venue": "IEEE Communications Letters 27(6):1584-1588",
+  "doi_or_arxiv": "10.1109/LCOMM.2023.3268819",
+  "topics": [],
+  "project_tags": [
+   "deep-read"
+  ],
+  "added_date": "2026-11-30",
+  "added_by": "D-side Agent / shared-library consolidation",
+  "notes": "PDF已真实入库 | 2026-12-01 深读完成并核对书目",
+  "sha256_of": "the file at `path`",
+  "original_pdf": "01_论文原文/LIT-D-002_song2023_hmp_btsgm.pdf",
+  "original_pdf_sha256": "b476ea7488e106aa601c19da4e8c74f57f2878d4b78d4f801ce3b7c4a8be6a78"
+ },
+ {
+  "id": "LIT-D-003",
+  "sha256": "ba955b84fff60d9187437df37e7b5eb75eb9e663639e923c945c3f9b8636408a",
+  "path": "01_论文原文/LIT-D-003_fang2015_pc_sbl.pdf",
+  "original_filename": "LIT-D-003_fang2015_pc_sbl.pdf",
+  "title": "Pattern-Coupled Sparse Bayesian Learning for Recovery of Block-Sparse Signals",
+  "authors": "Jun Fang; Yanning Shen; Hongbin Li; Pu Wang",
+  "year": "2015",
+  "venue": "IEEE Transactions on Signal Processing 63(2):360-372",
+  "doi_or_arxiv": "10.1109/TSP.2014.2375133",
+  "topics": [
+   "PC-SBL",
+   "platform effect"
+  ],
+  "project_tags": [
+   "frozen-reference",
+   "project-measured-conflict",
+   "deep-read"
+  ],
+  "added_date": "2026-11-30",
+  "added_by": "D-side Agent / shared-library consolidation",
+  "notes": "PDF已真实入库 | 2026-12-01 深读完成并核对书目",
+  "sha256_of": "the file at `path`",
+  "original_pdf": "01_论文原文/LIT-D-003_fang2015_pc_sbl.pdf",
+  "original_pdf_sha256": "ba955b84fff60d9187437df37e7b5eb75eb9e663639e923c945c3f9b8636408a"
+ },
+ {
+  "id": "LIT-D-004",
+  "sha256": "81698effbc00d462cad2edcc94a9d7be45bfe94fb0ba86c8220446813c0f2aa5",
+  "path": "01_论文原文/LIT-D-004_hh2018_phase_transition.pdf",
+  "original_filename": "LIT-D-004_hh2018_phase_transition.pdf",
+  "title": "Anisotropic scaling of the two-dimensional Ising model I: the torus",
+  "authors": "H. Hobrecht; A. Hucht",
+  "year": "2019",
+  "venue": "SciPost Physics (Submission), arXiv:1803.10155v3",
+  "doi_or_arxiv": "arXiv:1803.10155",
+  "topics": [
+   "Ising",
+   "phase transition",
+   "MRF"
+  ],
+  "project_tags": [
+   "frozen-reference",
+   "deep-read"
+  ],
+  "added_date": "2026-11-30",
+  "added_by": "D-side Agent / shared-library consolidation",
+  "notes": "PDF已真实入库 | 2026-12-01 深读完成并核对书目",
+  "sha256_of": "the file at `path`",
+  "original_pdf": "01_论文原文/LIT-D-004_hh2018_phase_transition.pdf",
+  "original_pdf_sha256": "81698effbc00d462cad2edcc94a9d7be45bfe94fb0ba86c8220446813c0f2aa5"
+ },
+ {
+  "id": "LIT-E-001",
+  "sha256": "a1d666ad221d68da27becaf4385ec06f2d19e4f53da4b400e711fc7528869931",
+  "path": "02_逐篇精读笔记/01_ouchikh2022_otfs_sparse_ce.md",
+  "original_filename": "01_ouchikh2022_otfs_sparse_ce.md",
+  "title": "Sparse channel estimation algorithms for OTFS system",
+  "authors": "Rabah Ouchikh; Abdeldjalil Aissa-El-Bey; Thierry Chonavel; Mustapha Djeddou",
+  "year": "2022",
+  "venue": "IET Communications 16(11):2158-2170",
+  "doi_or_arxiv": "10.1049/cmu2.12469",
+  "topics": [
+   "OTFS",
+   "sparse channel estimation",
+   "element-level prior",
+   "pilot coherence"
+  ],
+  "project_tags": [
+   "element-vs-row",
+   "noise-whiteness-conflict",
+   "deep-read"
+  ],
+  "added_date": "2026-11-30",
+  "added_by": "D-side Agent / shared-library consolidation",
+  "notes": "详见笔记与总规划 | 原文PDF已于2026-11-30真实入库并逐页深读 | 2026-12-01 深读完成并核对书目",
+  "pdf": "01_论文原文/LIT-E-001_ouchikh2022_otfs_sparse_ce.pdf",
+  "pdf_sha256": "c0f86f84b4c54ecd3519e9b6f48cf72a603bbeb76722d7a9258ca0bf5df0eb4b",
+  "sha256_of": "the file at `path`",
+  "original_pdf": "01_论文原文/LIT-E-001_ouchikh2022_otfs_sparse_ce.pdf",
+  "original_pdf_sha256": "c0f86f84b4c54ecd3519e9b6f48cf72a603bbeb76722d7a9258ca0bf5df0eb4b"
+ },
+ {
+  "id": "LIT-E-002",
+  "sha256": "81260bd0927bd6b80b465bc3e65b58ec1a8e94034ec3d7b80d43f90cb041dfe9",
+  "path": "02_逐篇精读笔记/02_srivastava_otfs_rg_bl.md",
+  "original_filename": "02_srivastava_otfs_rg_bl.md",
+  "title": "Bayesian Learning Aided Simultaneous Row and Group Sparse Channel Estimation in Orthogonal Time Frequency Space Modulated MIMO Systems",
+  "authors": "Suraj Srivastava; Rahul Kumar Singh; Aditya K. Jagannatham; Lajos Hanzo",
+  "year": "2022",
+  "venue": "IEEE Transactions on Communications 70(1):635-648",
+  "doi_or_arxiv": "10.1109/TCOMM.2021.3123354",
+  "topics": [
+   "OTFS-MIMO",
+   "row/group sparsity",
+   "colored noise",
+   "oversampling"
+  ],
+  "project_tags": [
+   "row-prior-support",
+   "noise-whiteness-conflict",
+   "deep-read"
+  ],
+  "added_date": "2026-11-30",
+  "added_by": "D-side Agent / shared-library consolidation",
+  "notes": "详见笔记与总规划 | 2026-12-01 深读完成并核对书目",
+  "sha256_of": "the file at `path`",
+  "original_pdf": "01_论文原文/LIT-E-002_srivastava2022_otfs_rg_bl.pdf",
+  "original_pdf_sha256": "b68e1425b1bf5e127fd2f86b68dcfe3ef012e2d08ba94d57e66ceae97e36eff1"
+ },
+ {
+  "id": "LIT-E-003",
+  "sha256": "fe4a3739f896f0e243d9d80a22c4194d32d82b07d459edd77c7aa2ac5456d234",
+  "path": "02_逐篇精读笔记/03_song2023_hmp_b_tsgm.md",
+  "original_filename": "03_song2023_hmp_b_tsgm.md",
+  "title": "Hybrid Message Passing Channel Estimation Algorithm for Massive MIMO-OFDM Systems",
+  "authors": "Yi Song; Chuanzong Zhang; Fabio Saggese; Xinhua Lu; Zhongyong Wang; Zhengyu Zhu",
+  "year": "2023",
+  "venue": "IEEE Communications Letters 27(6):1584-1588",
+  "doi_or_arxiv": "10.1109/LCOMM.2023.3268819",
+  "topics": [
+   "B-TSGM",
+   "HMP",
+   "row Bernoulli",
+   "precision-variance conflict"
+  ],
+  "project_tags": [
+   "row-prior-support",
+   "precision-variance-conflict",
+   "deep-read"
+  ],
+  "added_date": "2026-11-30",
+  "added_by": "D-side Agent / shared-library consolidation",
+  "notes": "详见笔记与总规划 | 2026-12-01 深读完成并核对书目",
+  "sha256_of": "the file at `path`",
+  "original_pdf": "01_论文原文/LIT-D-002_song2023_hmp_btsgm.pdf",
+  "original_pdf_sha256": "b476ea7488e106aa601c19da4e8c74f57f2878d4b78d4f801ce3b7c4a8be6a78"
+ },
+ {
+  "id": "LIT-E-004",
+  "sha256": "62106dbd10a38250755f4a198d61e34bd04bdee733488abd0f43c701ec4387e7",
+  "path": "02_逐篇精读笔记/04_yang2025_bif_uamp.md",
+  "original_filename": "04_yang2025_bif_uamp.md",
+  "title": "UAMP-Based Hierarchical Sparse Channel Estimation for Massive MIMO with Antenna-Delay Correlation",
+  "authors": "Jing Yang; Menghan Yang; Yi Song; Nan Yang",
+  "year": "2025",
+  "venue": "IEEE Communications Letters (submitted preprint)",
+  "doi_or_arxiv": "",
+  "topics": [
+   "UAMP",
+   "Markov cluster sparsity",
+   "CRB"
+  ],
+  "project_tags": [
+   "UAMP-family",
+   "Markov-conflict",
+   "deep-read"
+  ],
+  "added_date": "2026-11-30",
+  "added_by": "D-side Agent / shared-library consolidation",
+  "notes": "详见笔记与总规划 | 2026-12-01 深读完成并核对书目",
+  "sha256_of": "the file at `path`",
+  "original_pdf": "01_论文原文/LIT-E-004_yang2025_bif_uamp.pdf",
+  "original_pdf_sha256": "929cdd1f5c7e72b2b894ed521434fb6f4c76d56367a05f93bf555af3f087eb69"
+ },
+ {
+  "id": "LIT-E-006",
+  "sha256": "b7aa421d438ecdcab433d75ed23ee8296efdddf52ddbc9fefe260fdf30502612",
+  "path": "02_逐篇精读笔记/06_raviteja2019_ep_otfs.md",
+  "original_filename": "06_raviteja2019_ep_otfs.md",
+  "title": "Embedded pilot-aided channel estimation for OTFS in delay-Doppler channels",
+  "authors": "P. Raviteja; K. T. Phan; Y. Hong",
+  "year": "2019",
+  "venue": "IEEE Transactions on Vehicular Technology 68(5):4906-4917",
+  "doi_or_arxiv": "10.1109/TVT.2019.2906357",
+  "topics": [
+   "embedded pilot",
+   "fractional Doppler",
+   "guard interval"
+  ],
+  "project_tags": [
+   "pilot-candidate",
+   "superseded-transcription",
+   "deep-read"
+  ],
+  "added_date": "2026-11-30",
+  "added_by": "D-side Agent / shared-library consolidation",
+  "notes": "详见笔记与总规划 | 2026-12-01 深读完成并核对书目",
+  "sha256_of": "the file at `path`",
+  "original_pdf": "01_论文原文/LIT-E-020_raviteja2019_ep_desktop_20261130.pdf",
+  "original_pdf_sha256": "bcfca1adb144b657e04381bfa317b5ada19c1acec4783dc2214ebc7249ef96b2"
+ },
+ {
+  "id": "LIT-E-007",
+  "sha256": "28600ff605c238cb11f13cbb50ec13bbe15a054c35a479e5e97a106c483fcddd",
+  "path": "02_逐篇精读笔记/07_ding2023_turbo_vbi_offgrid.md",
+  "original_filename": "07_ding2023_turbo_vbi_offgrid.md",
+  "title": "Turbo-VBI based off-grid channel estimation for OTFS systems with 2D-clustered sparsity",
+  "authors": "Yuejin Ding; Ming Lei; Ming-Min Zhao; Min-Jian Zhao",
+  "year": "2023",
+  "venue": "IEEE MILCOM 2023, 629-634",
+  "doi_or_arxiv": "10.1109/MILCOM58377.2023.10356350",
+  "topics": [
+   "off-grid",
+   "Turbo-VBI",
+   "MRF",
+   "sinc leakage"
+  ],
+  "project_tags": [
+   "offgrid-chain",
+   "MRF-conflict",
+   "deep-read"
+  ],
+  "added_date": "2026-11-30",
+  "added_by": "D-side Agent / shared-library consolidation",
+  "notes": "详见笔记与总规划 | 2026-12-01 深读完成并核对书目",
+  "sha256_of": "the file at `path`",
+  "original_pdf": "01_论文原文/LIT-E-007_ding2023_turbo_vbi_offgrid.pdf",
+  "original_pdf_sha256": "3aa07d6f272cb69ff37a32aa24e0f39694c5ce5151b7befb3b129d6d86f5ccdb"
+ },
+ {
+  "id": "LIT-E-008",
+  "sha256": "535b2c0477394d8561fdfff0e0a4e7b36dceb089ff82363644ecfa9f132c34ea",
+  "path": "02_逐篇精读笔记/08_raviteja2018_ic_iterative_detection.md",
+  "original_filename": "08_raviteja2018_ic_iterative_detection.md",
+  "title": "Interference Cancellation and Iterative Detection for OTFS Modulation",
+  "authors": "P. Raviteja; K. T. Phan; Y. Hong; E. Viterbo",
+  "year": "2018",
+  "venue": "IEEE Transactions on Wireless Communications 17(10):6501-6515",
+  "doi_or_arxiv": "10.1109/TWC.2018.2860011",
+  "topics": [
+   "IDI",
+   "ICI",
+   "ISI",
+   "OTFS detection"
+  ],
+  "project_tags": [
+   "interference-budget",
+   "deep-read"
+  ],
+  "added_date": "2026-11-30",
+  "added_by": "D-side Agent / shared-library consolidation",
+  "notes": "详见笔记与总规划 | 2026-12-01 深读完成并核对书目 | 页码更正（2026-12-02）：实测 PDF **15 页**、p1 页眉 6501、p15 页眉 6515 ⇒ 记 15 页 / pp.6501–6515",
+  "sha256_of": "the file at `path`",
+  "original_pdf": "01_论文原文/LIT-E-008_raviteja2018_ic_iterative_detection.pdf",
+  "original_pdf_sha256": "63b272dc814fa149fa227aa32602c7e25bcd096673277a1e78f8440a28aa0b60"
+ },
+ {
+  "id": "LIT-E-009",
+  "sha256": "defc399350e562836f8f486b5a16ce044709b0053b0522f9df874c1b7bcb9396",
+  "path": "02_逐篇精读笔记/09_raviteja2019_pulse_shaping.md",
+  "original_filename": "09_raviteja2019_pulse_shaping.md",
+  "title": "Practical pulse-shaping waveforms for reduced-cyclic-prefix OTFS",
+  "authors": "P. Raviteja; Y. Hong; E. Viterbo; E. Biglieri",
+  "year": "2019",
+  "venue": "IEEE Transactions on Vehicular Technology 68(1):957-961",
+  "doi_or_arxiv": "10.1109/TVT.2018.2878891",
+  "topics": [
+   "pulse shaping",
+   "noise whiteness",
+   "CP"
+  ],
+  "project_tags": [
+   "noise-whiteness-support",
+   "CP-source",
+   "deep-read"
+  ],
+  "added_date": "2026-11-30",
+  "added_by": "D-side Agent / shared-library consolidation",
+  "notes": "详见笔记与总规划 | 2026-12-01 深读完成并核对书目",
+  "sha256_of": "the file at `path`",
+  "original_pdf": "01_论文原文/LIT-E-009_raviteja2019_pulse_shaping.pdf",
+  "original_pdf_sha256": "fb435e7413d2a02f42832622943945aa7a0414c49efb46d0566c37c90282e743"
+ },
+ {
+  "id": "LIT-E-010",
+  "sha256": "0750843760febf6f0d3589e7195e725ef431d70af18c490722efc10fa858ca5c",
+  "path": "02_逐篇精读笔记/10_yin2008_pf_path_tracking.md",
+  "original_filename": "10_yin2008_pf_path_tracking.md",
+  "title": "Tracking of Time-Variant Radio Propagation Paths using Particle Filtering",
+  "authors": "Xuefeng Yin; Gerhard Steinböck; Gunvor Elisabeth Kirkelund; Troels Pedersen; Peter Blattnig; Alain Jaquier; Bernard H. Fleury",
+  "year": "2008",
+  "venue": "IEEE International Conference on Communications (ICC) 2008, 920-924",
+  "doi_or_arxiv": "10.1109/ICC.2008.180",
+  "topics": [
+   "particle filter",
+   "path tracking",
+   "kinematic prior"
+  ],
+  "project_tags": [
+   "kinematic-prior",
+   "DSE",
+   "deep-read"
+  ],
+  "added_date": "2026-11-30",
+  "added_by": "D-side Agent / shared-library consolidation",
+  "notes": "详见笔记与总规划 | 2026-12-01 深读完成并核对书目；原文 PDF 本轮新取得",
+  "sha256_of": "the file at `path`",
+  "original_pdf": "01_论文原文/LIT-E-010_yin2008_pf_path_tracking.pdf",
+  "original_pdf_sha256": "c34d489de7a77cb73cd524aae03829373799de2dbe92a565f8dc9870dd785b79"
+ },
+ {
+  "id": "LIT-E-011",
+  "sha256": "446939425f0e686784a28c81ff435103fc73bf96374cc5f63a63356d8e243775",
+  "path": "02_逐篇精读笔记/11_gehlot2026_gmm_sbl.md",
+  "original_filename": "11_gehlot2026_gmm_sbl.md",
+  "title": "Gaussian mixture model based Bayesian learning for sparse channel estimation in orthogonal time frequency space modulated systems",
+  "authors": "Surbhi Gehlot; Suraj Srivastava; Sandeep Kumar Yadav; Lajos Hanzo",
+  "year": "2026",
+  "venue": "arXiv preprint",
+  "doi_or_arxiv": "arXiv:2603.26902",
+  "topics": [
+   "GMM-SBL",
+   "BCRLB",
+   "pilot-free guard"
+  ],
+  "project_tags": [
+   "BCRLB",
+   "prior-component-count",
+   "deep-read"
+  ],
+  "added_date": "2026-11-30",
+  "added_by": "D-side Agent / shared-library consolidation",
+  "notes": "详见笔记与总规划 | 2026-12-01 深读完成并核对书目",
+  "sha256_of": "the file at `path`",
+  "original_pdf": "01_论文原文/LIT-E-011_gehlot2026_gmm_sbl.pdf",
+  "original_pdf_sha256": "614889d2399c8e2947b637f4dc4743678bf120ee409a56b04e5a71aa86606ca7"
+ },
+ {
+  "id": "LIT-E-012",
+  "sha256": "f50bb253b1c2a49d8d44f27054756979d399c06af2c6a0c205df67b0dc1926a8",
+  "path": "02_逐篇精读笔记/12_liu2021_otfs_mp_thesis.md",
+  "original_filename": "12_liu2021_otfs_mp_thesis.md",
+  "title": "刘飞：OTFS 通信系统下的稀疏信道估计——消息传递方法论（博士学位论文）",
+  "authors": "刘飞",
+  "year": "2021",
+  "venue": "郑州大学博士学位论文",
+  "doi_or_arxiv": "",
+  "topics": [
+   "factor graph",
+   "message passing",
+   "CRLB",
+   "superimposed pilot"
+  ],
+  "project_tags": [
+   "derivation-source",
+   "metadata-only",
+   "deep-read"
+  ],
+  "added_date": "2026-11-30",
+  "added_by": "D-side Agent / shared-library consolidation",
+  "notes": "详见笔记与总规划 | 2026-12-01 深读完成并核对书目",
+  "sha256_of": "the file at `path`",
+  "original_pdf": "01_论文原文/LIT-E-012_liu2021_otfs_mp_thesis.pdf",
+  "original_pdf_sha256": "6193892447bb34d1cf739eb43816d9d3e6501b206bef7aed932af921e4d14b4c"
+ },
+ {
+  "id": "LIT-E-013",
+  "sha256": "a60da5079236b2f2cc4f7431e068dabd958d79b8fc002517f648a579e27e8ad3",
+  "path": "02_逐篇精读笔记/13_project_formula_spec_uamp_bgm_bp_mf.md",
+  "original_filename": "13_project_formula_spec_uamp_bgm_bp_mf.md",
+  "title": "《LEO-OTFS 嵌入式导频信道估计——二维矩阵 UAMP+B-GM+BP-MF 最终公式版》（项目自有工作稿）",
+  "authors": "项目自有工作稿",
+  "year": "2026",
+  "venue": "项目内部工作稿（非外部文献）",
+  "doi_or_arxiv": "",
+  "topics": [
+   "project working draft",
+   "model ambiguity"
+  ],
+  "project_tags": [
+   "model-level-ambiguity",
+   "requires-user-decision",
+   "deep-read"
+  ],
+  "added_date": "2026-11-30",
+  "added_by": "D-side Agent / shared-library consolidation",
+  "notes": "详见笔记与总规划 | 2026-12-01 深读完成并核对书目",
+  "sha256_of": "the file at `path`"
+ },
+ {
+  "id": "LIT-E-014",
+  "sha256": "aebfbf159e6ff30e0bb29c0cfb02fbd4bb115e2b9e3b2425a4c43ee046347389",
+  "path": "02_逐篇精读笔记/14_raviteja2019_fractional_ep_revisit.md",
+  "original_filename": "14_raviteja2019_fractional_ep_revisit.md",
+  "title": "Embedded Pilot-Aided Channel Estimation for OTFS in Delay-Doppler Channels （分数多普勒单点嵌入式导频的重读与逐式核查）",
+  "authors": "P. Raviteja; K. T. Phan; Y. Hong",
+  "year": "2019",
+  "venue": "IEEE Transactions on Vehicular Technology 68(5):4906-4917",
+  "doi_or_arxiv": "10.1109/TVT.2019.2906357",
+  "topics": [
+   "fractional Doppler",
+   "Dirichlet kernel",
+   "pilot guard"
+  ],
+  "project_tags": [
+   "pilot-candidate",
+   "verified-formula",
+   "deep-read",
+   "same-paper-as-LIT-E-006"
+  ],
+  "added_date": "2026-11-30",
+  "added_by": "D-side Agent / shared-library consolidation",
+  "notes": "详见笔记与总规划 | 2026-12-01 深读完成并核对书目；权威副本 LIT-E-021，LIT-E-020 为同文异哈希桌面副本（差 4 字节）",
+  "sha256_of": "the file at `path`",
+  "original_pdf": "01_论文原文/LIT-E-021_raviteja2019_ep_original_201914775.pdf",
+  "original_pdf_sha256": "5d74664e4f8e77d321aa8f901aadfd8f06f98a5232221e11db94a03599fd9fa6",
+  "same_paper_duplicate": "01_论文原文/LIT-E-020_raviteja2019_ep_desktop_20261130.pdf"
+ },
+ {
+  "id": "LIT-E-015",
+  "sha256": "bc0c68d80cdd5eee8e5fad84e5c1b2002179d8b334d0a16ac23f4c7d6666395b",
+  "path": "02_逐篇精读笔记/15_wang2026_idia_pilot.md",
+  "original_filename": "15_wang2026_idia_pilot.md",
+  "title": "Optimized Channel Estimation With an Inter-Doppler-Interference Aware Pilot Sequence for OFDM Based OTFS",
+  "authors": "Wang Xing; Yiqing Zhou; Chong Zhang; Shuo Zhou; Haiwei Shi; Jinglin Shi",
+  "year": "2026",
+  "venue": "IEEE Transactions on Vehicular Technology 75(10):23965-23979",
+  "doi_or_arxiv": "10.1109/TVT.2026.3705725",
+  "topics": [
+   "IDIA pilot",
+   "pilot sequence",
+   "OFDM-OTFS"
+  ],
+  "project_tags": [
+   "pilot-candidate",
+   "not-approved",
+   "deep-read"
+  ],
+  "added_date": "2026-11-30",
+  "added_by": "D-side Agent / shared-library consolidation",
+  "notes": "详见笔记与总规划 | 原文PDF: 01_论文原文/LIT-E-015_wang2026_idia_pilot.pdf；笔记与PDF共用LIT-E-015为主ID | 2026-12-01 深读完成并核对书目",
+  "sha256_of": "the file at `path`",
+  "original_pdf": "01_论文原文/LIT-E-015_wang2026_idia_pilot.pdf",
+  "original_pdf_sha256": "539921f191ac9bc9feac22dc7484b696472e02452212611e2ffab1975f064019"
+ },
+ {
+  "id": "LIT-E-016",
+  "sha256": "324558d107c3c2658dc5e629662ba4a15533d6d5421f313d5d502b45ca123e82",
+  "path": "01_论文原文/LIT-E-016_vila2013_em_gm_amp.pdf",
+  "original_filename": "LIT-E-016_vila2013_em_gm_amp.pdf",
+  "title": "Expectation-Maximization Gaussian-Mixture Approximate Message Passing",
+  "authors": "Jeremy P. Vila; Philip Schniter",
+  "year": "2013",
+  "venue": "IEEE Transactions on Signal Processing 61(19):4658-4672",
+  "doi_or_arxiv": "10.1109/TSP.2013.2272287",
+  "topics": [
+   "EM",
+   "GM prior",
+   "support collapse"
+  ],
+  "project_tags": [
+   "support-collapse",
+   "deep-read"
+  ],
+  "added_date": "2026-11-30",
+  "added_by": "D-side Agent / shared-library consolidation",
+  "notes": "严格MF支撑塌缩诊断；SHA见01_论文原文/SOURCES.md | 2026-12-01 深读完成并核对书目",
+  "sha256_of": "the file at `path`",
+  "original_pdf": "01_论文原文/LIT-E-016_vila2013_em_gm_amp.pdf",
+  "original_pdf_sha256": "324558d107c3c2658dc5e629662ba4a15533d6d5421f313d5d502b45ca123e82"
+ },
+ {
+  "id": "LIT-E-017",
+  "sha256": "d88fd3d99e97d9acf7a1f83b631d8663e597356e22aba9c77e66c8583a901c50",
+  "path": "01_论文原文/LIT-E-017_ray2020_sparse_vb.pdf",
+  "original_filename": "LIT-E-017_ray2020_sparse_vb.pdf",
+  "title": "Variational Bayes for High-Dimensional Linear Regression With Sparse Priors",
+  "authors": "Kolyan Ray; Botond Szabo",
+  "year": "2022",
+  "venue": "Journal of the American Statistical Association 117(539):1270-1281",
+  "doi_or_arxiv": "10.1080/01621459.2020.1847121",
+  "topics": [
+   "sparse VB",
+   "support collapse"
+  ],
+  "project_tags": [
+   "support-collapse",
+   "deep-read"
+  ],
+  "added_date": "2026-11-30",
+  "added_by": "D-side Agent / shared-library consolidation",
+  "notes": "严格MF支撑塌缩诊断 | 2026-12-01 深读完成并核对书目",
+  "sha256_of": "the file at `path`",
+  "original_pdf": "01_论文原文/LIT-E-017_ray2020_sparse_vb.pdf",
+  "original_pdf_sha256": "d88fd3d99e97d9acf7a1f83b631d8663e597356e22aba9c77e66c8583a901c50"
+ },
+ {
+  "id": "LIT-E-018",
+  "sha256": "e68a1590c57e5edfe743aa5ce85bf1042f6344757690e07ded76ea200997df5d",
+  "path": "01_论文原文/LIT-E-018_luo2021_uamp_sbl.pdf",
+  "original_filename": "LIT-E-018_luo2021_uamp_sbl.pdf",
+  "title": "Unitary Approximate Message Passing for Sparse Bayesian Learning",
+  "authors": "Man Luo; Qinghua Guo; Ming Jin; Yonina C. Eldar; Defeng Huang; Xiangming Meng",
+  "year": "2021",
+  "venue": "IEEE Transactions on Signal Processing 69:6023-6039",
+  "doi_or_arxiv": "10.1109/TSP.2021.3114985",
+  "topics": [
+   "UAMP-SBL",
+   "support collapse"
+  ],
+  "project_tags": [
+   "UAMP-family",
+   "deep-read"
+  ],
+  "added_date": "2026-11-30",
+  "added_by": "D-side Agent / shared-library consolidation",
+  "notes": "严格MF支撑塌缩诊断 | 2026-12-01 深读完成并核对书目",
+  "sha256_of": "the file at `path`",
+  "original_pdf": "01_论文原文/LIT-E-018_luo2021_uamp_sbl.pdf",
+  "original_pdf_sha256": "e68a1590c57e5edfe743aa5ce85bf1042f6344757690e07ded76ea200997df5d"
+ },
+ {
+  "id": "LIT-E-019",
+  "sha256": "d51ce8d824d6625914c37d989472f187269c8dab39b11b38f47bee0f7d16dcb7",
+  "path": "01_论文原文/LIT-E-019_shekaramiz2023_entropy_vb.pdf",
+  "original_filename": "LIT-E-019_shekaramiz2023_entropy_vb.pdf",
+  "title": "Compressive Sensing via Variational Bayesian Inference under Two Widely Used Priors: Modeling, Comparison and Discussion",
+  "authors": "Mohammad Shekaramiz; Todd K. Moon",
+  "year": "2023",
+  "venue": "Entropy 25(3):511",
+  "doi_or_arxiv": "10.3390/e25030511",
+  "topics": [
+   "Beta hyperparameters",
+   "VB sparse prior"
+  ],
+  "project_tags": [
+   "initialization-diagnosis",
+   "deep-read"
+  ],
+  "added_date": "2026-11-30",
+  "added_by": "D-side Agent / shared-library consolidation",
+  "notes": "FULL初始化诊断；不可直接移植精度先验 | 2026-12-01 深读完成并核对书目",
+  "sha256_of": "the file at `path`",
+  "original_pdf": "01_论文原文/LIT-E-019_shekaramiz2023_entropy_vb.pdf",
+  "original_pdf_sha256": "d51ce8d824d6625914c37d989472f187269c8dab39b11b38f47bee0f7d16dcb7"
+ },
+ {
+  "id": "LIT-E-020",
+  "sha256": "bcfca1adb144b657e04381bfa317b5ada19c1acec4783dc2214ebc7249ef96b2",
+  "path": "01_论文原文/LIT-E-020_raviteja2019_ep_desktop_20261130.pdf",
+  "original_filename": "LIT-E-020_raviteja2019_ep_desktop_20261130.pdf",
+  "title": "Embedded Pilot-Aided Channel Estimation for OTFS in Delay-Doppler Channels",
+  "authors": "P. Raviteja; K. T. Phan; Y. Hong",
+  "year": "2019",
+  "venue": "IEEE Transactions on Vehicular Technology 68(5):4906-4917",
+  "doi_or_arxiv": "10.1109/TVT.2019.2906357",
+  "topics": [
+   "Raviteja2019",
+   "version duplicate"
+  ],
+  "project_tags": [
+   "version-duplicate"
+  ],
+  "added_date": "2026-11-30",
+  "added_by": "D-side Agent / shared-library consolidation",
+  "notes": "与 LIT-E-006 / LIT-E-014 同一篇的两个副本（E-020 桌面版、E-021 IEEE 原版，仅差 4 字节）⇒ 引用一律以 E-021 为准；不是两篇文献",
+  "sha256_of": "the file at `path`"
+ },
+ {
+  "id": "LIT-E-021",
+  "sha256": "5d74664e4f8e77d321aa8f901aadfd8f06f98a5232221e11db94a03599fd9fa6",
+  "path": "01_论文原文/LIT-E-021_raviteja2019_ep_original_201914775.pdf",
+  "original_filename": "LIT-E-021_raviteja2019_ep_original_201914775.pdf",
+  "title": "Embedded Pilot-Aided Channel Estimation for OTFS in Delay-Doppler Channels",
+  "authors": "P. Raviteja; K. T. Phan; Y. Hong",
+  "year": "2019",
+  "venue": "IEEE Transactions on Vehicular Technology 68(5):4906-4917",
+  "doi_or_arxiv": "10.1109/TVT.2019.2906357",
+  "topics": [],
+  "project_tags": [],
+  "added_date": "2026-11-30",
+  "added_by": "D-side Agent / shared-library consolidation",
+  "notes": "与 LIT-E-006 / LIT-E-014 同一篇的两个副本（E-020 桌面版、E-021 IEEE 原版，仅差 4 字节）⇒ 引用一律以 E-021 为准；不是两篇文献",
+  "aliases": [
+   "2019_Raviteja_IEEE TVT----Embedded Pilot-Aided Channel Estimation for OTFS in Delay-Doppler Channels.pdf"
+  ],
+  "status": "ACTIVE_RETIRED_ALIAS",
+  "sha256_of": "the file at `path`"
+ },
+ {
+  "id": "LIT-E-022",
+  "sha256": "37b1a068f2a9ead136b4f1ee2fb4f031e1c94a776cf923070ef50bae755778f5",
+  "sha256_of": "the file at `path`",
+  "path": "01_论文原文/LIT-E-022_shen2019_3D_structured_sparsity.pdf",
+  "original_filename": "2019_Wenqian Shen_TSP Channel_Estimation_for_Orthogonal_Time_Frequency_Space_OTFS_Massive_MIMO.pdf",
+  "title": "Channel Estimation for Orthogonal Time Frequency Space (OTFS) Massive MIMO",
+  "authors": "Wenqian Shen; Linglong Dai; Jianping An; Pingzhi Fan; Robert W. Heath Jr.",
+  "year": "2019",
+  "venue": "IEEE Transactions on Signal Processing 67(16):4204-4217",
+  "doi_or_arxiv": "10.1109/TSP.2019.2919411",
+  "topics": [
+   "OTFS massive MIMO",
+   "3D structured sparsity",
+   "DD operator",
+   "block-circulant pilot",
+   "3D-SOMP"
+  ],
+  "project_tags": [
+   "new-batch-20261201",
+   "deep-read",
+   "dd-operator-source",
+   "has-user-annotations"
+  ],
+  "added_date": "2026-12-01",
+  "added_by": "D-side Agent / shared-library consolidation",
+  "notes": "2026-12-01 深读完成并核对书目；★ 我们的 DD 算子/块循环嵌入式导频/两轴护区/行级先验的文献出处；同课题会议前身 ICC 2019 (DOI 10.1109/ICC.2019.8761362) 式号体系不同不可混引",
+  "user_annotated_copy": "01_论文原文/用户批注版/LIT-E-022_annotated_2019_Wenqian Shen_TSP Channel_Estimation_for_Orthogonal_Time_Frequency_Space_OTFS_Massive_MIMO.pdf",
+  "user_annotated_sha256": "d3e59a4e2084ce123689793a1709d1503f9768ef08e7680d39ddf4db5a9f49da",
+  "conference_predecessor": "IEEE ICC 2019, pp. 1-6, DOI 10.1109/ICC.2019.8761362"
+ },
+ {
+  "id": "LIT-E-023",
+  "sha256": "875680ceef4506612f11dbd743f576e21a04b24798ee90dab73fbea481038294",
+  "sha256_of": "the file at `path`",
+  "path": "01_论文原文/LIT-E-023_cao2026_ep_spatiotemporal_leo.pdf",
+  "original_filename": "2026_Chaoqun Cao_ICC EP-based_Spatio-Temporal_Channel_Estimation_for_Multi-Frame_LEO_Satellite_MIMO-OTFS_Systems.pdf",
+  "title": "EP-based Spatio-Temporal Channel Estimation for Multi-Frame LEO Satellite MIMO-OTFS Systems",
+  "authors": "Chaoqun Cao; Arman Farhang; Yuntao Hu; Yihan Cang; Jingwen Xu; Ming Chen",
+  "year": "2026",
+  "venue": "2026 IEEE International Conference on Communications Workshops (ICC Workshops), 1-6",
+  "doi_or_arxiv": "10.1109/ICCWorkshops63917.2026.11586194",
+  "topics": [
+   "LEO satellite",
+   "OTFS",
+   "multi-frame",
+   "EP",
+   "hierarchical GP",
+   "transmitter windowing"
+  ],
+  "project_tags": [
+   "new-batch-20261201",
+   "deep-read",
+   "conference-workshop-paper"
+  ],
+  "added_date": "2026-12-01",
+  "added_by": "D-side Agent / shared-library consolidation",
+  "notes": "2026-12-01 深读完成并核对书目；★ 会议短文（6 页），证据等级低于期刊工作；★ 跨帧必须显式建模；★ 时间维耦合的层次 GP 做法；★ 算子出处的第四篇印证"
+ },
+ {
+  "id": "LIT-E-024",
+  "sha256": "114a1aee2d9e32b8d826280cf0cbd996d0d4bce3d6a4846a912e7a6cd12a625c",
+  "sha256_of": "the file at `path`",
+  "path": "01_论文原文/LIT-E-024_zheng2026_attention_oamp_unrolled_leo.pdf",
+  "original_filename": "2026_Shuntian Zheng_TCOM Attention-Enhanced_OAMP_An_Unrolled_Channel_Estimation_Network_for_Massive_MIMO-OTFS_LEO_Satellite_Systems.pdf",
+  "title": "Attention-Enhanced OAMP: An Unrolled Channel Estimation Network for Massive MIMO-OTFS LEO Satellite Systems",
+  "authors": "Shuntian Zheng; Sheng Wu; Haoge Jia; Zhe Ji; Ailing Xiao; Linling Kuang",
+  "year": "2026",
+  "venue": "IEEE Transactions on Communications 74:154-169",
+  "doi_or_arxiv": "10.1109/TCOMM.2025.3618703",
+  "topics": [
+   "LEO satellite",
+   "OTFS",
+   "massive MIMO",
+   "unrolled OAMP",
+   "attention",
+   "BG prior"
+  ],
+  "project_tags": [
+   "new-batch-20261201",
+   "deep-read"
+  ],
+  "added_date": "2026-12-01",
+  "added_by": "D-side Agent / shared-library consolidation",
+  "notes": "2026-12-01 深读完成并核对书目；★ BG-OAMPNet 与我们 BG+MRF 同源但先验参数的学法相反（网络训练 vs 贝叶斯 EM/M 步）；★ fixed-point ⇒ 线性收敛率（不保证先验正确）"
+ },
+ {
+  "id": "LIT-E-025",
+  "sha256": "d02b5d00ff9b0eef6af61e2c68b1f1123d7fbaeef0c1eb976fdccd88b876a91e",
+  "sha256_of": "the file at `path`",
+  "path": "01_论文原文/LIT-E-025_fan2025_dd_angle_tracking_thz.pdf",
+  "original_filename": "2025_Yuheng Fan_TWC-Dynamic_Delay-Doppler-Angle_Domain_Channel_Tracking_for_THz_Massive_MIMO-OTFS_Communication_Systems.pdf",
+  "title": "Dynamic Delay-Doppler-Angle Domain Channel Tracking for THz Massive MIMO-OTFS Communication Systems",
+  "authors": "Yuheng Fan; Chuang Yang; Renzhi Yuan; Mugen Peng",
+  "year": "2025",
+  "venue": "IEEE Transactions on Wireless Communications 24(6):5163-5178",
+  "doi_or_arxiv": "10.1109/TWC.2025.3546417",
+  "topics": [
+   "THz",
+   "OTFS",
+   "channel tracking",
+   "DDA domain",
+   "Gaussian-Markov",
+   "STAMP"
+  ],
+  "project_tags": [
+   "new-batch-20261201",
+   "deep-read"
+  ],
+  "added_date": "2026-12-01",
+  "added_by": "D-side Agent / shared-library consolidation",
+  "notes": "2026-12-01 深读完成并核对书目；★ 其 Markov 只在时间维、空间维三子支撑可分解（式 31/32）⇒ DD 域空间耦合未被占；★ 其场景必须逐时隙跟踪 ⇒ 我们帧内冻结假设的适用域对照"
+ },
+ {
+  "id": "LIT-E-026",
+  "sha256": "2497d9b5224cb7798033bd4234663061467620be87bf2e124bb3a19f557f1bec",
+  "sha256_of": "the file at `path`",
+  "path": "01_论文原文/LIT-E-026_shen2025_random_access_cooperative_leo_jsac.pdf",
+  "original_filename": "2025_Boxiao Shen_JSAC Massive_MIMO-OTFS-Based_Random_Access_for_Cooperative_LEO_Satellite_Constellations.pdf",
+  "title": "Massive MIMO-OTFS-Based Random Access for Cooperative LEO Satellite Constellations",
+  "authors": "Boxiao Shen; Yongpeng Wu; Shiqi Gong; Heng Liu; Bjorn Ottersten; Wenjun Zhang",
+  "year": "2025",
+  "venue": "IEEE Journal on Selected Areas in Communications 43(1):90-106",
+  "doi_or_arxiv": "10.1109/JSAC.2024.3460064",
+  "topics": [
+   "LEO satellite",
+   "OTFS",
+   "MRF-BGM-AMP",
+   "Ising MRF prior",
+   "angular block sparsity",
+   "EP"
+  ],
+  "project_tags": [
+   "new-batch-20261201",
+   "deep-read",
+   "name-collision-with-our-BG+MRF",
+   "has-user-annotations"
+  ],
+  "added_date": "2026-12-01",
+  "added_by": "D-side Agent / shared-library consolidation",
+  "notes": "2026-12-01 深读完成并核对书目；★ 算法名 MRF-BGM-AMP 与我们 BG+MRF 撞名；其 Ising-MRF 耦合在角度维邻居上（式 21），我们耦合在 DD 域 ⇒ 维度不同",
+  "user_annotated_copy": "01_论文原文/用户批注版/LIT-E-026_annotated_2025_Boxiao Shen_JSAC Massive_MIMO-OTFS-Based_Random_Access_for_Cooperative_LEO_Satellite_Constellations.pdf",
+  "user_annotated_sha256": "c0780fa4ee3c2c127fe4bdcbca3db91a8424c35b782dc873ee097fdf55ba0bb2"
+ },
+ {
+  "id": "LIT-E-027",
+  "sha256": "b699432768e2bee6830d628bbef7b8bd5432bfbe2cd36e491aaefbf17f0e2afc",
+  "sha256_of": "the file at `path`",
+  "path": "01_论文原文/LIT-E-027_zeng2025_joint_data_aided_superimposed_pilot.pdf",
+  "original_filename": "2025_Hanxin Zeng_IoT_JJoint_Data-Aided_Channel_Estimation_and_Expectation_Propagation_Detection_for_Superimposed-Pilot-Based_MIMO-OTFS_Systems.pdf",
+  "title": "Joint Data-Aided Channel Estimation and Expectation Propagation Detection for Superimposed-Pilot-Based MIMO-OTFS Systems",
+  "authors": "Hanxin Zeng; Zhaopeng Xie; Xiangming Cai; Peng Kang; Yi Fang; Pingping Chen",
+  "year": "2025",
+  "venue": "IEEE Internet of Things Journal 12(24):54612-54623",
+  "doi_or_arxiv": "10.1109/JIOT.2025.3621081",
+  "topics": [
+   "OTFS",
+   "superimposed pilot",
+   "EP",
+   "data-aided CE",
+   "multiuser MIMO",
+   "LDPC"
+  ],
+  "project_tags": [
+   "new-batch-20261201",
+   "deep-read"
+  ],
+  "added_date": "2026-12-01",
+  "added_by": "D-side Agent / shared-library consolidation",
+  "notes": "2026-12-01 深读完成并核对书目；★ 「共享时延 ⇒ 时延歧义」：他们 data-aided 消歧、我们建模成行级结构；★ 体制不同（SP 同格 vs 保护区独立导频）；★ 第三篇以\"精确 BP 不可行\"为由用 EP"
+ },
+ {
+  "id": "LIT-E-028",
+  "sha256": "5ddd6853bc0d883eac49e453741a083c29139d7d90187d4efabcaca46e334346",
+  "sha256_of": "the file at `path`",
+  "path": "01_论文原文/LIT-E-028_cao2026_nonuniform_bs_leo_otfs.pdf",
+  "original_filename": "LIT-E-028_cao2026_nonuniform_bs_leo_otfs.pdf",
+  "title": "Non-uniform Block Sparsity Bayesian Channel Estimation for LEO Satellite OTFS Systems With Fractional Doppler Shifts",
+  "authors": "Chaoqun Cao; Ming Chen; Zhaohui Yang; Yijin Pan; Yihan Cang; Liqing Shan",
+  "year": "2026",
+  "venue": "IEEE Transactions on Vehicular Technology (accepted author version)",
+  "doi_or_arxiv": "10.1109/TVT.2026.3730193",
+  "topics": [
+   "LEO satellite",
+   "OTFS",
+   "fractional Doppler",
+   "non-uniform block sparsity",
+   "VBI"
+  ],
+  "project_tags": [
+   "deep-read",
+   "renumbered-from-LIT-E-022"
+  ],
+  "added_date": "2026-12-02",
+  "added_by": "D-side Agent / shared-library consolidation（自 E 侧深读成果补登）",
+  "notes": "★ 原登记号 LIT-E-022 与用户批次的 LIT-E-022(Shen 2019 TSP) 撞号 ⇒ 按 E 侧提议改用 **E-028**；深读成果与原文自 E 侧移入，未改其内容"
+ }
+]

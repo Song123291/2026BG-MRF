@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-30",
+  "status": "UNDER_REVIEW",
+  "purpose": "Sources for plan32 center/width design",
+  "existing_core_sources_manifest": "03_literature/bibliography/bgm_diagnosis_sources_20261130.json",
+  "additional_papers": [
+    {
+      "id": "ShekaramizMoon2023",
+      "title": "Compressive Sensing via Variational Bayesian Inference under Two Widely Used Priors: Modeling, Comparison and Discussion",
+      "authors": [
+        "Mohammad Shekaramiz",
+        "Todd K. Moon"
+      ],
+      "journal": "Entropy",
+      "year": 2023,
+      "volume": 25,
+      "issue": 3,
+      "article": 511,
+      "doi": "10.3390/e25030511",
+      "published": "2023-03-16",
+      "primary_url": "https://www.mdpi.com/1099-4300/25/3/511",
+      "download_url": "https://mdpi-res.com/d_attachment/entropy/entropy-25-00511/article_deploy/entropy-25-00511.pdf",
+      "archive": "03_literature/papers/LIT-E-019_shekaramiz2023_entropy_vb.pdf",
+      "pages": 32,
+      "bytes": 1921517,
+      "sha256": "d51ce8d824d6625914c37d989472f187269c8dab39b11b38f47bee0f7d16dcb7",
+      "version": "publisher open-access PDF",
+      "verified_sections": {
+        "3.2": {
+          "pdf_page": 7,
+          "title": "Issues with SBL(BGiG)"
+        },
+        "5.1": {
+          "pdf_page": 15,
+          "title": "Pre-Processing for the SBL(BGiG) Algorithm"
+        }
+      },
+      "transfer_limit": "Uses Gaussian precision Gamma / variance inverse-Gamma; not current Gamma-variance model. Beta sensitivity evidence is not isolated variance-belief-width causality."
+    }
+  ]
+}

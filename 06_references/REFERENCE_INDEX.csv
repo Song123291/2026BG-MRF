@@ -1,4 +1,4 @@
-﻿id,name,class,path,files,bytes,status,entry_point,source_path_before_reorg,manifest_sha256,notes,updated
+﻿﻿﻿﻿id,name,class,path,files,bytes,status,entry_point,source_path_before_reorg,manifest_sha256,notes,updated
 REF-0001,3gpp_tr38811_38901,reference,06_references/standards/3gpp_tr38811_38901,20,33948677,REFERENCE_ONLY,38811-f40.docx,项目迁移/experiments/BGMRF_LEO_NTN_OTFS_20261109/standard,,,2026-11-20 17:25
 REF-0002,walter2020,reference,06_references/papers/walter2020.pdf,1,12470994,REFERENCE_ONLY,walter2020.pdf,_scratch_ext_audit/walter2020.pdf,,,2026-11-20 17:25
 REF-0003,1.Turbo-VBI_Based_Off-Grid_Channel_Estimation_for_OTFS_Syste,reference,06_references/papers/extracted_text/1.Turbo-VBI_Based_Off-Grid_Channel_Estimation_for_OTFS_Syste.txt,1,58545,REFERENCE_ONLY,1.Turbo-VBI_Based_Off-Grid_Channel_Estimation_for_OTFS_Syste.txt,tmp_pdfread,,,2026-11-20 17:25
@@ -13,3 +13,4 @@ REF-0011,walter2020,reference,06_references/papers/extracted_text/walter2020.txt
 REF-0012,38811-f40,reference,06_references/standards/3gpp_tr38811_38901/38811-f40.pdf,1,5583374,REFERENCE_ONLY,38811-f40.pdf,项目迁移/experiments/BGMRF_LEO_NTN_OTFS_20261109/standard,,,2026-11-20 17:25
 REF-0013,38901-e00,reference,06_references/standards/3gpp_tr38811_38901/38901-e00.pdf,1,2401109,REFERENCE_ONLY,38901-e00.pdf,项目迁移/experiments/BGMRF_LEO_NTN_OTFS_20261109/standard,,,2026-11-20 17:25
 REF-0014,38901-e30,reference,06_references/standards/3gpp_tr38811_38901/38901-e30.pdf,1,2422790,REFERENCE_ONLY,38901-e30.pdf,项目迁移/experiments/BGMRF_LEO_NTN_OTFS_20261109/standard,,,2026-11-20 17:25
+REF-SHARED-0001,shared_literature,shared_library,SHARED_LITERATURE,60,0,ACTIVE,SHARED_LITERATURE/文献总规划_启发冲突融合.md,<LIBRARY>,,两项目共享文献库；真实复制，不用Junction代替文件,2026-11-30 20:02:50

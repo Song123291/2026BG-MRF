@@ -1,0 +1,58 @@
+﻿timestamp,artifact,literature_id,source_path,sha256,bytes,status
+2026-12-01 00:55:00,08_逐篇深读与落地规划/LIT-E-001_Ouchikh2022_深度精读与落地规划.md,LIT-E-001,本轮深读产出(更新),1eeef3077f2124442f40345ac03d7ad1746c5bfa16b68149747310413cba6519,32277,ACTIVE
+2026-12-01 00:55:00,08_逐篇深读与落地规划/LIT-E-002_Srivastava2022_深度精读与落地规划.md,LIT-E-002,本轮深读产出,a2a20f94413734c4827e6e3ef9602f379cd9f1872cd3e927d9dadcca2573d7e3,30961,ACTIVE
+2026-12-01 00:55:00,01_论文原文/LIT-E-002_srivastava2022_otfs_rg_bl.pdf,LIT-E-002,桌面 B-GM/final_paper.pdf 真实拷贝,b68e1425b1bf5e127fd2f86b68dcfe3ef012e2d08ba94d57e66ceae97e36eff1,753278,ACTIVE
+2026-12-01 02:10:00,08_逐篇深读与落地规划/LIT-E-003_Song2023_深度精读与落地规划.md,LIT-E-003,本轮深读产出,58d8fc64414b9230359e78fd5860b37a58a505d84ce7d3ddd71f2084a98aeb24,28983,ACTIVE
+2026-12-01 02:10:00,02_逐篇精读笔记/03_song2023_hmp_b_tsgm.md,LIT-E-003,既有笔记：式(9)/(35) 回原文更正,fe4a3739f896f0e243d9d80a22c4194d32d82b07d459edd77c7aa2ac5456d234,16684,ACTIVE
+2026-12-01 02:10:00,03_横向综合/30_related_work_map.md,LIT-E-003,引用冲突更正(Kuai卷期/Song TWC年份),d96ca74741c54c7ee86a6597898127a761fab6ee626b3df0cea8032b1b7daf75,11147,ACTIVE
+2026-12-01 04:05:00,08_逐篇深读与落地规划/LIT-E-004_Yang2025_深度精读与落地规划.md,LIT-E-004,本轮深读产出,146c0ee58f0b03af08303c9384fca4141434b065a0734a2a61f8de5ed07ef603,27050,ACTIVE
+2026-12-01 04:05:00,02_逐篇精读笔记/04_yang2025_bif_uamp.md,LIT-E-004,既有笔记：式(31)/(33) 回原文更正,62106dbd10a38250755f4a198d61e34bd04bdee733488abd0f43c701ec4387e7,14028,ACTIVE
+2026-12-01 04:05:00,01_论文原文/LIT-E-004_yang2025_bif_uamp.pdf,LIT-E-004,桌面 B-GM 原文真实拷贝,929cdd1f5c7e72b2b894ed521434fb6f4c76d56367a05f93bf555af3f087eb69,999942,ACTIVE
+2026-12-01 09:10:00,08_逐篇深读与落地规划/LIT-E-006_Raviteja2019_深度精读与落地规划.md,LIT-E-006,本轮深读产出(12页逐页),6fc76e447c4497d2c854b9d3fe616140e7accfb5d73299d491903ea88dfa5321,37342,ACTIVE
+2026-12-01 09:10:00,07_抽取文本_辅助/渲染图_LIT-E-006/p0003_eq4_crop.png,LIT-E-006,式(4)相位项待核裁剪图,bfad8fe808bdf753ef629e362cf03917932a2546f3ea5840ac3909e60d8b9fff,35930,ACTIVE
+2026-12-01 10:40:00,08_逐篇深读与落地规划/LIT-E-009_Raviteja2019_深度精读与落地规划.md,LIT-E-009,本轮深读产出(5页逐页),b84af055b573c74a29abed108a33666e99151fd96dc70472f20f4e17abca3d21,30481,ACTIVE
+2026-12-01 10:40:00,02_逐篇精读笔记/09_raviteja2019_pulse_shaping.md,LIT-E-009,既有笔记：P0-4 推理链与 P1-21 就地更正,defc399350e562836f8f486b5a16ce044709b0053b0522f9df874c1b7bcb9396,11824,ACTIVE
+2026-12-01 10:40:00,01_论文原文/LIT-E-009_raviteja2019_pulse_shaping.pdf,LIT-E-009,WPS 云缓存真实拷贝,fb435e7413d2a02f42832622943945aa7a0414c49efb46d0566c37c90282e743,234137,ACTIVE
+2026-12-01 15:20:00,08_逐篇深读与落地规划/LIT-E-011_Gehlot2026_深度精读与落地规划.md,LIT-E-011,本轮深读产出(14页),c2421412a09d85388389534420ebdbeb6f91c363178e53552bf6745085e5fe0e,27807,ACTIVE
+2026-12-01 15:20:00,02_逐篇精读笔记/11_gehlot2026_gmm_sbl.md,LIT-E-011,既有笔记：J_prior 与式(34) 就地更正,446939425f0e686784a28c81ff435103fc73bf96374cc5f63a63356d8e243775,19423,ACTIVE
+2026-12-01 15:20:00,01_论文原文/LIT-E-011_gehlot2026_gmm_sbl.pdf,LIT-E-011,arXiv 重新取回并入库,614889d2399c8e2947b637f4dc4743678bf120ee409a56b04e5a71aa86606ca7,406915,ACTIVE
+2026-12-01 16:40:00,08_逐篇深读与落地规划/LIT-E-012_Liu2021_深度精读与落地规划.md,LIT-E-012,本轮深读产出(§4.4/§4.5 逐页),1d810eccfd5ec0cea3ef326dc21fc51434ac1d7d00cd2125db1db97850f64e5b,21216,ACTIVE
+2026-12-01 16:40:00,01_论文原文/LIT-E-012_liu2021_otfs_mp_thesis.pdf,LIT-E-012,WPS 云缓存真实拷贝(140 页),6193892447bb34d1cf739eb43816d9d3e6501b206bef7aed932af921e4d14b4c,3871714,ACTIVE
+2026-12-01 17:30:00,08_逐篇深读与落地规划/LIT-E-015_Wang2026_深度精读与落地规划.md,LIT-E-015,本轮深读产出(15页逐页),f31f757623920125083b653ffca4d50ee4a26432b4c71af7a54b7115bddbe663,19010,ACTIVE
+2026-12-01 18:10:00,08_逐篇深读与落地规划/LIT-E-007_Ding2023_深度精读与落地规划.md,LIT-E-007,本轮深读产出(6页逐页),266972cc8950a90c083ec14c258466967e67a331498401ba65d92607137aed9b,17159,ACTIVE
+2026-12-01 18:10:00,01_论文原文/LIT-E-007_ding2023_turbo_vbi_offgrid.pdf,LIT-E-007,WPS 云缓存真实拷贝,3aa07d6f272cb69ff37a32aa24e0f39694c5ce5151b7befb3b129d6d86f5ccdb,1310365,ACTIVE
+2026-12-01 19:05:00,08_逐篇深读与落地规划/LIT-E-008_Raviteja2018_深度精读与落地规划.md,本轮深读产出(15页逐页),本轮深读产出(16页逐页),5a38825cda045d842afca8d77f779101e46d82f91d621e5ddd3cbf9546892e30,17354,ACTIVE
+2026-12-01 19:05:00,01_论文原文/LIT-E-008_raviteja2018_ic_iterative_detection.pdf,LIT-E-008,WPS 云缓存真实拷贝,63b272dc814fa149fa227aa32602c7e25bcd096673277a1e78f8440a28aa0b60,1570403,ACTIVE
+2026-12-01 20:00:00,08_逐篇深读与落地规划/LIT-D-003_Fang2015_深度精读与落地规划.md,LIT-D-003,本轮深读产出(13页逐页),35402213fed16e6267353ebe57afbea77ad3ce03585975a52d56dbb6dbb2455d,21160,ACTIVE
+2026-12-01 20:00:00,07_抽取文本_辅助/fang2015_pc_layout.txt,LIT-D-003,pdftotext 抽取(辅助),0b948499e60c46303a0df364f075736b4af7a2d3ca6579f447bdc3f3ba1a20e5,87421,ACTIVE
+2026-12-01 22:30:00,08_逐篇深读与落地规划/LIT-E-013_项目公式规格_自检报告.md,LIT-E-013,自检报告(十二篇当裁判),b3736e71e8a619f6690c62e0405a7350d2a4fd250d5bbe216eb1de98eb6d6003,11455,ACTIVE
+2026-12-01 18:05:59,08_逐篇深读与落地规划/LIT-D-004_Hobrecht2019_深度精读与落地规划.md,LIT-D-004,本轮深读产出(34页),9d96307a1e3ddc13804dacbdc28081b4d4be002a7bc876d0677ba2f36a891e78,22471,ACTIVE
+2026-12-01 18:05:59,07_抽取文本_辅助/hh2018_pt_layout.txt,LIT-D-004,pdftotext 抽取(辅助),fc9dc9b89b1b135a97ed6047d8b6f8254a52864223c87b85cd13f1f2518f7f2a,96218,ACTIVE
+2026-12-01 18:24:47,08_逐篇深读与落地规划/LIT-D-001_Walter2020_深度精读与落地规划.md,LIT-D-001,本轮深读产出(28页),49dff19bea4c38a8aea622cacf20ee59eb032bd3e22adb5f51bea14e164221e8,19310,ACTIVE
+2026-12-01 19:32:17,08_逐篇深读与落地规划/LIT-E-016_VilaSchniter2013_深度精读与落地规划.md,LIT-E-016,本轮深读产出(15页),35276092249899dfa03f6890ebddb17c070d847edf4c096cb6de1db8b7ef8bbd,18024,ACTIVE
+2026-12-01 19:48:04,08_逐篇深读与落地规划/LIT-E-018_Luo2021_UAMPSBL_深度精读与落地规划.md,LIT-E-018,本轮深读产出(17页),454adfd505fddb39c3b63094ff30cb08f3be018664ebdaa897aee2018d144e87,15963,ACTIVE
+2026-12-01 19:58:24,08_逐篇深读与落地规划/LIT-E-017_RaySzabo2022_深度精读与落地规划.md,LIT-E-017,本轮深读产出(42页),84e203a7df1789220e6e1988241f7e86d4797993457c6d3f7f81cb4d97b2dbf0,19897,ACTIVE
+2026-12-01 20:29:29,08_逐篇深读与落地规划/LIT-E-019_ShekaramizMoon2023_深度精读与落地规划.md,LIT-E-019,本轮深读产出(32页),c5342bcd9e38640a83e0001ffee0b3a0578bed68c6bb8bbb02e47d559f8de6da,16847,ACTIVE
+2026-12-01 20:41:39,01_论文原文/LIT-E-010_yin2008_pf_path_tracking.pdf,LIT-E-010,本轮新取得的原文（Aalborg VBN 开放获取版）,c34d489de7a77cb73cd524aae03829373799de2dbe92a565f8dc9870dd785b79,563005,ACTIVE
+2026-12-01 20:41:39,08_逐篇深读与落地规划/LIT-E-010_Yin2008_深度精读与落地规划.md,LIT-E-010,本轮深读产出(6页),15583085b698264113428d2d146fc2a8cc070e83e224ab1c951725d69e2e6789,15293,ACTIVE
+2026-12-01 21:09:00,08_逐篇深读与落地规划/LIT-E-014_Raviteja2019_EP_深度精读与落地规划.md,LIT-E-014,本轮深读产出(12页),d8d9fd9bcf619db53b19dd65689fda5984e0b04235e95efcd704b25b7efacba4,16068,ACTIVE
+2026-12-01 21:09:00,01_论文原文/LIT-E-021_raviteja2019_ep_original_201914775.pdf,LIT-E-014,权威原文副本（IEEE 正式排印）,5d74664e4f8e77d321aa8f901aadfd8f06f98a5232221e11db94a03599fd9fa6,1914775,ACTIVE
+2026-12-01 21:09:00,08_逐篇深读与落地规划/00_落地规划总表与融合台账.md,ALL,本轮深读产出(更新),afdbe680c4f9d4a56d54b42e173fc57c3c37905c3c5cfd8329f25f038dc0e6ba,177827,ACTIVE
+2026-12-01 21:27:04,01_论文原文/LIT-E-022_shen2019_3D_structured_sparsity.pdf,LIT-E-022,用户提供的原文（真实拷贝）,37b1a068f2a9ead136b4f1ee2fb4f031e1c94a776cf923070ef50bae755778f5,1887127,ACTIVE
+2026-12-01 21:27:04,01_论文原文/LIT-E-023_cao2026_ep_spatiotemporal_leo.pdf,LIT-E-023,用户提供的原文（真实拷贝）,875680ceef4506612f11dbd743f576e21a04b24798ee90dab73fbea481038294,2257702,ACTIVE
+2026-12-01 21:27:04,01_论文原文/LIT-E-024_zheng2026_attention_oamp_unrolled_leo.pdf,LIT-E-024,用户提供的原文（真实拷贝）,114a1aee2d9e32b8d826280cf0cbd996d0d4bce3d6a4846a912e7a6cd12a625c,2445842,ACTIVE
+2026-12-01 21:27:04,01_论文原文/LIT-E-025_fan2025_dd_angle_tracking_thz.pdf,LIT-E-025,用户提供的原文（真实拷贝）,d02b5d00ff9b0eef6af61e2c68b1f1123d7fbaeef0c1eb976fdccd88b876a91e,6465913,ACTIVE
+2026-12-01 21:27:04,01_论文原文/LIT-E-026_shen2025_random_access_cooperative_leo_jsac.pdf,LIT-E-026,用户提供的原文（真实拷贝）,2497d9b5224cb7798033bd4234663061467620be87bf2e124bb3a19f557f1bec,12069403,ACTIVE
+2026-12-01 21:27:04,01_论文原文/LIT-E-027_zeng2025_joint_data_aided_superimposed_pilot.pdf,LIT-E-027,用户提供的原文（真实拷贝）,b699432768e2bee6830d628bbef7b8bd5432bfbe2cd36e491aaefbf17f0e2afc,2755815,ACTIVE
+2026-12-02 10:00:03,08_逐篇深读与落地规划/LIT-E-022_Shen2019_深度精读与落地规划.md,LIT-E-022,本轮深读产出(14页),54eede98cd552010db1e205211d4dd430d9ab1ef28ea7f8c5e87239354d20b93,18740,ACTIVE
+2026-12-02 10:00:03,01_论文原文/用户批注版/LIT-E-022_annotated_2019_Wenqian Shen_TSP Channel_Estimation_for_Orthogonal_Time_Frequency_Space_OTFS_Massive_MIMO.pdf,LIT-E-022,用户批注版（58 条批注，提取后落深读文件 §5）,d3e59a4e2084ce123689793a1709d1503f9768ef08e7680d39ddf4db5a9f49da,1924228,ACTIVE
+2026-12-02 10:13:40,08_逐篇深读与落地规划/LIT-E-026_Shen2025_深度精读与落地规划.md,LIT-E-026,本轮深读产出(17页),81fe90f3f55c52edd4883b1cd97f263cd1bd7512818101ab50fed81bbd6d607a,17517,ACTIVE
+2026-12-02 10:13:40,01_论文原文/用户批注版/LIT-E-026_annotated_2025_Boxiao Shen_JSAC Massive_MIMO-OTFS-Based_Random_Access_for_Cooperative_LEO_Satellite_Constellations.pdf,LIT-E-026,用户批注版（84 条批注，提取后落深读文件 §5）,c0780fa4ee3c2c127fe4bdcbca3db91a8424c35b782dc873ee097fdf55ba0bb2,12144571,ACTIVE
+2026-12-02 10:32:56,08_逐篇深读与落地规划/LIT-E-025_Fan2025_深度精读与落地规划.md,LIT-E-025,本轮深读产出(16页),482501dfb4c0d176a6f57740bcfe6daee8296a80000c9941e9bae8e97e3732d0,14092,ACTIVE
+2026-12-02 10:39:07,08_逐篇深读与落地规划/LIT-E-024_Zheng2026_深度精读与落地规划.md,LIT-E-024,本轮深读产出(16页),1755b0edc2db2daac28a26a4b4929e834d79bbe4dfcaaa307478c0b95e51a656,13892,ACTIVE
+2026-12-02 10:45:28,08_逐篇深读与落地规划/LIT-E-023_Cao2026_深度精读与落地规划.md,LIT-E-023,本轮深读产出(6页),6196caa0ac8dd1bd089c6094bb9dd84b21bfe28ae0ce4f1be2d460be9c60da22,15183,ACTIVE
+2026-12-02 10:53:01,08_逐篇深读与落地规划/LIT-E-027_Zeng2025_深度精读与落地规划.md,LIT-E-027,本轮深读产出(12页),0409ea584c7ecef7563884adc698663a6d7ddb55e233d123daedb2ca195ac1d0,14262,ACTIVE
+2026-12-02 11:00:38,01_论文原文/LIT-E-028_cao2026_nonuniform_bs_leo_otfs.pdf,LIT-E-028,自 E 侧补登的原文（accepted author version）,5ddd6853bc0d883eac49e453741a083c29139d7d90187d4efabcaca46e334346,1102803,ACTIVE
+2026-12-02 11:00:38,08_逐篇深读与落地规划/LIT-E-028_Cao2026TVT_深度精读与落地规划.md,LIT-E-028,自 E 侧补登的深读规划,535bbc2c8d7fc305c210def17ce71334201230efdd23cd28396cdc62847b3b53,9964,ACTIVE
+2026-12-02 11:00:38,02_逐篇精读笔记/22_cao2026_nonuniform_bs_leo_otfs.md,LIT-E-028,自 E 侧补登的精读笔记,aa4108557475235e9795979df9481a10d6a811ea7b80edad0845d08e7365f385,29378,ACTIVE
+2026-12-02 11:19:34,03_横向综合/40_文献深读汇编_28篇_可引用结论与相关工作骨架.md,ALL,28 篇逐篇深读的汇编（可引用结论 + 相关工作骨架 + 口径 + 待做实验）,a0b66a28a12b9250109e51aaff53890ae266e858a4c88792bd2f3c2578803c76,21208,ACTIVE

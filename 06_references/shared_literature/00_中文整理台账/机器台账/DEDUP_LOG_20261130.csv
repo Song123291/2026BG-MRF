@@ -1,0 +1,4 @@
+﻿timestamp,removed_duplicate,kept_canonical,sha256,bytes
+2026-11-30 20:01:42,papers/LIT-D-002_song2023_hmp_btsgm.pdf,papers/2023_Song_IEEE_CL_Hybrid_Message_Passing_Channel_Estimation.pdf,b476ea7488e106aa601c19da4e8c74f57f2878d4b78d4f801ce3b7c4a8be6a78,2361055
+2026-11-30 20:01:42,papers/LIT-E-015_wang2026_idia_pilot.pdf,papers/2026_Wang_IEEE TVT----Optimized Channel Estimation With an Inter-Doppler-Interference Aware Pilot Sequence for OFDM Based OTFS.pdf,539921f191ac9bc9feac22dc7484b696472e02452212611e2ffab1975f064019,2310830
+2026-11-30 20:18:25,papers/2019_Raviteja_IEEE TVT----Embedded Pilot-Aided Channel Estimation for OTFS in Delay-Doppler Channels.pdf,papers/LIT-E-021_raviteja2019_ep_original_201914775.pdf,5d74664e4f8e77d321aa8f901aadfd8f06f98a5232221e11db94a03599fd9fa6,1914775,same-hash duplicate removed after E-side audit

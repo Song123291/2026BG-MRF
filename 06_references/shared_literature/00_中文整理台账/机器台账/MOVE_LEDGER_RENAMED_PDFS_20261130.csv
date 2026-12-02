@@ -1,0 +1,6 @@
+﻿timestamp,source,dest,sha256,bytes,action
+2026-11-30 20:00:10,<LIBRARY>\papers\2026_Wang_IEEE TVT----Optimized Channel Estimation With an Inter-Doppler-Interference Aware Pilot Sequence for OFDM Based OTFS.pdf,papers\LIT-E-015_wang2026_idia_pilot.pdf,539921f191ac9bc9feac22dc7484b696472e02452212611e2ffab1975f064019,2310830,copied_renamed
+2026-11-30 20:00:10,<WORKTREE>\06_references\papers\walter2020.pdf,papers\LIT-D-001_walter2020_geometry_doppler.pdf,0fb5d34a2313abf2fea4e0bcceb5f6ea86f8da3d57d79d97771f101d739e57b4,12470994,copied_renamed
+2026-11-30 20:00:10,<WORKTREE>\项目迁移\results\STRUCTURE_GAIN_MECHANISM_20261021\R0\REVIEW_20261021\references\Song_2023_CL_HMP_BTSGM.pdf,papers\LIT-D-002_song2023_hmp_btsgm.pdf,b476ea7488e106aa601c19da4e8c74f57f2878d4b78d4f801ce3b7c4a8be6a78,2361055,copied_renamed
+2026-11-30 20:00:10,<WORKTREE>\项目迁移\v5603\evidence\pc_fang2015.pdf,papers\LIT-D-003_fang2015_pc_sbl.pdf,ba955b84fff60d9187437df37e7b5eb75eb9e663639e923c945c3f9b8636408a,2854899,copied_renamed
+2026-11-30 20:00:10,<WORKTREE>\项目迁移\experiments\ANISOTROPIC_ISING_FIXED_20261015\protocol\litcheck\hh2018.pdf,papers\LIT-D-004_hh2018_phase_transition.pdf,81698effbc00d462cad2edcc94a9d7be45bfe94fb0ba86c8220446813c0f2aa5,1989467,copied_renamed

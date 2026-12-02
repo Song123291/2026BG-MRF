@@ -1,0 +1,451 @@
+% 文献库：B-GM 二维 DD 矩阵信道估计
+% 四篇核心文献（01-04）+ 扩展文献（06-10、11-12，2026-11-23 纳入）
+% + 项目自有工作稿（13，非外部文献）+ 关键相关工作
+% 建立：2026-11-19　　更新：2026-11-23（第二批新增 3 条，含 1 条项目工作稿）
+% 2026-11-24：共31条（外部文献30条 + 项目工作稿1条）；保持既有登记次序。
+
+% ============ 核心四篇 ============
+
+@article{ouchikh2022otfs,
+  author  = {Rabah Ouchikh and Abdeldjalil Aissa-El-Bey and Thierry Chonavel and Mustapha Djeddou},
+  title   = {Sparse channel estimation algorithms for {OTFS} system},
+  journal = {IET Communications},
+  volume  = {16},
+  pages   = {2158--2170},
+  year    = {2022},
+  doi     = {10.1049/cmu2.12469},
+  note    = {全文开放获取 (CC-BY)}
+}
+
+@article{srivastava_rgbl,
+  author  = {Suraj Srivastava and Rahul Kumar Singh and Aditya K. Jagannatham and
+             Lajos Hanzo},
+  title   = {Bayesian Learning Aided Simultaneous Row and Group Sparse Channel
+             Estimation in Orthogonal Time Frequency Space Modulated {MIMO} Systems},
+  journal = {IEEE Transactions on Communications},
+  volume  = {70}, number = {1}, pages = {635--648}, year = {2022}, month = jan,
+  doi     = {10.1109/TCOMM.2021.3123354},
+  note    = {期刊信息按 PDF 首页与 Crossref 双源核对（2026-12-01）；先前条目只记了预印本信息。
+             深读规划: 08_逐篇深读与落地规划/LIT-E-002_Srivastava2022_深度精读与落地规划.md}
+}
+
+@article{song2023hmpbtsgm,
+  author  = {Yi Song and Chuanzong Zhang and Fabio Saggese and Xinhua Lu and
+             Zhongyong Wang and Zhengyu Zhu},
+  title   = {Hybrid Message Passing Channel Estimation Algorithm for Massive
+             {MIMO-OFDM} Systems},
+  journal = {IEEE Communications Letters},
+  volume  = {27},
+  number  = {6},
+  pages   = {1584--1588},
+  year    = {2023},
+  doi     = {10.1109/LCOMM.2023.3268819}
+}
+
+@article{yang_bifuamp,
+  author  = {Jing Yang and Menghan Yang and Yi Song and Nan Yang},
+  title   = {{UAMP}-Based Hierarchical Sparse Channel Estimation for Massive
+             {MIMO} with Antenna-Delay Correlation},
+  journal = {IEEE Communications Letters},
+  year    = {2025},
+  note    = {submitted/preprint (PDF 页眉 SUBMITTED TO IEEE COMMUNICATION LETTERS);
+             project 内 PDF:
+             CL\_UAMP\_Based\_Hierarchical\_Sparse\_Channel\_Estimation...pdf}
+}
+
+% ============ 直接机制来源 ============
+
+@inproceedings{zhang2018turbo2d,
+  author  = {Mingyang Zhang and Fan Wang and Jianjun Yuan and Yuan Chen and
+             Zhiqiang Zhao and Yunqiang Zhao},
+  title   = {2D structured turbo compressed sensing for channel estimation in
+             {OTFS} systems},
+  booktitle = {IEEE International Conference on Communication Systems (ICCS)},
+  pages   = {45--49},
+  year    = {2018}
+}
+
+@article{schniter2011mp,
+  author  = {Philip Schniter},
+  title   = {A message-passing receiver for {BICM-OFDM} over unknown
+             clustered-sparse channels},
+  journal = {IEEE Journal of Selected Topics in Signal Processing},
+  volume  = {5},
+  number  = {4},
+  pages   = {1462--1474},
+  year    = {2011}
+}
+
+@article{song2023hmpTWC,
+  author  = {Yi Song and Chuanzong Zhang and Xinhua Lu and Fabio Saggese and
+             Zhongyong Wang},
+  title   = {Hybrid message passing algorithm for downlink {FDD} massive
+             {MIMO-OFDM} channel estimation},
+  journal = {IEEE Transactions on Wireless Communications},
+  volume  = {23},
+  number  = {5},
+  pages   = {4596--4609},
+  year    = {2024},
+  note    = {arXiv:2212.13407；HMP 规则的完整版}
+}
+
+@article{yuan2021uamp,
+  author  = {Zhongqin Yuan and Yuyang Wei and Jianhua Li and Huiling Sun and
+             Yonina C. Eldar},
+  title   = {Approximate message passing with unitary transformation for robust
+             bilinear recovery},
+  journal = {IEEE Transactions on Signal Processing},
+  volume  = {69},
+  pages   = {617--630},
+  year    = {2021}
+}
+
+@inproceedings{pedersen2012bayesian,
+  author  = {Niels Pedersen and Carsten Manchon and Dmitry Shutin and
+             Bjorn Fleury},
+  title   = {Application of Bayesian hierarchical prior modeling to sparse
+             channel estimation},
+  booktitle = {IEEE International Conference on Communications (ICC)},
+  pages   = {3486--3490},
+  year    = {2012}
+}
+
+% ============ 对照基线 ============
+
+@article{kuai2019stcs,
+  author  = {Xiaohan Kuai and Lei Chen and Jianjun Yuan and Ao Liu},
+  title   = {Structured turbo compressed sensing for downlink massive
+             {MIMO-OFDM} channel estimation},
+  journal = {IEEE Transactions on Wireless Communications},
+  volume  = {18},
+  number  = {8},
+  pages   = {3813--3826},
+  year    = {2019}
+}
+
+@inproceedings{chen2018stcs,
+  author  = {Lei Chen and Jianjun Yuan},
+  title   = {Massive {MIMO-OFDM} channel estimation via structured turbo
+             compressed sensing},
+  booktitle = {IEEE International Conference on Communications (ICC)},
+  year    = {2018}
+}
+
+@article{lin2018nnspl,
+  author  = {Xihui Lin and Shuyang Wu and Jingwei Jiang and Kejun Luang and
+             Yiyan Yan and Lajos Hanzo},
+  title   = {Estimation of massive {MIMO-OFDM} channels by exploiting their
+             sparse structure},
+  journal = {IEEE Transactions on Wireless Communications},
+  volume  = {17},
+  number  = {6},
+  pages   = {3959--3973},
+  year    = {2018}
+}
+
+@article{fang2015pcsbl,
+  author  = {Jun Fang and Yanning Shen and Hongbin Li and Pu Wang},
+  title   = {Pattern-coupled sparse Bayesian learning for recovery of
+             block-sparse signals},
+  journal = {IEEE Transactions on Signal Processing},
+  volume  = {63},
+  number  = {2},
+  pages   = {360--372},
+  year    = {2015},
+  doi     = {10.1109/TSP.2014.2375133},
+  note    = {作者与 DOI 按原文 PDF 首页与 Crossref 双源核对更正（2026-12-01）；
+             另有 ICASSP 2014 会议版 (DOI 10.1109/ICASSP.2014.6853928,
+             pp. 1896--1900, 作者序 Shen/Duan/Fang/Li)，不可混引；
+             深读规划: 08_逐篇深读与落地规划/LIT-D-003_Fang2015_深度精读与落地规划.md},
+}
+
+@article{chen2022hbvbi,
+  author  = {Jiaqi Chen and Yuxiang Yuan and Jianjun Yuan and Tony Xiao Han and
+             S. C. Chan},
+  title   = {Hierarchical-block sparse Bayesian learning for spatial
+             non-stationary massive {MIMO} channel estimation},
+  journal = {IEEE Wireless Communications Letters},
+  volume  = {11},
+  number  = {5},
+  pages   = {888--892},
+  year    = {2022}
+}
+
+@article{tang2025threelayer,
+  author  = {Angus Tang and Yuxiang Yuan and Tony Xiao Han},
+  title   = {Spatially non-stationary {XL-MIMO} channel estimation: A
+             three-layer generalized approximate message passing method},
+  journal = {IEEE Transactions on Signal Processing},
+  volume  = {73},
+  pages   = {356--371},
+  year    = {2025}
+}
+
+% ============ OTFS 稀疏估计路线 ============
+
+@article{wei2022offgrid,
+  author  = {Zhe Wei and Wu Yuan and Yuan Yuan and David K. Ng},
+  title   = {Off-grid channel estimation with sparse Bayesian learning for
+             {OTFS} systems},
+  journal = {IEEE Transactions on Wireless Communications},
+  year    = {2022},
+  note    = {arXiv:2101.05629}
+}
+
+@article{raviteja2019ep,
+  author  = {P. Raviteja and K. T. Phan and Y. Hong},
+  title   = {Embedded pilot-aided channel estimation for {OTFS} in
+             delay-{Doppler} channels},
+  journal = {IEEE Transactions on Vehicular Technology},
+  volume  = {68},
+  number  = {5},
+  pages   = {4906--4917},
+  year    = {2019},
+  doi     = {10.1109/TVT.2019.2906357}
+}
+
+@article{wang2021pilotdesign,
+  author  = {Shichao Wang and Jianjun Guo and J. Wang and Jianjun Yuan and
+             Zhenxin Fei},
+  title   = {Pilot design and optimization for {OTFS} modulation},
+  journal = {IEEE Wireless Communications Letters},
+  volume  = {10},
+  number  = {8},
+  pages   = {1742--1746},
+  year    = {2021}
+}
+
+@article{shen2019somp,
+  author  = {Wenjun Shen and Lingcheng Dai and Y. Fan and Philip H. W. Heath},
+  title   = {Channel estimation for orthogonal time frequency space
+             {OTFS} massive {MIMO}},
+  journal = {IEEE Transactions on Signal Processing},
+  volume  = {67},
+  number  = {16},
+  pages   = {4204--4217},
+  year    = {2019}
+}
+
+@article{srivastava2021siso,
+  author  = {Suraj Srivastava and Rahul K. Singh and Aditya K. Jagannatham and
+             Lajos Hanzo},
+  title   = {Bayesian learning aided sparse channel estimation for orthogonal
+             time frequency space modulated systems},
+  journal = {IEEE Transactions on Vehicular Technology},
+  volume  = {70},
+  number  = {8},
+  pages   = {8343--8348},
+  year    = {2021}
+}
+
+@article{raviteja2018pulse,
+  author  = {P. Raviteja and Y. Hong and E. Viterbo and E. Biglieri},
+  title   = {Practical pulse-shaping waveforms for reduced-cyclic-prefix {OTFS}},
+  journal = {IEEE Transactions on Vehicular Technology},
+  volume  = {68},
+  number  = {1},
+  pages   = {957--961},
+  year    = {2019},
+  doi     = {10.1109/TVT.2018.2878891},
+  note    = {在线发表 2018-10-31；正式刊期为 2019 年 1 月 Vol. 68 No. 1。
+             2026-11-23 更正：原作者误记为含 Phan、首字母误作 G.}
+}
+
+% ============ 观测层 / 波形 / 干扰（OTFS 系统层；2026-11-23 取得原文后纳入） ============
+
+@article{raviteja2018ic,
+  author  = {P. Raviteja and K. T. Phan and Y. Hong and E. Viterbo},
+  title   = {Interference cancellation and iterative detection for orthogonal time
+             frequency space modulation},
+  journal = {IEEE Transactions on Wireless Communications},
+  volume  = {17},
+  number  = {10},
+  pages   = {6501--6515},
+  year    = {2018},
+  doi     = {10.1109/TWC.2018.2860011}
+}
+
+@inproceedings{ding2023turbovbi,
+  author    = {Yuejin Ding and Ming Lei and Ming-Min Zhao and Min-Jian Zhao},
+  title     = {Turbo-{VBI} based off-grid channel estimation for {OTFS} systems
+               with 2D-clustered sparsity},
+  booktitle = {2023 IEEE Military Communications Conference (MILCOM)},
+  pages     = {629--634},
+  year      = {2023},
+  doi       = {10.1109/MILCOM58377.2023.10356350}
+}
+
+% ============ 方法学 ============
+
+@article{dremeau2012meanfield,
+  author  = {Anthony Dr{\'e}meau and C{\'e}sar Herzet and Louis Daudet},
+  title   = {Boltzmann machine and mean-field approximation for structured
+             sparse decompositions},
+  journal = {IEEE Transactions on Signal Processing},
+  volume  = {60},
+  number  = {7},
+  pages   = {3425--3438},
+  year    = {2012}
+}
+
+@inproceedings{candes2008reweighted,
+  author  = {Emmanuel J. Cand{\`e}s and Michael B. Wakin and Stephen P. Boyd},
+  title   = {Enhancing sparsity by reweighted $l_1$ minimization},
+  booktitle = {Journal of Fourier Analysis and Applications},
+  volume  = {14},
+  number  = {5--6},
+  pages   = {877--905},
+  year    = {2008}
+}
+
+@article{wang2012gomp,
+  author  = {Jian Wang and Sechang Oh and Y. J. Lee},
+  title   = {Generalized orthogonal matching pursuit},
+  journal = {IEEE Transactions on Signal Processing},
+  volume  = {60},
+  number  = {12},
+  pages   = {6202--6216},
+  year    = {2012}
+}
+
+% ============ 扩展文献（2026-11-23 第二批纳入） ============
+
+@article{gehlot2026gmmsbl,
+  author  = {Surbhi Gehlot and Suraj Srivastava and Sandeep Kumar Yadav and
+             Lajos Hanzo},
+  title   = {Gaussian mixture model based Bayesian learning for sparse channel
+             estimation in orthogonal time frequency space modulated systems},
+  year    = {2026},
+  eprint  = {2603.26902},
+  archivePrefix = {arXiv},
+  primaryClass  = {eess.SP},
+  note    = {预印本，2026-03-27；notes/02（Srivastava RG-BL）同课题组的直系后继；
+             含 BCRLB 推导与 TD 域（无 DD 护区）导频路线}
+}
+
+@phdthesis{liu2021otfsmp,
+  author      = {Fei Liu},
+  title       = {Research on Symbol Detection and Channel Estimation in {OTFS}
+               System with Message Passing Algorithm},
+  school      = {Zhengzhou University},
+  year        = {2021},
+  month       = {10},
+  note        = {中文学位论文《OTFS系统中符号检测与信道估计消息传递算法研究》；
+             导师 王钟勇；第 4 章为 notes/03（Song 2023 HMP）的完整版，
+             §4.4 为 CRLB 原始出处}
+}
+
+@misc{uamp_bgm_bp_mf_spec,
+  author = {{B-GM 项目组}},
+  title  = {{LEO-OTFS} 嵌入式导频信道估计：二维矩阵 {UAMP}+{B-GM}+{BP--MF}
+            最终公式版},
+  year   = {2026},
+  note   = {★ 项目自有工作稿（非公开发表的外部文献）；
+            收录目的是登记它与项目基线文档在支撑粒度/标签口径上的实质差异；
+            参见 notes/13_project_formula_spec_uamp_bgm_bp_mf.md}
+}
+
+@inproceedings{yin2008pf,
+  author    = {Xuefeng Yin and Gerhard Steinb{\"o}ck and
+               Gunvor Elisabeth Kirkelund and Troels Pedersen and
+               Peter Blattnig and Alain Jaquier and Bernard H. Fleury},
+  title     = {Tracking of time-variant radio propagation paths using particle
+               filtering},
+  booktitle = {IEEE International Conference on Communications (ICC)},
+  pages     = {920--924},
+  year      = {2008},
+  note      = {ISBN 978-1-4244-2075-9；本库第一篇非 OTFS 文献（信道探测方法学）}
+}
+
+
+% [31] 2026-11-24追加；2019沿用[17] raviteja2019ep，不另建重复条目。
+@article{wang2026idia,
+  author = {{Wang Xing} and Yiqing Zhou and Chong Zhang and Shuo Zhou and Haiwei Shi and Jinglin Shi},
+  title = {Optimized Channel Estimation With an Inter-Doppler-Interference Aware Pilot Sequence for {OFDM} Based {OTFS}},
+  journal = {IEEE Transactions on Vehicular Technology},
+  year = {2026},
+  volume = {75},
+  number = {10},
+  pages = {23965--23979},
+  doi = {10.1109/TVT.2026.3705725},
+  url = {https://doi.org/10.1109/TVT.2026.3705725},
+  note = {正式IEEE PDF：online 2026-06-22，current version 2026-10-22。
+  原样保留第一作者Wang Xing：最终PDF页眉XING et al.与HKU机构库Wang, Xing拆分冲突，未擅定姓氏；
+  文件按机构库Wang检索归档。全文只限本地资料库，见papers/SOURCES.md。}
+}
+
+@article{walter2020geometric,
+  author  = {Michael Walter and Dmitriy Shutin and Martin Schmidhammer and
+             David W. Matolak and Alenka Zajic},
+  title   = {Geometric Analysis of the Doppler Frequency for General Non-Stationary
+             3D Mobile-to-Mobile Channels Based on Prolate Spheroidal Coordinates},
+  journal = {IEEE Transactions on Vehicular Technology},
+  volume  = {69}, number = {10}, pages = {10419--10434}, year = {2020},
+  doi     = {10.1109/TVT.2020.3011408},
+  note    = {本库所查为 DLR eLibrary 预印本（28 页）；正式 IEEE 版 16 页，式号可能不同。
+             深读规划: 08_逐篇深读与落地规划/LIT-D-001_Walter2020_深度精读与落地规划.md}
+}
+
+@article{hobrecht2019ising,
+  author  = {H. Hobrecht and A. Hucht},
+  title   = {Anisotropic scaling of the two-dimensional {Ising} model {I}:
+             the torus},
+  journal = {SciPost Physics},
+  year    = {2019}, eprint = {1803.10155}, archivePrefix = {arXiv},
+  primaryClass  = {cond-mat.stat-mech},
+  note    = {v3, 14 Aug 2019；34 页；SciPost Physics Submission。
+             深读规划: 08_逐篇深读与落地规划/LIT-D-004_Hobrecht2019_深度精读与落地规划.md}
+}
+
+@article{vila2013emgmamp,
+  author  = {Jeremy P. Vila and Philip Schniter},
+  title   = {Expectation-Maximization Gaussian-Mixture Approximate Message Passing},
+  journal = {IEEE Transactions on Signal Processing},
+  volume  = {61}, number = {19}, pages = {4658--4672}, year = {2013}, month = oct,
+  doi     = {10.1109/TSP.2013.2272287},
+  note    = {深读规划: 08_逐篇深读与落地规划/LIT-E-016_VilaSchniter2013_深度精读与落地规划.md}
+}
+
+@inproceedings{ray2022vbspikeandslab,
+  author    = {Kolyan Ray and Botond Szabo},
+  title     = {Variational {Bayes} for High-Dimensional Linear Regression With
+               Sparse Priors},
+  booktitle = {Journal of the American Statistical Association},
+  volume    = {117}, number = {539}, pages = {1270--1281}, year = {2022},
+  doi       = {10.1080/01621459.2020.1847121},
+  note      = {本库所查为作者预印本 arXiv:1904.07150v3（2020-11-19，42 页），页码体系与 JASA 版不同。
+             深读规划: 08_逐篇深读与落地规划/LIT-E-017_RaySzabo2022_深度精读与落地规划.md}
+}
+
+@article{luo2021uampsbl,
+  author  = {Man Luo and Qinghua Guo and Ming Jin and Yonina C. Eldar and
+             Defeng Huang and Xiangming Meng},
+  title   = {Unitary Approximate Message Passing for Sparse Bayesian Learning},
+  journal = {IEEE Transactions on Signal Processing},
+  volume  = {69}, number = {10}, pages = {6023--6039}, year = {2021},
+  doi     = {10.1109/TSP.2021.3114985},
+  note    = {★ UAMP = **Unitary** AMP，与本项目自己的 "UAMP" 同名不同义（N-106）。
+             深读规划: 08_逐篇深读与落地规划/LIT-E-018_Luo2021_UAMPSBL_深度精读与落地规划.md}
+}
+
+@article{shekaramiz2023bgiG,
+  author  = {Mohammad Shekaramiz and Todd K. Moon},
+  title   = {Compressive Sensing via Variational Bayesian Inference under Two
+             Widely Used Priors: Modeling, Comparison and Discussion},
+  journal = {Entropy}, volume = {25}, number = {3}, pages = {511}, year = {2023},
+  doi     = {10.3390/e25030511},
+  note    = {★ 算法名 MRF-BGM-AMP；其 Ising-MRF 耦合在**角度维邻居**上 ⇒ 与本项目 BG+MRF 同名不同维（N-137）。
+             深读规划: 08_逐篇深读与落地规划/LIT-E-026_Shen2025_深度精读与落地规划.md}
+}
+
+@article{cao2026nonuniform,
+  author  = {Chaoqun Cao and Ming Chen and Zhaohui Yang and Yijin Pan and
+             Yihan Cang and Liqing Shan},
+  title   = {Non-uniform Block Sparsity Bayesian Channel Estimation for {LEO}
+             Satellite {OTFS} Systems With Fractional Doppler Shifts},
+  journal = {IEEE Transactions on Vehicular Technology},
+  year    = {2026},
+  doi     = {10.1109/TVT.2026.3730193},
+  note    = {accepted author version；原登记号 LIT-E-022 → 改 **LIT-E-028**（与用户批次 LIT-E-022 避撞号）。
+             深读规划: 08_逐篇深读与落地规划/LIT-E-028_Cao2026TVT_深度精读与落地规划.md}
+}
