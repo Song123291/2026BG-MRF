@@ -16,7 +16,7 @@ rule,ALLOW,对外结果,位于允许清单目录 05_results,155,15591754
 rule,ALLOW,算法包与版本,位于允许清单目录 01_algorithms,77,592606
 rule,ALLOW,共享文献库：仅自撰笔记与引用元数据（第三方原文与抽取文本不上传）,位于允许清单目录 SHARED_LITERATURE,72,1382814
 rule,DENY,scratch_dir,目录名含 'debug'，属工作/缓存区,70,198076
-rule,DENY,denied_dir,本地 Agent 配置与个人 Skill（project-layout 另作精选复制）,68,521133
+rule,DENY,denied_dir,本地 Agent 配置与个人 Skill（project-layout 另作精选复制）,68,523994
 rule,DENY,denied_dir,Agent 工具配置,65,488865
 rule,DENY,denied_dir,被取代的版本归档区,53,1027046
 rule,DENY,scratch_dir,目录名 'render_def' 属解包/模板渲染工作区,48,13596189
@@ -64,7 +64,7 @@ top_dir,ALLOW,04_experiments,,464,8544662
 top_dir,ALLOW,SHARED_LITERATURE,,72,1382814
 top_dir,DENY,90_archive,,53,1027046
 top_dir,ALLOW,01_algorithms,,77,592606
-top_dir,DENY,.claude,,68,521133
+top_dir,DENY,.claude,,68,523994
 top_dir,DENY,.agents,,65,488865
 top_dir,DENY,01_algorithms,,4,264211
 top_dir,ALLOW,06_references,,7,49335

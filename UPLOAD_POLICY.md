@@ -46,6 +46,7 @@
 | `08_tools/` | 项目运维脚本 |
 | `SHARED_LITERATURE/` | 共享文献库的**自撰笔记与引用元数据**（仓库内落在 `06_references/shared_literature/`） |
 | `tools/project-layout/` | 目录治理与契约复验工装（精选复制，见 §6） |
+| `tools/repo-publish/` | **发布工装**：允许清单规则、扫描器、暂存器与三个复验脚本（精选复制，见 §6） |
 
 ## 3. 拒绝清单
 
@@ -93,13 +94,19 @@
 4. 文件分类存在无法判断的情况；
 5. 暂存区仍然含有 `项目迁移/`、quarantine、虚拟环境或 scratch 内容。
 
-## 6. 为什么 `tools/project-layout/` 是例外
+## 6. 为什么 `tools/` 下有两个例外
 
-本地 `.claude/` 整体不上传（它含个人 agent 工具链）。
-但 `project-layout` skill 里的**目录治理规则与契约复验工装**是本库自身结论的
-可复验依据——没有它，仓库里的契约声明无法被第三方重新验证。
-因此**精选复制**该 skill 的 SKILL.md、规则表与脚本到 `tools/project-layout/`。
-副本是**快照**，权威副本仍在本机工作树。
+本地 `.claude/` 整体不上传（它含个人 agent 工具链）。但下面两套 skill 里的
+**规则与复验工装**是本库自身结论的可复验依据——没有它们，仓库里的契约声明与
+发布声明无法被第三方重新验证。因此**精选复制**到 `tools/`：
+
+| 精选复制 | 内容 | 支撑的仓库声明 |
+|---|---|---|
+| `tools/project-layout/` | 目录治理规则、`verify_contracts.py`、索引重建脚本 | 各目录的 `*_index.csv` 与契约记录 |
+| `tools/repo-publish/` | `upload_rules.py`（**唯一规则源**）、扫描器、暂存器、`verify_manifest.py` 等 | `UPLOAD_MANIFEST.csv`、`UPLOAD_POLICY.md`、`EXCLUSION_SUMMARY.csv` |
+
+副本是**快照**，权威副本仍在本机工作树；本轮修掉的三个工装缺陷也随副本一起发布，
+使仓库自身携带可运行的复验工具。
 
 ## 7. 上传流程
 
@@ -130,7 +137,7 @@
 | 日期 | 变更 |
 |---|---|
 | 2026-11-20 | 建立本规则与 `repo-publish` 工装；首次发布研究资产库 |
-| 2026-12-02 | 允许清单新增 `SHARED_LITERATURE/`（仅自撰笔记与引用元数据）；拒绝清单新增 `*.bak` 与 `_bak/`；发布工装新增 `PATH_MAP`（共享文献库 → `06_references/shared_literature/`） |
+| 2026-12-02 | 允许清单新增 `SHARED_LITERATURE/`（仅自撰笔记与引用元数据）；拒绝清单新增 `*.bak` 与 `_bak/`；发布工装新增 `PATH_MAP`（共享文献库 → `06_references/shared_literature/`）；`tools/` 下新增 `repo-publish` 精选副本（见 §6） |
 
 ## 10. 相关
 

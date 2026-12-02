@@ -18,6 +18,7 @@ BG+MRF（贝叶斯先验 + 磁场正则化先验）稀疏信道估计课题的**
 | `07_documents/` | 开题报告、开题答辩 PPT、执行指令与研究建议 |
 | `08_tools/` | 项目运维脚本（冻结检查、清单对账等） |
 | `tools/project-layout/` | 目录治理与**契约复验工装**（本库结论的可复验依据） |
+| `tools/repo-publish/` | **发布工装**：允许清单规则、扫描器、暂存器与复验脚本（本库发布声明的可复验依据） |
 
 ## 目录治理规则
 
@@ -57,6 +58,17 @@ python tools\project-layout\scripts\update_indexes.py --root <工作树根>
 ```
 
 各目录的 `*_index.csv` 由脚本从**磁盘实际状态**生成，不手写生成物。
+
+### 发布清单的复验
+
+```powershell
+python tools\repo-publish\scripts\verify_manifest.py --dir . --manifest .\UPLOAD_MANIFEST.csv
+```
+
+`UPLOAD_MANIFEST.csv` 记录每个文件的**路径、字节数与 SHA-256**，
+复验脚本逐文件重算哈希并与清单比对（缺失 / 多余 / 哈希不符都会报出来）。
+允许清单的**唯一规则源**是 `tools/repo-publish/scripts/upload_rules.py`，
+扫描、暂存与判定共用它；改了它就要同时改 `UPLOAD_POLICY.md` 并重新发布。
 
 ## 当前状态摘要
 
