@@ -1,0 +1,46 @@
+[
+  {
+    "key": "raviteja2019_ep_otfs",
+    "source": "<USER>\\Desktop\\单导频Embedded_Pilot-Aided_Channel_Estimation_for_OTFS_in_DelayDoppler_Channels.pdf",
+    "local_archive": "<LIBRARY>\\papers\\2019_Raviteja_IEEE TVT----Embedded Pilot-Aided Channel Estimation for OTFS in Delay-Doppler Channels.pdf",
+    "canonical": "2019_Raviteja_IEEE TVT----Embedded Pilot-Aided Channel Estimation for OTFS in Delay-Doppler Channels.pdf",
+    "pages": 12,
+    "bytes": 1914775,
+    "sha256": "5d74664e4f8e77d321aa8f901aadfd8f06f98a5232221e11db94a03599fd9fa6",
+    "pdf_metadata": {
+      "format": "PDF 1.4",
+      "title": "Embedded Pilot-Aided Channel Estimation for OTFS in Delay&#x2013;Doppler Channels",
+      "author": "",
+      "subject": "IEEE Transactions on Vehicular Technology;2019;68;5;10.1109/TVT.2019.2906357",
+      "keywords": "",
+      "creator": "",
+      "producer": "Acrobat Distiller 10.1.10 (Windows); modified using iText® 7.1.1 ©2000-2018 iText Group NV (AGPL-version)",
+      "creationDate": "D:20190526162431+05'30'",
+      "modDate": "D:20190528062326-04'00'",
+      "trapped": "",
+      "encryption": null
+    }
+  },
+  {
+    "key": "wang2026_idia_otfs",
+    "source": "<USER>\\Desktop\\列稠密导频2026_Wang_IEEE TVT----Optimized Channel Estimation With an Inter-Doppler-Interference Aware Pilot Sequence for OFDM Based OTFS(1).pdf",
+    "local_archive": "<LIBRARY>\\papers\\LIT-E-015_wang2026_idia_pilot.pdf",
+    "canonical": "LIT-E-015_wang2026_idia_pilot.pdf",
+    "pages": 15,
+    "bytes": 2310830,
+    "sha256": "539921f191ac9bc9feac22dc7484b696472e02452212611e2ffab1975f064019",
+    "pdf_metadata": {
+      "format": "PDF 1.4",
+      "title": "Optimized Channel Estimation With an Inter-Doppler-Interference Aware Pilot Sequence for OFDM Based OTFS",
+      "author": "",
+      "subject": "IEEE Transactions on Vehicular Technology;2026;75;10;10.1109/TVT.2026.3705725",
+      "keywords": "",
+      "creator": "LaTeX with hyperref package",
+      "producer": "Acrobat Distiller 11.0 (Windows)",
+      "creationDate": "D:20261015171941+05'30'",
+      "modDate": "D:20261019195657-04'00'",
+      "trapped": "",
+      "encryption": null
+    }
+  }
+]

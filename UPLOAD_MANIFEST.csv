@@ -11461,7 +11461,7 @@ EXCLUSION_SUMMARY.csv,5493,a68277310354d32a7f75ab5c08881e191a2a9a25b98de4a7ca47a
 PUSH_RECORD.md,6924,6339005716ee77bebcbf345fd98cbef4d5a05d92963e864f5ae98cf4539874a7,(authored in staging),2026-12-02 21:23:22
 README.md,5104,b2c51771f31e77cbdba575d7995910f4eeda70994844021510ebffb2561a5363,(authored in staging),2026-12-02 21:23:22
 SECRET_SCAN_SUMMARY.md,6609,86bbc6d0b3e33fdfe8259c52473cda1bcad38e87ce16792c251480eeb6ca0503,(authored in staging),2026-12-02 21:23:22
-UPLOAD_MANIFEST.csv,2876148,,(authored in staging),2026-12-02 21:23:22
+UPLOAD_MANIFEST.csv,2876635,,(authored in staging),2026-12-02 21:23:22
 UPLOAD_POLICY.md,8340,3056800e2edbe4fdcc328a7284e83622ab520ef8549f0cd89a7aa8c5dced1f06,(authored in staging),2026-12-02 21:23:22
 docs/LAYOUT.md,14921,8945a101e40b70cd0939542ec5f9f729bf373a353f7debecd4c2ac37c63d10cd,(authored in staging),2026-12-02 21:23:22
 tools/project-layout/SKILL.md,11417,d3150af7a0f694fcac9338eb6d5ac4aa4876b538bbc30d41b8e977a63dfeb7f8,.claude/skills/project-layout/SKILL.md,2026-12-02 21:21:21
@@ -11488,3 +11488,5 @@ tools/repo-publish/scripts/upload_scan.py,9372,0e38e5cab4befab1557dfa0f0ed4a0b39
 tools/repo-publish/scripts/verify_manifest.py,2878,27eaa2f4023053f31272b9e9dca69e04fd729df9f330bda808b9c0a1f17d9fa2,.claude/skills/repo-publish/scripts/verify_manifest.py,2026-12-02 21:21:21
 tools/repo-publish/scripts/verify_stage.py,5254,4a78cd8f9547428a4e1909fd63729539755fbeae5f49e5b6b085e9438ef92276,.claude/skills/repo-publish/scripts/verify_stage.py,2026-12-02 21:21:21
 tools/repo-publish/scripts/verify_stage_against_source.py,2113,618f55f74da9197a5c66f42b3c2606530e3c4ad4dca686a1c48437e80972db66,.claude/skills/repo-publish/scripts/verify_stage_against_source.py,2026-12-02 21:21:21
+06_references/shared_literature/01_论文原文/SOURCES.md,64964,7921b1929f9f9ff02da65dbaaf3e4027103045bf64bd5a83f404b8fd73102cd8,我可用区/10_其他/共享文献/01_论文原文/SOURCES.md,2026-12-08 16:51:36
+06_references/shared_literature/07_抽取文本_辅助/ep_20261124/archive_manifest.json,2273,35e635d17af8b6a735dc7e6a8196c300f1897db076d78a27568bc6f42d2ac2a2,我可用区/10_其他/共享文献/07_抽取文本_辅助/ep_20261124/archive_manifest.json,2026-12-08 16:51:36
