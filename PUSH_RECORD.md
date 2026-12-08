@@ -119,3 +119,15 @@ python tools\repo-publish\scripts\verify_manifest.py --dir <干净目录> --mani
 > 只删文件而不改历史**不会**让库体积变小：旧提交仍引用着这些文件。
 > 被删的 1,283 个文件在本地权威库里都有 SHA-256 相同的副本；
 > 清理前的完整历史保留在本地克隆里，可强推回滚。
+
+## 7. 2026-12-08 本机路径脱敏（历史重写 + 强推）
+
+| 项 | 值 |
+|---|---|
+| 触发 | 仓库可见性为 Public（此前文档记为 Private），本机绝对路径可被任意读取 |
+| 范围 | `main` 可达的 9,897 个 blob：命中 **357 个 blob / 358 个文件**，替换 **2,655 处** |
+| 方式 | 字节级替换成占位符（`<WORKTREE>` `<STAGE>` `<USER>` `<LIBRARY>` `<PRIOR_ROOT>` `<MATLAB>` `<TMP>` `<ROLLBACK_CLONE>`），经 `git filter-branch --index-filter` 重写全部 23 个提交，再 `--force-with-lease` 强推 |
+| 核验 | 358 个差异文件逐个复核"旧内容按规则替换 == 新内容"，全部成立；复扫本机绝对路径 0 |
+| 明细 | [`SECRET_SCAN_SUMMARY.md`](SECRET_SCAN_SUMMARY.md) §8 |
+
+> 提交数不变（23）。重写前的 `main`（`76873d1`）保留在本地克隆的 `backup-pre-path-clean` 分支，可强推回滚。
